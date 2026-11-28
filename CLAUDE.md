@@ -90,6 +90,16 @@ désordre (vécu sur ganymede-app.com). `read_page` reste bon pour explorer
 la structure (trouver des refs, des boutons) mais pas pour du texte à
 afficher tel quel à l'utilisateur.
 
+**Ne JAMAIS lancer plusieurs forks de scraping Ganymede (claude-in-chrome)
+en parallèle** : ils partagent le même groupe d'onglets Chrome (même
+`tabGroupId`), donc un fork peut fermer/remplacer l'onglet qu'un autre
+fork est en train d'utiliser, sans erreur visible côté lecteur — juste un
+onglet qui "disparaît sous lui". Toujours sérialiser ces extractions une
+par une (attendre qu'un fork de scraping se termine avant d'en lancer un
+autre), même si ça semble plus lent. Des forks qui ne touchent pas Chrome
+peuvent rester parallèles sans problème (ex: un fork qui lit/écrit juste
+des fichiers locaux).
+
 `javascript_tool` tronque aussi silencieusement les réponses longues
 (~1000-1500 caractères, signalé seulement par `[TRUNCATED]` dans le texte
 retourné, pas une erreur) : toujours récupérer un seul élément à la fois

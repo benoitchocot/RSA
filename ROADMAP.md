@@ -181,9 +181,21 @@ Décision : approche pilote avant généralisation.
       Maléfique et ses secrets`, pas à `[GP7] Ocre d'Ambre` déjà utilisé —
       une étape de route peut donc nécessiter PLUSIEURS guides sources,
       pas toujours un seul
-- [ ] Généraliser aux ~38 guides restants (2/40 faits : Ocre d'Ambre,
-      Dofus Emeraude) — par vagues, en tâches en arrière-plan, sur
-      plusieurs sessions
+- [x] **3e zone généralisée** : "Dofus Pourpre" (étapes de route 8 et 14,
+      guide `[GP28]`, auteur Fladam, 38+7 micro-étapes). Cas intéressant :
+      la quête "Le trésor de Totankama" chevauche réellement les deux
+      étapes de route (lancée dans l'étape 8, terminée dans l'étape 14) —
+      le découpage au niveau micro-étape reste correct (basé sur le point
+      d'arrêt explicite de la note), mais il n'y a pas toujours une
+      frontière 1:1 stricte entre quête et étape de route
+- [ ] **Leçon d'infra importante** : ne jamais lancer plusieurs forks de
+      scraping Ganymede (claude-in-chrome) en parallèle — ils partagent le
+      même groupe d'onglets Chrome et peuvent se fermer l'onglet l'un de
+      l'autre sans erreur visible. Toujours sérialiser ces extractions
+      (voir CLAUDE.md)
+- [ ] Généraliser aux ~37 guides restants (3/40 faits : Ocre d'Ambre,
+      Dofus Emeraude, Dofus Pourpre ; Dofus Turquoise en cours) — par
+      vagues sérialisées, sur plusieurs sessions
 
 Note usage : contenu Ganymede copié à usage strictement personnel/local
 (pas de republication), avec attribution conservée (auteur + lien source).

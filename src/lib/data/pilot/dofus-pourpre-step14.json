@@ -1,0 +1,99 @@
+{
+	"routeStepId": 14,
+	"sourceGuide": {
+		"name": "[GP28] Dofus Pourpre",
+		"url": "https://ganymede-app.com/guides/1954",
+		"author": "Fladam"
+	},
+	"microSteps": [
+		{
+			"order": 1,
+			"ganymedeStepNumber": 39,
+			"coords": "[-6,-3]",
+			"zone": null,
+			"text": "Entrez dans la maison.\n\nParlez à Mériana pour Montrer à Mériana les objets...\n\nRessortez de la maison.\n\nCliquez sur le rocher au milieu.\n\nEnsuite allez en [-25,-36]\n\nZaap des Champs de Cania\n\n2 maps à droite",
+			"checklist": [
+				"Zaap des Champs de Cania",
+				"2 maps à droite"
+			]
+		},
+		{
+			"order": 2,
+			"ganymedeStepNumber": 40,
+			"coords": "[-25,-36]",
+			"zone": null,
+			"text": "Entrez dans la Malle aux trésors.\n\nTraversez la pièce.\n\nUtilisez la Table de planification et choisissez la chasse : Trésor de Totankama pour lancer la chasse aux trésors.\n\nAstuce :\n\n- Pour faire la chasses aux trésors, dans le menu déroulant de l'app, vous trouverez un outil chasse aux trésors.\n\nUne fois la chasse fini, lancez le combat faisable à plusieurs.\n\nAstuces :\n\n- Il est conseillé de le faire à plusieurs sauf si vous êtes très haut niveau.\n\n- \nMomie Nova\n retire des PM et des PA.\n\n- Elle attire de 5 cases et met l'état pesanteur.\n\n- Tape fort en mêlée ou à 3 PO.\n\nUne fois fini, double cliquez sur le \nCoffre de Totankama\n.\n\nEnsuite allez en [-42,-17]\n\nZaap du Village des Dopeuls\n\n1 map à gauche\n\n2 maps en haut\n\n1 map à gauche\n\nBateau vers l'Île du Minotoror\n\n2 maps en haut\n\n1 map à droite\n\n1 map en bas",
+			"checklist": [
+				"Zaap du Village des Dopeuls",
+				"1 map à gauche",
+				"2 maps en haut",
+				"1 map à gauche",
+				"Bateau vers l'Île du Minotoror",
+				"2 maps en haut",
+				"1 map à droite",
+				"1 map en bas"
+			]
+		},
+		{
+			"order": 3,
+			"ganymedeStepNumber": 41,
+			"coords": "[-42,-17]",
+			"zone": null,
+			"text": "Parlez à Lorkos pour Demander à être conduit devant le Minotot.\n\nParlez au Minotot.\n\nCliquez sur le Dofus Pourpre pour finir la quête \nLe trésor de Totankama\n.\n\nCe qui lance la quête \nUne âme en peine\n.\n\nUne fois téléporté, passez à l'étape suivante.",
+			"checklist": []
+		},
+		{
+			"order": 4,
+			"ganymedeStepNumber": 42,
+			"coords": "[-39,-11]",
+			"zone": null,
+			"text": "Cliquez sur le \nMinogolem séculaire\n pour lancer un combat tactique seul.\n\nAstuce :\n\n- Je vous conseille cette vidéo qui détaille très bien la stratégie.\n\nUne fois fini, parlez à Lorkos pour Se plaindre de la trahison du Minotot.\n\nCliquez sur la potion.\n\nParlez à Apisaphé et Parler de la trahison du Minotot pour finir la quête \nUne âme en peine\n.\n\nContinuez de lui parler pour lancer la quête \nLe pouvoir derrière le trône\n.\n\nEnsuite allez en [-7,-43]\n\nZaap du Lac de Cania\n\n1 map en haut\n\n4 maps à gauche",
+			"checklist": [
+				"Zaap du Lac de Cania",
+				"1 map en haut",
+				"4 maps à gauche"
+			]
+		},
+		{
+			"order": 5,
+			"ganymedeStepNumber": 43,
+			"coords": "[-7,-43]",
+			"zone": null,
+			"text": "Entrez dans la grotte.\n\nParlez à Bibiblop pour Lui demander s'il sait où se trouve le Gamino...\n\nEnsuite allez en [-84,-49]\n\nZaap de La Bourgade\n\nPaire de skis glissants jetables\n\nou\n\nZaapi vers la Sortie Ouest\n\n2 maps en haut\n\n1 map à droite\n\n3 maps en haut",
+			"checklist": [
+				"Zaap de La Bourgade",
+				"Paire de skis glissants jetables",
+				"Zaapi vers la Sortie Ouest",
+				"2 maps en haut",
+				"1 map à droite",
+				"3 maps en haut"
+			]
+		},
+		{
+			"order": 6,
+			"ganymedeStepNumber": 44,
+			"coords": "[-84,-49]",
+			"zone": null,
+			"text": "Allez dans la salle 6 du donjon \nSerre du Royalmouth\n.\n\nAttention ! Ne lancez pas le combat contre le \nRoyalmouth\n tout de suite.\n\nParlez à Gavroch.\n\nMaintenant, il faut vaincre le \nRoyalmouth\n.\n\nAttention ne sortez pas à la fin !\n\nAstuce :\n\n- Pousser le \nRoyalmouth\n sans le do pou pour le délocke.\n\nParlez à Gavroch.\n\nEnsuite allez en [-42,-17]\n\nSortez\n\nZaap du Village des Dopeuls\n\n1 map à gauche\n\n2 maps en haut\n\n1 map à gauche\n\nBateau vers l'Ile du Minotoror\n\n2 maps en haut\n\n1 map à droite\n\n1 map en bas",
+			"checklist": [
+				"Sortez",
+				"Zaap du Village des Dopeuls",
+				"1 map à gauche",
+				"2 maps en haut",
+				"1 map à gauche",
+				"Bateau vers l'Ile du Minotoror",
+				"2 maps en haut",
+				"1 map à droite",
+				"1 map en bas"
+			]
+		},
+		{
+			"order": 7,
+			"ganymedeStepNumber": 45,
+			"coords": "[-42,-17]",
+			"zone": null,
+			"text": "Parlez à Lorkos pour Dire qu'Apisaphé a accepté de vous aider et montrer la clef du trône.\n\nParlez à Gavroch.\n\nParlez à Soun Rinos et Répondre \"Soun Rinos le ploukosse\" pour lancer un combat seul.\n\nAstuce :\n\n- Vous êtes accompagné de \nGavroch\n que vous contrôlez et qui ne doit pas mourir.\n\nUne fois fini, cliquez sur le Dofus Pourpre pour finir la quête \nLe pouvoir derrière le trône\n.\n\nFélicitations ! Vous obtenez le \nDofus Pourpre\n.",
+			"checklist": []
+		}
+	]
+}
