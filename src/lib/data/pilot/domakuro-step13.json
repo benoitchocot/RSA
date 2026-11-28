@@ -1,0 +1,1379 @@
+{
+  "routeStepId": 13,
+  "sourceGuides": [
+    {
+      "name": "[GP35] Pandala 1 : Village + 100%",
+      "url": "https://ganymede-app.com/guides/428",
+      "author": "Ganymede"
+    },
+    {
+      "name": "[GP34] DOMAKURO",
+      "url": "https://ganymede-app.com/guides/88",
+      "author": "Fladam"
+    }
+  ],
+  "microSteps": [
+    {
+      "order": 1,
+      "ganymedeStepNumber": 8,
+      "coords": "[23,-29]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "8\nÉtape 8 [23,-29]\n\nEntrez dans l'Atelier des alchimiste.\n\nParlez à Phang pour lui Proposer votre aide pour lancer la quête \nInfâme pourriture\n.\n\nSortez et cliquez sur le portillon en bois ci-dessous :\n\nParlez à Fleurawa l'apprentie pour En savoir plus à ce sujet et Proposer d'explorer la forêt... pour lancer la quête \nDites-le avec des fleurs\n.\n\nEnsuite, allez en [26,-31] :\n\nSortez\n\n2 maps à droite\n\n2 maps en haut\n\n1 map à droite",
+      "checklist": [
+        "Sortez",
+        "2 maps à droite",
+        "2 maps en haut",
+        "1 map à droite"
+      ]
+    },
+    {
+      "order": 2,
+      "ganymedeStepNumber": 9,
+      "coords": "[26,-31]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "9\nÉtape 9 [26,-31]\n\nParlez à Inataba et Demander ce qu'il fait au beau milieu de la forêt pour lancer la quête \nLe saule du promeneur\n.\n\nLe but est de cueillir au fur et à mesure des étapes suivantes 5 \nFeuille de Fujibakama\n ci-dessous :\n\nAllez en [27,-31] :\n\n1 map à droite",
+      "checklist": [
+        "1 map à droite"
+      ]
+    },
+    {
+      "order": 3,
+      "ganymedeStepNumber": 10,
+      "coords": "[27,-31]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "10\nÉtape 10 [27,-31]\n\nParlez à la Fleur assoiffée.\n\nDirigez vous en [24,-35] :\n\n2 maps à gauche\n\n3 maps en haut\n\n1 map à gauche\n\n1 map en haut",
+      "checklist": [
+        "2 maps à gauche",
+        "3 maps en haut",
+        "1 map à gauche",
+        "1 map en haut"
+      ]
+    },
+    {
+      "order": 4,
+      "ganymedeStepNumber": 11,
+      "coords": "[24,-35]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "11\nÉtape 11 [24,-35]\n\nCliquez sur le filet d'eau ci-dessous pour obtenir l'\nEau spirituelle de Plantala\n :\n\nEnsuite allez en [27,-31]\n\n1 map en bas\n\n1 map à droite\n\n3 maps en bas\n\n2 maps à droite",
+      "checklist": [
+        "1 map en bas",
+        "1 map à droite",
+        "3 maps en bas",
+        "2 maps à droite"
+      ]
+    },
+    {
+      "order": 5,
+      "ganymedeStepNumber": 12,
+      "coords": "[27,-31]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "12\nÉtape 12 [27,-31]\n\nParlez à la Fleur assoiffée pour Verser l'eau spirituelle au pied de la fleur.\n\nReparlez à la fleur qui est devenue une Fleur-esprit.\n\nEnsuite allez en [24,-31]\n\n3 maps à gauche",
+      "checklist": [
+        "3 maps à gauche"
+      ]
+    },
+    {
+      "order": 6,
+      "ganymedeStepNumber": 13,
+      "coords": "[24,-31]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "13\nÉtape 13 [24,-31]\n\nEntrez dans la cabanne.\n\nParlez à Sabomori pour Remarquer que les plantes...\n\nEnsuite allez en [24,-34]\n\nSortez\n\n1 map à droite\n\n3 maps en haut\n\n1 map à gauche",
+      "checklist": [
+        "Sortez",
+        "1 map à droite",
+        "3 maps en haut",
+        "1 map à gauche"
+      ]
+    },
+    {
+      "order": 7,
+      "ganymedeStepNumber": 14,
+      "coords": "[24,-34]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "14\nÉtape 14 [24,-34]\n\nParlez au Braconnier aviné pour lancer un combat réalisable en groupe.\n\nEn suivant le chemin plus bas, pensez à récolter des \nFeuille de Fujibakama\n.\n\nUne fois le combat remporté, allez en [25,-28] :\n\n1 map à droite\n\n6 maps en bas",
+      "checklist": [
+        "1 map à droite",
+        "6 maps en bas"
+      ]
+    },
+    {
+      "order": 8,
+      "ganymedeStepNumber": 15,
+      "coords": "[25,-28]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "15\nÉtape 15 [25,-28]\n\nParlez au Crapodo pour lancer un combat réalisable en groupe.\n\nUne fois le combat remporté, retournez en [24,-31] :\n\n3 maps en haut\n\n1 map à gauche",
+      "checklist": [
+        "3 maps en haut",
+        "1 map à gauche"
+      ]
+    },
+    {
+      "order": 9,
+      "ganymedeStepNumber": 16,
+      "coords": "[24,-31]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "16\nÉtape 16 [24,-31]\n\nEntrez dans la cabanne.\n\nParlez à Sabomori pour lui Donner les deux échantillons de bave...\n\nParlez à la Fleur bavarde et choisissez les lignes de dialogue suivantes :\n\nProjeter un parfum de violette.\n\nProjeter un parfum de noix.\n\nProjeter un parfum d'encens.\n\nSortez de la cabanne.\n\nParlez à la Fleur timide et choisissez les lignes de dialogue suivantes :\n\nProjeter un parfum de jonquille pour se présenter.\n\nProjeter un parfum de prunabricot.\n\nProjeter un parfum de tournesol sauvage.\n\nAllez en [26,-31] :\n\n2 maps à droite",
+      "checklist": [
+        "Projeter un parfum de violette.",
+        "Projeter un parfum de noix.",
+        "Projeter un parfum d'encens.",
+        "Projeter un parfum de jonquille pour se présenter.",
+        "Projeter un parfum de prunabricot.",
+        "Projeter un parfum de tournesol sauvage.",
+        "2 maps à droite"
+      ]
+    },
+    {
+      "order": 10,
+      "ganymedeStepNumber": 17,
+      "coords": "[26,-31]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "17\nÉtape 17 [26,-31]\n\nVérifiez que vous avez 5 \nFeuille de Fujibakama\n dans vos ressources.\n\nAstuces :\n\n- Vous trouverez ces feuilles aux positions suivantes : [25,-32], [25,-31], [25,-29], [25,-28], [26,-29], [26,-28] et [24,-28].\n\n- Les \nFeuille de Fujibakama\n réapparaissent entre 5 et 7 minutes et sont échangeable.\n\nParlez à Inataba pour lancer un combat seul.\n\nUne fois le combat remporté, reparlez lui pour obtenir \nInataba\n en personnage suiveur.\n\nRendez vous en [27,-31] :\n\n1 map à droite",
+      "checklist": [
+        "1 map à droite"
+      ]
+    },
+    {
+      "order": 11,
+      "ganymedeStepNumber": 18,
+      "coords": "[27,-31]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "18\nÉtape 18 [27,-31]\n\nParlez à la Fleur-esprit.\n\nPuis parlez à l'une des Petites fleurs bleues.\n\nReparlez à la Fleur-esprit.\n\nPuis parlez au Bourgeon assoupi.\n\nEnfin reparlez à la Fleur-esprit.\n\nVérifiez que vous avez les ressources suivantes :\n\n5 \nEau Potable\n\n1 \nHuile de Koode\n\nAllez en [23,-29] :\n\nZaap du Village de Pandala\n\nSortez\n\n3 maps à droite",
+      "checklist": [
+        "5 \nEau Potable",
+        "1 \nHuile de Koode",
+        "Zaap du Village de Pandala",
+        "Sortez",
+        "3 maps à droite"
+      ]
+    },
+    {
+      "order": 12,
+      "ganymedeStepNumber": 19,
+      "coords": "[23,-29]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "19\nÉtape 19 [23,-29]\n\nEntrez dans l'Atelier des alchimistes.\n\nUtilisez un Alambic pour fabriquer un \nRemède pour Yinagi\n.\n\nParlez à Inataba pour obtenir \nInataba\n en personnage suiveur.\n\nEnsuite, allez en [20,-27] :\n\nSortez\n\n2 maps en bas\n\n3 maps à gauche",
+      "checklist": [
+        "Sortez",
+        "2 maps en bas",
+        "3 maps à gauche"
+      ]
+    },
+    {
+      "order": 13,
+      "ganymedeStepNumber": 20,
+      "coords": "[20,-27]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "20\nÉtape 20 [20,-27]\n\nEntrez dans la maison à droite.\n\nParlez à Yinagi.\n\nParlez à Surivitna pour Expliquer la situation d'Inataba au chaman.\n\nEnsuite allez en [23,-29]\n\nSortez\n\n3 maps à droite\n\n2 maps en haut",
+      "checklist": [
+        "Sortez",
+        "3 maps à droite",
+        "2 maps en haut"
+      ]
+    },
+    {
+      "order": 14,
+      "ganymedeStepNumber": 21,
+      "coords": "[23,-29]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "21\nÉtape 21 [23,-29]\n\nCliquez sur le portillon en bois comme à l'\nEtape 8.\n\nParlez à Fleurawa l'apprentie pour obtenir l'\nApprentie herboriste\n en personnage suiveur.\n\nEnsuite allez en [27,-31]\n\nSortez\n\n4 maps à droite\n\n2 maps en haut",
+      "checklist": [
+        "Sortez",
+        "4 maps à droite",
+        "2 maps en haut"
+      ]
+    },
+    {
+      "order": 15,
+      "ganymedeStepNumber": 22,
+      "coords": "[27,-31]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "22\nÉtape 22 [27,-31]\n\nParlez à Fleurawa l'apprentie.\n\nPuis, partez en [27,-28] :\n\n3 maps en bas",
+      "checklist": [
+        "3 maps en bas"
+      ]
+    },
+    {
+      "order": 16,
+      "ganymedeStepNumber": 23,
+      "coords": "[27,-28]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "23\nÉtape 23 [27,-28]\n\nParlez à la Roche sableuse pour obtenir une \nRoses des sables de Pandala\n.\n\nReparlez lui en [26,-27] et en [24,-27] pour obtenir 2 autres \nRoses des sables de Pandala\n.\n\nEnsuite allez en [24,-24]\n\n3 maps en bas",
+      "checklist": [
+        "3 maps en bas"
+      ]
+    },
+    {
+      "order": 17,
+      "ganymedeStepNumber": 24,
+      "coords": "[24,-24]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "24\nÉtape 24 [24,-24]\n\nParlez à Tanuha Ping pour Donner les roses minérales que vous avez trouvées.\n\nAllez en [27,-31] :\n\n7 maps en haut\n\n3 maps à droite",
+      "checklist": [
+        "7 maps en haut",
+        "3 maps à droite"
+      ]
+    },
+    {
+      "order": 18,
+      "ganymedeStepNumber": 25,
+      "coords": "[27,-31]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "25\nÉtape 25 [27,-31]\n\nParlez à Fleurawa l'apprentie pour finir la quête \nDites-le avec des fleurs\n.\n\nAllez drop les objets de quêtes ci-dessous dans la zone Plantala :\n\n5 \nSpores soporifiques\n à 6% sur les \nBulbuisson\n, les \nFloristile\n et les \nBambouto\n.\n\n1 \nBulbe de Grenufar\n à 6% sur les \nGrenufar\n.\n\nUne fois les ressources obtenues, allez en [20,-27] :\n\nZaap du Village de Pandala\n\nSortez\n\n2 maps en bas",
+      "checklist": [
+        "5 \nSpores soporifiques\n à 6% sur les \nBulbuisson\n, les \nFloristile\n et les \nBambouto\n.",
+        "1 \nBulbe de Grenufar\n à 6% sur les \nGrenufar\n.",
+        "Zaap du Village de Pandala",
+        "Sortez",
+        "2 maps en bas"
+      ]
+    },
+    {
+      "order": 19,
+      "ganymedeStepNumber": 26,
+      "coords": "[20,-27]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "26\nÉtape 26 [20,-27]\n\nEntrez dans la maison à droite.\n\nParlez à Suritvina pour lui Rapporter les ingrédients demandés.\n\nRendez vous en [27,-29] :\n\nSortez\n\n2 maps en haut\n\n7 maps à droite",
+      "checklist": [
+        "Sortez",
+        "2 maps en haut",
+        "7 maps à droite"
+      ]
+    },
+    {
+      "order": 20,
+      "ganymedeStepNumber": 27,
+      "coords": "[27,-29]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "27\nÉtape 27 [27,-29]\n\nCliquez sur les buissons ci-dessous :\n\nAllez maintenant en [20,-27] :\n\nZaap du Village de Pandala\n\nSortez\n\n2 maps en bas",
+      "checklist": [
+        "Zaap du Village de Pandala",
+        "Sortez",
+        "2 maps en bas"
+      ]
+    },
+    {
+      "order": 21,
+      "ganymedeStepNumber": 28,
+      "coords": "[20,-27]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "28\nÉtape 28 [20,-27]\n\nEntrez dans la maison à droite.\n\nParlez à Inataba.\n\nPuis parlez à Yinagi.\n\nDirection [27,-29] :\n\nSortez\n\n2 maps en haut\n\n7 maps à droite",
+      "checklist": [
+        "Sortez",
+        "2 maps en haut",
+        "7 maps à droite"
+      ]
+    },
+    {
+      "order": 22,
+      "ganymedeStepNumber": 29,
+      "coords": "[27,-29]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "29\nÉtape 29 [27,-29]\n\nParlez au Bûcheron menaçant pour lancer un combat réalisable en groupe.\n\nUne fois le combat remporté, parlez à Inataba.\n\nPuis parlez à Yinagi.\n\nEnfin reparlez à Inataba.\n\nAllez en [24,-31] :\n\n3 maps à gauche\n\n2 maps en haut",
+      "checklist": [
+        "3 maps à gauche",
+        "2 maps en haut"
+      ]
+    },
+    {
+      "order": 23,
+      "ganymedeStepNumber": 30,
+      "coords": "[24,-31]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "30\nÉtape 30 [24,-31]\n\nEntrez dans la cabanne.\n\nParlez à Sabomori pour lui Demander son aide pour transformer Inataba en arbre.\n\nEnsuite, allez en [26,-30] :\n\nSortez\n\n1 map en bas\n\n2 maps à droite",
+      "checklist": [
+        "Sortez",
+        "1 map en bas",
+        "2 maps à droite"
+      ]
+    },
+    {
+      "order": 24,
+      "ganymedeStepNumber": 14,
+      "coords": "[20,-29]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "Dans la Taverne du Pandazaap, parlez à Hintikou pour lancer la quête\nÀ la croisée des mondes\n.\n\nAchetez lui une\nPandaburg\net une\nPandaporo\n.\n\nCliquez sur le bocal ci-dessous :\n\nUne fois téléporté en Ether, passez à l'étape suivante.",
+      "checklist": []
+    },
+    {
+      "order": 25,
+      "ganymedeStepNumber": 15,
+      "coords": "[21,-33]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "Parlez au Grandapan.\n\nUne fois téléporté, parlez à Hintikou.\n\nEnsuite allez en [20,-27]\n\nSortez\n\n2 maps en bas",
+      "checklist": [
+        "Sortez",
+        "2 maps en bas"
+      ]
+    },
+    {
+      "order": 26,
+      "ganymedeStepNumber": 16,
+      "coords": "[20,-27]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "Entrez dans la maison de droite.\n\nParlez à Surivitna pour Discuter de votre vision et du Grandapan.\n\nEnsuite allez en [22,-29]\n\nRessortez\n\n2 maps à droite\n\n2 maps en haut",
+      "checklist": [
+        "Ressortez",
+        "2 maps à droite",
+        "2 maps en haut"
+      ]
+    },
+    {
+      "order": 27,
+      "ganymedeStepNumber": 17,
+      "coords": "[22,-29]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "Entrez dans le Palais de bambou.\n\nParlez à Pandarin Sudopong.\n\nEnsuite allez en [21,-29]\n\nRessortez\n\n1 map à gauche",
+      "checklist": [
+        "Ressortez",
+        "1 map à gauche"
+      ]
+    },
+    {
+      "order": 28,
+      "ganymedeStepNumber": 18,
+      "coords": "[21,-29]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "Parlez à Ghao Zuo.\n\nEnsuite allez en [-2,-1]\n\nZaap du Village d'Amakna\n\n1 map en haut",
+      "checklist": [
+        "Zaap du Village d'Amakna",
+        "1 map en haut"
+      ]
+    },
+    {
+      "order": 29,
+      "ganymedeStepNumber": 19,
+      "coords": "[-2,-1]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "Entrez dans le restaurant.\n\nParlez à Bol Pokuz.\n\nEnsuite allez en [21,-29]\n\nZaap du Village de Pandala\n\nSortez\n\n1 map à droite",
+      "checklist": [
+        "Zaap du Village de Pandala",
+        "Sortez",
+        "1 map à droite"
+      ]
+    },
+    {
+      "order": 30,
+      "ganymedeStepNumber": 20,
+      "coords": "[21,-29]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "Parlez à Ghao Zuo.\n\nParlez au Yokai vorace.\n\nReparlez à Ghao Zuo.\n\nEnsuite allez en [21,-27]\n\n2 maps en bas",
+      "checklist": [
+        "2 maps en bas"
+      ]
+    },
+    {
+      "order": 31,
+      "ganymedeStepNumber": 21,
+      "coords": "[21,-27]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "Entrez dans la Bibliothèque.\n\nMontez les escaliers.\n\nParlez au Yokai bruyant pour lancer un combat seul.\n\nExplications du combat à la prochaine étape.",
+      "checklist": []
+    },
+    {
+      "order": 32,
+      "ganymedeStepNumber": 22,
+      "coords": "[21,-27]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "Le principe du combat est de lancer le sort Yokaido Do (voir astuces) sur les 5 Yokais au sein du même tour afin d'obtenir la victoire.\n\nPour chaque utilisation du sort sur un adversaire, vous subirez le malus suivant :\n\n- Yokai braillard : -2 PA durant 1 tour\n\n- Yokai bruyant : -2 PM durant 1 tour\n\n- Yokai hilare : état indéplaçable durant 1 tour\n\nAstuces :\n\n- Durant le combat, tous les Yokais sont invulnérables.\n\n- Prenez le maximum d'HP, résistances et sorts de déplacement/placement.\n\n- Le sort Yokaido Do retire 1 pm infini au Yokais et se lance à 2 PO.\n\n- Répétez le sort sur les Yokais jusqu'à baisser suffisamment leurs PM pour tous les avoir en 1 tour.\n\n- Le Yokai hilare peut échanger de place avec vous et vous placer dans de bonnes conditions.",
+      "checklist": []
+    },
+    {
+      "order": 33,
+      "ganymedeStepNumber": 23,
+      "coords": "[21,-27]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "Une fois le combat fini, redescendez les escaliers.\n\nParlez à Narber Rihen Levihawa.\n\nEnsuite allez en [20,-30]\n\nSortez\n\n1 map à gauche\n\n3 maps en haut",
+      "checklist": [
+        "Sortez",
+        "1 map à gauche",
+        "3 maps en haut"
+      ]
+    },
+    {
+      "order": 34,
+      "ganymedeStepNumber": 24,
+      "coords": "[20,-30]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "Entrez dans le sous-sol ci-dessous :\n\nParlez au Yokai influençable pour Sortir un kama... puis Promettre au Yokai... et enfin Affronter les Pandissidans... pour lancer un combat seul.\n\nUne fois vaincu, ressortez.\n\nEntrez dans la Banque.\n\nParler à Yendong pour Lui annoncer...\n\nEnsuite allez en [22,-29]\n\nRessortez\n\n1 map en bas\n\n2 maps à droite",
+      "checklist": [
+        "Ressortez",
+        "1 map en bas",
+        "2 maps à droite"
+      ]
+    },
+    {
+      "order": 35,
+      "ganymedeStepNumber": 25,
+      "coords": "[22,-29]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "Entrez dans le Palais de bambou.\n\nParlez à Pandarin Sudopong.\n\nParlez au Samouraïs Holi.\n\nUne fois téléporté, parlez à la Daimya Hikomi pour S'incliner devant la Daimya.\n\nEnsuite allez en [20,-31]\n\nRessortez\n\n2 maps à gauche\n\n2 maps en haut",
+      "checklist": [
+        "Ressortez",
+        "2 maps à gauche",
+        "2 maps en haut"
+      ]
+    },
+    {
+      "order": 36,
+      "ganymedeStepNumber": 26,
+      "coords": "[20,-31]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "Entrez dans le Dojo.\n\nParlez au Maître Kwatimbe pour Dire que la Daimya vous envoie...\n\nVérifiez que vous avez les ressources suivantes :\n\n20 Bois de Bambou\n\n2 Artefact Pandawushu Eau\n\n2 Artefact Pandawushu Bois\n\n2 Artefact Pandawushu Vent\n\n2 Artefact Pandawushu Roc\n\n2 Artefact Pandawushu Feu\n\n1 Pandaburg : achetée à l'Etape 14.\n\nEnsuite allez en [23,-28]\n\n3 maps en bas\n\n3 maps à droite",
+      "checklist": [
+        "20 Bois de Bambou",
+        "2 Artefact Pandawushu Eau",
+        "2 Artefact Pandawushu Bois",
+        "2 Artefact Pandawushu Vent",
+        "2 Artefact Pandawushu Roc",
+        "2 Artefact Pandawushu Feu",
+        "1 Pandaburg : achetée à l'Etape 14.",
+        "3 maps en bas",
+        "3 maps à droite"
+      ]
+    },
+    {
+      "order": 37,
+      "ganymedeStepNumber": 27,
+      "coords": "[23,-28]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "Entrez dans l'Atelier des façonneurs.\n\nFabriquez vous même un Pandaclier avec le métier façonneur 10.\n\nAstuce :\n\n- Pour ceux n'ayant pas le métier, du niveau 1 à 10, fabriquez 13 Bouclier du Bûcheron et 9 Bouclier du tournesol sauvage.\n\nEquipez le Pandaclier.\n\nEnsuite allez en [20,-31]\n\nZaap du Village de Pandala\n\nSortez\n\n2 maps en haut",
+      "checklist": [
+        "Zaap du Village de Pandala",
+        "Sortez",
+        "2 maps en haut"
+      ]
+    },
+    {
+      "order": 38,
+      "ganymedeStepNumber": 28,
+      "coords": "[20,-31]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "Entrez dans le Dojo.\n\nParlez à Maître Kwatimbe et Montrer le Pandaclier... pour lancer un combat seul.\n\nPrincipe du combat :\n\n- Gardez le Pandaclier équipé dans le combat.\n\n- Prévoyez suffisamment de tacle car il doit détacler de votre CAC pour être délocke 2 tour.\n\n- Vous pouvez utiliser vos invocations pour le tacler.\n\n- Sinon prenez un équipement air ou des trophées tacle.\n\n- Le taper en mêlée lui retire 10 de fuite uniquement s'il échange de place avec vous et/ou retire un glyphe.\n\nVérifiez que vous avez une Pandaporo.\n\nUne fois vaincu, allez en [22,-29]\n\nRessortez\n\n2 maps en bas\n\n2 maps à droite",
+      "checklist": [
+        "Ressortez",
+        "2 maps en bas",
+        "2 maps à droite"
+      ]
+    },
+    {
+      "order": 39,
+      "ganymedeStepNumber": 29,
+      "coords": "[22,-29]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "Entrez dans le Palais de bambou.\n\nParlez au Samouraïs Holi.\n\nUne fois téléporté, prenez le passage à gauche.\n\nParlez à la Daimya Hikomi.\n\nVérifiez que vous avez toujours le Pandaclier équipé.\n\nPlacez vous comme ceci :\n\nParlez au Grandapan pour S'incliner devant le guide... puis Boire une chope de Pandaporo.\n\nUne fois téléporté, passez à l'étape suivante.",
+      "checklist": []
+    },
+    {
+      "order": 40,
+      "ganymedeStepNumber": 30,
+      "coords": "[22,-29]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "Une fois dans l'Ether, parlez au Grandapan pour Demander où vous êtes exactement.\n\nParlez à Imagiro.\n\nParlez à Orukam.\n\nUne fois téléporté, prenez la porte en haut à droite.\n\nParlez à la Daimya Hikomi et Répondre que vous accomplirez... pour finir la quête\nÀ la croisée des mondes\n.\n\nContinuez de lui parler pour lancer la quête\nSous le bois de sa colère\n.\n\nRééquipez votre bouclier.\n\nEnsuite allez en [24,-29]\n\nRessortez\n\n2 maps à droite",
+      "checklist": [
+        "Ressortez",
+        "2 maps à droite"
+      ]
+    },
+    {
+      "order": 41,
+      "ganymedeStepNumber": 31,
+      "coords": "[24,-29]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "Parlez à Kykori.\n\nEnsuite allez en [21,-27]\n\n2 maps en bas\n\n3 maps à gauche",
+      "checklist": [
+        "2 maps en bas",
+        "3 maps à gauche"
+      ]
+    },
+    {
+      "order": 42,
+      "ganymedeStepNumber": 32,
+      "coords": "[21,-27]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "Entrez dans la Bibliothèque.\n\nMontez les escaliers.\n\nCliquez sur le tas de livres ci-dessous :\n\nRessortez de la Bibliothèque.\n\nParlez à Chochi.\n\nEnsuite allez en [24,-29]\n\n3 maps à droite\n\n2 maps en haut",
+      "checklist": [
+        "3 maps à droite",
+        "2 maps en haut"
+      ]
+    },
+    {
+      "order": 43,
+      "ganymedeStepNumber": 33,
+      "coords": "[24,-29]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "Parlez à Takeono.\n\nAstuces :\n\n- Vous pouvez faire la quête Le saule du promeneur qui demande de faire aussi le donjon.\n\n- Cette quête est présente dans le guide Pandala 1 : Villages + 100%.\n\nEnsuite allez en [26,-30]\n\nUn combat de 3 vagues faisable à plusieurs se lance en arrivant.\n\n2 maps à droite\n\n1 map en haut",
+      "checklist": [
+        "2 maps à droite",
+        "1 map en haut"
+      ]
+    },
+    {
+      "order": 44,
+      "ganymedeStepNumber": 34,
+      "coords": "[26,-30]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "Un combat de 3 vagues faisable à plusieurs se lance en arrivant.\n\nAstuce :\n\n- Ce combat se lance à chaque fois que vous passez sur cette map tant que vous n'avancez pas la quête.\n\nParlez à Vusi pour En savoir plus sur l'exploitation...\n\nAllez dans la salle 4 du donjon Bambusaie de Damadrya.\n\nCliquez sur le squelette sous la tente ci-dessous :\n\nDouble cliquez sur la Page du registre d'exploitation de la bambusaie dans vos objets de quête.\n\nFinissez le donjon.\n\nAttention ne sortez pas à la fin !\n\nParlez à Damadrya pour En savoir plus sur elle puis si besoin Rester encore un instant sinon choisissez de Quitter la Bambusaie...\n\nEnsuite allez en [18,-29]\n\nZaap du Village de Pandala\n\nSortez\n\n2 maps à gauche",
+      "checklist": [
+        "Zaap du Village de Pandala",
+        "Sortez",
+        "2 maps à gauche"
+      ]
+    },
+    {
+      "order": 45,
+      "ganymedeStepNumber": 35,
+      "coords": "[18,-29]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "Parlez à Kykori.\n\nParlez au Négociant amaknéen et Comprendre le sous-entendu... pour lancer un combat faisable à plusieurs.\n\nAstuce :\n\n- Si vous êtes plusieurs, choisissez de S'enfuir avant... avant le combat pour mettre à jour la quête.\n\nEnsuite allez en [22,-29]\n\n4 maps à droite",
+      "checklist": [
+        "4 maps à droite"
+      ]
+    },
+    {
+      "order": 46,
+      "ganymedeStepNumber": 36,
+      "coords": "[22,-29]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "Entrez dans le Palais de bambou.\n\nParlez au Samouraï Holi.\n\nUne fois téléporté, parlez à la Daimya Hikomi.\n\nParlez au Serviteur de la Daimya.\n\nEnsuite allez en [26,-30]\n\nRessortez\n\n4 maps à droite\n\n1 map en haut",
+      "checklist": [
+        "Ressortez",
+        "4 maps à droite",
+        "1 map en haut"
+      ]
+    },
+    {
+      "order": 47,
+      "ganymedeStepNumber": 37,
+      "coords": "[26,-30]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "Parlez à Vusi pour Dire que vous avez...\n\nPuis parlez à Damadrya pour S'incliner respectueusement...\n\nEnsuite allez en [26,-32]\n\n1 map à gauche\n\n2 maps en haut\n\n1 map à droite",
+      "checklist": [
+        "1 map à gauche",
+        "2 maps en haut",
+        "1 map à droite"
+      ]
+    },
+    {
+      "order": 48,
+      "ganymedeStepNumber": 38,
+      "coords": "[26,-32]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "Parlez au Fruit de l'arbre Goroku et Répondre que vous adorez... pour lancer un combat faisable à plusieurs.\n\nAstuces :\n\n- Si vous êtes plusieurs, choisissez d'Attendre un peu... pour mettre à jour la quête avant le combat.\n\n- Les Fruit pourri rendent invulnérable leurs alliés s'ils peuvent allez à leur CAC.\n\nDouble cliquez sur les Pépins spirituels puis le Quartier de fruit Goroku dans vos objets de quête.\n\nAllez 1 map à droite.",
+      "checklist": []
+    },
+    {
+      "order": 49,
+      "ganymedeStepNumber": 39,
+      "coords": "[10,10]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "Parlez à l'Esprit du Bois puis choisissez les lignes de dialogue suivantes :\n\nSentir l’hostilité du protecteur de la sylve et bredouiller des excuses.\n\nEssayer de percevoir ce que l’esprit écoute.\n\nEntendre les grincements des tiges des bambous.\n\nEntendre la voix de Damadrya qui chante pour une jeune pousse.\n\nEntendre le rire d’un fruit en train de mûrir.\n\nDonner votre accord.\n\nEnsuite allez en [22,-29]\n\nZaap du Village de Pandala\n\nSortez\n\n2 maps à droite",
+      "checklist": [
+        "Sentir l’hostilité du protecteur de la sylve et bredouiller des excuses.",
+        "Essayer de percevoir ce que l’esprit écoute.",
+        "Entendre les grincements des tiges des bambous.",
+        "Entendre la voix de Damadrya qui chante pour une jeune pousse.",
+        "Entendre le rire d’un fruit en train de mûrir.",
+        "Donner votre accord.",
+        "Zaap du Village de Pandala",
+        "Sortez",
+        "2 maps à droite"
+      ]
+    },
+    {
+      "order": 50,
+      "ganymedeStepNumber": 40,
+      "coords": "[22,-29]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "Entrez dans le Palais de bambou.\n\nParlez au Samouraï Holi.\n\nUne fois téléporté, parlez à la Daimya Hikomi pour finir la quête\nSous le bois de sa colère\n.\n\nContinuez de lui parler pour lancer la quête\nAu nom de l'Art\n.\n\nEnsuite allez en [24,-22]\n\nRessortez\n\n2 maps à droite\n\n7 maps en bas",
+      "checklist": [
+        "Ressortez",
+        "2 maps à droite",
+        "7 maps en bas"
+      ]
+    },
+    {
+      "order": 51,
+      "ganymedeStepNumber": 41,
+      "coords": "[24,-22]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "Entrez dans l'Atelier des forgerons.\n\nParlez à Anatakwa pour Dire que vous venez...\n\nRessortez de l'atelier.\n\nParlez à Mira Hagata.\n\nEnsuite allez en [24,-24]\n\n2 maps en haut",
+      "checklist": [
+        "2 maps en haut"
+      ]
+    },
+    {
+      "order": 52,
+      "ganymedeStepNumber": 42,
+      "coords": "[24,-24]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "Parlez à Tanuha Ping pour Lui poser des questions...\n\nEnsuite allez en [26,-25]\n\n1 map en haut\n\n2 maps à droite",
+      "checklist": [
+        "1 map en haut",
+        "2 maps à droite"
+      ]
+    },
+    {
+      "order": 53,
+      "ganymedeStepNumber": 43,
+      "coords": "[26,-25]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "Parlez à Tanutoki.\n\nEnsuite allez en [24,-23]\n\n2 maps à gauche\n\n2 maps en bas",
+      "checklist": [
+        "2 maps à gauche",
+        "2 maps en bas"
+      ]
+    },
+    {
+      "order": 54,
+      "ganymedeStepNumber": 44,
+      "coords": "[24,-23]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "Parlez à Tanukas Noazeth.\n\nEnsuite allez en [26,-24]\n\n1 map en haut\n\n2 maps à droite",
+      "checklist": [
+        "1 map en haut",
+        "2 maps à droite"
+      ]
+    },
+    {
+      "order": 55,
+      "ganymedeStepNumber": 45,
+      "coords": "[26,-24]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "Effectuez le donjon Atelier du Tanukouï San.\n\nAstuces :\n\n- Sortez les monstres des glyphes pour les taper.\n\n- Tapez un ennemi à distance pour le rapprocher de vous de 2 cases.\n\n- Tapez un ennemi en mêlée pour l'éloigner de vous de 2 cases.\n\nAttention ne sortez pas à la fin !\n\nParlez au Tanukouï San pour Lui parler des Kaskouïs...\n\nEnsuite allez en [23,-26]\n\nRessortez\n\n3 maps à gauche\n\n2 maps en haut",
+      "checklist": [
+        "Ressortez",
+        "3 maps à gauche",
+        "2 maps en haut"
+      ]
+    },
+    {
+      "order": 56,
+      "ganymedeStepNumber": 46,
+      "coords": "[23,-26]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "Parlez à Tanukaï Aïhaye.\n\nEnsuite allez en [25,-25]\n\n2 maps à droite\n\n1 map en bas",
+      "checklist": [
+        "2 maps à droite",
+        "1 map en bas"
+      ]
+    },
+    {
+      "order": 57,
+      "ganymedeStepNumber": 47,
+      "coords": "[25,-25]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "Cliquez sur la tour de pierre au milieu ci-dessous :\n\nEnsuite allez en [20,-29]\n\nZaap du Village de Pandala",
+      "checklist": [
+        "Zaap du Village de Pandala"
+      ]
+    },
+    {
+      "order": 58,
+      "ganymedeStepNumber": 48,
+      "coords": "[20,-29]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "Achetez à Hintikou un Alcool à 99%.\n\nVérifiez que vous avez les ressources suivantes :\n\n3 Poils magiques de Tanuki\n\n1 Huile de Riz\n\n2 Poussière de Roche (vous avez déjà)\n\nEnsuite allez en [23,-29]\n\nSortez\n\n3 maps à droite",
+      "checklist": [
+        "3 Poils magiques de Tanuki",
+        "1 Huile de Riz",
+        "2 Poussière de Roche (vous avez déjà)",
+        "Sortez",
+        "3 maps à droite"
+      ]
+    },
+    {
+      "order": 59,
+      "ganymedeStepNumber": 49,
+      "coords": "[23,-29]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "Entrez dans l'Atelier des alchimistes.\n\nUtilisez un Alambic pour fabriquer le Baume Hakouï.\n\nEnsuite allez en [23,-26]\n\nRessortez\n\n3 maps en bas",
+      "checklist": [
+        "Ressortez",
+        "3 maps en bas"
+      ]
+    },
+    {
+      "order": 60,
+      "ganymedeStepNumber": 50,
+      "coords": "[23,-26]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "Parlez à Tanukaï Aïhaye.\n\nEnsuite allez en [21,-27]\n\n2 maps à gauche\n\n1 map en haut",
+      "checklist": [
+        "2 maps à gauche",
+        "1 map en haut"
+      ]
+    },
+    {
+      "order": 61,
+      "ganymedeStepNumber": 51,
+      "coords": "[21,-27]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "Entrez dans la Bibliothèque.\n\nParlez à Narber Rihen Levihawa.\n\nEnsuite allez en [24,-27]\n\nRessortez\n\n3 maps à droite",
+      "checklist": [
+        "Ressortez",
+        "3 maps à droite"
+      ]
+    },
+    {
+      "order": 62,
+      "ganymedeStepNumber": 52,
+      "coords": "[24,-27]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "Cliquez sur le petit cercle au centre ci-dessous :\n\nEnsuite allez en [24,-22]\n\n5 maps en bas",
+      "checklist": [
+        "5 maps en bas"
+      ]
+    },
+    {
+      "order": 63,
+      "ganymedeStepNumber": 53,
+      "coords": "[24,-22]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "Cliquez sur le petit cercle au centre ci-dessous :\n\nEnsuite allez en [24,-25]\n\n3 maps en haut",
+      "checklist": [
+        "3 maps en haut"
+      ]
+    },
+    {
+      "order": 64,
+      "ganymedeStepNumber": 54,
+      "coords": "[24,-25]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "Cliquez sur le petit cercle au centre ci-dessous :\n\nEnsuite allez en [27,-28]\n\n2 maps en haut\n\n3 maps à droite\n\n1 map en haut",
+      "checklist": [
+        "2 maps en haut",
+        "3 maps à droite",
+        "1 map en haut"
+      ]
+    },
+    {
+      "order": 65,
+      "ganymedeStepNumber": 55,
+      "coords": "[27,-28]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "Parlez au Kaskouï en service pour lancer un combat faisable à plusieurs.\n\nAstuces :\n\n- Il est conseillé de faire le combat à plusieurs si vous êtes pas 200 ou opti.\n\n- Essayez d'avoir un placement où les monstres ne commencent pas tous au même endroit.\n\nEnsuite allez en [25,-24]\n\n1 map en bas\n\n2 maps à gauche\n\n3 maps en bas",
+      "checklist": [
+        "1 map en bas",
+        "2 maps à gauche",
+        "3 maps en bas"
+      ]
+    },
+    {
+      "order": 66,
+      "ganymedeStepNumber": 56,
+      "coords": "[25,-24]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "Parlez au Kaskouï en service pour lancer un combat faisable à plusieurs.\n\nAstuce :\n\n- Il s'agit du même combat que l'étape d'avant.\n\nEnsuite allez en [25,-22]\n\n2 maps en bas",
+      "checklist": [
+        "2 maps en bas"
+      ]
+    },
+    {
+      "order": 67,
+      "ganymedeStepNumber": 57,
+      "coords": "[25,-22]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "Entrez dans la mine.\n\nAllez 2 maps à droite\n\nParlez à Tanuwang Yuanzhong.\n\nParlez à Whaska.\n\nReparlez à Tanuwang Yuanzhong.\n\nEnsuite allez en [26,-27]\n\nRessortez\n\n5 maps en haut\n\n1 map à droite",
+      "checklist": [
+        "Ressortez",
+        "5 maps en haut",
+        "1 map à droite"
+      ]
+    },
+    {
+      "order": 68,
+      "ganymedeStepNumber": 58,
+      "coords": "[26,-27]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "Parlez à Tanuki Durtouki pour lancer un combat seul.\n\nUne fois fini, reparlez lui.\n\nParlez à Tanuwang Yuanzhong.\n\nEnsuite allez en [25,-26]\n\n1 map en bas\n\n1 map à gauche",
+      "checklist": [
+        "1 map en bas",
+        "1 map à gauche"
+      ]
+    },
+    {
+      "order": 69,
+      "ganymedeStepNumber": 59,
+      "coords": "[25,-26]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "Parlez à Tanunag Ma pour Opter pour la solution rapide et proposer 5000 kamas.\n\nEnsuite allez en [26,-27]\n\n1 map en haut\n\n1 map à droite",
+      "checklist": [
+        "1 map en haut",
+        "1 map à droite"
+      ]
+    },
+    {
+      "order": 70,
+      "ganymedeStepNumber": 60,
+      "coords": "[26,-27]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "Parlez à Tanuwang Yuanzhong et choisissez les lignes de dialogues suivantes :\n\nAttendre sans bouger.\n\nSentir vos bras commencer à s’engourdir mais ne pas bouger.\n\nFaire pivoter la base vers la gauche.\n\nS’emparer de la barre en métal bleue...\n\nS’emparer de la barre en métal verte...\n\nEnsuite allez en [25,-26]\n\n1 map en bas\n\n1 map à gauche",
+      "checklist": [
+        "Attendre sans bouger.",
+        "Sentir vos bras commencer à s’engourdir mais ne pas bouger.",
+        "Faire pivoter la base vers la gauche.",
+        "S’emparer de la barre en métal bleue...",
+        "S’emparer de la barre en métal verte...",
+        "1 map en bas",
+        "1 map à gauche"
+      ]
+    },
+    {
+      "order": 71,
+      "ganymedeStepNumber": 61,
+      "coords": "[25,-26]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "Parlez à Whaska.\n\nParlez à l'Esprit du Roc pour Tenter d'attirer son attention.\n\nEnsuite allez en [24,-22]\n\n4 maps en bas\n\n1 map à gauche",
+      "checklist": [
+        "4 maps en bas",
+        "1 map à gauche"
+      ]
+    },
+    {
+      "order": 72,
+      "ganymedeStepNumber": 62,
+      "coords": "[24,-22]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "Parlez à Mira Hagata.\n\nEnsuite allez en [22,-29]\n\nZaap du Village de Pandala\n\nSortez\n\n2 maps à droite",
+      "checklist": [
+        "Zaap du Village de Pandala",
+        "Sortez",
+        "2 maps à droite"
+      ]
+    },
+    {
+      "order": 73,
+      "ganymedeStepNumber": 63,
+      "coords": "[22,-29]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "Entrez dans le Palais de bambou.\n\nParlez au Samouraï Holi.\n\nUne fois téléporté, parlez à la Daimya Hikomi pour finir la quête\nAu nom de l'Art\n.\n\nContinuez de lui parler pour lancer la quête\nLa jetée des enfants perdus\n.\n\nEnsuite allez en [20,-26]\n\nRessortez\n\n2 maps à gauche\n\n3 maps en bas",
+      "checklist": [
+        "Ressortez",
+        "2 maps à gauche",
+        "3 maps en bas"
+      ]
+    },
+    {
+      "order": 74,
+      "ganymedeStepNumber": 64,
+      "coords": "[20,-26]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "Parlez à la Paysanne lenalde.\n\nEnsuite allez en [18,-25]\n\n1 map en bas\n\n2 maps à gauche",
+      "checklist": [
+        "1 map en bas",
+        "2 maps à gauche"
+      ]
+    },
+    {
+      "order": 75,
+      "ganymedeStepNumber": 65,
+      "coords": "[18,-25]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "Parlez à Yuminh pour lancer un combat faisable à plusieurs.\n\nUne fois fini, reparlez lui.\n\nEnsuite allez en [20,-20]\n\n1 map à droite\n\n2 maps en haut\n\nBarque vers Akwadala\n\n1 map en haut\n\n1 map à gauche",
+      "checklist": [
+        "1 map à droite",
+        "2 maps en haut",
+        "Barque vers Akwadala",
+        "1 map en haut",
+        "1 map à gauche"
+      ]
+    },
+    {
+      "order": 76,
+      "ganymedeStepNumber": 66,
+      "coords": "[20,-20]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "Entrez dans la Taverne d'Osakwa.\n\nParlez à Sakwaba.\n\nParlez à Rei Beransu pour Demander comment s'en débarrasser puis Ecouter la suite et Demander le lien...\n\nAstuces :\n\n- Vous débloquez le sort : Révérence qui peut être utiliser sur les monstres d'Akwadala pour les contrôler.\n\n- Plus le monstre est bas en HP plus vous avez de chance de le contrôler.\n\nEnsuite allez en [20,-24]\n\nRessortez\n\n3 maps en haut\n\n1 map à droite\n\nEscalier en haut à gauche",
+      "checklist": [
+        "Ressortez",
+        "3 maps en haut",
+        "1 map à droite",
+        "Escalier en haut à gauche"
+      ]
+    },
+    {
+      "order": 77,
+      "ganymedeStepNumber": 67,
+      "coords": "[20,-24]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "Parlez au Chasseur enutrof pour lancer un combat faisable à plusieurs.\n\nParlez à Kwatalo pour S'incliner poliment pour le saluer puis Lui donner l'eau...\n\nEnsuite allez en [18,-24]\n\n2 maps à gauche",
+      "checklist": [
+        "2 maps à gauche"
+      ]
+    },
+    {
+      "order": 78,
+      "ganymedeStepNumber": 68,
+      "coords": "[18,-24]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "Cliquez sur le Concombre sauvage.\n\nEnsuite allez en [18,-22]\n\n2 maps en bas",
+      "checklist": [
+        "2 maps en bas"
+      ]
+    },
+    {
+      "order": 79,
+      "ganymedeStepNumber": 69,
+      "coords": "[18,-22]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "Cliquez sur le Concombre sauvage.\n\nEnsuite allez en [21,-22]\n\n3 maps à droite",
+      "checklist": [
+        "3 maps à droite"
+      ]
+    },
+    {
+      "order": 80,
+      "ganymedeStepNumber": 70,
+      "coords": "[21,-22]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "Cliquez sur le Concombre sauvage.\n\nEnsuite allez en [23,-23]\n\n2 maps à droite\n\n1 map en haut",
+      "checklist": [
+        "2 maps à droite",
+        "1 map en haut"
+      ]
+    },
+    {
+      "order": 81,
+      "ganymedeStepNumber": 71,
+      "coords": "[23,-23]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "Cliquez sur le Concombre sauvage.\n\nEnsuite allez en [22,-23]\n\n1 map à gauche",
+      "checklist": [
+        "1 map à gauche"
+      ]
+    },
+    {
+      "order": 82,
+      "ganymedeStepNumber": 72,
+      "coords": "[22,-23]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "Cliquez sur le Concombre sauvage.\n\nEnsuite allez en [20,-23]\n\n2 maps à gauche",
+      "checklist": [
+        "2 maps à gauche"
+      ]
+    },
+    {
+      "order": 83,
+      "ganymedeStepNumber": 73,
+      "coords": "[20,-23]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "Cliquez sur le Concombre sauvage.\n\nEnsuite allez en [20,-24]\n\n1 map à droite\n\nEscalier en haut à gauche",
+      "checklist": [
+        "1 map à droite",
+        "Escalier en haut à gauche"
+      ]
+    },
+    {
+      "order": 84,
+      "ganymedeStepNumber": 74,
+      "coords": "[20,-24]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "Parlez à Kwatalo.\n\nEnsuite allez en [22,-24]\n\n2 maps à droite",
+      "checklist": [
+        "2 maps à droite"
+      ]
+    },
+    {
+      "order": 85,
+      "ganymedeStepNumber": 75,
+      "coords": "[22,-24]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "Parlez au Petit Pandawa pour lancer un combat seul.\n\nEffectuez le donjon Vallée de la Dame des eaux.\n\nAttention ne sortez pas à la fin !\n\nParlez à Nagate la Dame des eaux pour En savoir plus sur elle.\n\nParlez à Kwatalo.\n\nEnsuite allez en [23,-22]\n\n2 maps en bas\n\n1 map à droite",
+      "checklist": [
+        "2 maps en bas",
+        "1 map à droite"
+      ]
+    },
+    {
+      "order": 86,
+      "ganymedeStepNumber": 76,
+      "coords": "[23,-22]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "Parlez au Granouille dans l'ordre suivant et Jeter un kama à la granouille le nombre de fois indiqué :\n\nGrosse à droite : 8 fois\n\nMoyenne à gauche : 4 fois\n\npetite au milieu droit : 2 fois\n\nminuscule au milieu gauche : 1 fois\n\nUne fois toutes disparues, cliquez sur l'eau à côté du pont ci-dessous :\n\nParlez 2 fois à Kwatalo.\n\nUne fois téléporté, passez à l'étape suivante.",
+      "checklist": [
+        "Grosse à droite : 8 fois",
+        "Moyenne à gauche : 4 fois",
+        "petite au milieu droit : 2 fois",
+        "minuscule au milieu gauche : 1 fois"
+      ]
+    },
+    {
+      "order": 87,
+      "ganymedeStepNumber": 77,
+      "coords": "[23,-22]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "Parlez à Akwanokima l'esprit de l'Eau pour Ressentir de la mélancolie...\n\nUne fois téléporté, parlez au Jeune Lenald pour obtenir Un Lenald et un Pandawa en personnage suiveur.\n\nEnsuite allez en [20,-26]\n\n1 map en haut\n\n2 maps à gauche\n\n3 maps en haut\n\n1 map à gauche",
+      "checklist": [
+        "1 map en haut",
+        "2 maps à gauche",
+        "3 maps en haut",
+        "1 map à gauche"
+      ]
+    },
+    {
+      "order": 88,
+      "ganymedeStepNumber": 78,
+      "coords": "[20,-26]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "Parlez à la Paysanne lenalde.\n\nEnsuite allez en [22,-29]\n\n3 maps en haut\n\n2 maps à droite",
+      "checklist": [
+        "3 maps en haut",
+        "2 maps à droite"
+      ]
+    },
+    {
+      "order": 89,
+      "ganymedeStepNumber": 79,
+      "coords": "[22,-29]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "Entrez dans le Palais de bambou.\n\nParlez au Samouraï Holi.\n\nUne fois téléporté, parlez à la Daimya Hikomi pour finir la quête\nLa jetée des enfants perdus\n.\n\nContinuez de lui parler pour lancer la quête\nLe festival de la lanterne\n.\n\nEnsuite allez en [18,-30]\n\nRessortez\n\n4 maps à gauche\n\n1 map en haut",
+      "checklist": [
+        "Ressortez",
+        "4 maps à gauche",
+        "1 map en haut"
+      ]
+    },
+    {
+      "order": 90,
+      "ganymedeStepNumber": 80,
+      "coords": "[18,-30]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "Parlez au Garde de Feudala.\n\nEnsuite allez en [23,-29]\n\n1 map en bas\n\n5 maps à droite",
+      "checklist": [
+        "1 map en bas",
+        "5 maps à droite"
+      ]
+    },
+    {
+      "order": 91,
+      "ganymedeStepNumber": 81,
+      "coords": "[23,-29]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "Entrez dans l'Atelier des alchimistes.\n\nParlez à Phang pour Demander de l'encre...\n\nEnsuite allez en [24,-29]\n\nRessortez\n\n1 map à droite",
+      "checklist": [
+        "Ressortez",
+        "1 map à droite"
+      ]
+    },
+    {
+      "order": 92,
+      "ganymedeStepNumber": 82,
+      "coords": "[24,-29]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "Parlez à Takeono pour obtenir 1 Bois de Bambou Souple.\n\nEnsuite allez en [18,-30]\n\nZaap du Village de Pandala\n\nSortez\n\n2 maps à gauche\n\n1 map en haut",
+      "checklist": [
+        "Zaap du Village de Pandala",
+        "Sortez",
+        "2 maps à gauche",
+        "1 map en haut"
+      ]
+    },
+    {
+      "order": 93,
+      "ganymedeStepNumber": 83,
+      "coords": "[18,-30]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "Entrez par la petite porte.\n\nCliquez sur la Table de Travail.\n\nRessortez de la pièce.\n\nParlez au Garde de Feudala.\n\nEnsuite allez en [17,-32]\n\n2 maps en haut\n\n1 map à gauche",
+      "checklist": [
+        "2 maps en haut",
+        "1 map à gauche"
+      ]
+    },
+    {
+      "order": 94,
+      "ganymedeStepNumber": 84,
+      "coords": "[17,-32]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "Cliquez sur la Lanterne Primordiale.\n\nParlez à l'un des Feu follet et Refroidir les ardeurs... pour lancer un combat faisable à plusieurs.\n\nAstuce :\n\n- Si vous êtes plusieurs, choisissez de Reculer pour protéger votre héroïque fessier pour mettre à jour la quête.\n\nUne fois fini, reparlez lui.\n\nEnsuite allez en [15,-35]\n\n2 maps à gauche\n\n3 maps en haut",
+      "checklist": [
+        "2 maps à gauche",
+        "3 maps en haut"
+      ]
+    },
+    {
+      "order": 95,
+      "ganymedeStepNumber": 85,
+      "coords": "[15,-35]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "Entrez dans la maison.\n\nParlez à Ozulan.\n\nEnsuite allez en [18,-34]\n\nRessortez\n\n1 map en bas\n\n3 maps à droite",
+      "checklist": [
+        "Ressortez",
+        "1 map en bas",
+        "3 maps à droite"
+      ]
+    },
+    {
+      "order": 96,
+      "ganymedeStepNumber": 86,
+      "coords": "[18,-34]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "Entrez dans l'Atelier d'emballage de cadeaux.\n\nParlez à Pandako Shazaki pour Proposer votre aide.\n\nAllez drop 8 Énigme du festival des lanternes à 12% sur les monstres de la zone Feudala.\n\nAstuce :\n\n- Ne faites pas les salles du donjon Fabrique de foux d'artifice car il faut le commencer salle 1 pour la suite.\n\nUne fois obtenue, retournez en [18,-34].",
+      "checklist": []
+    },
+    {
+      "order": 97,
+      "ganymedeStepNumber": 87,
+      "coords": "[18,-34]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "Entrez dans l'Atelier d'emballage de cadeaux.\n\nParlez à Pandako Shazaki pour Rapporter les talismans.\n\nEnsuite allez en [17,-35]\n\nRessortez\n\n1 map en haut\n\n1 map à gauche",
+      "checklist": [
+        "Ressortez",
+        "1 map en haut",
+        "1 map à gauche"
+      ]
+    },
+    {
+      "order": 98,
+      "ganymedeStepNumber": 88,
+      "coords": "[17,-35]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "Cliquez sur l'Arbre-Lanterne.\n\nEnsuite allez en [16,-36]\n\n1 map à gauche\n\n1 map en haut",
+      "checklist": [
+        "1 map à gauche",
+        "1 map en haut"
+      ]
+    },
+    {
+      "order": 99,
+      "ganymedeStepNumber": 89,
+      "coords": "[16,-36]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "Cliquez sur l'Arbre-Lanterne.\n\nEnsuite allez en [16,-34]\n\n2 maps en bas",
+      "checklist": [
+        "2 maps en bas"
+      ]
+    },
+    {
+      "order": 100,
+      "ganymedeStepNumber": 90,
+      "coords": "[16,-34]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "Cliquez sur l'Arbre-Lanterne.\n\nEnsuite allez en [15,-34]\n\n1 map à gauche",
+      "checklist": [
+        "1 map à gauche"
+      ]
+    },
+    {
+      "order": 101,
+      "ganymedeStepNumber": 91,
+      "coords": "[15,-34]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "Cliquez sur l'Arbre-Lanterne.\n\nEnsuite allez en [14,-34]\n\n1 map à gauche",
+      "checklist": [
+        "1 map à gauche"
+      ]
+    },
+    {
+      "order": 102,
+      "ganymedeStepNumber": 92,
+      "coords": "[14,-34]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "Cliquez sur l'Arbre-Lanterne.\n\nEnsuite allez en [15,-33]\n\n1 map en bas\n\n1 map à droite",
+      "checklist": [
+        "1 map en bas",
+        "1 map à droite"
+      ]
+    },
+    {
+      "order": 103,
+      "ganymedeStepNumber": 93,
+      "coords": "[15,-33]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "Cliquez sur l'Arbre-Lanterne.\n\nEnsuite allez en [16,-32]\n\n1 map en bas\n\n1 map à droite",
+      "checklist": [
+        "1 map en bas",
+        "1 map à droite"
+      ]
+    },
+    {
+      "order": 104,
+      "ganymedeStepNumber": 94,
+      "coords": "[16,-32]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "Cliquez sur l'Arbre-Lanterne.\n\nEnsuite allez en [18,-33]\n\n2 maps à droite\n\n1 map en haut",
+      "checklist": [
+        "2 maps à droite",
+        "1 map en haut"
+      ]
+    },
+    {
+      "order": 105,
+      "ganymedeStepNumber": 95,
+      "coords": "[18,-33]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "Cliquez sur l'Arbre-Lanterne.\n\nVérifiez que vous avez les ressources suivantes :\n\n100 Graine de Sésame\n\n100 Riz\n\n50 Haricot\n\n20 Eau Potable\n\nEnsuite allez en [23,-27]\n\nZaap du Village de Pandala\n\nSortez\n\n2 maps en bas\n\n3 maps à droite",
+      "checklist": [
+        "100 Graine de Sésame",
+        "100 Riz",
+        "50 Haricot",
+        "20 Eau Potable",
+        "Zaap du Village de Pandala",
+        "Sortez",
+        "2 maps en bas",
+        "3 maps à droite"
+      ]
+    },
+    {
+      "order": 106,
+      "ganymedeStepNumber": 96,
+      "coords": "[23,-27]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "Entrez chez le chocolatier.\n\nParlez à Stayfun Bonnawa.\n\nUtilisez l'Atelier et fabriquez :\n\n10 Wanchiao au sésame\n\n10 Wanchiao aux haricots\n\nEnsuite allez en [15,-35]\n\nZaap du Village de Pandala\n\nSortez\n\n2 maps à gauche\n\n6 maps en haut\n\n3 maps à gauche",
+      "checklist": [
+        "10 Wanchiao au sésame",
+        "10 Wanchiao aux haricots",
+        "Zaap du Village de Pandala",
+        "Sortez",
+        "2 maps à gauche",
+        "6 maps en haut",
+        "3 maps à gauche"
+      ]
+    },
+    {
+      "order": 107,
+      "ganymedeStepNumber": 97,
+      "coords": "[15,-35]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "Entrez dans la maison.\n\nParlez à Ozulan.\n\nEnsuite allez en [18,-34]\n\nRessortez\n\n1 map en bas\n\n3 maps à droite",
+      "checklist": [
+        "Ressortez",
+        "1 map en bas",
+        "3 maps à droite"
+      ]
+    },
+    {
+      "order": 108,
+      "ganymedeStepNumber": 98,
+      "coords": "[18,-34]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "Entrez dans l'Atelier d'emballage de cadeaux.\n\nParlez à Pandako Shazaki et S'interposer entre... pour lancer un combat seul.\n\nAstuce :\n\n- Vous êtes accompagné du Qilin de papier qui ne doit pas mourir.\n\nUne fois terminé, reparlez lui.\n\nEnsuite allez en [14,-32]\n\nRessortez\n\n2 maps en bas\n\n4 maps à gauche",
+      "checklist": [
+        "Ressortez",
+        "2 maps en bas",
+        "4 maps à gauche"
+      ]
+    },
+    {
+      "order": 109,
+      "ganymedeStepNumber": 99,
+      "coords": "[14,-32]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "Parlez à Hinaba pour Proposer votre aide...\n\nEffectuez le donjon Fabrique de foux d'artifice.\n\nAttention ne sortez pas à la fin !\n\nParlez à Founoroshi pour Le sommer de stopper...\n\nReparlez lui pour Le choisir pour rencontrer...\n\nEnsuite allez en [17,-36]\n\nRessortez\n\n3 maps à droite\n\n4 maps en haut",
+      "checklist": [
+        "Ressortez",
+        "3 maps à droite",
+        "4 maps en haut"
+      ]
+    }
+  ]
+}

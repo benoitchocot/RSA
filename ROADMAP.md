@@ -224,8 +224,17 @@ Décision : approche pilote avant généralisation.
       la quête "Arak-haï en pagaille" se termine en parlant à un PNJ, pas
       en battant le boss (cohérent avec la note "s'arrêter devant la
       reine")
-- [ ] Généraliser aux ~33 guides restants (7/40 faits) — par vagues
-      sérialisées, sur plusieurs sessions
+- [x] **8e/9e zone généralisée** : "Domakuro" (étapes de route 13 et 17,
+      109+21 micro-étapes). Cas notable : le donjon Bambusaie de Damadrya
+      sert à la fois pour la progression Ocre d'Ambre (déjà dans
+      `ocre-ambre-step16.json`) ET pour Domakuro — étape 13 enchaîne donc
+      réellement 2 guides (`[GP35] Pandala 1` puis `[GP34] Domakuro`),
+      avec un arrêt juste avant Damadrya pour ne pas dupliquer le contenu
+      déjà couvert ailleurs. Première démonstration que des étapes de
+      route distantes peuvent partager un même point de contenu Ganymede
+- [ ] Généraliser aux ~31 guides restants (9/40 faits) — par vagues
+      sérialisées, sur plusieurs sessions. Rester attentif aux chevauchements
+      inter-guides (comme Damadrya) en continuant
 
 Note usage : contenu Ganymede copié à usage strictement personnel/local
 (pas de republication), avec attribution conservée (auteur + lien source).
