@@ -1,0 +1,93 @@
+{
+  "routeStepId": 11,
+  "sourceGuides": [
+    { "name": "[GP86] L'arbre qui cache la forêt", "url": "https://ganymede-app.com/guides/2042", "author": "Ganymede" }
+  ],
+  "microSteps": [
+    {
+      "order": 1, "ganymedeStepNumber": 16, "coords": "[-6,-10]", "zone": null, "sourceGuideIndex": 0,
+      "text": "Parlez à Cornelia Granpa pour finir la quête Arak-haï en pagaille.\n\nContinuez de lui parler pour lancer la quête Munster lève le mystère\n\nEnsuite allez en [-5,-13]\n\n3 maps en haut\n\n1 map à droite",
+      "checklist": ["3 maps en haut", "1 map à droite"]
+    },
+    {
+      "order": 2, "ganymedeStepNumber": 17, "coords": "[-5,-13]", "zone": null, "sourceGuideIndex": 0,
+      "text": "Entrez dans l'Atelier des forgemages.\n\nParlez à Hel Munster pour Dire que vous cherchez à en savoir plus sur les origines des Arak-Haï.\n\nEnsuite allez en [-10,-6]\n\nRessortez\n\n3 maps à gauche\n\n7 maps en bas\n\n2 maps à gauche",
+      "checklist": ["Ressortez", "3 maps à gauche", "7 maps en bas", "2 maps à gauche"]
+    },
+    {
+      "order": 3, "ganymedeStepNumber": 18, "coords": "[-10,-6]", "zone": null, "sourceGuideIndex": 0,
+      "text": "Parlez au Gargantûl Solitaire ce qui peut lancer un combat faisable à plusieurs.\n\nPour la suite, allez drop ou acheter 6 Glande d'Arak-haï à 6.4% sur les monstres de la zone Bois des Arak-haï.\n\nEnsuite allez en [-5,-13]\n\nZaap de la Montagne des Craqueleurs\n\n1 map en haut\n\n1 map à gauche\n\n4 maps en haut\n\n1 map à droite",
+      "checklist": ["Zaap de la Montagne des Craqueleurs", "1 map en haut", "1 map à gauche", "4 maps en haut", "1 map à droite"]
+    },
+    {
+      "order": 4, "ganymedeStepNumber": 19, "coords": "[-5,-13]", "zone": null, "sourceGuideIndex": 0,
+      "text": "Entrez dans l'Atelier des forgemages.\n\nParlez à Hel Munster pour Montrer le gargantûl enfermé dans sa cage.\n\nCliquez sur la potion ci-dessous :\n\nReparlez lui pour Donner la potion puis Répondre que vous aimeriez éviter...\n\nAstuce :\n\n- Vérifiez que vous avez les 6 Glande d'Arak-haï de l'étape précédente.\n\nVous obtenez la Transformation en Arak-haï.\n\nEnsuite allez en [-6,-15]\n\nRessortez\n\n1 map à gauche\n\n2 maps en haut",
+      "checklist": ["Ressortez", "1 map à gauche", "2 maps en haut"]
+    },
+    {
+      "order": 5, "ganymedeStepNumber": 20, "coords": "[-6,-15]", "zone": null, "sourceGuideIndex": 0,
+      "text": "Cliquez sur la petite grille ci-dessous :\n\nUne fois téléporté, examinez l'Œuf d'Arak-haï pour S'emparer de l'œuf...\n\nEnsuite allez en [-5,-13]\n\n2 maps en bas\n\n1 map à droite",
+      "checklist": ["2 maps en bas", "1 map à droite"]
+    },
+    {
+      "order": 6, "ganymedeStepNumber": 21, "coords": "[-5,-13]", "zone": null, "sourceGuideIndex": 0,
+      "text": "Entrez dans l'Atelier des forgemages.\n\nParlez à Hel Munster pour Montrer l'Œuf d'Arak-haï.\n\nEnsuite allez en [-9,-14]\n\nRessortez\n\n1 map en bas\n\n5 maps à gauche\n\n2 maps en haut\n\n1 map à droite",
+      "checklist": ["Ressortez", "1 map en bas", "5 maps à gauche", "2 maps en haut", "1 map à droite"]
+    },
+    {
+      "order": 7, "ganymedeStepNumber": 22, "coords": "[-9,-14]", "zone": null, "sourceGuideIndex": 0,
+      "text": "Effectuez le donjon Domaine Ancestral.\n\nAttention ne sortez pas à la fin !\n\nParlez à l'Abraknyde Ancestral pour L'interroger au sujet des Arak-haï.\n\nEnsuite allez en [-5,-13]\n\nRessortez\n\n1 map à gauche\n\n2 maps en bas\n\n5 maps à droite\n\n1 maps en haut",
+      "checklist": ["Ressortez", "1 map à gauche", "2 maps en bas", "5 maps à droite", "1 maps en haut"]
+    },
+    {
+      "order": 8, "ganymedeStepNumber": 23, "coords": "[-5,-13]", "zone": null, "sourceGuideIndex": 0,
+      "text": "Entrez dans l'Atelier des forgemages.\n\nParlez à Hel Munster pour Annoncer que vous avez rencontré l'Abraknyde Ancestral.\n\nEnsuite allez en [-11,-13]\n\nRessortez\n\n1 map en bas\n\n6 maps à gauche\n\n1 map en haut",
+      "checklist": ["Ressortez", "1 map en bas", "6 maps à gauche", "1 map en haut"]
+    },
+    {
+      "order": 9, "ganymedeStepNumber": 24, "coords": "[-11,-13]", "zone": null, "sourceGuideIndex": 0,
+      "text": "Cliquez sur la statue de Silvosse ci-dessous :\n\nParlez à Silvosse pour Demander si c'est lui qui a émis le souhait de vous rencontrer.\n\nEnsuite allez en [-6,-10]\n\nZaap de la Montagne des Craqueleurs\n\n1 map en haut\n\n1 map à gauche\n\n1 map en haut",
+      "checklist": ["Zaap de la Montagne des Craqueleurs", "1 map en haut", "1 map à gauche", "1 map en haut"]
+    },
+    {
+      "order": 10, "ganymedeStepNumber": 25, "coords": "[-6,-10]", "zone": null, "sourceGuideIndex": 0,
+      "text": "Parlez à Cornelia Granpa pour finir la quête Munster lève le mystère.\n\nLa prochaine quête nécessite d'être niveau 120 pour être lancée.\n\nEnsuite allez en [-11,-13]\n\n2 maps en haut\n\n5 maps à gauche\n\n1 map en haut",
+      "checklist": ["2 maps en haut", "5 maps à gauche", "1 map en haut"]
+    },
+    {
+      "order": 11, "ganymedeStepNumber": 26, "coords": "[-11,-13]", "zone": null, "sourceGuideIndex": 0,
+      "text": "Parlez à Silvosse et Ecouter la suite pour lancer la quête L'art de la langue de bois.\n\nVous obtenez l'altération Langue de Bois.\n\nEnsuite allez en [-9,-12]\n\n1 map en bas\n\n2 maps à droite",
+      "checklist": ["1 map en bas", "2 maps à droite"]
+    },
+    {
+      "order": 12, "ganymedeStepNumber": 27, "coords": "[-9,-12]", "zone": null, "sourceGuideIndex": 0,
+      "text": "Parlez à la Ronce de la Forêt Sombre.\n\nEnsuite allez en [-10,-15]\n\n1 map à gauche\n\n3 maps en haut",
+      "checklist": ["1 map à gauche", "3 maps en haut"]
+    },
+    {
+      "order": 13, "ganymedeStepNumber": 28, "coords": "[-10,-15]", "zone": null, "sourceGuideIndex": 0,
+      "text": "Parlez au Champignon de la Forêt Sombre.\n\nEnsuite allez en [-12,-15]\n\n2 maps à gauche",
+      "checklist": ["2 maps à gauche"]
+    },
+    {
+      "order": 14, "ganymedeStepNumber": 29, "coords": "[-12,-15]", "zone": null, "sourceGuideIndex": 0,
+      "text": "Parlez au Bulbe de la Forêt Sombre.\n\nEnsuite allez en [-13,-13]\n\n1 map à gauche\n\n2 maps en bas",
+      "checklist": ["1 map à gauche", "2 maps en bas"]
+    },
+    {
+      "order": 15, "ganymedeStepNumber": 30, "coords": "[-13,-13]", "zone": null, "sourceGuideIndex": 0,
+      "text": "Parlez au Buisson de la Forêt Sombre.\n\nEnsuite allez en [-14,-12]\n\n1 map à gauche\n\n1 map en bas",
+      "checklist": ["1 map à gauche", "1 map en bas"]
+    },
+    {
+      "order": 16, "ganymedeStepNumber": 31, "coords": "[-14,-12]", "zone": null, "sourceGuideIndex": 0,
+      "text": "Parlez à la Souche de la Forêt Sombre.\n\nEnsuite allez en [-11,-13]\n\n3 maps à droite\n\n1 map en haut",
+      "checklist": ["3 maps à droite", "1 map en haut"]
+    },
+    {
+      "order": 17, "ganymedeStepNumber": 32, "coords": "[-11,-13]", "zone": null, "sourceGuideIndex": 0,
+      "text": "Parlez à Silvosse.\n\nEnsuite allez en [-14,-13]\n\n3 maps à gauche",
+      "checklist": ["3 maps à gauche"]
+    }
+  ]
+}

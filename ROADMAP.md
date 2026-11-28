@@ -216,9 +216,16 @@ Décision : approche pilote avant généralisation.
       quand `sourceGuideIndex` change entre deux micro-étapes, et
       l'attribution en bas de page suit le guide courant plutôt qu'un
       guide fixe par fichier
-- [ ] Généraliser aux ~35 guides restants (5/40 faits : Ocre d'Ambre,
-      Dofus Emeraude, Dofus Pourpre, Dofus Turquoise, Sidimote) — par
-      vagues sérialisées, sur plusieurs sessions
+- [x] **6e/7e zone généralisée** : "Silvosse" (étapes de route 9 et 11,
+      guide `[GP86] L'arbre qui cache la forêt`, auteur Ganymede, 13+17
+      micro-étapes). Point vérifié : les étapes Ganymede 14-15 (combat
+      optionnel contre la Reine Nyée) ne sont couvertes par aucune des 2
+      étapes de route, mais ce n'est pas un trou — l'étape 16 confirme que
+      la quête "Arak-haï en pagaille" se termine en parlant à un PNJ, pas
+      en battant le boss (cohérent avec la note "s'arrêter devant la
+      reine")
+- [ ] Généraliser aux ~33 guides restants (7/40 faits) — par vagues
+      sérialisées, sur plusieurs sessions
 
 Note usage : contenu Ganymede copié à usage strictement personnel/local
 (pas de republication), avec attribution conservée (auteur + lien source).

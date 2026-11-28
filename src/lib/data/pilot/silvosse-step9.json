@@ -1,0 +1,73 @@
+{
+  "routeStepId": 9,
+  "sourceGuides": [
+    { "name": "[GP86] L'arbre qui cache la forêt", "url": "https://ganymede-app.com/guides/2042", "author": "Ganymede" }
+  ],
+  "microSteps": [
+    {
+      "order": 1, "ganymedeStepNumber": 1, "coords": null, "zone": null, "sourceGuideIndex": 0,
+      "text": "Ce guide couvre l'obtention du succès : L'arbre qui cache la forêt.\n\nIl est divisé en 5 tranches de niveaux suivantes :\n\nNiveau 80 de l'Etape 2 à l'Etape 25.\n\nNiveau 120 de l'Etape 25 à l'Etape 36.\n\nNiveau 160 de l'Etape 36 à l'Etape 48.\n\nNiveau 180 de l'Etape 48 à l'Etape 64.\n\nNiveau 200 de l'Etape 64 à l'Etape 112.\n\nIl faut avoir fait la quête Rester planté là dans le guide [GP7] Ocre d'Ambre pour la partie niveau 160.\n\nPrérequis pour la partie 180 :\n\nGobstination d'un Grobelin dans le guide [GP42] Pandala 2 : Grobe + 100%.\n\nPar ce serment s'écrit le monde dans le guide [GP70] APRES LA PLUIE.\n\nPrérequis pour la partie 200 :\n\nPas de fumée sans feu dans le guide [GP7] Ocre d'Ambre.\n\nDites-le avec des fleurs dans le guide [GP35] Pandala 1 :Villages + 100%.\n\n[GP74] CORRUPTION\n\n[GP80] DOFUS DU CAUCHEMAR\n\n[GP50] DDG-FRIGOST 3",
+      "checklist": []
+    },
+    {
+      "order": 2, "ganymedeStepNumber": 2, "coords": "[-6,-15]", "zone": null, "sourceGuideIndex": 0,
+      "text": "Allez en [-6,-15]\n\nZaap de la Montagne des Craqueleurs\n\n1 map en haut\n\n1 map à gauche\n\n6 maps en haut",
+      "checklist": ["Zaap de la Montagne des Craqueleurs", "1 map en haut", "1 map à gauche", "6 maps en haut"]
+    },
+    {
+      "order": 3, "ganymedeStepNumber": 3, "coords": "[-6,-15]", "zone": null, "sourceGuideIndex": 0,
+      "text": "Entrez dans la maison.\n\nParlez à Saule et L'interroger sur... puis Proposer votre aide... pour lancer la quête C'est tout Simple.\n\nEnsuite allez en [-5,-13]\n\nRessortez\n\n2 maps en bas\n\n1 map à droite",
+      "checklist": ["Ressortez", "2 maps en bas", "1 map à droite"]
+    },
+    {
+      "order": 4, "ganymedeStepNumber": 4, "coords": "[-5,-13]", "zone": null, "sourceGuideIndex": 0,
+      "text": "Entrez dans l'Atelier des forgemages.\n\nIl suffit de passer sur la map pour mettre à jour la quête.\n\nEnsuite allez en [-6,-12]\n\nRessortez\n\n1 map en bas\n\n1 map à gauche",
+      "checklist": ["Ressortez", "1 map en bas", "1 map à gauche"]
+    },
+    {
+      "order": 5, "ganymedeStepNumber": 5, "coords": "[-6,-12]", "zone": null, "sourceGuideIndex": 0,
+      "text": "Il suffit de passer sur la map pour mettre à jour la quête.\n\nEnsuite allez en [-8,-13]\n\n1 map en haut\n\n2 maps à gauche",
+      "checklist": ["1 map en haut", "2 maps à gauche"]
+    },
+    {
+      "order": 6, "ganymedeStepNumber": 6, "coords": "[-8,-13]", "zone": null, "sourceGuideIndex": 0,
+      "text": "Entrez dans la mine.\n\nIl suffit de passer sur la map pour mettre à jour la quête.\n\nEnsuite allez en [-11,-16]\n\nRessortez\n\n3 maps en haut\n\n3 maps à gauche",
+      "checklist": ["Ressortez", "3 maps en haut", "3 maps à gauche"]
+    },
+    {
+      "order": 7, "ganymedeStepNumber": 7, "coords": "[-11,-16]", "zone": null, "sourceGuideIndex": 0,
+      "text": "Entrez dans la mine.\n\nIl suffit de passer sur la map pour mettre à jour la quête.\n\nEnsuite allez en [-15,-16]\n\n4 maps à gauche",
+      "checklist": ["4 maps à gauche"]
+    },
+    {
+      "order": 8, "ganymedeStepNumber": 8, "coords": "[-15,-16]", "zone": null, "sourceGuideIndex": 0,
+      "text": "Parlez à Arbabra pour Suivre le petit abraknyde.\n\nEnsuite allez en [-15,-14]\n\n2 maps en bas",
+      "checklist": ["2 maps en bas"]
+    },
+    {
+      "order": 9, "ganymedeStepNumber": 9, "coords": "[-15,-14]", "zone": null, "sourceGuideIndex": 0,
+      "text": "Parlez à Arbabra pour Continuer à suivre l'abraknyde.\n\nEnsuite allez en [-16,-13]\n\n1 map en bas\n\n1 map à gauche",
+      "checklist": ["1 map en bas", "1 map à gauche"]
+    },
+    {
+      "order": 10, "ganymedeStepNumber": 10, "coords": "[-16,-13]", "zone": null, "sourceGuideIndex": 0,
+      "text": "Parlez à Simple et volez au secours de Simple pour lancer un combat faisable à plusieurs.\n\nAstuces :\n\n- Vous êtes accompagné de Simple que vous contrôlez.\n\n- Vous affrontez 1 Dardalaine Venimeuse et 2 Saltik Bondissant.\n\nUne fois fini, reparlez lui.\n\nVous obtenez Simple en personnage suiveur.\n\nEnsuite allez en [-1,9]\n\nZaap du Bord de la forêt maléfique\n\n4 maps en haut",
+      "checklist": ["Zaap du Bord de la forêt maléfique", "4 maps en haut"]
+    },
+    {
+      "order": 11, "ganymedeStepNumber": 11, "coords": "[-1,9]", "zone": null, "sourceGuideIndex": 0,
+      "text": "Entrez dans le Temple Sadida.\n\nParlez à Epuop Tik.\n\nEnsuite allez en [5,-6]\n\nZaap du Château d'Amakna\n\n1 map en haut\n\n2 maps à droite",
+      "checklist": ["Zaap du Château d'Amakna", "1 map en haut", "2 maps à droite"]
+    },
+    {
+      "order": 12, "ganymedeStepNumber": 12, "coords": "[5,-6]", "zone": null, "sourceGuideIndex": 0,
+      "text": "Entrez dans la Milice.\n\nParlez au Colonel Rumo et L'informer que des araknes ont envahi... pour finir la quête C'est tout Simple.\n\nContinuez de lui parler et Accepter son offre pour lancer la quête Arak-haï en pagaille.\n\nEnsuite allez en [-6,-12]\n\nZaap de la Montagne des Craqueleurs\n\n1 map en haut\n\n1 map à gauche\n\n3 maps en haut",
+      "checklist": ["Zaap de la Montagne des Craqueleurs", "1 map en haut", "1 map à gauche", "3 maps en haut"]
+    },
+    {
+      "order": 13, "ganymedeStepNumber": 13, "coords": "[-5,-12]", "zone": null, "sourceGuideIndex": 0,
+      "text": "Tuez 3 fois les monstres suivants :\n\n3 Dardalaine\n\n3 Néfileuse\n\n3 Gargantûl\n\n3 Saltik\n\nAstuce :\n\n- Vous pouvez faire les 4 salles du donjon Antre de la Reine Nyée puis sortez, sans battre la Reine Nyée.\n\nEnsuite allez en [-6,-10]",
+      "checklist": ["3 Dardalaine", "3 Néfileuse", "3 Gargantûl", "3 Saltik"]
+    }
+  ]
+}
