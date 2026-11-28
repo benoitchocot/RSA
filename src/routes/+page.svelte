@@ -3,21 +3,30 @@
 	import { getCurrentWindow } from '@tauri-apps/api/window';
 	import StepList from '$lib/components/StepList.svelte';
 	import PreparationList from '$lib/components/PreparationList.svelte';
+	import DungeonList from '$lib/components/DungeonList.svelte';
 	import { loadProgress, saveProgress } from '$lib/persistence';
-	import type { PreparationItem, ProgressState, Step, StepCategory } from '$lib/types';
+	import { buildDungeonGroups } from '$lib/dungeonGroups';
+	import type { PreparationItem, ProgressState, Step } from '$lib/types';
+	import { dungeonKey } from '$lib/types';
 	import routeData from '$lib/data/route.json';
 	import preparationData from '$lib/data/preparation.json';
 
 	const route = routeData as unknown as Step[];
 	const preparation = preparationData as unknown as PreparationItem[];
+	const dungeonGroups = buildDungeonGroups(route);
 
-	let activeTab = $state<StepCategory>('route');
+	type TabId = 'route' | 'preparation' | 'donjons';
+
+	let activeTab = $state<TabId>('route');
 	let progress = $state<ProgressState>({ done: {} });
 	let loaded = $state(false);
 
 	const routeDoneCount = $derived(route.filter((s) => progress.done[`route:${s.id}`]).length);
 	const preparationDoneCount = $derived(
 		preparation.filter((s) => progress.done[`preparation:${s.id}`]).length
+	);
+	const dungeonDoneCount = $derived(
+		dungeonGroups.filter((g) => progress.done[dungeonKey(g.key)]).length
 	);
 
 	onMount(async () => {
@@ -49,13 +58,18 @@
 		<button class:active={activeTab === 'preparation'} onclick={() => (activeTab = 'preparation')}>
 			Préparation <span class="count">{preparationDoneCount}/{preparation.length}</span>
 		</button>
+		<button class:active={activeTab === 'donjons'} onclick={() => (activeTab = 'donjons')}>
+			Donjons <span class="count">{dungeonDoneCount}/{dungeonGroups.length}</span>
+		</button>
 	</nav>
 
 	<main class="content">
 		{#if activeTab === 'route'}
 			<StepList steps={route} category="route" done={progress.done} ontoggle={toggle} />
-		{:else}
+		{:else if activeTab === 'preparation'}
 			<PreparationList items={preparation} done={progress.done} ontoggle={toggle} />
+		{:else}
+			<DungeonList groups={dungeonGroups} done={progress.done} ontoggle={toggle} />
 		{/if}
 	</main>
 </div>

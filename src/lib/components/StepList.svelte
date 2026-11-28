@@ -1,5 +1,6 @@
 <script lang="ts">
 	import type { Step, StepCategory } from '$lib/types';
+	import { dungeonKey } from '$lib/types';
 
 	let {
 		steps,
@@ -68,7 +69,11 @@
 							<h4>Donjons</h4>
 							<ul>
 								{#each step.dungeons as d}
-									<li>{d.name}</li>
+									{@const dKey = dungeonKey(d.path ?? d.name)}
+									<li>
+										{d.name}
+										{#if done[dKey]}<span class="badge shared">déjà fait</span>{/if}
+									</li>
 								{/each}
 							</ul>
 						</div>
@@ -186,6 +191,10 @@
 
 	.badge.warn {
 		background: rgba(255, 170, 80, 0.3);
+	}
+
+	.badge.shared {
+		background: rgba(110, 170, 255, 0.25);
 	}
 
 	.chevron {

@@ -31,6 +31,18 @@ export interface PreparationItem {
 export type StepCategory = 'route' | 'preparation';
 
 export interface ProgressState {
-	// clé = `${category}:${id}`, valeur = terminé ou non
+	// clé = `${category}:${id}` (ex: "route:12") ou `dungeon:${path}` pour
+	// le suivi indépendant des donjons partagés entre étapes
 	done: Record<string, boolean>;
+}
+
+export interface DungeonGroup {
+	key: string;
+	name: string;
+	path: string | null;
+	steps: { id: number; title: string }[];
+}
+
+export function dungeonKey(pathOrName: string): string {
+	return `dungeon:${pathOrName}`;
 }

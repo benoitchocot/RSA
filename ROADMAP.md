@@ -53,12 +53,21 @@ Légende : `[x]` fait · `[~]` en cours · `[ ]` pas commencé
       affiché par-dessus Dofus, clic sur case à cocher → fichier
       `progress.json` créé avec les bonnes clés `route:<id>`)
 
-## Phase 2 — Vue regroupement par donjon
+## Phase 2 — Vue regroupement par donjon ✅ (2026-11-28, partiel)
 
-- [ ] Vue alternative qui regroupe les étapes partageant un même `dungeon_id`
-      (« fais ce donjon une fois, ça couvre ces 3 quêtes »)
-- [ ] Marqueurs pour les saves de donjon à garder (comme l'onglet « Saves de
-      donjons » de Dofusyelle)
+- [x] Onglet « Donjons » : 81 donjons uniques dérivés des 58 étapes de la
+      route (`src/lib/dungeonGroups.ts`), triés avec les donjons partagés
+      en premier. 6 donjons sont réellement partagés entre 2-3 étapes
+      (ex: Académie des Gobs utilisé étape 10 ET étape 57) — confirmé en
+      conditions réelles par l'utilisateur
+- [x] Case à cocher indépendante par donjon (clé `dungeon:<path>`, dans le
+      même store de progression que les étapes) + rappel visuel « déjà
+      fait » dans le détail de chaque étape de la Route qui référence ce
+      donjon
+- [ ] Marqueurs pour les saves de donjon à garder (onglet « Saves de
+      donjons » de Dofusyelle, 40 entrées) — nécessite une extraction de
+      données supplémentaire, pas encore faite (voir note Phase 1 : les 4
+      onglets sont déjà dans le DOM, extraction facile le moment venu)
 
 ## Phase 3 — Ressources
 
