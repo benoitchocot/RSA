@@ -206,9 +206,19 @@ Décision : approche pilote avant généralisation.
       brutes (erreur d'association pendant l'extraction) — le `text` lui
       est fiable à 100%, seule la granularité des cases à cocher en
       pâtit légèrement pour ces étapes précises
-- [ ] Généraliser aux ~36 guides restants (4/40 faits : Ocre d'Ambre,
-      Dofus Emeraude, Dofus Pourpre, Dofus Turquoise) — par vagues
-      sérialisées, sur plusieurs sessions
+- [x] **5e zone généralisée** : "Sidimote" (étape de route 5). Premier cas
+      d'étape nécessitant DEUX guides Ganymede enchaînés (GP16 puis GP22,
+      même auteur Mazette) — a motivé un changement de schéma :
+      `DetailedRouteStep.sourceGuide` (singulier) → `sourceGuides[]`
+      (tableau) + `MicroStep.sourceGuideIndex`. Tous les fichiers pilotes
+      existants migrés vers ce nouveau schéma. `DetailedStepView.svelte`
+      affiche désormais une bannière "la suite vient d'un autre guide"
+      quand `sourceGuideIndex` change entre deux micro-étapes, et
+      l'attribution en bas de page suit le guide courant plutôt qu'un
+      guide fixe par fichier
+- [ ] Généraliser aux ~35 guides restants (5/40 faits : Ocre d'Ambre,
+      Dofus Emeraude, Dofus Pourpre, Dofus Turquoise, Sidimote) — par
+      vagues sérialisées, sur plusieurs sessions
 
 Note usage : contenu Ganymede copié à usage strictement personnel/local
 (pas de republication), avec attribution conservée (auteur + lien source).

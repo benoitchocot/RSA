@@ -1,10 +1,12 @@
 {
   "routeStepId": 16,
-  "sourceGuide": {
-    "name": "[GP7] Ocre d'Ambre",
-    "url": "https://ganymede-app.com/guides/104",
-    "author": "Supa"
-  },
+  "sourceGuides": [
+    {
+      "name": "[GP7] Ocre d'Ambre",
+      "url": "https://ganymede-app.com/guides/104",
+      "author": "Supa"
+    }
+  ],
   "microSteps": [
     {
       "order": 1,
@@ -15,7 +17,8 @@
       "checklist": [
         "1 map à gauche",
         "5 maps en haut"
-      ]
+      ],
+      "sourceGuideIndex": 0
     },
     {
       "order": 2,
@@ -29,7 +32,8 @@
         "5 maps en haut",
         "4 maps à droite",
         "1 map en haut"
-      ]
+      ],
+      "sourceGuideIndex": 0
     },
     {
       "order": 3,
@@ -42,7 +46,8 @@
         "4 maps à gauche",
         "2 maps en bas",
         "1 map à droite"
-      ]
+      ],
+      "sourceGuideIndex": 0
     },
     {
       "order": 4,
@@ -54,7 +59,8 @@
         "Sortez du donjon",
         "3 maps à gauche",
         "1 map en haut"
-      ]
+      ],
+      "sourceGuideIndex": 0
     },
     {
       "order": 5,
@@ -68,7 +74,8 @@
         "1 map à gauche",
         "6 maps en bas",
         "1 map à droite"
-      ]
+      ],
+      "sourceGuideIndex": 0
     },
     {
       "order": 6,
@@ -80,7 +87,8 @@
         "Zaap du Village de Pandala",
         "Sortez",
         "2 maps en bas"
-      ]
+      ],
+      "sourceGuideIndex": 0
     },
     {
       "order": 7,
@@ -91,7 +99,8 @@
       "checklist": [
         "Zaap du Mont des Tombeaux",
         "1 map à gauche"
-      ]
+      ],
+      "sourceGuideIndex": 0
     }
   ]
 }

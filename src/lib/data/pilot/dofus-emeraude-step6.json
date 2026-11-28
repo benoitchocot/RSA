@@ -1,166 +1,686 @@
 {
   "routeStepId": 6,
-  "sourceGuide": {
-    "name": "[GP19] Dofus Emeraude",
-    "url": "https://ganymede-app.com/guides/66",
-    "author": "Fladam"
-  },
+  "sourceGuides": [
+    {
+      "name": "[GP19] Dofus Emeraude",
+      "url": "https://ganymede-app.com/guides/66",
+      "author": "Fladam"
+    }
+  ],
   "microSteps": [
-    { "order": 1, "ganymedeStepNumber": 1, "coords": "[-6,-3]", "zone": null,
+    {
+      "order": 1,
+      "ganymedeStepNumber": 1,
+      "coords": "[-6,-3]",
+      "zone": null,
       "text": "Ce guide permet l'obtention du\nDofus Émeraude\n.\n\nIl faut avoir fait le guide\n[GP4] Mais où sont les dofus ?.\n\nPrévoyez un métier niveau 50.\n\nSi vous connaissez les mécaniques de capture de boss, avis de recherche et élevage, allez à l'\nEtape 5 sinon passez à l'étape suivante.",
-      "checklist": [] },
-    { "order": 2, "ganymedeStepNumber": 2, "coords": "[-6,-3]", "zone": null,
+      "checklist": [],
+      "sourceGuideIndex": 0
+    },
+    {
+      "order": 2,
+      "ganymedeStepNumber": 2,
+      "coords": "[-6,-3]",
+      "zone": null,
       "text": "Capture de boss :\n\nLa quête\nLe voleur d'âmes\n vous demandera de capturer plusieurs boss de donjon et pour cela vous allez avoir besoin de 3 choses :\n\n1\nPetite pierre d'âme\n\n4\nMoyenne pierre d'âme\n\nSort Capture d'âme qui s'obtient en parlant à l'Esprit volatile à la fin du donjon\nNid du Kwakwa\n.\n\nUne fois au boss, équipez une pierre d'âme de niveaux supérieur ou égal au monstre le plus élevé dans le combat.\n\nEnsuite, il faut lancer le sort Capture d'âme à la fin du combat avant de le finir et vous obtiendrez une\nPierre d'âme de gardien de donjon\n.",
-      "checklist": ["1 \nPetite pierre d'âme", "4 \nMoyenne pierre d'âme", "Sort Capture d'âme qui s'obtient en parlant à l'Esprit volatile à la fin du donjon \nNid du Kwakwa\n."] },
-    { "order": 3, "ganymedeStepNumber": 3, "coords": "[-6,-3]", "zone": null,
+      "checklist": [
+        "1 \nPetite pierre d'âme",
+        "4 \nMoyenne pierre d'âme",
+        "Sort Capture d'âme qui s'obtient en parlant à l'Esprit volatile à la fin du donjon \nNid du Kwakwa\n."
+      ],
+      "sourceGuideIndex": 0
+    },
+    {
+      "order": 3,
+      "ganymedeStepNumber": 3,
+      "coords": "[-6,-3]",
+      "zone": null,
       "text": "Avis de recherche :\n\nDans le Monde des Douze, il existe plusieurs milices contenant des avis placardés sur lesquels vous pourrez lancer les quêtes avis de recherche qui ont des conditions de niveaux et/ou de quête(s) pour être lancées.\n\nIl suffira de regarder quels sont la/les zone(s) où se trouve le recherché pour aller le trouver.\n\nParlez au gardien de la prison à propos de l'avis que vous recherchez et contre 500 kamas, vous dira si le recherché est présent ou pas.\n\nLes recherchés ont un temps d'apparition assez long.\n\nUne fois le recherché vaincu, il faudra le ramener à la milice où vous avez pris la quête pour le livrer au gardien de la prison.",
-      "checklist": [] },
-    { "order": 4, "ganymedeStepNumber": 4, "coords": "[-6,-3]", "zone": null,
+      "checklist": [],
+      "sourceGuideIndex": 0
+    },
+    {
+      "order": 4,
+      "ganymedeStepNumber": 4,
+      "coords": "[-6,-3]",
+      "zone": null,
       "text": "Elevage :\n\nLe\nDofus Émeraude\n demande que vous ayez les succès \"Ce n'est qu'un prélèvement\" et \"Elle a peut-être trop mangé ?\" ainsi que le métier d'éleveur 20.\n\nSuccès \"Ce n'est qu'un prélèvement\" :\n\nLe but est de capturer 1\nDragodinde Dorée\n, 1\nDragodinde Rousse\n et 1\nDragodinde Amande\n.\n\nLe plus simple est d'équiper 3\nFilet de capture universel\n (craft éleveur 1) et d'utiliser le sort Apprivoisement de monture sur la dragodinde que vous voulez capturer.\n\nGardez ces dragodindes car vous en aurez besoin pour l'\nEtape 33.\n\nSuccès \"Elle a peut-être trop mangé ?\" :\n\nLe but est de faire naitre une monture.\n\nPour en savoir plus je vous conseille cette vidéo ou par écrit cette page internet.\n\nLe plus simple est d'acheter 2 dragodindes fécondes pour les accoupler dans l'interface d'élevage sans avoir à monter leurs caractéristiques.\n\nMétier d'éleveur 20 :\n\nIl y a 4 façons de monter son métier :\n\n1/ En capturant des montures. (Dragodinde, muldo ou volkorne)\n\n2/ En fabriquant les objets qui lui correspondent.\n\n3/ En faisant des accouplement.\n\n4/ En utilisant des\nParchemin d'Éleveur\n.\n\nLes\nParchemin d'Éleveur\n s'achètent à l'HDV des consommables ou s'obtiennent en faisant une des quêtes quotidiennes selon votre alignement ce qui vous en donne 5.\n\nVous trouverez le détail de ces quêtes dans le guide\n[GP] Quêtes répétables de l'étape 24 à 27.",
-      "checklist": ["Succès \"Ce n'est qu'un prélèvement\" :", "Succès \"Elle a peut-être trop mangé ?\" :", "Métier d'éleveur 20 :", "1/ En capturant des montures. (Dragodinde, muldo ou volkorne)", "2/ En fabriquant les objets qui lui correspondent.", "3/ En faisant des accouplement.", "4/ En utilisant des \nParchemin d'Éleveur\n."] },
-    { "order": 5, "ganymedeStepNumber": 5, "coords": "[-6,-3]", "zone": null,
+      "checklist": [
+        "Succès \"Ce n'est qu'un prélèvement\" :",
+        "Succès \"Elle a peut-être trop mangé ?\" :",
+        "Métier d'éleveur 20 :",
+        "1/ En capturant des montures. (Dragodinde, muldo ou volkorne)",
+        "2/ En fabriquant les objets qui lui correspondent.",
+        "3/ En faisant des accouplement.",
+        "4/ En utilisant des \nParchemin d'Éleveur\n."
+      ],
+      "sourceGuideIndex": 0
+    },
+    {
+      "order": 5,
+      "ganymedeStepNumber": 5,
+      "coords": "[-6,-3]",
+      "zone": null,
       "text": "Il est conseillé d'anticiper le métier d'éleveur 20, les 9 avis de recherche ainsi que d'avoir un métier niveau 50.\n\nPrévoyez les ressources suivantes :\n\nQui botte le cul des Culs Bottés ?\n :\n\n10\nPlume du Kwak de Vent\n\n8\nGraine de la Discorde\n\n6\nAiles de Scarafeuille Blanc\n\n4\nRésine\n\n2\nPierre d'Émeraude\n\nLe voleur d'âmes\n :\n\n1\nPetite pierre d'âme\n ou 1 Capture de\nBoostache\n.\n\n1\nMoyenne pierre d'âme\n ou 1 Capture de\nDraegnerys\n.\n\n1\nMoyenne pierre d'âme\n ou 1 Capture de\nNelween\n.\n\n1\nMoyenne pierre d'âme\n ou 1 Capture de\nWa Wobot\n.\n\n1\nMoyenne pierre d'âme\n ou 1 Capture de\nKanniboul Ebil\n.\n\nPrenez le Zaap du Village des Eleveurs et allez dans les Marécages nauséabonds en [-6,-3].",
-      "checklist": ["10 \nPlume du Kwak de Vent", "8 \nGraine de la Discorde", "6 \nAiles de Scarafeuille Blanc", "4 \nRésine", "2 \nPierre d'Émeraude", "1 \nPetite pierre d'âme\n ou 1 Capture de \nBoostache\n.", "1 \nMoyenne pierre d'âme\n ou 1 Capture de \nDraegnerys\n.", "1 \nMoyenne pierre d'âme\n ou 1 Capture de \nNelween\n.", "1 \nMoyenne pierre d'âme\n ou 1 Capture de \nWa Wobot\n.", "1 \nMoyenne pierre d'âme\n ou 1 Capture de \nKanniboul Ebil\n."] },
-    { "order": 6, "ganymedeStepNumber": 6, "coords": "[-6,-3]", "zone": null,
+      "checklist": [
+        "10 \nPlume du Kwak de Vent",
+        "8 \nGraine de la Discorde",
+        "6 \nAiles de Scarafeuille Blanc",
+        "4 \nRésine",
+        "2 \nPierre d'Émeraude",
+        "1 \nPetite pierre d'âme\n ou 1 Capture de \nBoostache\n.",
+        "1 \nMoyenne pierre d'âme\n ou 1 Capture de \nDraegnerys\n.",
+        "1 \nMoyenne pierre d'âme\n ou 1 Capture de \nNelween\n.",
+        "1 \nMoyenne pierre d'âme\n ou 1 Capture de \nWa Wobot\n.",
+        "1 \nMoyenne pierre d'âme\n ou 1 Capture de \nKanniboul Ebil\n."
+      ],
+      "sourceGuideIndex": 0
+    },
+    {
+      "order": 6,
+      "ganymedeStepNumber": 6,
+      "coords": "[-6,-3]",
+      "zone": null,
       "text": "Entrez dans la maison.\n\nParlez à Mériana et Dire que vous êtes prêt... pour lancer la quête\nRetourner voir le Dark Vlad, toujours sans mourir\n.\n\nEnsuite allez en [-7,-3]\n\nSortez\n\n1 map à gauche",
-      "checklist": ["Sortez", "1 map à gauche"] },
-    { "order": 7, "ganymedeStepNumber": 7, "coords": "[-7,-3]", "zone": null,
+      "checklist": [
+        "Sortez",
+        "1 map à gauche"
+      ],
+      "sourceGuideIndex": 0
+    },
+    {
+      "order": 7,
+      "ganymedeStepNumber": 7,
+      "coords": "[-7,-3]",
+      "zone": null,
       "text": "Cliquez sur la plante ci-dessous pour obtenir des\nTrèfles Putrides\n, ce qui peut lancer un combat contre un\nCrocodaille Agressif\n :\n\nEnsuite allez en [-9,-3]\n\n2 maps à gauche",
-      "checklist": ["2 maps à gauche"] },
-    { "order": 8, "ganymedeStepNumber": 8, "coords": "[-9,-3]", "zone": null,
+      "checklist": [
+        "2 maps à gauche"
+      ],
+      "sourceGuideIndex": 0
+    },
+    {
+      "order": 8,
+      "ganymedeStepNumber": 8,
+      "coords": "[-9,-3]",
+      "zone": null,
       "text": "Cliquez sur la plante ci-dessous pour obtenir des\nRacines Sanguines\n, ce qui peut lancer un combat contre un\nCrocodaille Agressif\n :\n\nEnsuite allez en [-9,0]\n\n2 maps en bas\n\n1 map à droite\n\n1 map en bas\n\n1 map à gauche",
-      "checklist": ["2 maps en bas", "1 map à droite", "1 map en bas", "1 map à gauche"] },
-    { "order": 9, "ganymedeStepNumber": 9, "coords": "[-9,0]", "zone": null,
+      "checklist": [
+        "2 maps en bas",
+        "1 map à droite",
+        "1 map en bas",
+        "1 map à gauche"
+      ],
+      "sourceGuideIndex": 0
+    },
+    {
+      "order": 9,
+      "ganymedeStepNumber": 9,
+      "coords": "[-9,0]",
+      "zone": null,
       "text": "Cliquez sur la plante ci-dessous pour obtenir des\nClochettes Odorantes\n, ce qui peut lancer un combat contre un\nCrocodaille Agressif\n :\n\nEnsuite allez en [-8,-4]\n\n1 map à droite\n\n1 map en haut\n\n1 map à gauche\n\nPrenez le couloir en haut à gauche\n\n2 maps en haut\n\n1 map à droite",
-      "checklist": ["1 map à droite", "1 map en haut", "1 map à gauche", "Prenez le couloir en haut à gauche", "2 maps en haut", "1 map à droite"] },
-    { "order": 10, "ganymedeStepNumber": 10, "coords": "[-8,-4]", "zone": null,
+      "checklist": [
+        "1 map à droite",
+        "1 map en haut",
+        "1 map à gauche",
+        "Prenez le couloir en haut à gauche",
+        "2 maps en haut",
+        "1 map à droite"
+      ],
+      "sourceGuideIndex": 0
+    },
+    {
+      "order": 10,
+      "ganymedeStepNumber": 10,
+      "coords": "[-8,-4]",
+      "zone": null,
       "text": "Cliquez sur la plante ci-dessous pour obtenir une\nPlante Palustre\n, ce qui peut lancer un combat contre un\nCrocodaille Agressif\n :\n\nEnsuite allez en [-5,-2]\n\n1 map à droite\n\n1 map en bas\n\n1 map à droite\n\n1 map en bas\n\n1 map en bas à droite",
-      "checklist": ["1 map à droite", "1 map en bas", "1 map à droite", "1 map en bas", "1 map en bas à droite"] },
-    { "order": 11, "ganymedeStepNumber": 11, "coords": "[-5,-2]", "zone": null,
+      "checklist": [
+        "1 map à droite",
+        "1 map en bas",
+        "1 map à droite",
+        "1 map en bas",
+        "1 map en bas à droite"
+      ],
+      "sourceGuideIndex": 0
+    },
+    {
+      "order": 11,
+      "ganymedeStepNumber": 11,
+      "coords": "[-5,-2]",
+      "zone": null,
       "text": "Cliquez sur la plante ci-dessous pour obtenir des\nFleur des Marais\n, ce qui peut lancer un combat contre un\nCrocodaille Agressif\n :\n\nEnsuite allez en [-5,0]\n\n2 maps en bas",
-      "checklist": ["2 maps en bas"] },
-    { "order": 12, "ganymedeStepNumber": 12, "coords": "[-5,0]", "zone": null,
+      "checklist": [
+        "2 maps en bas"
+      ],
+      "sourceGuideIndex": 0
+    },
+    {
+      "order": 12,
+      "ganymedeStepNumber": 12,
+      "coords": "[-5,0]",
+      "zone": null,
       "text": "Cliquez sur la pierre ci-dessous pour obtenir une\nPierre Visqueuse\n, ce qui peut lancer un combat contre un\nCrocodaille Agressif\n :\n\nEnsuite allez en [-6,-3]\n\n1 map à gauche\n\n3 maps en haut",
-      "checklist": ["1 map à gauche", "3 maps en haut"] },
-    { "order": 13, "ganymedeStepNumber": 13, "coords": "[-6,-3]", "zone": null,
+      "checklist": [
+        "1 map à gauche",
+        "3 maps en haut"
+      ],
+      "sourceGuideIndex": 0
+    },
+    {
+      "order": 13,
+      "ganymedeStepNumber": 13,
+      "coords": "[-6,-3]",
+      "zone": null,
       "text": "Entrez dans la maison.\n\nParlez à Mériana pour Donner les ingrédients.\n\nCliquez sur le chaudron.\n\nReparlez lui pour Annoncer que vous avez bu... puis Dire que vous êtes prêt...\n\nUne fois téléporté, passez à l'étape suivante.",
-      "checklist": [] },
-    { "order": 14, "ganymedeStepNumber": 14, "coords": "[-5,17]", "zone": null,
+      "checklist": [],
+      "sourceGuideIndex": 0
+    },
+    {
+      "order": 14,
+      "ganymedeStepNumber": 14,
+      "coords": "[-5,17]",
+      "zone": null,
       "text": "Parlez à Hell Mina pour lancer un combat seul.\n\nUne fois vaincue, double cliquez sur la\nLettre du Dark Vlad\n dans vos objets de quête.\n\nReparlez à Hell Mina.\n\nUne fois téléporté, prenez le Zaap du Village des Eleveurs et allez dans les Marécages nauséabonds en [-6,-3].",
-      "checklist": [] },
-    { "order": 15, "ganymedeStepNumber": 15, "coords": "[-6,-3]", "zone": null,
+      "checklist": [],
+      "sourceGuideIndex": 0
+    },
+    {
+      "order": 15,
+      "ganymedeStepNumber": 15,
+      "coords": "[-6,-3]",
+      "zone": null,
       "text": "Entrez dans la maison.\n\nParlez à Mériana pour Montrer la lettre du Dark Vlad.\n\nDouble cliquez sur la\nBoussole de Mériana\n dans vos objets de quête.\n\nEnsuite allez en [5,1]\n\nZaap du Coin des Bouftous\n\n6 maps en haut",
-      "checklist": ["Zaap du Coin des Bouftous", "6 maps en haut"] },
-    { "order": 16, "ganymedeStepNumber": 16, "coords": "[5,1]", "zone": null,
+      "checklist": [
+        "Zaap du Coin des Bouftous",
+        "6 maps en haut"
+      ],
+      "sourceGuideIndex": 0
+    },
+    {
+      "order": 16,
+      "ganymedeStepNumber": 16,
+      "coords": "[5,1]",
+      "zone": null,
       "text": "Entrez dans l'Atelier des cordonniers.\n\nParlez à Bowisse et Lui demander s'il a aperçu le Dark Vlad... puis Répondre que vous êtes suffisamment compétent pour finir la quête\nRetourner voir le Dark Vlad, toujours sans mourir\n.\n\nAstuce :\n\n- Il faut avoir un métier niveau 50 pour avoir la seconde ligne de dialogue.\n\nContinuez de lui parler pour lancer la quête\nQui botte le cul des Culs Bottés ?\n.\n\nEnsuite allez en [8,10]\n\nZaap du Coin des Bouftous\n\n3 maps en bas\n\n3 maps à droite",
-      "checklist": ["Zaap du Coin des Bouftous", "3 maps en bas", "3 maps à droite"] },
-    { "order": 17, "ganymedeStepNumber": 17, "coords": "[8,10]", "zone": null,
+      "checklist": [
+        "Zaap du Coin des Bouftous",
+        "3 maps en bas",
+        "3 maps à droite"
+      ],
+      "sourceGuideIndex": 0
+    },
+    {
+      "order": 17,
+      "ganymedeStepNumber": 17,
+      "coords": "[8,10]",
+      "zone": null,
       "text": "Dans la zone Clairière de Brouce Boulgoure, cliquez sur les champignons ci-dessous pour récupérer 10\nChampignon Ligneux\n :\n\nEnsuite allez en [14,17]\n\nZaap de Sufokia\n\nZaapi vers le Quai des bandits\n\n1 map à gauche\n\n5 maps en haut",
-      "checklist": ["Zaap de Sufokia", "Zaapi vers le Quai des bandits", "1 map à gauche", "5 maps en haut"] },
-    { "order": 18, "ganymedeStepNumber": 18, "coords": "[14,17]", "zone": null,
+      "checklist": [
+        "Zaap de Sufokia",
+        "Zaapi vers le Quai des bandits",
+        "1 map à gauche",
+        "5 maps en haut"
+      ],
+      "sourceGuideIndex": 0
+    },
+    {
+      "order": 18,
+      "ganymedeStepNumber": 18,
+      "coords": "[14,17]",
+      "zone": null,
       "text": "Parlez au Cordonnier Sombre et Attaquer le Cordonnier pour lancer un combat faisable à plusieurs.\n\nVérifiez que vous avez les ressources suivantes :\n\n10\nPlume du Kwak de Vent\n\n8\nGraine de la Discorde\n\n6\nAiles de Scarafeuille Blanc\n\n4\nRésine\n\n2\nPierre d'Émeraude\n\nEnsuite allez en [5,1]\n\nZaap du Coin des bouftous\n\n6 maps en haut",
-      "checklist": ["10 \nPlume du Kwak de Vent", "8 \nGraine de la Discorde", "6 \nAiles de Scarafeuille Blanc", "4 \nRésine", "2 \nPierre d'Émeraude", "Zaap du Coin des bouftous", "6 maps en haut"] },
-    { "order": 19, "ganymedeStepNumber": 19, "coords": "[5,1]", "zone": null,
+      "checklist": [
+        "10 \nPlume du Kwak de Vent",
+        "8 \nGraine de la Discorde",
+        "6 \nAiles de Scarafeuille Blanc",
+        "4 \nRésine",
+        "2 \nPierre d'Émeraude",
+        "Zaap du Coin des bouftous",
+        "6 maps en haut"
+      ],
+      "sourceGuideIndex": 0
+    },
+    {
+      "order": 19,
+      "ganymedeStepNumber": 19,
+      "coords": "[5,1]",
+      "zone": null,
       "text": "Entrez dans l'Atelier des cordonniers.\n\nParlez à Bowisse pour Annoncer que vous avez accompli....\n\nUtilisez la Table de Bowisse pour fabriquer une\nSemelles de Vent\n.\n\nReparlez lui pour Donner les semelles de vent.\n\nDouble cliquez sur la\nBoussole de Mériana\n dans vos objets de quête.\n\nEnsuite allez en [27,-28]\n\nZaap du Village de Pandala\n\nSortez\n\n7 maps à droite\n\n1 map en bas",
-      "checklist": ["Zaap du Village de Pandala", "Sortez", "7 maps à droite", "1 map en bas"] },
-    { "order": 20, "ganymedeStepNumber": 20, "coords": "[27,-28]", "zone": null,
+      "checklist": [
+        "Zaap du Village de Pandala",
+        "Sortez",
+        "7 maps à droite",
+        "1 map en bas"
+      ],
+      "sourceGuideIndex": 0
+    },
+    {
+      "order": 20,
+      "ganymedeStepNumber": 20,
+      "coords": "[27,-28]",
+      "zone": null,
       "text": "Parlez à Toungousa pour finir la quête\nQui botte le cul des Culs Bottés ?\n.\n\nContinuez de lui parler pour lancer la quête\nLe voleur d'âmes\n.\n\nPour cette quête vous allez avoir besoin du sort Capture d'Âme pour capturer les boss ci-dessous : (voir\nEtape 2)\n\nBoostache\n (avec 1\nPetite pierre d'âme\n)\n\nKanniboul Ebil\n (avec 1\nMoyenne pierre d'âme\n)\n\nDraegnerys\n (avec 1\nMoyenne pierre d'âme\n)\n\nWa Wobot\n (avec 1\nMoyenne pierre d'âme\n)\n\nNelween\n (avec 1\nMoyenne pierre d'âme\n)\n\nUne fois les boss capturés, retournez en [27,-28]\n\nZaap du Village de Pandala\n\nSortez\n\n7 maps à droite\n\n1 map en bas",
-      "checklist": ["Boostache\n (avec 1 \nPetite pierre d'âme\n)", "Kanniboul Ebil\n (avec 1 \nMoyenne pierre d'âme\n)", "Draegnerys\n (avec 1 \nMoyenne pierre d'âme\n)", "Wa Wobot\n (avec 1 \nMoyenne pierre d'âme\n)", "Nelween\n (avec 1 \nMoyenne pierre d'âme\n)", "Zaap du Village de Pandala", "Sortez", "7 maps à droite", "1 map en bas"] },
-    { "order": 21, "ganymedeStepNumber": 21, "coords": "[27,-28]", "zone": null,
+      "checklist": [
+        "Boostache\n (avec 1 \nPetite pierre d'âme\n)",
+        "Kanniboul Ebil\n (avec 1 \nMoyenne pierre d'âme\n)",
+        "Draegnerys\n (avec 1 \nMoyenne pierre d'âme\n)",
+        "Wa Wobot\n (avec 1 \nMoyenne pierre d'âme\n)",
+        "Nelween\n (avec 1 \nMoyenne pierre d'âme\n)",
+        "Zaap du Village de Pandala",
+        "Sortez",
+        "7 maps à droite",
+        "1 map en bas"
+      ],
+      "sourceGuideIndex": 0
+    },
+    {
+      "order": 21,
+      "ganymedeStepNumber": 21,
+      "coords": "[27,-28]",
+      "zone": null,
       "text": "Parlez 2 fois à Toungousa.\n\nParlez à l'Esprit de Tonam Etamwa pour lancer un combat faisable à plusieurs.\n\nUne fois fini, reparlez lui.\n\nDouble cliquez sur la\nBoussole de Mériana\n dans vos objets de quêtes.\n\nEnsuite allez en [-20,-58]\n\nZaap de la Cité d'Astrub\n\n5 maps à gauche\n\nDiligence vers le Cimetière des Héros\n\n1 map à droite",
-      "checklist": ["Zaap de la Cité d'Astrub", "5 maps à gauche", "Diligence vers le Cimetière des Héros", "1 map à droite"] },
-    { "order": 22, "ganymedeStepNumber": 22, "coords": "[-20,-58]", "zone": null,
+      "checklist": [
+        "Zaap de la Cité d'Astrub",
+        "5 maps à gauche",
+        "Diligence vers le Cimetière des Héros",
+        "1 map à droite"
+      ],
+      "sourceGuideIndex": 0
+    },
+    {
+      "order": 22,
+      "ganymedeStepNumber": 22,
+      "coords": "[-20,-58]",
+      "zone": null,
       "text": "Cliquez sur la tombe ci-dessous :\n\nAllez 1 map à gauche.\n\nParlez à Sellia Renuf pour finir la quête\nLe voleur d'âmes\n.\n\nContinuez de lui parler pour lancer la quête\nL'amour perdu de Nabur\n.\n\nEnsuite allez en [3,-17]\n\nZaap de la Cité d'Astrub\n\n1 map en bas\n\n2 maps à gauche",
-      "checklist": ["Zaap de la Cité d'Astrub", "1 map en bas", "2 maps à gauche"] },
-    { "order": 23, "ganymedeStepNumber": 23, "coords": "[3,-17]", "zone": null,
+      "checklist": [
+        "Zaap de la Cité d'Astrub",
+        "1 map en bas",
+        "2 maps à gauche"
+      ],
+      "sourceGuideIndex": 0
+    },
+    {
+      "order": 23,
+      "ganymedeStepNumber": 23,
+      "coords": "[3,-17]",
+      "zone": null,
       "text": "Entrez dans la maison.\n\nMontez les escaliers.\n\nParlez à Kérubim Crépin pour L'interroger à propos de Nabur.\n\nEnsuite allez en [-4,25]\n\nZaap de la Plaine des Scarafeuilles\n\n3 maps à gauche\n\n1 map en bas",
-      "checklist": ["Zaap de la Plaine des Scarafeuilles", "3 maps à gauche", "1 map en bas"] },
-    { "order": 24, "ganymedeStepNumber": 24, "coords": "[-4,25]", "zone": null,
+      "checklist": [
+        "Zaap de la Plaine des Scarafeuilles",
+        "3 maps à gauche",
+        "1 map en bas"
+      ],
+      "sourceGuideIndex": 0
+    },
+    {
+      "order": 24,
+      "ganymedeStepNumber": 24,
+      "coords": "[-4,25]",
+      "zone": null,
       "text": "Entrez dans la maison ci-dessous :\n\nMontez les escaliers.\n\nParlez à Maître Nabur.\n\nEnsuite allez en [-3,24]\n\nRessortez\n\n1 map en haut\n\n1 map à droite",
-      "checklist": ["Ressortez", "1 map en haut", "1 map à droite"] },
-    { "order": 25, "ganymedeStepNumber": 25, "coords": "[-3,24]", "zone": null,
+      "checklist": [
+        "Ressortez",
+        "1 map en haut",
+        "1 map à droite"
+      ],
+      "sourceGuideIndex": 0
+    },
+    {
+      "order": 25,
+      "ganymedeStepNumber": 25,
+      "coords": "[-3,24]",
+      "zone": null,
       "text": "Parlez à l'Eleveur de Dragoeuf pour Demander si son aïeul...\n\nEnsuite allez en [-4,24]\n\n1 map à gauche",
-      "checklist": ["1 map à gauche"] },
-    { "order": 26, "ganymedeStepNumber": 26, "coords": "[-4,24]", "zone": null,
+      "checklist": [
+        "1 map à gauche"
+      ],
+      "sourceGuideIndex": 0
+    },
+    {
+      "order": 26,
+      "ganymedeStepNumber": 26,
+      "coords": "[-4,24]",
+      "zone": null,
       "text": "Entrez dans le Kanojedo.\n\nParlez à Ziho pour En savoir plus à propos du village dévasté.\n\nEnsuite allez en [-4,25]\n\nRessortez\n\n1 map en bas",
-      "checklist": ["Ressortez", "1 map en bas"] },
-    { "order": 27, "ganymedeStepNumber": 27, "coords": "[-4,25]", "zone": null,
+      "checklist": [
+        "Ressortez",
+        "1 map en bas"
+      ],
+      "sourceGuideIndex": 0
+    },
+    {
+      "order": 27,
+      "ganymedeStepNumber": 27,
+      "coords": "[-4,25]",
+      "zone": null,
       "text": "Entrez dans la maison comme à l'\nEtape 24.\n\nMontez les escaliers.\n\nParlez à Maître Nabur.\n\nParlez au Chef des Pillards pour lancer un combat seul.\n\nUne fois fini, parlez à Maître Nabur.\n\nVous obtenez\nMaître Nabur\n en personnage suiveur.\n\nEnsuite allez en [4,-6]\n\nZaap du Château d'Amakna\n\n1 map à droite\n\n1 map en haut",
-      "checklist": ["Zaap du Château d'Amakna", "1 map à droite", "1 map en haut"] },
-    { "order": 28, "ganymedeStepNumber": 28, "coords": "[4,-6]", "zone": null,
+      "checklist": [
+        "Zaap du Château d'Amakna",
+        "1 map à droite",
+        "1 map en haut"
+      ],
+      "sourceGuideIndex": 0
+    },
+    {
+      "order": 28,
+      "ganymedeStepNumber": 28,
+      "coords": "[4,-6]",
+      "zone": null,
       "text": "Entrez dans le Château.\n\nTraversez la première salle.\n\nAllez 1 map à gauche.\n\nParlez à Georges de Segrob.\n\nCliquez sur le tas de livres ci-dessous :\n\nEnsuite allez en [11,16]\n\nZaap du Rivage sufokien\n\n3 maps à droite\n\n6 maps en haut\n\n2 maps à gauche",
-      "checklist": ["Zaap du Rivage sufokien", "3 maps à droite", "6 maps en haut", "2 maps à gauche"] },
-    { "order": 29, "ganymedeStepNumber": 29, "coords": "[11,16]", "zone": null,
+      "checklist": [
+        "Zaap du Rivage sufokien",
+        "3 maps à droite",
+        "6 maps en haut",
+        "2 maps à gauche"
+      ],
+      "sourceGuideIndex": 0
+    },
+    {
+      "order": 29,
+      "ganymedeStepNumber": 29,
+      "coords": "[11,16]",
+      "zone": null,
       "text": "Entrez dans la crypte.\n\nParlez à Una pour Lui présenter son ancêtre...\n\nParlez à Maître Nabur.\n\nDouble cliquez sur la\nBoussole de Mériana\n dans vos objets de quêtes.\n\nEnsuite allez en [-32,-57]\n\nZaap de Bonta\n\nZaapi vers la Milice",
-      "checklist": ["Zaap de Bonta", "Zaapi vers la Milice"] },
-    { "order": 30, "ganymedeStepNumber": 30, "coords": "[-32,-57]", "zone": null,
+      "checklist": [
+        "Zaap de Bonta",
+        "Zaapi vers la Milice"
+      ],
+      "sourceGuideIndex": 0
+    },
+    {
+      "order": 30,
+      "ganymedeStepNumber": 30,
+      "coords": "[-32,-57]",
+      "zone": null,
       "text": "Prenez le passage en bas à gauche.\n\nParlez au Captain Starky et Lui demander s'il a aperçu le Dark Vlad pour finir la quête\nL'amour perdu de Nabur\n.\n\nContinuez de lui parler pour lancer la quête\nNaissance d'une vocation\n.\n\nEnsuite allez en [-32,-56]\n\nSortez\n\n1 map en bas",
-      "checklist": ["Sortez", "1 map en bas"] },
-    { "order": 31, "ganymedeStepNumber": 31, "coords": "[-32,-56]", "zone": null,
+      "checklist": [
+        "Sortez",
+        "1 map en bas"
+      ],
+      "sourceGuideIndex": 0
+    },
+    {
+      "order": 31,
+      "ganymedeStepNumber": 31,
+      "coords": "[-32,-56]",
+      "zone": null,
       "text": "Parlez à Nikono Klaste pour lancer un combat faisable à plusieurs.\n\nAstuce :\n\n- Si vous êtes plusieurs, choisissez de S'éloigner avant de lancer le combat pour mettre à jour la quête.\n\nEnsuite allez en [-32,-57]\n\n1 map en haut",
-      "checklist": ["1 map en haut"] },
-    { "order": 32, "ganymedeStepNumber": 32, "coords": "[-32,-57]", "zone": "INCARNAM",
+      "checklist": [
+        "1 map en haut"
+      ],
+      "sourceGuideIndex": 0
+    },
+    {
+      "order": 32,
+      "ganymedeStepNumber": 32,
+      "coords": "[-32,-57]",
+      "zone": "INCARNAM",
       "text": "Entrez dans la Milice.\n\nParlez au Captain Starky pour Montrer le document...\n\nEnsuite allez en [-30,-58]\n\nPassage en haut\n\nZaapi vers l'Atelier des éleveurs",
-      "checklist": ["Passage en haut", "Zaapi vers l'Atelier des éleveurs"] },
-    { "order": 33, "ganymedeStepNumber": 33, "coords": "[-30,-58]", "zone": null,
+      "checklist": [
+        "Passage en haut",
+        "Zaapi vers l'Atelier des éleveurs"
+      ],
+      "sourceGuideIndex": 0
+    },
+    {
+      "order": 33,
+      "ganymedeStepNumber": 33,
+      "coords": "[-30,-58]",
+      "zone": null,
       "text": "Parlez à Hogias.\n\nParlez à Edémaga.\n\nPour continuer la quête il vous faudra valider les points suivants : (voir explications\nEtape 4)\n\nSuccès : Ce n'est qu'un prélèvement\n\nSuccès : Elle a peut-être trop mangé ?\n\nAvoir le métier d'éleveur au niveau 20.\n\n1\nDragodinde Rousse\n\n1\nDragodinde Amande\n\n1\nDragodinde Dorée\n\nUne fois tous les points validés, parlez à Edémaga pour tous les valider.\n\nPuis parlez à Hogias.\n\nEnsuite allez en [-30,-60]\n\n2 maps en haut",
-      "checklist": ["Succès : Ce n'est qu'un prélèvement", "Succès : Elle a peut-être trop mangé ?", "Avoir le métier d'éleveur au niveau 20.", "1 \nDragodinde Rousse", "1 \nDragodinde Amande", "1 \nDragodinde Dorée", "2 maps en haut"] },
-    { "order": 34, "ganymedeStepNumber": 34, "coords": "[-30,-60]", "zone": null,
+      "checklist": [
+        "Succès : Ce n'est qu'un prélèvement",
+        "Succès : Elle a peut-être trop mangé ?",
+        "Avoir le métier d'éleveur au niveau 20.",
+        "1 \nDragodinde Rousse",
+        "1 \nDragodinde Amande",
+        "1 \nDragodinde Dorée",
+        "2 maps en haut"
+      ],
+      "sourceGuideIndex": 0
+    },
+    {
+      "order": 34,
+      "ganymedeStepNumber": 34,
+      "coords": "[-30,-60]",
+      "zone": null,
       "text": "Cliquez sur l'arche en bas à droite.\n\nEnsuite allez en [2,-14]\n\nZaap de la Cité d'Astrub\n\n4 maps en bas\n\n3 maps à gauche",
-      "checklist": ["Zaap de la Cité d'Astrub", "4 maps en bas", "3 maps à gauche"] },
-    { "order": 35, "ganymedeStepNumber": 35, "coords": "[2,-14]", "zone": null,
+      "checklist": [
+        "Zaap de la Cité d'Astrub",
+        "4 maps en bas",
+        "3 maps à gauche"
+      ],
+      "sourceGuideIndex": 0
+    },
+    {
+      "order": 35,
+      "ganymedeStepNumber": 35,
+      "coords": "[2,-14]",
+      "zone": null,
       "text": "Parlez à Nistracolamus pour Lui demander s'il a aperçu le Dark Vlad...\n\nEnsuite allez en [-4,-9]\n\nZaap de la Montagne des Craqueleurs\n\n1 map à droite\n\n1 map en haut",
-      "checklist": ["Zaap de la Montagne des Craqueleurs", "1 map à droite", "1 map en haut"] },
-    { "order": 36, "ganymedeStepNumber": 36, "coords": "[-4,-9]", "zone": null,
+      "checklist": [
+        "Zaap de la Montagne des Craqueleurs",
+        "1 map à droite",
+        "1 map en haut"
+      ],
+      "sourceGuideIndex": 0
+    },
+    {
+      "order": 36,
+      "ganymedeStepNumber": 36,
+      "coords": "[-4,-9]",
+      "zone": null,
       "text": "Parlez au Dark Vlad.\n\nAllez ressusciter au phénix en [2,-14].\n\nDouble cliquez sur la\nBoussole de Mériana\n dans vos objets de quête.\n\nPrenez le Zaap du Village des Eleveurs et allez dans les Marécages nauséabonds en [-6,-3].",
-      "checklist": [] },
-    { "order": 37, "ganymedeStepNumber": 37, "coords": "[-6,-3]", "zone": null,
+      "checklist": [],
+      "sourceGuideIndex": 0
+    },
+    {
+      "order": 37,
+      "ganymedeStepNumber": 37,
+      "coords": "[-6,-3]",
+      "zone": null,
       "text": "Entrez dans la maison.\n\nParlez à Mériana et Montrer la boussole et annoncer... pour finir la quête\nNaissance d'une vocation\n.\n\nContinuez de lui parler pour lancer la quête\nLes bandits de Cania\n.\n\nEnsuite allez en [5,-6]\n\nZaap du Château d'Amakna\n\n1 map en haut\n\n2 maps à droite",
-      "checklist": ["Zaap du Château d'Amakna", "1 map en haut", "2 maps à droite"] },
-    { "order": 38, "ganymedeStepNumber": 38, "coords": "[5,-6]", "zone": null,
+      "checklist": [
+        "Zaap du Château d'Amakna",
+        "1 map en haut",
+        "2 maps à droite"
+      ],
+      "sourceGuideIndex": 0
+    },
+    {
+      "order": 38,
+      "ganymedeStepNumber": 38,
+      "coords": "[5,-6]",
+      "zone": null,
       "text": "Entrez dans la Milice.\n\nParlez au Chasseur de primes pour Se déclarer intéressé.\n\nCelui-ci donne 1\nPrimaton\n pour chaque avis de recherches inférieur ou égal au niveau 120 que vous capturez.\n\nIl vous faut au total 9\nPrimaton\n pour obtenir les fragments de carte ci-dessous :\n\nCopie de carte de Cania 1/3\n\nCopie de carte de Cania 2/3\n\nCopie de carte de Cania 3/3\n\nVous trouverez les avis de recherches dans les milices suivantes : (voir\nEtape 3)\n\nMilice du Château d'Amakna\n\nMilice de Bonta et Brâkmar (ordre 1 minimum)\n\nMilice de la Cité d'Astrub\n\nMilices de Frigost\n\nSabloon de Saharach\n\nAvant-poste des Voyageurs (4 dimensions)\n\nBase des Justiciers\n\nUne fois les 9\nPrimaton\n obtenus, achetez au Chasseur de primes les fragments de carte ci-dessus.\n\nEnsuite allez en [-25,-36]\n\nZaap des Champs de Cania\n\n2 maps à droite",
-      "checklist": ["Copie de carte de Cania 1/3", "Copie de carte de Cania 2/3", "Copie de carte de Cania 3/3", "Milice du Château d'Amakna", "Milice de Bonta et Brâkmar (ordre 1 minimum)", "Milice de la Cité d'Astrub", "Milices de Frigost", "Sabloon de Saharach", "Avant-poste des Voyageurs (4 dimensions)", "Base des Justiciers", "Zaap des Champs de Cania", "2 maps à droite"] },
-    { "order": 39, "ganymedeStepNumber": 39, "coords": "[-25,-36]", "zone": null,
+      "checklist": [
+        "Copie de carte de Cania 1/3",
+        "Copie de carte de Cania 2/3",
+        "Copie de carte de Cania 3/3",
+        "Milice du Château d'Amakna",
+        "Milice de Bonta et Brâkmar (ordre 1 minimum)",
+        "Milice de la Cité d'Astrub",
+        "Milices de Frigost",
+        "Sabloon de Saharach",
+        "Avant-poste des Voyageurs (4 dimensions)",
+        "Base des Justiciers",
+        "Zaap des Champs de Cania",
+        "2 maps à droite"
+      ],
+      "sourceGuideIndex": 0
+    },
+    {
+      "order": 39,
+      "ganymedeStepNumber": 39,
+      "coords": "[-25,-36]",
+      "zone": null,
       "text": "Entrez dans la Malle aux Trésors.\n\nTraversez la première salle.\n\nCliquez sur le Pupitre pour assembler la\nCarte de Cania\n.\n\nCliquez sur la Table de planification pour lancer la chasse au trésor légendaire : Trésor des bandit de Cania.\n\nUne fois la chasse finie, lancez le combat faisable à plusieurs.\n\nAstuces :\n\n- Vous pouvez utiliser l'outil Chasse au trésor sur l'application pour vous aider à la faire.\n\n- Il est conseillé de faire le combat à plusieurs surtout si vous n'êtes pas 200.\n\n- Vous affrontez 3 monstres qui ont de 6000 à 9000 HP et qui tapent très fort.\n\n- Perdre le combat, vous fera recommencer la chasse.\n\nUne fois fini, double cliquez sur le\nCoffre des bandits de Cania\n dans vos consommables.\n\nPrenez le Zaap du Village des Eleveurs et allez dans les Marécages nauséabonds en [-6,-3].",
-      "checklist": [] },
-    { "order": 40, "ganymedeStepNumber": 40, "coords": "[-6,-3]", "zone": null,
+      "checklist": [],
+      "sourceGuideIndex": 0
+    },
+    {
+      "order": 40,
+      "ganymedeStepNumber": 40,
+      "coords": "[-6,-3]",
+      "zone": null,
       "text": "Entrez dans la maison.\n\nParlez à Mériana et Dire à Mériana que vous avez progressé... pour finir la quête\nLes bandits de Cania\n.\n\nContinuez de lui parler pour lancer la quête\nDraconanthropie\n.\n\nDouble cliquez sur la\nPotion de Gisgoul\n que vous venez d'obtenir pour être téléporté dans la Tour de Gisgoul.",
-      "checklist": [] },
-    { "order": 41, "ganymedeStepNumber": 41, "coords": "[-16,17]", "zone": null,
+      "checklist": [],
+      "sourceGuideIndex": 0
+    },
+    {
+      "order": 41,
+      "ganymedeStepNumber": 41,
+      "coords": "[-16,17]",
+      "zone": null,
       "text": "Prenez le passage à droite.\n\nMontez 3 fois les escaliers.\n\nParlez à Rasamoune le Vert pour lancer un combat faisable à plusieurs.\n\nEnsuite allez en [-14,36]\n\nRessortez\n\nZaap de la Cité d'Astrub\n\n5 maps à gauche\n\nDiligence vers le Cimetière des Torturés\n\n4 maps à gauche",
-      "checklist": ["Ressortez", "Zaap de la Cité d'Astrub", "5 maps à gauche", "Diligence vers le Cimetière des Torturés", "4 maps à gauche"] },
-    { "order": 42, "ganymedeStepNumber": 42, "coords": "[-14,36]", "zone": null,
+      "checklist": [
+        "Ressortez",
+        "Zaap de la Cité d'Astrub",
+        "5 maps à gauche",
+        "Diligence vers le Cimetière des Torturés",
+        "4 maps à gauche"
+      ],
+      "sourceGuideIndex": 0
+    },
+    {
+      "order": 42,
+      "ganymedeStepNumber": 42,
+      "coords": "[-14,36]",
+      "zone": null,
       "text": "Cliquez sur la plante ci-dessous pour obtenir une\nFleur des Tourmentés\n.\n\nEnsuite allez en [-23,0]\n\nZaap de la Route des Roulottes\n\n1 map à droite\n\nPrenez 6 fois le Kart de Satanusse\n\n3 maps à droite",
-      "checklist": ["Zaap de la Route des Roulottes", "1 map à droite", "Prenez 6 fois le Kart de Satanusse", "3 maps à droite"] },
-    { "order": 43, "ganymedeStepNumber": 43, "coords": "[-23,0]", "zone": "INCARNAM",
+      "checklist": [
+        "Zaap de la Route des Roulottes",
+        "1 map à droite",
+        "Prenez 6 fois le Kart de Satanusse",
+        "3 maps à droite"
+      ],
+      "sourceGuideIndex": 0
+    },
+    {
+      "order": 43,
+      "ganymedeStepNumber": 43,
+      "coords": "[-23,0]",
+      "zone": "INCARNAM",
       "text": "Effectuez le donjon\nTanière du Meulou\n.\n\nVous obtenez la\nBague Enchantée du Meulou\n sur le\nMeulou\n en le battant.\n\nPrenez le Zaap du Village des Eleveurs et allez dans les Marécages nauséabonds en [-6,-3].",
-      "checklist": [] },
-    { "order": 44, "ganymedeStepNumber": 44, "coords": "[-6,-3]", "zone": null,
+      "checklist": [],
+      "sourceGuideIndex": 0
+    },
+    {
+      "order": 44,
+      "ganymedeStepNumber": 44,
+      "coords": "[-6,-3]",
+      "zone": null,
       "text": "Entrez dans la maison.\n\nParlez à Mériana et Dire Mériana que vous avez trouvé... pour finir la quête\nDraconanthropie\n.\n\nContinuez de lui parler pour lancer la quête\nUltime réminiscence\n.\n\nEnsuite allez en [0,-3] à Incarnam.\n\nZaap de la Cité d'Astrub\n\n1 map à droite\n\n1 map en haut\n\nTemple des Douze\n\nPortail\n\n4 maps à gauche",
-      "checklist": ["Zaap de la Cité d'Astrub", "1 map à droite", "1 map en haut", "Temple des Douze", "Portail", "4 maps à gauche"] },
-    { "order": 45, "ganymedeStepNumber": 45, "coords": "[0,-3]", "zone": "INCARNAM",
+      "checklist": [
+        "Zaap de la Cité d'Astrub",
+        "1 map à droite",
+        "1 map en haut",
+        "Temple des Douze",
+        "Portail",
+        "4 maps à gauche"
+      ],
+      "sourceGuideIndex": 0
+    },
+    {
+      "order": 45,
+      "ganymedeStepNumber": 45,
+      "coords": "[0,-3]",
+      "zone": "INCARNAM",
       "text": "Entrez dans la Taverne d'Incarnam.\n\nParlez à Grobid pour Commander une limonade pour 1 kama.\n\nEnsuite parlez à l'Habitué de la taverne.\n\nEnsuite allez en [0,-4]\n\nRessortez\n\n1 map en haut",
-      "checklist": ["Ressortez", "1 map en haut"] },
-    { "order": 46, "ganymedeStepNumber": 46, "coords": "[0,-4]", "zone": "INCARNAM",
+      "checklist": [
+        "Ressortez",
+        "1 map en haut"
+      ],
+      "sourceGuideIndex": 0
+    },
+    {
+      "order": 46,
+      "ganymedeStepNumber": 46,
+      "coords": "[0,-4]",
+      "zone": "INCARNAM",
       "text": "Entrez dans la Milice.\n\nParlez au Capitaine des Kerubims.\n\nEnsuite allez en [3,0]\n\nZaap du Cimetière",
-      "checklist": ["Zaap du Cimetière"] },
-    { "order": 47, "ganymedeStepNumber": 47, "coords": "[3,0]", "zone": "INCARNAM",
+      "checklist": [
+        "Zaap du Cimetière"
+      ],
+      "sourceGuideIndex": 0
+    },
+    {
+      "order": 47,
+      "ganymedeStepNumber": 47,
+      "coords": "[3,0]",
+      "zone": "INCARNAM",
       "text": "Parlez au Milicien Kerubim Nybi.\n\nEnsuite allez en [3,1]\n\n1 map en bas",
-      "checklist": ["1 map en bas"] },
-    { "order": 48, "ganymedeStepNumber": 48, "coords": "[3,1]", "zone": "INCARNAM",
+      "checklist": [
+        "1 map en bas"
+      ],
+      "sourceGuideIndex": 0
+    },
+    {
+      "order": 48,
+      "ganymedeStepNumber": 48,
+      "coords": "[3,1]",
+      "zone": "INCARNAM",
       "text": "Parlez au Bandit Chafer pour lancer un combat faisable à plusieurs.\n\nUne fois vaincu, allez en [3,-1]\n\n2 maps en haut",
-      "checklist": ["2 maps en haut"] },
-    { "order": 49, "ganymedeStepNumber": 49, "coords": "[3,-1]", "zone": "INCARNAM",
+      "checklist": [
+        "2 maps en haut"
+      ],
+      "sourceGuideIndex": 0
+    },
+    {
+      "order": 49,
+      "ganymedeStepNumber": 49,
+      "coords": "[3,-1]",
+      "zone": "INCARNAM",
       "text": "Cliquez sur la statue de crane ci-dessous pour lancer un combat faisable à plusieurs.\n\nUne fois fini, parlez à Malo Crâne.\n\nEnsuite allez en [0,-4]\n\nZaap de la Route des âmes\n\n1 map en haut\n\n1 map à droite",
-      "checklist": ["Zaap de la Route des âmes", "1 map en haut", "1 map à droite"] },
-    { "order": 50, "ganymedeStepNumber": 50, "coords": "[0,-4]", "zone": "INCARNAM",
+      "checklist": [
+        "Zaap de la Route des âmes",
+        "1 map en haut",
+        "1 map à droite"
+      ],
+      "sourceGuideIndex": 0
+    },
+    {
+      "order": 50,
+      "ganymedeStepNumber": 50,
+      "coords": "[0,-4]",
+      "zone": "INCARNAM",
       "text": "Entrez dans la Milice.\n\nParlez au Capitaine des Kerubims.\n\nCliquez sur le tapis à gauche.\n\nCliquez sur l'Orbalantyr pour l'Examiner et suivez les lignes de dialogues suivantes :\n\nPlacer 100 kamas dans le creuset.\n\nTourner la figurine qui se couvre les oreilles.\n\nTourner la figurine qui se couvre la bouche, puis celle qui se couvre les yeux.\n\nMontez les escaliers.\n\nParlez au Capitaine des Kerubims.\n\nEnsuite allez en [-2,-4]\n\nSortez\n\n2 maps à gauche",
-      "checklist": ["Placer 100 kamas dans le creuset.", "Tourner la figurine qui se couvre les oreilles.", "Tourner la figurine qui se couvre la bouche, puis celle qui se couvre les yeux.", "Sortez", "2 maps à gauche"] },
-    { "order": 51, "ganymedeStepNumber": 51, "coords": "[-2,-4]", "zone": "INCARNAM",
+      "checklist": [
+        "Placer 100 kamas dans le creuset.",
+        "Tourner la figurine qui se couvre les oreilles.",
+        "Tourner la figurine qui se couvre la bouche, puis celle qui se couvre les yeux.",
+        "Sortez",
+        "2 maps à gauche"
+      ],
+      "sourceGuideIndex": 0
+    },
+    {
+      "order": 51,
+      "ganymedeStepNumber": 51,
+      "coords": "[-2,-4]",
+      "zone": "INCARNAM",
       "text": "ATTENTION ! Parlez à la Mystérieuse Inconnue et suivez les bonnes lignes de dialogue ci-dessous pour débloquer un sort supplémentaire à la fin :\n\nLui dire que vous êtes plutôt pressé.\n\nGarder le silence.\n\nDire que vous aimeriez être plus clairvoyant.\n\nAerafal.\n\nAccepter et ouvrir la boîte.\n\nPlacer la quatrième écaille sur le talisman.\n\nEnsuite allez en [4,-4]\n\n6 maps à droite",
-      "checklist": ["Lui dire que vous êtes plutôt pressé.", "Garder le silence.", "Dire que vous aimeriez être plus clairvoyant.", "Aerafal.", "Accepter et ouvrir la boîte.", "Placer la quatrième écaille sur le talisman.", "6 maps à droite"] },
-    { "order": 52, "ganymedeStepNumber": 52, "coords": "[4,-4]", "zone": "INCARNAM",
+      "checklist": [
+        "Lui dire que vous êtes plutôt pressé.",
+        "Garder le silence.",
+        "Dire que vous aimeriez être plus clairvoyant.",
+        "Aerafal.",
+        "Accepter et ouvrir la boîte.",
+        "Placer la quatrième écaille sur le talisman.",
+        "6 maps à droite"
+      ],
+      "sourceGuideIndex": 0
+    },
+    {
+      "order": 52,
+      "ganymedeStepNumber": 52,
+      "coords": "[4,-4]",
+      "zone": "INCARNAM",
       "text": "Parlez à Strig.\n\nUne fois téléporté, allez 2 maps à gauche.\n\nPuis allez 1 map à droite.\n\nAttention vous vous trouvez devant le premier combat tactique du jeu et le dernier avant d'obtenir le\nDofus Émeraude\n.\n\nLe combat étant long à expliquer, je vous conseille la vidéo : COMPRENDRE le Dark Vlad de Skyzio.\n\nUne fois le combat terminé, parlez à Goultard.\n\nPuis parlez à Mériana.\n\nEnfin cliquez sur le dofus au milieu de la map pour finir la quête\nUltime réminiscence\n.\n\nFélicitations ! Vous obtenez le\nDofus Émeraude\n.",
-      "checklist": [] }
+      "checklist": [],
+      "sourceGuideIndex": 0
+    }
   ]
 }

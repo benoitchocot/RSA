@@ -1,493 +1,533 @@
 {
-	"routeStepId": 8,
-	"sourceGuide": {
-		"name": "[GP28] Dofus Pourpre",
-		"url": "https://ganymede-app.com/guides/1954",
-		"author": "Fladam"
-	},
-	"microSteps": [
-		{
-			"order": 1,
-			"ganymedeStepNumber": 1,
-			"coords": null,
-			"zone": null,
-			"text": "Ce guide couvre l'obtention du \nDofus Pourpre\n.\n\nIl faut être minimum niveau 110 pour commencer mais niveau 130 pour terminer.\n\nIl est nécessaire d'avoir fait le guide \n[GP4] Mais où sont les dofus ?.\n\nPour faire les chasses aux trésors, dans le menu déroulant de l'app, vous trouverez un outil chasse aux trésors.",
-			"checklist": []
-		},
-		{
-			"order": 2,
-			"ganymedeStepNumber": 2,
-			"coords": null,
-			"zone": null,
-			"text": "Prévoyez les ressources suivantes :\n\nRegrets d'éternailes\n :\n\n1 \nTige de Bambouto\n : peut être drop plus tard.\n\nL'anneau de Tot\n :\n\n1 \nClef du Ring du Capitaine Ekarlatte\n\n1 \nTête de mort\n : peut être drop plus tard.\n\nPrenez le Zaap du Village des Eleveurs et allez dans les Marécages nauséabonds en [-6,-3].",
-			"checklist": [
-				"1 \nTige de Bambouto\n : peut être drop plus tard.",
-				"1 \nClef du Ring du Capitaine Ekarlatte",
-				"1 \nTête de mort\n : peut être drop plus tard."
-			]
-		},
-		{
-			"order": 3,
-			"ganymedeStepNumber": 3,
-			"coords": "[-6,-3]",
-			"zone": null,
-			"text": "Entrez dans la maison.\n\nParlez à Mériana et Parler du Dofus Pourpre pour lancer la quête \nLe livre des Taures\n.\n\nEnsuite allez en [-35,-57]\n\nZaap de Bonta\n\nZaapi vers l'Hôtel de vente des cosmétiques\n\n3 maps en bas",
-			"checklist": [
-				"Zaap de Bonta",
-				"Zaapi vers l'Hôtel de vente des cosmétiques",
-				"3 maps en bas"
-			]
-		},
-		{
-			"order": 4,
-			"ganymedeStepNumber": 4,
-			"coords": "[-35,-57]",
-			"zone": null,
-			"text": "Entrez dans la Bibliothèque.\n\nParlez à Marcelle Rouste pour Obtenir des informations sur le Livre des Taures.\n\nEnsuite allez en [-24,39]\n\nZaap de Brâkmar\n\nZaapi vers l'Hôtel de vente des créatures\n\n1 map en bas\n\n1 map à droite",
-			"checklist": [
-				"Zaap de Brâkmar",
-				"Zaapi vers l'Hôtel de vente des créatures",
-				"1 map en bas",
-				"1 map à droite"
-			]
-		},
-		{
-			"order": 5,
-			"ganymedeStepNumber": 5,
-			"coords": "[-24,39]",
-			"zone": null,
-			"text": "Entrez dans la Bibliothèque.\n\nMontez les escaliers.\n\nParlez à Jean-Sol Patre pour Obtenir des informations sur le Livre des Taures.\n\nEnsuite allez en [20,25]\n\nZaap de Sufokia\n\nZaapi vers le Quai des marchands\n\n2 maps à droite\n\n1 map en bas",
-			"checklist": [
-				"Zaap de Sufokia",
-				"Zaapi vers le Quai des marchands",
-				"2 maps à droite",
-				"1 map en bas"
-			]
-		},
-		{
-			"order": 6,
-			"ganymedeStepNumber": 6,
-			"coords": "[20,25]",
-			"zone": null,
-			"text": "Entrez dans la Bibliothèque.\n\nParlez au Docteur Hou pour Obtenir des informations sur le Livre des Taures.\n\nEnsuite allez en [4,1]\n\nZaap du Coin des Bouftous\n\n6 maps en haut\n\n1 map à gauche",
-			"checklist": [
-				"Zaap du Coin des Bouftous",
-				"6 maps en haut",
-				"1 map à gauche"
-			]
-		},
-		{
-			"order": 7,
-			"ganymedeStepNumber": 7,
-			"coords": "[4,1]",
-			"zone": null,
-			"text": "Entrez dans la Bibliothèque.\n\nParlez à Harry Stote et Chuchoter puis Obtenir des informations sur le Livre des Taures.\n\nEnsuite allez en [21,-27]\n\nZaap du Village de Pandala\n\nSortez\n\n2 maps en bas\n\n1 map à droite",
-			"checklist": [
-				"Zaap du Village de Pandala",
-				"Sortez",
-				"2 maps en bas",
-				"1 map à droite"
-			]
-		},
-		{
-			"order": 8,
-			"ganymedeStepNumber": 8,
-			"coords": "[21,-27]",
-			"zone": null,
-			"text": "Entrez dans la Bibliothèque.\n\nParlez à Narber Rihen Levihawa pour Obtenir des informations sur le Livre des Taures.\n\nEnsuite allez en [7,-19]\n\nZaap de la Cité d'Astrub\n\n2 maps à droite\n\n1 map en haut",
-			"checklist": [
-				"Zaap de la Cité d'Astrub",
-				"2 maps à droite",
-				"1 map en haut"
-			]
-		},
-		{
-			"order": 9,
-			"ganymedeStepNumber": 9,
-			"coords": "[7,-19]",
-			"zone": null,
-			"text": "Entrez dans la Bibliothèque.\n\nMontez 2 fois les escaliers.\n\nParlez à Oz Dralett pour lancer un combat faisable à plusieurs.\n\nAstuce :\n\n- Perdre le combat met quand même à jour la quête.\n\nPrenez le Zaap du Village des Eleveurs et allez dans les Marécages nauséabonds en [-6,-3].",
-			"checklist": []
-		},
-		{
-			"order": 10,
-			"ganymedeStepNumber": 10,
-			"coords": "[-6,-3]",
-			"zone": null,
-			"text": "Entrez dans la maison.\n\nParlez à Mériana pour Evoquer le Maître Corbac.\n\nEnsuite allez en [-15,-62]\n\nZaap de la Cité d'Astrub\n\n5 maps à gauche\n\nDiligence vers le Cimetière des héros\n\n3 maps en haut\n\n6 maps à droite\n\n1 map en haut",
-			"checklist": [
-				"Zaap de la Cité d'Astrub",
-				"5 maps à gauche",
-				"Diligence vers le Cimetière des héros",
-				"3 maps en haut",
-				"6 maps à droite",
-				"1 map en haut"
-			]
-		},
-		{
-			"order": 11,
-			"ganymedeStepNumber": 11,
-			"coords": "[-15,-62]",
-			"zone": null,
-			"text": "Effectuez le donjon \nBibliothèque du Maître Corbac\n.\n\nPrincipes du donjon :\n\n- Pour accéder à la salle du \nMaître Corbac\n, vous devez vaincre les 3 monstres suivant :\n\nRono le Renarbo\n\nHorace le Corbac Apprivoisé\n\nKapotie le Buveur\n\n- Chaque monstre n'apparaît qu'une fois. S'il est déjà en combat, attendez qu'il réapparaisse.\n\n- Une fois les 3 monstres vaincu, retournez à la salle 1 et parlez à Virgil pour accéder à la salle du \nCapsaaloocke\n.\n\n- Une fois vaincu, vous êtes téléporté devant le \nMaître Corbac\n.\n\nUne fois le boss vaincu, vous obtenez le \nLivre des Taures\n et un \nOs du Maître Corbac\n.\n\nPrenez le Zaap du Village des Eleveurs et allez dans les Marécages nauséabonds en [-6,-3].",
-			"checklist": [
-				"Rono le Renarbo",
-				"Horace le Corbac Apprivoisé",
-				"Kapotie le Buveur"
-			]
-		},
-		{
-			"order": 12,
-			"ganymedeStepNumber": 12,
-			"coords": "[-6,-3]",
-			"zone": null,
-			"text": "Entrez dans la maison.\n\nParlez à Mériana et Donner le Livres des Taures pour finir la quête \nLe livre des Taures\n.\n\nContinuez de lui parler pour lancer la quête \nTaures et détours\n.\n\nEnsuite allez en [-42,-17]\n\nZaap du Village des Dopeuls\n\n1 map à gauche\n\n2 maps en haut\n\n1 map à gauche\n\nBateau vers l'Île du Minotoror\n\n2 maps en haut\n\n1 map à droite\n\n1 map en bas",
-			"checklist": [
-				"Zaap du Village des Dopeuls",
-				"1 map à gauche",
-				"2 maps en haut",
-				"1 map à gauche",
-				"Bateau vers l'Île du Minotoror",
-				"2 maps en haut",
-				"1 map à droite",
-				"1 map en bas"
-			]
-		},
-		{
-			"order": 13,
-			"ganymedeStepNumber": 13,
-			"coords": "[-42,-17]",
-			"zone": null,
-			"text": "Parlez à Lorkos pour Répondre que vous êtes ici pour le Dofus Pourpre.\n\nReparlez lui pour Entrer dans le labyrinthe.\n\nCliquez sur la fiole ci-dessous pour accéder au Refuge des cent détours.\n\nParlez à Apisaphé.\n\nAstuce :\n\n- La \nPotion d'Apisaphé\n permet de vous téléporter auprès d'Apisaphé dans le Refuge des cent détours.\n\nRessortez de la pièce en cliquant sur la fiole ci-dessous :",
-			"checklist": []
-		},
-		{
-			"order": 14,
-			"ganymedeStepNumber": 14,
-			"coords": "[-42,-17]",
-			"zone": null,
-			"text": "Parlez à Lorkos.\n\nEffectuez le donjon \nCentre du Labyrinthe du Minotoror\n.\n\nAttention ne sortez pas à la fin !\n\nPrincipes du donjon :\n\n- Déplacez vous dans le labyrinthe pour tuer le \nDéminoboule\n et le \nMominotor\n.\n\n- Une fois les \nRelique du Mominotor\n et du \nRelique du Déminoboule\n obtenues, allez dans la salle 13 au centre.\n\n- Donnez les reliques à Lorkos pour être téléporté auprès du \nMinotoror\n.\n\nUne fois vaincu, cliquez sur le trône en pierre ci-dessous :\n\nParlez au Minotot pour finir la quête \nTaures et détours\n.\n\nContinuez de lui parler pour lancer la quête \nLe trésor de Totankama\n.\n\nAstuce :\n\n- Parlez à Lorkos pour prendre la sauvegarde du donjon \nSalle du Minotot\n.\n\nPrenez le Zaap du Village des Eleveurs et allez dans les Marécages nauséabonds en [-6,-3].",
-			"checklist": []
-		},
-		{
-			"order": 15,
-			"ganymedeStepNumber": 15,
-			"coords": "[-6,-3]",
-			"zone": null,
-			"text": "Entrez dans la maison.\n\nParlez à Mériana pour lui Faire un résumé de votre rencontre avec le Minotot.\n\nReparlez lui et Lui faire remarquer qu'il y a un tofu... puis Demander si elle sait... pour lancer la quête \nComment perdre ses plumes\n.\n\nEnsuite allez en [-10,-43]\n\nZaap du Lac de Cania\n\n1 map en haut\n\n7 maps à gauche",
-			"checklist": [
-				"Zaap du Lac de Cania",
-				"1 map en haut",
-				"7 maps à gauche"
-			]
-		},
-		{
-			"order": 16,
-			"ganymedeStepNumber": 16,
-			"coords": "[-10,-43]",
-			"zone": null,
-			"text": "Montez 2 fois les escaliers.\n\nPrenez la porte.\n\nMontez 3 fois les escaliers.\n\nEffectuez le donjon \nVolière de la Haute Truche\n.\n\nAttention ne sortez pas à la fin !\n\nParlez à Janseb.\n\nRessortez du donjon.\n\nDescendez 2 fois les escaliers.\n\nPrenez la porte.\n\nPrenez l'échelle à droite.",
-			"checklist": []
-		},
-		{
-			"order": 17,
-			"ganymedeStepNumber": 17,
-			"coords": "[-11,-44]",
-			"zone": null,
-			"text": "Parlez à Elbert Weskarre pour lancer un combat faisable à plusieurs.\n\nPrincipes du combat :\n\n- Le but du combat est de monter les HP de la \nMutatruche\n à 1000 HP.\n\n- Pour chaque ligne de dégât, elle gagne 10 HP.\n\n- Chaque tour globale vous pouvez lui ajouter que 100 HP maximum.\n\nUne fois fini, parlez à Alain Bougredefrain.\n\nEnsuite allez en [9,21]\n\nZaap du Rivage sufokien\n\n1 map à gauche\n\n1 map en haut",
-			"checklist": [
-				"Zaap du Rivage sufokien",
-				"1 map à gauche",
-				"1 map en haut"
-			]
-		},
-		{
-			"order": 18,
-			"ganymedeStepNumber": 18,
-			"coords": "[9,21]",
-			"zone": null,
-			"text": "Cliquez sur la cage ci-dessous pour obtenir un \nŒuf Surprenant\n :\n\nEffectuez les donjons ci-dessous :\n\nGoulet du Rasboul\n : pour obtenir un \nŒuf Végétal\n.\n\nTofulailler Royal\n : pour obtenir un \nŒuf de Monarque\n.\n\nPrenez le Zaap du Village des Eleveurs et allez dans les Marécages nauséabonds en [-6,-3].",
-			"checklist": [
-				"Goulet du Rasboul : pour obtenir un Œuf Végétal.",
-				"Tofulailler Royal : pour obtenir un Œuf de Monarque."
-			]
-		},
-		{
-			"order": 19,
-			"ganymedeStepNumber": 19,
-			"coords": "[-6,-3]",
-			"zone": null,
-			"text": "Entrez dans la maison.\n\nParlez à Mériana pour Montrer les œufs que vous avez trouvés.\n\nParlez à Éner Brelloq et Evoquer le masque de Totankama puis Lui souhaiter bonne chance... pour finir la quête \nComment perdre ses plumes\n.\n\nEnsuite allez en [-25,-36]\n\nZaap des Champs de Cania\n\n2 maps à droite",
-			"checklist": [
-				"Zaap des Champs de Cania",
-				"2 maps à droite"
-			]
-		},
-		{
-			"order": 20,
-			"ganymedeStepNumber": 20,
-			"coords": "[-25,-36]",
-			"zone": null,
-			"text": "Entrez dans la Malle aux trésors.\n\nTraversez la pièce.\n\nParlez à Dhain et Se laisser tenter puis Commencer une chasse au trésor archéologique pour lancer la quête \nChasse au trésor archéologique\n.\n\nAstuces :\n\n- Il s'agit d'une quête quotidienne qui reset tous les jours à 7h00.\n\n- Si vous comptez faire le guide sur plusieurs jours, alors faites cette quête quotidienne 5 fois pour gagner du temps à l'\nEtape 37.\n\nCliquez sur la Boites d'Enutrof à sa droite.\n\nPuis faites la chasse aux trésor, vous pouvez utiliser l'outil Chasse au trésor sur l'application pour vous aider.\n\nA la fin de la chasse, lancez le combat seul contre le \nTrésor\n.\n\nAstuce :\n\n- Le but du combat est de taper le coffre autour de vous qui a une apparence différente des 3 autres.\n\nUne fois fini, double cliquez sur le \nCoffre de l'archéologiste\n dans vos objets de quête pour obtenir 5 \nTrésor archéologique\n.\n\nUtilisez la \nPotion d'Apisaphé\n que vous avez eu plus tôt pour aller directement en [-42,-17].\n\nSinon, allez en [-42,-17] en suivant ce chemin :\n\nZaap du Village des Dopeuls\n\n1 map à gauche\n\n2 maps en haut\n\n1 map à gauche\n\nBateau vers l'Île du Minotoror\n\n2 maps en haut\n\n1 map à droite\n\n1 map en bas",
-			"checklist": [
-				"Zaap du Village des Dopeuls",
-				"1 map à gauche",
-				"2 maps en haut",
-				"1 map à gauche",
-				"Bateau vers l'Île du Minotoror",
-				"2 maps en haut",
-				"1 map à droite",
-				"1 map en bas"
-			]
-		},
-		{
-			"order": 21,
-			"ganymedeStepNumber": 21,
-			"coords": "[-42,-17]",
-			"zone": null,
-			"text": "Dans le Refuge des cent détours, parlez à Apisaphé et Lui demander si elle sait où trouver le lait doré pour lancer la quête \nIl faut battre le lait quand il est chaud\n.\n\nCliquez sur le seau ci-dessous :\n\nEnsuite allez en [-7,-43]\n\nZaap du Lac de Cania\n\n1 map en haut\n\n4 maps à gauche",
-			"checklist": [
-				"Zaap du Lac de Cania",
-				"1 map en haut",
-				"4 maps à gauche"
-			]
-		},
-		{
-			"order": 22,
-			"ganymedeStepNumber": 22,
-			"coords": "[-7,-43]",
-			"zone": null,
-			"text": "Entrez dans la grotte.\n\nParlez à Bibiblop pour lancer un combat seul.\n\nAstuce :\n\n- Vous êtes accompagné de \nGavroch\n que vous contrôlez et qui ne doit pas mourir.\n\nUne fois fini, parlez à Gavroch.\n\nEffectuez le donjon \nAntre du Blop Multicolore Royal\n.\n\nVous obtenez un \nBout de Blop Multicolore Royal\n sur le \nBlop Multicolore Royal\n.\n\nPrenez le Zaap du Village des Eleveurs et allez dans les Marécages nauséabonds en [-6,-3].",
-			"checklist": []
-		},
-		{
-			"order": 23,
-			"ganymedeStepNumber": 23,
-			"coords": "[-6,-3]",
-			"zone": null,
-			"text": "Entrez dans la maison.\n\nParlez à Mériana.\n\nRessortez de la maison.\n\nParlez à Arlo pour lui Demander de l'etork.\n\nEntrez de nouveau dans la maison.\n\nParlez à Lired et choisissez les lignes de dialogues ci-dessous :\n\nDire que vous avez besoin de lui pour cristalliser une perle dans le chaudron.\n\nAttendre.\n\nAttendre.\n\nPlonger la louche dans le chaudron.\n\nCogner la louche contre la paroi du chaudron.\n\nVous obtenez une \nPerle de Lait Doré\n.\n\nAstuce :\n\n- En cas d'erreur, il faut attendre 1 minute.\n\nCe qui termine la quête \nIl faut battre le lait quand il est chaud\n.\n\nEnsuite allez en [3,-17]\n\nZaap de la Cité d'Astrub\n\n1 map en bas\n\n2 maps à gauche",
-			"checklist": [
-				"Dire que vous avez besoin de lui pour cristalliser une perle dans le chaudron.",
-				"Attendre.",
-				"Attendre.",
-				"Plonger la louche dans le chaudron.",
-				"Cogner la louche contre la paroi du chaudron.",
-				"Zaap de la Cité d'Astrub",
-				"1 map en bas",
-				"2 maps à gauche"
-			]
-		},
-		{
-			"order": 24,
-			"ganymedeStepNumber": 24,
-			"coords": "[3,-17]",
-			"zone": null,
-			"text": "Entrez dans la maison.\n\nMontez les escaliers.\n\nParlez à Kerubim Crépin et Préciser que vous venez de la part de Mériana pour lancer la quête \nL'anneau de Tot\n.\n\nEnsuite allez en [11,-1]\n\nZaap du Port de Madrestam\n\n3 maps en bas\n\n4 maps à droite",
-			"checklist": [
-				"Zaap du Port de Madrestam",
-				"3 maps en bas",
-				"4 maps à droite"
-			]
-		},
-		{
-			"order": 25,
-			"ganymedeStepNumber": 25,
-			"coords": "[11,-1]",
-			"zone": null,
-			"text": "Parlez à Nanoc Elyod.\n\nEnsuite allez en [-42,-17]\n\nZaap du Village des Dopeuls\n\n1 map à gauche\n\n2 maps en haut\n\n1 map à gauche\n\nBateau vers l'Île du Minotoror\n\n2 maps en haut\n\n1 map à droite\n\n1 map en bas",
-			"checklist": [
-				"Zaap du Village des Dopeuls",
-				"1 map à gauche",
-				"2 maps en haut",
-				"1 map à gauche",
-				"Bateau vers l'Île du Minotoror",
-				"2 maps en haut",
-				"1 map à droite",
-				"1 map en bas"
-			]
-		},
-		{
-			"order": 26,
-			"ganymedeStepNumber": 26,
-			"coords": "[-42,-17]",
-			"zone": null,
-			"text": "Parlez à Lorkos pour Entrer dans le labyrinthe.\n\nCliquez sur la potion à droite pour entrer dans le Refuge des cent détours.\n\nParlez à Karte pour Lui avouer que vous êtes intéressé... et Répondre que vous voulez conjurer...\n\nVérifiez que vous avez les ressources suivantes :\n\n1 \nClef du Ring du Capitaine Ekarlatte\n\n1 \nTête de mort\n : peut être drop sur tous les monstres de la dimension Srambad.\n\nParlez à Tolmac pour lancer la quête \nRegrets d'éternailes\n.\n\nEnsuite allez en [5,2] dans la dimension Srambad.\n\nDescendez les escaliers\n\n1 map à droite\n\nPrenez la porte\n\n1 map en bas\n\n2 maps à droite",
-			"checklist": [
-				"1 Clef du Ring du Capitaine Ekarlatte",
-				"1 Tête de mort : peut être drop sur tous les monstres de la dimension Srambad.",
-				"Descendez les escaliers",
-				"1 map à droite",
-				"Prenez la porte",
-				"1 map en bas",
-				"2 maps à droite"
-			]
-		},
-		{
-			"order": 27,
-			"ganymedeStepNumber": 27,
-			"coords": "[5,2]",
-			"zone": null,
-			"text": "Entrez dans la Taverne du Bourreau.\n\nParlez à Sévériant le Bourreau pour Acheter une bière triple.\n\nUne fois téléporté, entrez à nouveau dans la Taverne du Bourreau.\n\nParlez à Vensitard Smisse pour lancer un combat faisable à plusieurs.\n\nAstuce :\n\n- Pour les multicomptes, choisissez le dialogue \"Hausser les épaules et s'en aller\" sur vos mules avant de lancer le combat.\n\nEnsuite allez en [6,3]\n\nRessortez\n\n1 map à gauche\n\n1 map en bas\n\nMontez les escaliers\n\n1 map à droite\n\nDescendez les escaliers\n\n1 map à gauche",
-			"checklist": [
-				"Ressortez",
-				"1 map à gauche",
-				"1 map en bas",
-				"Montez les escaliers",
-				"1 map à droite",
-				"Descendez les escaliers",
-				"1 map à gauche"
-			]
-		},
-		{
-			"order": 28,
-			"ganymedeStepNumber": 28,
-			"coords": "[6,3]",
-			"zone": null,
-			"text": "Effectuez le donjon \nRing du Capitaine Ekarlatte\n.\n\nAttention ne sortez pas à la fin !\n\nParlez au Capitaine Ekarlatte et Estimer qu'une victoire aussi éclatante... pour obtenir l'\nAnneau de Tot\n.\n\nCe qui termine la quête \nL'anneau de Tot\n.\n\nEnsuite allez en [22,-28] dans le Monde des Douze.\n\nZaap du Village de Pandala\n\nSortez\n\n1 map en bas\n\n2 maps à droite",
-			"checklist": [
-				"Zaap du Village de Pandala",
-				"Sortez",
-				"1 map en bas",
-				"2 maps à droite"
-			]
-		},
-		{
-			"order": 29,
-			"ganymedeStepNumber": 29,
-			"coords": "[22,-28]",
-			"zone": null,
-			"text": "Parlez à Dlime Katcheule.\n\nSi vous n'avez pas acheté la \nTige de Bambouto\n, vous pouvez aller la drop à 34% sur les \nBambouto\n dans la zone Plantala, vous en aurez besoin à l'\nEtape 31.\n\nEnsuite allez en [20,-27]\n\n1 map en bas\n\n2 maps à gauche",
-			"checklist": [
-				"1 map en bas",
-				"2 maps à gauche"
-			]
-		},
-		{
-			"order": 30,
-			"ganymedeStepNumber": 30,
-			"coords": "[20,-27]",
-			"zone": null,
-			"text": "Entrez dans la maison en haut à gauche.\n\nCliquez sur la caisse cassée pour lancer un combat faisable à plusieurs pour obtenir la \nToile Spirituelle\n.\n\nAllez drop 13 \nTotem Firefoux\n à 25% sur les monstres suivants dans la zone de Feudala :\n\nPétartifoux\n\nCrachefoux\n\nBoumbardier\n\nRouquette\n\nEnsuite allez en [22,-28]\n\nZaap du Village de Pandala\n\nSortez\n\n1 map en bas\n\n2 maps à droite",
-			"checklist": [
-				"Pétartifoux",
-				"Crachefoux",
-				"Boumbardier",
-				"Rouquette",
-				"Zaap du Village de Pandala",
-				"Sortez",
-				"1 map en bas",
-				"2 maps à droite"
-			]
-		},
-		{
-			"order": 31,
-			"ganymedeStepNumber": 31,
-			"coords": "[22,-28]",
-			"zone": null,
-			"text": "Parlez à Dlime Katcheule.\n\nEnsuite allez en [-41,-16]\n\nZaap du Village des Dopeuls\n\n1 map à gauche\n\n2 maps en haut\n\n1 map à gauche\n\nBateau vers l'Île du Minotoror\n\n2 maps à droite",
-			"checklist": [
-				"Zaap du Village des Dopeuls",
-				"1 map à gauche",
-				"2 maps en haut",
-				"1 map à gauche",
-				"Bateau vers l'Île du Minotoror",
-				"2 maps à droite"
-			]
-		},
-		{
-			"order": 32,
-			"ganymedeStepNumber": 32,
-			"coords": "[-41,-16]",
-			"zone": null,
-			"text": "Equipez l'\nAttrape-Poussière\n.\n\nCliquez sur le crabe ci-dessous pour obtenir une \nPoudre d'Éternaile\n :\n\nEnsuite allez en [-40,-18]\n\n1 map à droite\n\n2 maps en haut",
-			"checklist": [
-				"1 map à droite",
-				"2 maps en haut"
-			]
-		},
-		{
-			"order": 33,
-			"ganymedeStepNumber": 33,
-			"coords": "[-40,-18]",
-			"zone": null,
-			"text": "Cliquez sur le pilier ci-dessous pour obtenir une \nPoudre d'Éternaile\n :\n\nEnsuite allez en [-43,-19]\n\n1 map en haut\n\n3 maps à gauche",
-			"checklist": [
-				"1 map en haut",
-				"3 maps à gauche"
-			]
-		},
-		{
-			"order": 34,
-			"ganymedeStepNumber": 34,
-			"coords": "[-43,-19]",
-			"zone": null,
-			"text": "Cliquez sur le coquillage ci-dessous pour obtenir une \nPoudre d'Éternaile\n :\n\nEnsuite allez en [-43,-17]\n\n2 maps en bas",
-			"checklist": [
-				"2 maps en bas"
-			]
-		},
-		{
-			"order": 35,
-			"ganymedeStepNumber": 35,
-			"coords": "[-43,-17]",
-			"zone": null,
-			"text": "Cliquez sur le coquillage ci-dessous pour obtenir une \nPoudre d'Éternaile\n :\n\nEnsuite allez en [-41,-17]\n\n1 map en haut\n\n2 maps à droite\n\n1 map en bas",
-			"checklist": [
-				"1 map en haut",
-				"2 maps à droite",
-				"1 map en bas"
-			]
-		},
-		{
-			"order": 36,
-			"ganymedeStepNumber": 36,
-			"coords": "[-41,-17]",
-			"zone": null,
-			"text": "Cliquez sur le coquillage ci-dessous pour obtenir une \nPoudre d'Éternaile\n :\n\nCe qui termine la quête \nRegrets d'éternailes\n.\n\nEnsuite passez à l'étape suivante.",
-			"checklist": []
-		},
-		{
-			"order": 37,
-			"ganymedeStepNumber": 37,
-			"coords": null,
-			"zone": null,
-			"text": "Vérifiez que vous avez 10 \nTrésor archéologique\n dans vos objets de quête.\n\nLe but est d'en avoir 25 au total.\n\nIl y a 2 façons d'obtenir les \nTrésor archéologique\n :\n\nVous obtenez 1 \nTrésor archéologique\n sur chacun des boss de donjon de niveau 120 à 130 (hors arène), liste plus bas.\n\nEt/ou vous obtenez 5 \nTrésor archéologique\n en faisant la chasse quotidienne \nChasse au trésor archéologique\n. (voir \nEtape 20)\n\nAstuces :\n\n- Attention ! Vous n'obtenez pas de \nTrésor archéologique\n si vous avez des morceaux de tablette de totankama dans votre inventaire.\n\n- Pour ceux ayant au moins un autre personnage sur le compte qui a déjà fait la quête \nComment perdre ses plumes\n, vous pouvez faire la chasse quotidienne sur celui-ci.\n\n- Puis contre les 5 \nTrésor archéologique\n que vous venez d'obtenir, échangez les à Éner Brelloq en [-24,-36] contre 1 morceau de tablette de totankama. (si besoin, liste des morceaux à l'étape suivante)\n\n- Liste des donjons niveau 120-130 pour obtenir un Trésor archéologique sur leur boss :",
-			"checklist": [
-				"Vous obtenez 1 Trésor archéologique sur chacun des boss de donjon de niveau 120 à 130 (hors arène), liste plus bas.",
-				"Et/ou vous obtenez 5 Trésor archéologique en faisant la chasse quotidienne Chasse au trésor archéologique. (voir Etape 20)",
-				"Centre du Labyrinthe du Minotoror",
-				"Tofulailler Royal",
-				"Repaire de Skeunk",
-				"Antre de Crocabulia",
-				"Antre du Blop Multicolore Royal",
-				"Serre du Royalmouth",
-				"Volière de la Haute Truche",
-				"Ring du Capitaine Ekarlatte",
-				"Mégalithe de Fraktale",
-				"Caverne d'El Piko",
-				"Atelier du Tanukouï San",
-				"Vallée de la Dame des eaux",
-				"Zaap des Champs de Cania",
-				"3 maps à droite"
-			]
-		},
-		{
-			"order": 38,
-			"ganymedeStepNumber": 38,
-			"coords": "[-24,-36]",
-			"zone": null,
-			"text": "Entrez dans la Malle aux trésors.\n\nParlez à Éner Brelloq pour échanger chaque morceau de tablette de Totankama contre 5 \nTrésor archéologique\n.\n\nLe but est d'obtenir les morceaux de tablette ci-dessous :\n\nMorceau de tablette de Totankama 1/5\n\nMorceau de tablette de Totankama 2/5\n\nMorceau de tablette de Totankama 3/5\n\nMorceau de tablette de Totankama 4/5\n\nMorceau de tablette de Totankama 5/5\n\nAstuce :\n\n- Si Éner Brelloq n'est pas là, vérifiez que vous avez fait la quête \nComment perdre ses plumes\n (\nEtape 15 à \nEtape 19).\n\nPuis allez dans la pièce à gauche.\n\nUtilisez le Pupitre pour assembler la \nTablette de Totankama\n.\n\nParlez à Tatine pour Montrer la tablette de Totankama.\n\nAvant de continuer, vérifiez que vous avez les items de quêtes ci-dessous :\n\n1 \nAnneau de Tot\n\n5 \nPoudre d'Éternaile\n\n1 \nPerle de Lait Doré\n\n1 \nTablette de Totankama\n\nPrenez le Zaap du Village des Eleveurs et allez dans les Marécages nauséabonds en [-6,-3].",
-			"checklist": [
-				"Morceau de tablette de Totankama 1/5",
-				"Morceau de tablette de Totankama 2/5",
-				"Morceau de tablette de Totankama 3/5",
-				"Morceau de tablette de Totankama 4/5",
-				"Morceau de tablette de Totankama 5/5",
-				"1 Anneau de Tot",
-				"5 Poudre d'Éternaile",
-				"1 Perle de Lait Doré",
-				"1 Tablette de Totankama"
-			]
-		}
-	]
+  "routeStepId": 8,
+  "sourceGuides": [
+    {
+      "name": "[GP28] Dofus Pourpre",
+      "url": "https://ganymede-app.com/guides/1954",
+      "author": "Fladam"
+    }
+  ],
+  "microSteps": [
+    {
+      "order": 1,
+      "ganymedeStepNumber": 1,
+      "coords": null,
+      "zone": null,
+      "text": "Ce guide couvre l'obtention du \nDofus Pourpre\n.\n\nIl faut être minimum niveau 110 pour commencer mais niveau 130 pour terminer.\n\nIl est nécessaire d'avoir fait le guide \n[GP4] Mais où sont les dofus ?.\n\nPour faire les chasses aux trésors, dans le menu déroulant de l'app, vous trouverez un outil chasse aux trésors.",
+      "checklist": [],
+      "sourceGuideIndex": 0
+    },
+    {
+      "order": 2,
+      "ganymedeStepNumber": 2,
+      "coords": null,
+      "zone": null,
+      "text": "Prévoyez les ressources suivantes :\n\nRegrets d'éternailes\n :\n\n1 \nTige de Bambouto\n : peut être drop plus tard.\n\nL'anneau de Tot\n :\n\n1 \nClef du Ring du Capitaine Ekarlatte\n\n1 \nTête de mort\n : peut être drop plus tard.\n\nPrenez le Zaap du Village des Eleveurs et allez dans les Marécages nauséabonds en [-6,-3].",
+      "checklist": [
+        "1 \nTige de Bambouto\n : peut être drop plus tard.",
+        "1 \nClef du Ring du Capitaine Ekarlatte",
+        "1 \nTête de mort\n : peut être drop plus tard."
+      ],
+      "sourceGuideIndex": 0
+    },
+    {
+      "order": 3,
+      "ganymedeStepNumber": 3,
+      "coords": "[-6,-3]",
+      "zone": null,
+      "text": "Entrez dans la maison.\n\nParlez à Mériana et Parler du Dofus Pourpre pour lancer la quête \nLe livre des Taures\n.\n\nEnsuite allez en [-35,-57]\n\nZaap de Bonta\n\nZaapi vers l'Hôtel de vente des cosmétiques\n\n3 maps en bas",
+      "checklist": [
+        "Zaap de Bonta",
+        "Zaapi vers l'Hôtel de vente des cosmétiques",
+        "3 maps en bas"
+      ],
+      "sourceGuideIndex": 0
+    },
+    {
+      "order": 4,
+      "ganymedeStepNumber": 4,
+      "coords": "[-35,-57]",
+      "zone": null,
+      "text": "Entrez dans la Bibliothèque.\n\nParlez à Marcelle Rouste pour Obtenir des informations sur le Livre des Taures.\n\nEnsuite allez en [-24,39]\n\nZaap de Brâkmar\n\nZaapi vers l'Hôtel de vente des créatures\n\n1 map en bas\n\n1 map à droite",
+      "checklist": [
+        "Zaap de Brâkmar",
+        "Zaapi vers l'Hôtel de vente des créatures",
+        "1 map en bas",
+        "1 map à droite"
+      ],
+      "sourceGuideIndex": 0
+    },
+    {
+      "order": 5,
+      "ganymedeStepNumber": 5,
+      "coords": "[-24,39]",
+      "zone": null,
+      "text": "Entrez dans la Bibliothèque.\n\nMontez les escaliers.\n\nParlez à Jean-Sol Patre pour Obtenir des informations sur le Livre des Taures.\n\nEnsuite allez en [20,25]\n\nZaap de Sufokia\n\nZaapi vers le Quai des marchands\n\n2 maps à droite\n\n1 map en bas",
+      "checklist": [
+        "Zaap de Sufokia",
+        "Zaapi vers le Quai des marchands",
+        "2 maps à droite",
+        "1 map en bas"
+      ],
+      "sourceGuideIndex": 0
+    },
+    {
+      "order": 6,
+      "ganymedeStepNumber": 6,
+      "coords": "[20,25]",
+      "zone": null,
+      "text": "Entrez dans la Bibliothèque.\n\nParlez au Docteur Hou pour Obtenir des informations sur le Livre des Taures.\n\nEnsuite allez en [4,1]\n\nZaap du Coin des Bouftous\n\n6 maps en haut\n\n1 map à gauche",
+      "checklist": [
+        "Zaap du Coin des Bouftous",
+        "6 maps en haut",
+        "1 map à gauche"
+      ],
+      "sourceGuideIndex": 0
+    },
+    {
+      "order": 7,
+      "ganymedeStepNumber": 7,
+      "coords": "[4,1]",
+      "zone": null,
+      "text": "Entrez dans la Bibliothèque.\n\nParlez à Harry Stote et Chuchoter puis Obtenir des informations sur le Livre des Taures.\n\nEnsuite allez en [21,-27]\n\nZaap du Village de Pandala\n\nSortez\n\n2 maps en bas\n\n1 map à droite",
+      "checklist": [
+        "Zaap du Village de Pandala",
+        "Sortez",
+        "2 maps en bas",
+        "1 map à droite"
+      ],
+      "sourceGuideIndex": 0
+    },
+    {
+      "order": 8,
+      "ganymedeStepNumber": 8,
+      "coords": "[21,-27]",
+      "zone": null,
+      "text": "Entrez dans la Bibliothèque.\n\nParlez à Narber Rihen Levihawa pour Obtenir des informations sur le Livre des Taures.\n\nEnsuite allez en [7,-19]\n\nZaap de la Cité d'Astrub\n\n2 maps à droite\n\n1 map en haut",
+      "checklist": [
+        "Zaap de la Cité d'Astrub",
+        "2 maps à droite",
+        "1 map en haut"
+      ],
+      "sourceGuideIndex": 0
+    },
+    {
+      "order": 9,
+      "ganymedeStepNumber": 9,
+      "coords": "[7,-19]",
+      "zone": null,
+      "text": "Entrez dans la Bibliothèque.\n\nMontez 2 fois les escaliers.\n\nParlez à Oz Dralett pour lancer un combat faisable à plusieurs.\n\nAstuce :\n\n- Perdre le combat met quand même à jour la quête.\n\nPrenez le Zaap du Village des Eleveurs et allez dans les Marécages nauséabonds en [-6,-3].",
+      "checklist": [],
+      "sourceGuideIndex": 0
+    },
+    {
+      "order": 10,
+      "ganymedeStepNumber": 10,
+      "coords": "[-6,-3]",
+      "zone": null,
+      "text": "Entrez dans la maison.\n\nParlez à Mériana pour Evoquer le Maître Corbac.\n\nEnsuite allez en [-15,-62]\n\nZaap de la Cité d'Astrub\n\n5 maps à gauche\n\nDiligence vers le Cimetière des héros\n\n3 maps en haut\n\n6 maps à droite\n\n1 map en haut",
+      "checklist": [
+        "Zaap de la Cité d'Astrub",
+        "5 maps à gauche",
+        "Diligence vers le Cimetière des héros",
+        "3 maps en haut",
+        "6 maps à droite",
+        "1 map en haut"
+      ],
+      "sourceGuideIndex": 0
+    },
+    {
+      "order": 11,
+      "ganymedeStepNumber": 11,
+      "coords": "[-15,-62]",
+      "zone": null,
+      "text": "Effectuez le donjon \nBibliothèque du Maître Corbac\n.\n\nPrincipes du donjon :\n\n- Pour accéder à la salle du \nMaître Corbac\n, vous devez vaincre les 3 monstres suivant :\n\nRono le Renarbo\n\nHorace le Corbac Apprivoisé\n\nKapotie le Buveur\n\n- Chaque monstre n'apparaît qu'une fois. S'il est déjà en combat, attendez qu'il réapparaisse.\n\n- Une fois les 3 monstres vaincu, retournez à la salle 1 et parlez à Virgil pour accéder à la salle du \nCapsaaloocke\n.\n\n- Une fois vaincu, vous êtes téléporté devant le \nMaître Corbac\n.\n\nUne fois le boss vaincu, vous obtenez le \nLivre des Taures\n et un \nOs du Maître Corbac\n.\n\nPrenez le Zaap du Village des Eleveurs et allez dans les Marécages nauséabonds en [-6,-3].",
+      "checklist": [
+        "Rono le Renarbo",
+        "Horace le Corbac Apprivoisé",
+        "Kapotie le Buveur"
+      ],
+      "sourceGuideIndex": 0
+    },
+    {
+      "order": 12,
+      "ganymedeStepNumber": 12,
+      "coords": "[-6,-3]",
+      "zone": null,
+      "text": "Entrez dans la maison.\n\nParlez à Mériana et Donner le Livres des Taures pour finir la quête \nLe livre des Taures\n.\n\nContinuez de lui parler pour lancer la quête \nTaures et détours\n.\n\nEnsuite allez en [-42,-17]\n\nZaap du Village des Dopeuls\n\n1 map à gauche\n\n2 maps en haut\n\n1 map à gauche\n\nBateau vers l'Île du Minotoror\n\n2 maps en haut\n\n1 map à droite\n\n1 map en bas",
+      "checklist": [
+        "Zaap du Village des Dopeuls",
+        "1 map à gauche",
+        "2 maps en haut",
+        "1 map à gauche",
+        "Bateau vers l'Île du Minotoror",
+        "2 maps en haut",
+        "1 map à droite",
+        "1 map en bas"
+      ],
+      "sourceGuideIndex": 0
+    },
+    {
+      "order": 13,
+      "ganymedeStepNumber": 13,
+      "coords": "[-42,-17]",
+      "zone": null,
+      "text": "Parlez à Lorkos pour Répondre que vous êtes ici pour le Dofus Pourpre.\n\nReparlez lui pour Entrer dans le labyrinthe.\n\nCliquez sur la fiole ci-dessous pour accéder au Refuge des cent détours.\n\nParlez à Apisaphé.\n\nAstuce :\n\n- La \nPotion d'Apisaphé\n permet de vous téléporter auprès d'Apisaphé dans le Refuge des cent détours.\n\nRessortez de la pièce en cliquant sur la fiole ci-dessous :",
+      "checklist": [],
+      "sourceGuideIndex": 0
+    },
+    {
+      "order": 14,
+      "ganymedeStepNumber": 14,
+      "coords": "[-42,-17]",
+      "zone": null,
+      "text": "Parlez à Lorkos.\n\nEffectuez le donjon \nCentre du Labyrinthe du Minotoror\n.\n\nAttention ne sortez pas à la fin !\n\nPrincipes du donjon :\n\n- Déplacez vous dans le labyrinthe pour tuer le \nDéminoboule\n et le \nMominotor\n.\n\n- Une fois les \nRelique du Mominotor\n et du \nRelique du Déminoboule\n obtenues, allez dans la salle 13 au centre.\n\n- Donnez les reliques à Lorkos pour être téléporté auprès du \nMinotoror\n.\n\nUne fois vaincu, cliquez sur le trône en pierre ci-dessous :\n\nParlez au Minotot pour finir la quête \nTaures et détours\n.\n\nContinuez de lui parler pour lancer la quête \nLe trésor de Totankama\n.\n\nAstuce :\n\n- Parlez à Lorkos pour prendre la sauvegarde du donjon \nSalle du Minotot\n.\n\nPrenez le Zaap du Village des Eleveurs et allez dans les Marécages nauséabonds en [-6,-3].",
+      "checklist": [],
+      "sourceGuideIndex": 0
+    },
+    {
+      "order": 15,
+      "ganymedeStepNumber": 15,
+      "coords": "[-6,-3]",
+      "zone": null,
+      "text": "Entrez dans la maison.\n\nParlez à Mériana pour lui Faire un résumé de votre rencontre avec le Minotot.\n\nReparlez lui et Lui faire remarquer qu'il y a un tofu... puis Demander si elle sait... pour lancer la quête \nComment perdre ses plumes\n.\n\nEnsuite allez en [-10,-43]\n\nZaap du Lac de Cania\n\n1 map en haut\n\n7 maps à gauche",
+      "checklist": [
+        "Zaap du Lac de Cania",
+        "1 map en haut",
+        "7 maps à gauche"
+      ],
+      "sourceGuideIndex": 0
+    },
+    {
+      "order": 16,
+      "ganymedeStepNumber": 16,
+      "coords": "[-10,-43]",
+      "zone": null,
+      "text": "Montez 2 fois les escaliers.\n\nPrenez la porte.\n\nMontez 3 fois les escaliers.\n\nEffectuez le donjon \nVolière de la Haute Truche\n.\n\nAttention ne sortez pas à la fin !\n\nParlez à Janseb.\n\nRessortez du donjon.\n\nDescendez 2 fois les escaliers.\n\nPrenez la porte.\n\nPrenez l'échelle à droite.",
+      "checklist": [],
+      "sourceGuideIndex": 0
+    },
+    {
+      "order": 17,
+      "ganymedeStepNumber": 17,
+      "coords": "[-11,-44]",
+      "zone": null,
+      "text": "Parlez à Elbert Weskarre pour lancer un combat faisable à plusieurs.\n\nPrincipes du combat :\n\n- Le but du combat est de monter les HP de la \nMutatruche\n à 1000 HP.\n\n- Pour chaque ligne de dégât, elle gagne 10 HP.\n\n- Chaque tour globale vous pouvez lui ajouter que 100 HP maximum.\n\nUne fois fini, parlez à Alain Bougredefrain.\n\nEnsuite allez en [9,21]\n\nZaap du Rivage sufokien\n\n1 map à gauche\n\n1 map en haut",
+      "checklist": [
+        "Zaap du Rivage sufokien",
+        "1 map à gauche",
+        "1 map en haut"
+      ],
+      "sourceGuideIndex": 0
+    },
+    {
+      "order": 18,
+      "ganymedeStepNumber": 18,
+      "coords": "[9,21]",
+      "zone": null,
+      "text": "Cliquez sur la cage ci-dessous pour obtenir un \nŒuf Surprenant\n :\n\nEffectuez les donjons ci-dessous :\n\nGoulet du Rasboul\n : pour obtenir un \nŒuf Végétal\n.\n\nTofulailler Royal\n : pour obtenir un \nŒuf de Monarque\n.\n\nPrenez le Zaap du Village des Eleveurs et allez dans les Marécages nauséabonds en [-6,-3].",
+      "checklist": [
+        "Goulet du Rasboul : pour obtenir un Œuf Végétal.",
+        "Tofulailler Royal : pour obtenir un Œuf de Monarque."
+      ],
+      "sourceGuideIndex": 0
+    },
+    {
+      "order": 19,
+      "ganymedeStepNumber": 19,
+      "coords": "[-6,-3]",
+      "zone": null,
+      "text": "Entrez dans la maison.\n\nParlez à Mériana pour Montrer les œufs que vous avez trouvés.\n\nParlez à Éner Brelloq et Evoquer le masque de Totankama puis Lui souhaiter bonne chance... pour finir la quête \nComment perdre ses plumes\n.\n\nEnsuite allez en [-25,-36]\n\nZaap des Champs de Cania\n\n2 maps à droite",
+      "checklist": [
+        "Zaap des Champs de Cania",
+        "2 maps à droite"
+      ],
+      "sourceGuideIndex": 0
+    },
+    {
+      "order": 20,
+      "ganymedeStepNumber": 20,
+      "coords": "[-25,-36]",
+      "zone": null,
+      "text": "Entrez dans la Malle aux trésors.\n\nTraversez la pièce.\n\nParlez à Dhain et Se laisser tenter puis Commencer une chasse au trésor archéologique pour lancer la quête \nChasse au trésor archéologique\n.\n\nAstuces :\n\n- Il s'agit d'une quête quotidienne qui reset tous les jours à 7h00.\n\n- Si vous comptez faire le guide sur plusieurs jours, alors faites cette quête quotidienne 5 fois pour gagner du temps à l'\nEtape 37.\n\nCliquez sur la Boites d'Enutrof à sa droite.\n\nPuis faites la chasse aux trésor, vous pouvez utiliser l'outil Chasse au trésor sur l'application pour vous aider.\n\nA la fin de la chasse, lancez le combat seul contre le \nTrésor\n.\n\nAstuce :\n\n- Le but du combat est de taper le coffre autour de vous qui a une apparence différente des 3 autres.\n\nUne fois fini, double cliquez sur le \nCoffre de l'archéologiste\n dans vos objets de quête pour obtenir 5 \nTrésor archéologique\n.\n\nUtilisez la \nPotion d'Apisaphé\n que vous avez eu plus tôt pour aller directement en [-42,-17].\n\nSinon, allez en [-42,-17] en suivant ce chemin :\n\nZaap du Village des Dopeuls\n\n1 map à gauche\n\n2 maps en haut\n\n1 map à gauche\n\nBateau vers l'Île du Minotoror\n\n2 maps en haut\n\n1 map à droite\n\n1 map en bas",
+      "checklist": [
+        "Zaap du Village des Dopeuls",
+        "1 map à gauche",
+        "2 maps en haut",
+        "1 map à gauche",
+        "Bateau vers l'Île du Minotoror",
+        "2 maps en haut",
+        "1 map à droite",
+        "1 map en bas"
+      ],
+      "sourceGuideIndex": 0
+    },
+    {
+      "order": 21,
+      "ganymedeStepNumber": 21,
+      "coords": "[-42,-17]",
+      "zone": null,
+      "text": "Dans le Refuge des cent détours, parlez à Apisaphé et Lui demander si elle sait où trouver le lait doré pour lancer la quête \nIl faut battre le lait quand il est chaud\n.\n\nCliquez sur le seau ci-dessous :\n\nEnsuite allez en [-7,-43]\n\nZaap du Lac de Cania\n\n1 map en haut\n\n4 maps à gauche",
+      "checklist": [
+        "Zaap du Lac de Cania",
+        "1 map en haut",
+        "4 maps à gauche"
+      ],
+      "sourceGuideIndex": 0
+    },
+    {
+      "order": 22,
+      "ganymedeStepNumber": 22,
+      "coords": "[-7,-43]",
+      "zone": null,
+      "text": "Entrez dans la grotte.\n\nParlez à Bibiblop pour lancer un combat seul.\n\nAstuce :\n\n- Vous êtes accompagné de \nGavroch\n que vous contrôlez et qui ne doit pas mourir.\n\nUne fois fini, parlez à Gavroch.\n\nEffectuez le donjon \nAntre du Blop Multicolore Royal\n.\n\nVous obtenez un \nBout de Blop Multicolore Royal\n sur le \nBlop Multicolore Royal\n.\n\nPrenez le Zaap du Village des Eleveurs et allez dans les Marécages nauséabonds en [-6,-3].",
+      "checklist": [],
+      "sourceGuideIndex": 0
+    },
+    {
+      "order": 23,
+      "ganymedeStepNumber": 23,
+      "coords": "[-6,-3]",
+      "zone": null,
+      "text": "Entrez dans la maison.\n\nParlez à Mériana.\n\nRessortez de la maison.\n\nParlez à Arlo pour lui Demander de l'etork.\n\nEntrez de nouveau dans la maison.\n\nParlez à Lired et choisissez les lignes de dialogues ci-dessous :\n\nDire que vous avez besoin de lui pour cristalliser une perle dans le chaudron.\n\nAttendre.\n\nAttendre.\n\nPlonger la louche dans le chaudron.\n\nCogner la louche contre la paroi du chaudron.\n\nVous obtenez une \nPerle de Lait Doré\n.\n\nAstuce :\n\n- En cas d'erreur, il faut attendre 1 minute.\n\nCe qui termine la quête \nIl faut battre le lait quand il est chaud\n.\n\nEnsuite allez en [3,-17]\n\nZaap de la Cité d'Astrub\n\n1 map en bas\n\n2 maps à gauche",
+      "checklist": [
+        "Dire que vous avez besoin de lui pour cristalliser une perle dans le chaudron.",
+        "Attendre.",
+        "Attendre.",
+        "Plonger la louche dans le chaudron.",
+        "Cogner la louche contre la paroi du chaudron.",
+        "Zaap de la Cité d'Astrub",
+        "1 map en bas",
+        "2 maps à gauche"
+      ],
+      "sourceGuideIndex": 0
+    },
+    {
+      "order": 24,
+      "ganymedeStepNumber": 24,
+      "coords": "[3,-17]",
+      "zone": null,
+      "text": "Entrez dans la maison.\n\nMontez les escaliers.\n\nParlez à Kerubim Crépin et Préciser que vous venez de la part de Mériana pour lancer la quête \nL'anneau de Tot\n.\n\nEnsuite allez en [11,-1]\n\nZaap du Port de Madrestam\n\n3 maps en bas\n\n4 maps à droite",
+      "checklist": [
+        "Zaap du Port de Madrestam",
+        "3 maps en bas",
+        "4 maps à droite"
+      ],
+      "sourceGuideIndex": 0
+    },
+    {
+      "order": 25,
+      "ganymedeStepNumber": 25,
+      "coords": "[11,-1]",
+      "zone": null,
+      "text": "Parlez à Nanoc Elyod.\n\nEnsuite allez en [-42,-17]\n\nZaap du Village des Dopeuls\n\n1 map à gauche\n\n2 maps en haut\n\n1 map à gauche\n\nBateau vers l'Île du Minotoror\n\n2 maps en haut\n\n1 map à droite\n\n1 map en bas",
+      "checklist": [
+        "Zaap du Village des Dopeuls",
+        "1 map à gauche",
+        "2 maps en haut",
+        "1 map à gauche",
+        "Bateau vers l'Île du Minotoror",
+        "2 maps en haut",
+        "1 map à droite",
+        "1 map en bas"
+      ],
+      "sourceGuideIndex": 0
+    },
+    {
+      "order": 26,
+      "ganymedeStepNumber": 26,
+      "coords": "[-42,-17]",
+      "zone": null,
+      "text": "Parlez à Lorkos pour Entrer dans le labyrinthe.\n\nCliquez sur la potion à droite pour entrer dans le Refuge des cent détours.\n\nParlez à Karte pour Lui avouer que vous êtes intéressé... et Répondre que vous voulez conjurer...\n\nVérifiez que vous avez les ressources suivantes :\n\n1 \nClef du Ring du Capitaine Ekarlatte\n\n1 \nTête de mort\n : peut être drop sur tous les monstres de la dimension Srambad.\n\nParlez à Tolmac pour lancer la quête \nRegrets d'éternailes\n.\n\nEnsuite allez en [5,2] dans la dimension Srambad.\n\nDescendez les escaliers\n\n1 map à droite\n\nPrenez la porte\n\n1 map en bas\n\n2 maps à droite",
+      "checklist": [
+        "1 Clef du Ring du Capitaine Ekarlatte",
+        "1 Tête de mort : peut être drop sur tous les monstres de la dimension Srambad.",
+        "Descendez les escaliers",
+        "1 map à droite",
+        "Prenez la porte",
+        "1 map en bas",
+        "2 maps à droite"
+      ],
+      "sourceGuideIndex": 0
+    },
+    {
+      "order": 27,
+      "ganymedeStepNumber": 27,
+      "coords": "[5,2]",
+      "zone": null,
+      "text": "Entrez dans la Taverne du Bourreau.\n\nParlez à Sévériant le Bourreau pour Acheter une bière triple.\n\nUne fois téléporté, entrez à nouveau dans la Taverne du Bourreau.\n\nParlez à Vensitard Smisse pour lancer un combat faisable à plusieurs.\n\nAstuce :\n\n- Pour les multicomptes, choisissez le dialogue \"Hausser les épaules et s'en aller\" sur vos mules avant de lancer le combat.\n\nEnsuite allez en [6,3]\n\nRessortez\n\n1 map à gauche\n\n1 map en bas\n\nMontez les escaliers\n\n1 map à droite\n\nDescendez les escaliers\n\n1 map à gauche",
+      "checklist": [
+        "Ressortez",
+        "1 map à gauche",
+        "1 map en bas",
+        "Montez les escaliers",
+        "1 map à droite",
+        "Descendez les escaliers",
+        "1 map à gauche"
+      ],
+      "sourceGuideIndex": 0
+    },
+    {
+      "order": 28,
+      "ganymedeStepNumber": 28,
+      "coords": "[6,3]",
+      "zone": null,
+      "text": "Effectuez le donjon \nRing du Capitaine Ekarlatte\n.\n\nAttention ne sortez pas à la fin !\n\nParlez au Capitaine Ekarlatte et Estimer qu'une victoire aussi éclatante... pour obtenir l'\nAnneau de Tot\n.\n\nCe qui termine la quête \nL'anneau de Tot\n.\n\nEnsuite allez en [22,-28] dans le Monde des Douze.\n\nZaap du Village de Pandala\n\nSortez\n\n1 map en bas\n\n2 maps à droite",
+      "checklist": [
+        "Zaap du Village de Pandala",
+        "Sortez",
+        "1 map en bas",
+        "2 maps à droite"
+      ],
+      "sourceGuideIndex": 0
+    },
+    {
+      "order": 29,
+      "ganymedeStepNumber": 29,
+      "coords": "[22,-28]",
+      "zone": null,
+      "text": "Parlez à Dlime Katcheule.\n\nSi vous n'avez pas acheté la \nTige de Bambouto\n, vous pouvez aller la drop à 34% sur les \nBambouto\n dans la zone Plantala, vous en aurez besoin à l'\nEtape 31.\n\nEnsuite allez en [20,-27]\n\n1 map en bas\n\n2 maps à gauche",
+      "checklist": [
+        "1 map en bas",
+        "2 maps à gauche"
+      ],
+      "sourceGuideIndex": 0
+    },
+    {
+      "order": 30,
+      "ganymedeStepNumber": 30,
+      "coords": "[20,-27]",
+      "zone": null,
+      "text": "Entrez dans la maison en haut à gauche.\n\nCliquez sur la caisse cassée pour lancer un combat faisable à plusieurs pour obtenir la \nToile Spirituelle\n.\n\nAllez drop 13 \nTotem Firefoux\n à 25% sur les monstres suivants dans la zone de Feudala :\n\nPétartifoux\n\nCrachefoux\n\nBoumbardier\n\nRouquette\n\nEnsuite allez en [22,-28]\n\nZaap du Village de Pandala\n\nSortez\n\n1 map en bas\n\n2 maps à droite",
+      "checklist": [
+        "Pétartifoux",
+        "Crachefoux",
+        "Boumbardier",
+        "Rouquette",
+        "Zaap du Village de Pandala",
+        "Sortez",
+        "1 map en bas",
+        "2 maps à droite"
+      ],
+      "sourceGuideIndex": 0
+    },
+    {
+      "order": 31,
+      "ganymedeStepNumber": 31,
+      "coords": "[22,-28]",
+      "zone": null,
+      "text": "Parlez à Dlime Katcheule.\n\nEnsuite allez en [-41,-16]\n\nZaap du Village des Dopeuls\n\n1 map à gauche\n\n2 maps en haut\n\n1 map à gauche\n\nBateau vers l'Île du Minotoror\n\n2 maps à droite",
+      "checklist": [
+        "Zaap du Village des Dopeuls",
+        "1 map à gauche",
+        "2 maps en haut",
+        "1 map à gauche",
+        "Bateau vers l'Île du Minotoror",
+        "2 maps à droite"
+      ],
+      "sourceGuideIndex": 0
+    },
+    {
+      "order": 32,
+      "ganymedeStepNumber": 32,
+      "coords": "[-41,-16]",
+      "zone": null,
+      "text": "Equipez l'\nAttrape-Poussière\n.\n\nCliquez sur le crabe ci-dessous pour obtenir une \nPoudre d'Éternaile\n :\n\nEnsuite allez en [-40,-18]\n\n1 map à droite\n\n2 maps en haut",
+      "checklist": [
+        "1 map à droite",
+        "2 maps en haut"
+      ],
+      "sourceGuideIndex": 0
+    },
+    {
+      "order": 33,
+      "ganymedeStepNumber": 33,
+      "coords": "[-40,-18]",
+      "zone": null,
+      "text": "Cliquez sur le pilier ci-dessous pour obtenir une \nPoudre d'Éternaile\n :\n\nEnsuite allez en [-43,-19]\n\n1 map en haut\n\n3 maps à gauche",
+      "checklist": [
+        "1 map en haut",
+        "3 maps à gauche"
+      ],
+      "sourceGuideIndex": 0
+    },
+    {
+      "order": 34,
+      "ganymedeStepNumber": 34,
+      "coords": "[-43,-19]",
+      "zone": null,
+      "text": "Cliquez sur le coquillage ci-dessous pour obtenir une \nPoudre d'Éternaile\n :\n\nEnsuite allez en [-43,-17]\n\n2 maps en bas",
+      "checklist": [
+        "2 maps en bas"
+      ],
+      "sourceGuideIndex": 0
+    },
+    {
+      "order": 35,
+      "ganymedeStepNumber": 35,
+      "coords": "[-43,-17]",
+      "zone": null,
+      "text": "Cliquez sur le coquillage ci-dessous pour obtenir une \nPoudre d'Éternaile\n :\n\nEnsuite allez en [-41,-17]\n\n1 map en haut\n\n2 maps à droite\n\n1 map en bas",
+      "checklist": [
+        "1 map en haut",
+        "2 maps à droite",
+        "1 map en bas"
+      ],
+      "sourceGuideIndex": 0
+    },
+    {
+      "order": 36,
+      "ganymedeStepNumber": 36,
+      "coords": "[-41,-17]",
+      "zone": null,
+      "text": "Cliquez sur le coquillage ci-dessous pour obtenir une \nPoudre d'Éternaile\n :\n\nCe qui termine la quête \nRegrets d'éternailes\n.\n\nEnsuite passez à l'étape suivante.",
+      "checklist": [],
+      "sourceGuideIndex": 0
+    },
+    {
+      "order": 37,
+      "ganymedeStepNumber": 37,
+      "coords": null,
+      "zone": null,
+      "text": "Vérifiez que vous avez 10 \nTrésor archéologique\n dans vos objets de quête.\n\nLe but est d'en avoir 25 au total.\n\nIl y a 2 façons d'obtenir les \nTrésor archéologique\n :\n\nVous obtenez 1 \nTrésor archéologique\n sur chacun des boss de donjon de niveau 120 à 130 (hors arène), liste plus bas.\n\nEt/ou vous obtenez 5 \nTrésor archéologique\n en faisant la chasse quotidienne \nChasse au trésor archéologique\n. (voir \nEtape 20)\n\nAstuces :\n\n- Attention ! Vous n'obtenez pas de \nTrésor archéologique\n si vous avez des morceaux de tablette de totankama dans votre inventaire.\n\n- Pour ceux ayant au moins un autre personnage sur le compte qui a déjà fait la quête \nComment perdre ses plumes\n, vous pouvez faire la chasse quotidienne sur celui-ci.\n\n- Puis contre les 5 \nTrésor archéologique\n que vous venez d'obtenir, échangez les à Éner Brelloq en [-24,-36] contre 1 morceau de tablette de totankama. (si besoin, liste des morceaux à l'étape suivante)\n\n- Liste des donjons niveau 120-130 pour obtenir un Trésor archéologique sur leur boss :",
+      "checklist": [
+        "Vous obtenez 1 Trésor archéologique sur chacun des boss de donjon de niveau 120 à 130 (hors arène), liste plus bas.",
+        "Et/ou vous obtenez 5 Trésor archéologique en faisant la chasse quotidienne Chasse au trésor archéologique. (voir Etape 20)",
+        "Centre du Labyrinthe du Minotoror",
+        "Tofulailler Royal",
+        "Repaire de Skeunk",
+        "Antre de Crocabulia",
+        "Antre du Blop Multicolore Royal",
+        "Serre du Royalmouth",
+        "Volière de la Haute Truche",
+        "Ring du Capitaine Ekarlatte",
+        "Mégalithe de Fraktale",
+        "Caverne d'El Piko",
+        "Atelier du Tanukouï San",
+        "Vallée de la Dame des eaux",
+        "Zaap des Champs de Cania",
+        "3 maps à droite"
+      ],
+      "sourceGuideIndex": 0
+    },
+    {
+      "order": 38,
+      "ganymedeStepNumber": 38,
+      "coords": "[-24,-36]",
+      "zone": null,
+      "text": "Entrez dans la Malle aux trésors.\n\nParlez à Éner Brelloq pour échanger chaque morceau de tablette de Totankama contre 5 \nTrésor archéologique\n.\n\nLe but est d'obtenir les morceaux de tablette ci-dessous :\n\nMorceau de tablette de Totankama 1/5\n\nMorceau de tablette de Totankama 2/5\n\nMorceau de tablette de Totankama 3/5\n\nMorceau de tablette de Totankama 4/5\n\nMorceau de tablette de Totankama 5/5\n\nAstuce :\n\n- Si Éner Brelloq n'est pas là, vérifiez que vous avez fait la quête \nComment perdre ses plumes\n (\nEtape 15 à \nEtape 19).\n\nPuis allez dans la pièce à gauche.\n\nUtilisez le Pupitre pour assembler la \nTablette de Totankama\n.\n\nParlez à Tatine pour Montrer la tablette de Totankama.\n\nAvant de continuer, vérifiez que vous avez les items de quêtes ci-dessous :\n\n1 \nAnneau de Tot\n\n5 \nPoudre d'Éternaile\n\n1 \nPerle de Lait Doré\n\n1 \nTablette de Totankama\n\nPrenez le Zaap du Village des Eleveurs et allez dans les Marécages nauséabonds en [-6,-3].",
+      "checklist": [
+        "Morceau de tablette de Totankama 1/5",
+        "Morceau de tablette de Totankama 2/5",
+        "Morceau de tablette de Totankama 3/5",
+        "Morceau de tablette de Totankama 4/5",
+        "Morceau de tablette de Totankama 5/5",
+        "1 Anneau de Tot",
+        "5 Poudre d'Éternaile",
+        "1 Perle de Lait Doré",
+        "1 Tablette de Totankama"
+      ],
+      "sourceGuideIndex": 0
+    }
+  ]
 }

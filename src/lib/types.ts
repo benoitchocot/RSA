@@ -52,6 +52,9 @@ export interface MicroStep {
 	ganymedeStepNumber: number;
 	coords: string | null;
 	zone: string | null;
+	/** Index dans `DetailedRouteStep.sourceGuides` : une étape de route peut
+	 * enchaîner plusieurs guides Ganymede (ex: Sidimote = GP16 puis GP22). */
+	sourceGuideIndex: number;
 	text: string;
 	checklist: string[];
 }
@@ -64,6 +67,6 @@ export interface SourceGuide {
 
 export interface DetailedRouteStep {
 	routeStepId: number;
-	sourceGuide: SourceGuide;
+	sourceGuides: SourceGuide[];
 	microSteps: MicroStep[];
 }

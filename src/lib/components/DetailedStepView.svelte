@@ -17,6 +17,11 @@
 
 	const total = $derived(detail.microSteps.length);
 	const current = $derived(detail.microSteps[index]);
+	const currentSource = $derived(detail.sourceGuides[current.sourceGuideIndex]);
+	const sourceChanged = $derived(
+		index > 0 &&
+			detail.microSteps[index - 1].sourceGuideIndex !== current.sourceGuideIndex
+	);
 
 	function microKey(order: number): string {
 		return `micro:${detail.routeStepId}:${order}`;
@@ -41,7 +46,7 @@
 	}
 
 	function openSource() {
-		openUrl(detail.sourceGuide.url);
+		openUrl(currentSource.url);
 	}
 
 	let copiedText = $state<string | null>(null);
@@ -92,6 +97,10 @@
 		<button onclick={() => goTo(index + 1)} disabled={index === total - 1}>Suivante ▶</button>
 	</div>
 
+	{#if sourceChanged}
+		<p class="source-change">↳ La suite vient d'un autre guide : {currentSource.name}</p>
+	{/if}
+
 	<p class="text">{current.text}</p>
 
 	{#if current.checklist.length}
@@ -109,7 +118,7 @@
 	{/if}
 
 	<p class="source">
-		Source : {detail.sourceGuide.name} — rédigé par {detail.sourceGuide.author} ·
+		Source : {currentSource.name} — rédigé par {currentSource.author} ·
 		<button class="link" onclick={openSource}>voir sur Ganymede</button>
 	</p>
 </div>
@@ -249,6 +258,15 @@
 		margin: 0;
 		font-size: 0.72rem;
 		opacity: 0.55;
+	}
+
+	.source-change {
+		margin: 0;
+		font-size: 0.75rem;
+		padding: 0.3rem 0.5rem;
+		border-radius: 6px;
+		background: rgba(110, 170, 255, 0.15);
+		border: 1px solid rgba(110, 170, 255, 0.3);
 	}
 
 	.source .link {

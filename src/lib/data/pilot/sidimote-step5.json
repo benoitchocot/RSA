@@ -1,0 +1,343 @@
+{
+  "routeStepId": 5,
+  "sourceGuides": [
+    {
+      "name": "[GP16] Sidimote 1 : Les landes mortes",
+      "url": "https://ganymede-app.com/guides/306",
+      "author": "Mazette"
+    },
+    {
+      "name": "[GP22] Sidimote 2 : Hurlements de rire",
+      "url": "https://ganymede-app.com/guides/307",
+      "author": "Mazette"
+    }
+  ],
+  "microSteps": [
+    {
+      "order": 1,
+      "ganymedeStepNumber": 1,
+      "coords": null,
+      "zone": null,
+      "text": "Niveau minimum conseillé : 60+\n\nCe guide permet l'obtention du succès Les landes mortes, le premier des 5 succès des Landes de Sidimote.\n\nIl consiste à réaliser quelques quêtes vous menant au donjon du\nLaboratoire de Brumen Tinctorias\n(\nNelween\n).\n\nVous pouvez passer prendre les avis de recherche\nBrumen Tinctorias\net\nQil Bil\nà la milice d'Astrub en [5,-19], sait-on jamais peut-être les rencontrerez vous au cours de ce guide !\n\nSi vous souhaitez uniquement accomplir les prérequis pour le\nDofus Ivoire\n, faites le guide jusqu'à l'\nEtape 14.\n\nPrérequis optionnels :\n\nAtteindre la quête Alignement 29 de votre cité,\nPoison de scorbute pour la prison\ncôté Bonta et\nDu venin sinon rien\ncôté Brâkmar qui vous demandera d'accomplir le\nLaboratoire de Brumen Tinctorias\n.\n\nAtteindre la quête\nHistoire de chiens\nde la série de quête Tour du monde d'Emma Tompouce afin de passer le donjon\nLaboratoire de Brumen Tinctorias\n.",
+      "checklist": [
+        "Si vous souhaitez uniquement accomplir les prérequis pour le \nDofus Ivoire\n, faites le guide jusqu'à l'\nEtape 14.",
+        "Atteindre la quête Alignement 29 de votre cité, \nPoison de scorbute pour la prison\n côté Bonta et \nDu venin sinon rien\n côté Brâkmar qui vous demandera d'accomplir le \nLaboratoire de Brumen Tinctorias\n.",
+        "Atteindre la quête \nHistoire de chiens\n de la série de quête Tour du monde d'Emma Tompouce afin de passer le donjon \nLaboratoire de Brumen Tinctorias\n."
+      ],
+      "sourceGuideIndex": 0
+    },
+    {
+      "order": 2,
+      "ganymedeStepNumber": 2,
+      "coords": null,
+      "zone": null,
+      "text": "Prévoyez les ressources suivantes :\n\nLe mort dort\n:\n\n1\nBière du Chabrûlé\n(Taverne du Chabrûlé en [-28,38] auprès de Bruli Ounim)\n\nFaire le mort\n:\n\n3\nBreuvage d'Erazal\n(craft alchimiste 1)\n\nOU\n\n15\nTrèfle à 5 feuilles\n\n3\nBière Atolmond\n\n3\nMâchoire du Chafer Draugr\n\nEnsuite allez en [-33,33]\n\nZaap de Brâkmar\n\nZaapi vers l'Hôtel de vente des équipements\n\n5 maps à gauche\n\n1 map en haut",
+      "checklist": [
+        "1 \nBière du Chabrûlé\n (Taverne du Chabrûlé en [-28,38] auprès de Bruli Ounim)",
+        "3 \nBreuvage d'Erazal\n (craft alchimiste 1)",
+        "15 \nTrèfle à 5 feuilles",
+        "3 \nBière Atolmond",
+        "3 \nMâchoire du Chafer Draugr",
+        "Zaap de Brâkmar",
+        "Zaapi vers l'Hôtel de vente des équipements",
+        "5 maps à gauche",
+        "1 map en haut"
+      ],
+      "sourceGuideIndex": 0
+    },
+    {
+      "order": 3,
+      "ganymedeStepNumber": 3,
+      "coords": "[-33,33]",
+      "zone": null,
+      "text": "Parlez au Prêtre fantomatique pour lancer la quête\nLe mort dort\n.\n\nEnsuite allez en [-10,38]\n\nZaap de la Cité d'Astrub\n\n5 maps à gauche\n\nDiligence vers le Cimetière des Torturés\n\n2 maps en bas",
+      "checklist": [
+        "Zaap de la Cité d'Astrub",
+        "5 maps à gauche",
+        "Diligence vers le Cimetière des Torturés",
+        "2 maps en bas"
+      ],
+      "sourceGuideIndex": 0
+    },
+    {
+      "order": 4,
+      "ganymedeStepNumber": 4,
+      "coords": "[-10,38]",
+      "zone": null,
+      "text": "Parlez au Prêtre fantomatique.\n\nPuis parlez aux Chafers qui viennent d'apparaître pour lancer un combat réalisable en groupe.\n\nAstuce :\n\n- Vous affrontez 4 monstres de la zone Cimetière des Torturés.\n\nUne fois le combat remporté, reparlez au Prêtre fantomatique.\n\nVérifiez que vous avez une\nBière du Chabrûlé\n.\n\nEnsuite allez en [-25,33]\n\nZaap de Brâkmar\n\nZaapi vers la Milice",
+      "checklist": [
+        "Zaap de Brâkmar",
+        "Zaapi vers la Milice"
+      ],
+      "sourceGuideIndex": 0
+    },
+    {
+      "order": 5,
+      "ganymedeStepNumber": 5,
+      "coords": "[-25,33]",
+      "zone": null,
+      "text": "Descendez 3 fois les escaliers.\n\nAllez 1 map à gauche.\n\nParlez à Karl Groucho.\n\nParlez au Geôlier Joy pour soit :\n\nSi vous êtes brâkmarien : Proposer de prendre la relève.\n\nSi vous êtes bontarien : Prétendre le signalement d'un commando bontarien...\n\nSi vous n'avez pas d'alignement : Lui suggérer d'aller se reposer...\n\nReparlez à Karl Groucho.\n\nPuis parlez au Militant Chafer pour Demander comment lever le champ de contention.\n\nEnfin revenez 1 map à droite et passez à l'étape suivante.",
+      "checklist": [
+        "Si vous êtes brâkmarien : Proposer de prendre la relève.",
+        "Si vous êtes bontarien : Prétendre le signalement d'un commando bontarien...",
+        "Si vous n'avez pas d'alignement : Lui suggérer d'aller se reposer..."
+      ],
+      "sourceGuideIndex": 0
+    },
+    {
+      "order": 6,
+      "ganymedeStepNumber": 6,
+      "coords": "[-25,33]",
+      "zone": null,
+      "text": "Cliquez sur le panneau avec une tête de mort.\n\nAllez 1 map à gauche.\n\nParlez à Karl Groucho pour finir la quête\nLe mort dort\n.\n\nReparlez lui pour lancer la quête\nFaire le mort\n.\n\nParlez au Militant Chafer pour Demander comment approcher les Chafers...\n\nAchetez ou fabriquez 3\nBreuvage d'Erazal\navec le métier alchimiste 1 et de la recette suivante :\n\n15\nTrèfle à 5 feuilles\n\n3\nBière Atolmond\n\n3\nMâchoire du Chafer Draugr\n\nEnsuite allez en [-17,37]\n\nZaapi vers l'Hôtel de vente des consommables\n\n4 maps à droite\n\n2 maps en bas\n\n1 map à droite\n\n2 maps en haut",
+      "checklist": [
+        "15 \nTrèfle à 5 feuilles",
+        "3 \nBière Atolmond",
+        "3 \nMâchoire du Chafer Draugr",
+        "Zaapi vers l'Hôtel de vente des consommables",
+        "4 maps à droite",
+        "2 maps en bas",
+        "1 map à droite",
+        "2 maps en haut"
+      ],
+      "sourceGuideIndex": 0
+    },
+    {
+      "order": 7,
+      "ganymedeStepNumber": 7,
+      "coords": "[-17,37]",
+      "zone": null,
+      "text": "Double cliquez sur un\nBreuvage d'Erazal\ndans vos consommables.\n\nParlez à Clictus.\n\nEnsuite allez en [-16,41]\n\n1 map à droite\n\n4 maps en bas",
+      "checklist": [
+        "1 map à droite",
+        "4 maps en bas"
+      ],
+      "sourceGuideIndex": 0
+    },
+    {
+      "order": 8,
+      "ganymedeStepNumber": 8,
+      "coords": "[-16,41]",
+      "zone": null,
+      "text": "Cliquez sur le crâne lumineux ci-dessous :\n\nSi vous ne pouvez pas, allez 2 maps à droite et cliquez sur le tofu noir ci-dessous :\n\nDans les 2 cas, parlez au Fantôme Amer qui vient d'apparaitre pour lancer un combat seul.\n\nEnsuite allez en [-17,37]",
+      "checklist": [],
+      "sourceGuideIndex": 0
+    },
+    {
+      "order": 9,
+      "ganymedeStepNumber": 9,
+      "coords": "[-17,37]",
+      "zone": null,
+      "text": "Double cliquez sur un\nBreuvage d'Erazal\ndans vos consommables.\n\nParlez à Clictus.\n\nEnsuite allez en [-15,35]\n\n2 maps en haut\n\n2 maps à droite",
+      "checklist": [
+        "2 maps en haut",
+        "2 maps à droite"
+      ],
+      "sourceGuideIndex": 0
+    },
+    {
+      "order": 10,
+      "ganymedeStepNumber": 10,
+      "coords": "[-15,35]",
+      "zone": null,
+      "text": "Parlez à Clikeur.\n\nEnsuite allez en [-12,36]\n\n3 maps à droite\n\n1 map en bas",
+      "checklist": [
+        "3 maps à droite",
+        "1 map en bas"
+      ],
+      "sourceGuideIndex": 0
+    },
+    {
+      "order": 11,
+      "ganymedeStepNumber": 11,
+      "coords": "[-12,36]",
+      "zone": null,
+      "text": "Parlez à Clikorn.\n\nEnsuite allez en [-11,36]\n\n1 map à droite",
+      "checklist": [
+        "1 map à droite"
+      ],
+      "sourceGuideIndex": 0
+    },
+    {
+      "order": 12,
+      "ganymedeStepNumber": 12,
+      "coords": "[-11,36]",
+      "zone": null,
+      "text": "Parlez au Vampire Omane pour lancer un combat seul.\n\nAstuce :\n\n- Le\nVampire Omane\ntape en vol de vie à 2 PO et pose des pièges.\n\nUne fois le combat remporté, allez en [-12,36]\n\n1 map à gauche",
+      "checklist": [
+        "1 map à gauche"
+      ],
+      "sourceGuideIndex": 0
+    },
+    {
+      "order": 13,
+      "ganymedeStepNumber": 13,
+      "coords": "[-12,36]",
+      "zone": null,
+      "text": "Double cliquez sur un\nBreuvage d'Erazal\ndans vos consommables.\n\nParlez à Clikorn.\n\nEnsuite allez en [-14,37]\n\n1 map en bas\n\n2 maps à gauche",
+      "checklist": [
+        "1 map en bas",
+        "2 maps à gauche"
+      ],
+      "sourceGuideIndex": 0
+    },
+    {
+      "order": 14,
+      "ganymedeStepNumber": 14,
+      "coords": "[-14,37]",
+      "zone": null,
+      "text": "Parlez à Clikea pour finir la quête\nFaire le mort\n.\n\nVous venez de finir l'un des prérequis du\nDofus Ivoire\n.",
+      "checklist": [],
+      "sourceGuideIndex": 0
+    },
+    {
+      "order": 15,
+      "ganymedeStepNumber": 40,
+      "coords": "[-26,-5]",
+      "zone": null,
+      "text": "Parlez à Cronan le Mérien pour lancer la quête\nLa bête intérieure\n.\n\nEnsuite allez en [-27,-2]\n\n3 maps en bas\n\n1 map à gauche",
+      "checklist": [
+        "3 maps en bas",
+        "1 map à gauche"
+      ],
+      "sourceGuideIndex": 1
+    },
+    {
+      "order": 16,
+      "ganymedeStepNumber": 41,
+      "coords": "[-27,-2]",
+      "zone": null,
+      "text": "Parlez à Sionverin.\n\nAllez drop les ressources suivantes :\n\n5\nBave infectée\nà 12% sur les\nMulounoké\net les\nCocholou\n.\n\n5\nCroc infecté\nà 12% sur les\nMulou\net les\nMergranlou\n.\n\n2\nŒil de Cocholou\nà 36% sur les\nCocholou\n. (pour l'étape 44)\n\nAstuces :\n\n- Vous pouvez drop dans les salles du donjon\nTanière du Meulou\nSANS vaincre le\nMeulou\n.\n\n- Si vous êtes plusieurs, ajoutez des compagnons pour augmenter le nombre de monstre dans les salles.\n\nUne fois les objets obtenus, allez en [-27,-2].",
+      "checklist": [
+        "5 \nBave infectée\n à 12% sur les \nMulounoké\n et les \nCocholou\n.",
+        "5 \nCroc infecté\n à 12% sur les \nMulou\n et les \nMergranlou\n.",
+        "2 \nŒil de Cocholou\n à 36% sur les \nCocholou\n. (pour l'étape 44)"
+      ],
+      "sourceGuideIndex": 1
+    },
+    {
+      "order": 17,
+      "ganymedeStepNumber": 42,
+      "coords": "[-27,-2]",
+      "zone": null,
+      "text": "Parlez à Sionverin.\n\nReparlez lui une fois sa transformation en\nMulounoké\neffectuée.\n\nReparlez lui de nouveau après qu'il ai retrouvé sa forme normale.\n\nReparlez lui encore une fois après avoir été transformé en\nMulou\npour lancer un combat réalisable en groupe.\n\nUne fois le combat remporté, reparlez une fois de plus à Sionverin.\n\nEnsuite allez en [-26,-5]\n\n1 map à droite\n\n3 maps en haut",
+      "checklist": [
+        "1 map à droite",
+        "3 maps en haut"
+      ],
+      "sourceGuideIndex": 1
+    },
+    {
+      "order": 18,
+      "ganymedeStepNumber": 43,
+      "coords": "[-26,-5]",
+      "zone": null,
+      "text": "Parlez à Cronan le Mérien qui prend alors sa forme bestiale.\n\nPuis parlez à Sionverin qui vient d'apparaître.\n\nEnsuite allez en [-21,-8]\n\n3 maps en haut\n\n5 maps à droite",
+      "checklist": [
+        "3 maps en haut",
+        "5 maps à droite"
+      ],
+      "sourceGuideIndex": 1
+    },
+    {
+      "order": 19,
+      "ganymedeStepNumber": 44,
+      "coords": "[-21,-8]",
+      "zone": null,
+      "text": "Parlez au Contrebandier brâkmarien et Proposer de faire du troc... puis Fouiller dans votre sac... pour donner les 2\nŒil de Cocholou\n.\n\nVous obtenez une\nCroquette apaisante\n.\n\nEnsuite allez en [-26,-5]\n\n5 maps à gauche\n\n3 maps en bas",
+      "checklist": [
+        "5 maps à gauche",
+        "3 maps en bas"
+      ],
+      "sourceGuideIndex": 1
+    },
+    {
+      "order": 20,
+      "ganymedeStepNumber": 45,
+      "coords": "[-26,-5]",
+      "zone": null,
+      "text": "Parlez à Cronan le Mérien pour Déposez la croquette sur le sol, puis reculez.\n\nReparlez lui pour finir la quête\nLa bête intérieure\n.\n\nContinuez de lui parler pour lancer la quête\nAllumer le feu\n.\n\nEnsuite allez en [-27,-3]\n\n2 maps en bas\n\n1 map à gauche",
+      "checklist": [
+        "2 maps en bas",
+        "1 map à gauche"
+      ],
+      "sourceGuideIndex": 1
+    },
+    {
+      "order": 21,
+      "ganymedeStepNumber": 46,
+      "coords": "[-27,-3]",
+      "zone": null,
+      "text": "Parlez à Hyrini.\n\nEnsuite allez en [-28,-2]\n\n1 map en bas\n\n1 map à gauche",
+      "checklist": [
+        "1 map en bas",
+        "1 map à gauche"
+      ],
+      "sourceGuideIndex": 1
+    },
+    {
+      "order": 22,
+      "ganymedeStepNumber": 47,
+      "coords": "[-28,-2]",
+      "zone": null,
+      "text": "Cliquez sur le trou ci-dessous :\n\nUne fois téléporté, cliquez sur le squelette sur son trône pour récupérer un\nOs de poussière\n.\n\nEnsuite allez en [-25,-3]\n\nRessortez\n\n3 maps à droite\n\n1 map en haut",
+      "checklist": [
+        "Ressortez",
+        "3 maps à droite",
+        "1 map en haut"
+      ],
+      "sourceGuideIndex": 1
+    },
+    {
+      "order": 23,
+      "ganymedeStepNumber": 48,
+      "coords": "[-25,-3]",
+      "zone": null,
+      "text": "Parlez à Caillus Pupuce et Répondre que les crocofailles... pour lancer un combat réalisable en groupe.\n\nAstuce :\n\n- Vous affrontez 2\nCrocodaille\nqui tapent au CAC et attirent en ligne de 3 cases à 5 PO.\n\n- Ils ont 60% de résistance eau.\n\nUne fois le combat remporté, vous obtenez un\nOs de boue\n.\n\nEnsuite allez en [-24,-9]\n\n1 map à gauche\n\n6 maps en haut\n\n2 maps à droite",
+      "checklist": [
+        "1 map à gauche",
+        "6 maps en haut",
+        "2 maps à droite"
+      ],
+      "sourceGuideIndex": 1
+    },
+    {
+      "order": 24,
+      "ganymedeStepNumber": 49,
+      "coords": "[-24,-9]",
+      "zone": null,
+      "text": "Cliquez sur la patte avant du squelette de dragon ci-dessous pour obtenir un\nOs d'écailles\n:\n\nEnsuite allez en [-21,-7]\n\n3 maps à droite\n\n2 maps en bas",
+      "checklist": [
+        "3 maps à droite",
+        "2 maps en bas"
+      ],
+      "sourceGuideIndex": 1
+    },
+    {
+      "order": 25,
+      "ganymedeStepNumber": 50,
+      "coords": "[-21,-7]",
+      "zone": null,
+      "text": "Parlez au Contremaître Kanig pour Demander poliment s'il a un os de pierre en sa possession avant de lancer un combat réalisable en groupe.\n\nUne fois le combat remporté, vous obtenez l'\nOs de pierre\n.\n\nEnsuite allez en [-23,-2]\n\n3 maps à gauche\n\n5 maps en bas\n\n1 map à droite",
+      "checklist": [
+        "3 maps à gauche",
+        "5 maps en bas",
+        "1 map à droite"
+      ],
+      "sourceGuideIndex": 1
+    },
+    {
+      "order": 26,
+      "ganymedeStepNumber": 51,
+      "coords": "[-23,-2]",
+      "zone": null,
+      "text": "Parlez au Monstre sanguinaire pour lancer un combat réalisable en groupe.\n\nAstuces :\n\n- Il est conseillé de faire le combat à plusieurs.\n\n- Le\nMonstre sanguinaire\ntape jusqu'à 5 PO.\n\nUne fois le combat remporté, vous obtenez un\nOs de sang\n.\n\nEnsuite allez en [-23,0]\n\n1 map à gauche\n\n2 maps en bas\n\n1 map à droite",
+      "checklist": [
+        "1 map à gauche",
+        "2 maps en bas",
+        "1 map à droite"
+      ],
+      "sourceGuideIndex": 1
+    }
+  ]
+}

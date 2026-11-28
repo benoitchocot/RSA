@@ -1,10 +1,12 @@
 {
   "routeStepId": 15,
-  "sourceGuide": {
-    "name": "[GP33] Dofus Turquoise",
-    "url": "https://ganymede-app.com/guides/131",
-    "author": "Fladam"
-  },
+  "sourceGuides": [
+    {
+      "name": "[GP33] Dofus Turquoise",
+      "url": "https://ganymede-app.com/guides/131",
+      "author": "Fladam"
+    }
+  ],
   "microSteps": [
     {
       "order": 1,
@@ -15,7 +17,8 @@
       "checklist": [
         "accès Otomaï.",
         "accès à Frigost 2."
-      ]
+      ],
+      "sourceGuideIndex": 0
     },
     {
       "order": 2,
@@ -44,7 +47,8 @@
         "1 \nCarapace du Mantiscore",
         "3 \nLaine de Dardalaine",
         "3 \nÉcorce de Liroye Merline"
-      ]
+      ],
+      "sourceGuideIndex": 0
     },
     {
       "order": 3,
@@ -74,7 +78,8 @@
         "5 \nLait de Tortue",
         "10 \nCasque Cassé du Chafer",
         "1 \nPlume du Kwakwa"
-      ]
+      ],
+      "sourceGuideIndex": 0
     },
     {
       "order": 4,
@@ -99,7 +104,8 @@
         "3 \nArête géante du Shamansot",
         "1 \nPixel de Fraktale",
         "400 \nPépite\n (600 pour tout le guide)"
-      ]
+      ],
+      "sourceGuideIndex": 0
     },
     {
       "order": 5,
@@ -112,7 +118,8 @@
         "2 maps à droite",
         "9 maps en bas",
         "2 maps à gauche"
-      ]
+      ],
+      "sourceGuideIndex": 0
     },
     {
       "order": 6,
@@ -120,7 +127,8 @@
       "coords": "[-1,33]",
       "zone": null,
       "text": "Entrez dans le portail bleu.\n\nPrenez la porte.\n\nParlez à Fwoued pour Présenter la clef et rentrer.\n\nEnsuite, allez sur n'importe quelle dalle avec un chiffre romain.\n\nDans le labyrinthe, prenez toutes les portes pour aller au centre en [4,35].\n\nParlez à Fwoued puis passez à l'étape suivante.",
-      "checklist": []
+      "checklist": [],
+      "sourceGuideIndex": 0
     },
     {
       "order": 7,
@@ -136,7 +144,8 @@
         "3 maps en haut",
         "8 maps à gauche",
         "1 map en haut"
-      ]
+      ],
+      "sourceGuideIndex": 0
     },
     {
       "order": 8,
@@ -149,7 +158,8 @@
         "Zaap des Routes Rocailleuses",
         "3 maps en haut",
         "1 map à droite"
-      ]
+      ],
+      "sourceGuideIndex": 0
     },
     {
       "order": 9,
@@ -157,7 +167,8 @@
       "coords": "[-19,-23]",
       "zone": null,
       "text": "Montez à l'échelle.\n\nParlez à Mama Ayuto et Dire que vous venez...\n\nDescendez l'échelle au centre.\n\nParlez à Girle Pylote.\n\nUne fois téléporté, allez 1 maps en haut.",
-      "checklist": []
+      "checklist": [],
+      "sourceGuideIndex": 0
     },
     {
       "order": 10,
@@ -165,7 +176,8 @@
       "coords": "[25,26]",
       "zone": null,
       "text": "Cliquez sur les 2 socles à gauche et à droite de la porte.\n\nEntrez dans le temple.\n\nCliquez sur l'eau au centre de la map pour lancer un combat faisable à plusieurs.\n\nUne fois fini, recliquez sur l'eau.\n\nParlez à Aguabrial et Répondre que vous êtes envoyé par Mériana puis Répondre que vous ne voulez rien...\n\nParlez à Ereziah Melkewel.\n\nPrenez le Zaap du Village des Eleveurs et allez dans les Marécages nauséabonds en [-6,-3].",
-      "checklist": []
+      "checklist": [],
+      "sourceGuideIndex": 0
     },
     {
       "order": 11,
@@ -178,7 +190,8 @@
         "1 map à gauche",
         "3 maps en haut",
         "1 map à gauche"
-      ]
+      ],
+      "sourceGuideIndex": 0
     },
     {
       "order": 12,
@@ -189,7 +202,8 @@
       "checklist": [
         "Zaap du Bord de la forêt maléfique",
         "7 maps à droite"
-      ]
+      ],
+      "sourceGuideIndex": 0
     },
     {
       "order": 13,
@@ -202,7 +216,8 @@
         "2 maps à droite",
         "4 maps en haut",
         "2 maps à droite"
-      ]
+      ],
+      "sourceGuideIndex": 0
     },
     {
       "order": 14,
@@ -212,7 +227,8 @@
       "text": "Cliquez sur la tombe ci-dessous :\n\nParlez à Snuffles.\n\nEnsuite allez en [-3,-12]\n\n2 maps à gauche",
       "checklist": [
         "2 maps à gauche"
-      ]
+      ],
+      "sourceGuideIndex": 0
     },
     {
       "order": 15,
@@ -223,7 +239,8 @@
       "checklist": [
         "Zaap du Village d'Amakna",
         "2 maps à gauche"
-      ]
+      ],
+      "sourceGuideIndex": 0
     },
     {
       "order": 16,
@@ -231,7 +248,8 @@
       "coords": "[-4,0]",
       "zone": null,
       "text": "Parlez au Garde d'Amakna.\n\nEntrez dans le Temple Sram.\n\nTraversez la première salle.\n\nAllez 1 map à droite.",
-      "checklist": []
+      "checklist": [],
+      "sourceGuideIndex": 0
     },
     {
       "order": 17,
@@ -244,7 +262,8 @@
         "1 map à gauche",
         "3 maps en haut",
         "1 map à gauche"
-      ]
+      ],
+      "sourceGuideIndex": 0
     },
     {
       "order": 18,
@@ -256,7 +275,8 @@
         "Zaap de La Bourgade",
         "1 map en bas",
         "2 maps à droite"
-      ]
+      ],
+      "sourceGuideIndex": 0
     },
     {
       "order": 19,
@@ -268,7 +288,8 @@
         "Zaap du Village de Pandala",
         "Sortez",
         "2 maps en bas"
-      ]
+      ],
+      "sourceGuideIndex": 0
     },
     {
       "order": 20,
@@ -281,7 +302,8 @@
         "1 map à gauche",
         "3 maps en haut",
         "1 map à gauche"
-      ]
+      ],
+      "sourceGuideIndex": 0
     },
     {
       "order": 21,
@@ -289,7 +311,8 @@
       "coords": "[3,-21]",
       "zone": null,
       "text": "Entrez dans l'Atelier des alchimistes.\n\nParlez au Mage Ax pour Donner les composants...\n\nPrenez le Zaap du Village des Eleveurs et allez dans les Marécages nauséabonds en [-6,-3].",
-      "checklist": []
+      "checklist": [],
+      "sourceGuideIndex": 0
     },
     {
       "order": 22,
@@ -301,7 +324,8 @@
         "Zaap des Routes Rocailleuses",
         "3 maps en haut",
         "1 map à droite"
-      ]
+      ],
+      "sourceGuideIndex": 0
     },
     {
       "order": 23,
@@ -309,7 +333,8 @@
       "coords": "[-19,-23]",
       "zone": null,
       "text": "Montez à l'échelle.\n\nParlez à Mama Ayuto pour Dire que Mériana...\n\nDescendez l'échelle au centre.\n\nParlez à Girle Pylote pour lancer un combat faisable à plusieurs.\n\nUne fois terminé, reparlez lui.\n\nUne fois téléporté, montez les escaliers.\n\nDouble cliquez sur le\nParchemin de Mériana\n puis le\nParchemin de Mama Ayuto\n dans vos objets de quête.\n\nCliquez sur l'arche et passez à l'étape suivante.",
-      "checklist": []
+      "checklist": [],
+      "sourceGuideIndex": 0
     },
     {
       "order": 24,
@@ -319,7 +344,8 @@
       "text": "Parlez à l'Esprit de Bolgrot et Endosser le voile astral... pour lancer un combat tactique seul.\n\nExplications :\n\n- Le son de cette vidéo est un peu faible mais elle rapidement le combat.\n\n- Sinon il y a Lien suspect et désactivé de résolution du combat sur le site de Barbofus.\n\nRessortez et prenez le Zaap du Village des Eleveurs et allez dans les Marécages nauséabonds en [-6,-3].",
       "checklist": [
         "Ressortez et prenez le Zaap du Village des Eleveurs et allez dans les Marécages nauséabonds en [-6,-3]."
-      ]
+      ],
+      "sourceGuideIndex": 0
     },
     {
       "order": 25,
@@ -330,7 +356,8 @@
       "checklist": [
         "Zaap de Bonta",
         "4 maps à gauche"
-      ]
+      ],
+      "sourceGuideIndex": 0
     },
     {
       "order": 26,
@@ -341,7 +368,8 @@
       "checklist": [
         "Zaap de Bonta",
         "1 map à droite"
-      ]
+      ],
+      "sourceGuideIndex": 0
     },
     {
       "order": 27,
@@ -353,7 +381,8 @@
         "Ressortez",
         "1 map en bas",
         "2 maps à gauche"
-      ]
+      ],
+      "sourceGuideIndex": 0
     },
     {
       "order": 28,
@@ -365,7 +394,8 @@
         "2 maps à gauche",
         "2 maps en haut",
         "1 map à gauche"
-      ]
+      ],
+      "sourceGuideIndex": 0
     },
     {
       "order": 29,
@@ -373,7 +403,8 @@
       "coords": "[-35,-57]",
       "zone": null,
       "text": "Parlez à la Pupuce pour Suivre la puce encore une fois.\n\nEnsuite allez en [-36,-60]\n\n3 maps en haut\n\n1 map à gauche",
-      "checklist": []
+      "checklist": [],
+      "sourceGuideIndex": 0
     },
     {
       "order": 30,
@@ -381,7 +412,8 @@
       "coords": "[-36,-60]",
       "zone": null,
       "text": "Parlez à Joris Jurgen pour Le saluer et s'en aller.\n\nPrenez le Zaap du Village des Eleveurs et allez dans les Marécages nauséabonds en [-6,-3].",
-      "checklist": []
+      "checklist": [],
+      "sourceGuideIndex": 0
     },
     {
       "order": 31,
@@ -393,7 +425,8 @@
         "Zaap de la Plaine des Scarafeuilles",
         "2 maps à droite",
         "10 maps en bas"
-      ]
+      ],
+      "sourceGuideIndex": 0
     },
     {
       "order": 32,
@@ -403,7 +436,8 @@
       "text": "Parlez à la Disciple de Pytch.\n\nEnsuite allez en [-1,34]\n\n2 maps à gauche",
       "checklist": [
         "2 maps à gauche"
-      ]
+      ],
+      "sourceGuideIndex": 0
     },
     {
       "order": 33,
@@ -411,7 +445,8 @@
       "coords": "[-1,34]",
       "zone": null,
       "text": "Equipez la\nPelle du Clan Terra\n dans vos équipements.\n\nCliquez sur le buisson sous l'arbre ci-dessous :\n\nPrenez le Zaap du Village des Eleveurs et allez dans les Marécages nauséabonds en [-6,-3].",
-      "checklist": []
+      "checklist": [],
+      "sourceGuideIndex": 0
     },
     {
       "order": 34,
@@ -425,7 +460,8 @@
         "Transporteur frigostien vers le Berceau d'Alma",
         "2 maps en haut",
         "2 maps à droite"
-      ]
+      ],
+      "sourceGuideIndex": 0
     },
     {
       "order": 35,
@@ -440,7 +476,8 @@
         "7 \nFancrôme",
         "7 \nFantômat",
         "7 \nFantimonier"
-      ]
+      ],
+      "sourceGuideIndex": 0
     },
     {
       "order": 36,
@@ -453,7 +490,8 @@
         "Sortez",
         "7 maps à droite",
         "1 map en haut"
-      ]
+      ],
+      "sourceGuideIndex": 0
     },
     {
       "order": 37,
@@ -480,7 +518,8 @@
         "Zaap du Coin des Bouftous",
         "4 maps en haut",
         "1 map à droite"
-      ]
+      ],
+      "sourceGuideIndex": 0
     },
     {
       "order": 38,
@@ -499,7 +538,8 @@
         "Sortez",
         "7 maps à droite",
         "1 map en haut"
-      ]
+      ],
+      "sourceGuideIndex": 0
     },
     {
       "order": 39,
@@ -507,7 +547,8 @@
       "coords": "[14,-32]",
       "zone": null,
       "text": "Effectuez le donjon\nFabrique de foux d'artifice\n.\n\nAttention, avant le boss, chacun doit double cliquer sur l'\nIdole de Viti Roussie\n pour l'activer.\n\nAstuces :\n\n- Pour délocke les monstres, il faut éteindre les feux.\n\n- Passez sur un glyphe bleu invoqué par le\nFounoroshi\n pour obtenir l'état Extinction des Feux.\n\n- Avec cet état, passez sur un glyphe marron à côté d'un feu pour l'éteindre.\n\n- Si au tour 2 aucun feu n'a été éteint vous serez OS.\n\n- Le\nFounoroshi\n ne doit pas commencer son tour à votre CAC s'il l'a déjà fini le tour précédent.\n\nRetournez à la liste des donjons à l'\nEtape 38.",
-      "checklist": []
+      "checklist": [],
+      "sourceGuideIndex": 0
     },
     {
       "order": 40,
@@ -515,7 +556,8 @@
       "coords": "[-64,-55]",
       "zone": null,
       "text": "Effectuez le donjon\nExcavation du Mansot Royal\n.\n\nAttention, avant le boss, chacun doit double cliquer sur l'\nIdole de Viti Glacée\n pour l'activer.\n\nAstuces :\n\n- Soignez vous au CAC du\nMansot Royal\n pour le délocke.\n\n- Tuez le en premier pour éviter qu'il se boost après la mort de ses alliés.\n\nRetournez à la liste des donjons à l'\nEtape 38.",
-      "checklist": []
+      "checklist": [],
+      "sourceGuideIndex": 0
     },
     {
       "order": 41,
@@ -523,7 +565,8 @@
       "coords": "[-53,20]",
       "zone": null,
       "text": "Effectuez le donjon\nLaboratoire du Tynril\n.\n\nAttention, avant le boss, chacun doit double cliquer sur l'\nIdole de Viti Végétale\n pour l'activer.\n\nAstuces :\n\n- Les Tynrils possèdent 200% res sauf dans un élément différent à chaque fois.\n\n- Ils retirent 2000% résistance dans leur élément à 0% de res.\n\n- Ils ne frappent que en mélée.\n\n- Ils changent de place avec un autre tynril chaque tour.\n\n- Si 2 Tynrils sont côte à côte, ils se reconstitueront tout leur HP.\n\nRetournez à la liste des donjons à l'\nEtape 38.",
-      "checklist": []
+      "checklist": [],
+      "sourceGuideIndex": 0
     },
     {
       "order": 42,
@@ -535,7 +578,8 @@
         "Zaap de la Cité d'Astrub",
         "5 maps en bas",
         "6 maps à droite"
-      ]
+      ],
+      "sourceGuideIndex": 0
     },
     {
       "order": 43,
@@ -543,7 +587,8 @@
       "coords": "[11,-13]",
       "zone": null,
       "text": "Cliquez sur le rocher ci-dessous :\n\nPrenez le Zaap du Village des Eleveurs et allez dans les Marécages nauséabonds en [-6,-3].",
-      "checklist": []
+      "checklist": [],
+      "sourceGuideIndex": 0
     },
     {
       "order": 44,
@@ -555,7 +600,8 @@
         "Zaap des Routes Rocailleuses",
         "3 maps en haut",
         "1 map à droite"
-      ]
+      ],
+      "sourceGuideIndex": 0
     },
     {
       "order": 45,
@@ -566,7 +612,8 @@
       "checklist": [
         "Zaap de Brâkmar",
         "Zaapi vers l'Atelier des bricoleurs"
-      ]
+      ],
+      "sourceGuideIndex": 0
     },
     {
       "order": 46,
@@ -580,7 +627,8 @@
         "Prenez 6 fois le Kart de Satanusse",
         "3 maps en haut",
         "1 map à gauche"
-      ]
+      ],
+      "sourceGuideIndex": 0
     },
     {
       "order": 47,
@@ -592,7 +640,8 @@
         "1 map à droite",
         "3 maps en haut",
         "1 map à droite"
-      ]
+      ],
+      "sourceGuideIndex": 0
     },
     {
       "order": 48,
@@ -604,7 +653,8 @@
         "1 map à gauche",
         "3 maps en bas",
         "1 map à gauche"
-      ]
+      ],
+      "sourceGuideIndex": 0
     },
     {
       "order": 49,
@@ -616,7 +666,8 @@
         "4 maps à droite",
         "1 map en haut",
         "1 map à droite"
-      ]
+      ],
+      "sourceGuideIndex": 0
     },
     {
       "order": 50,
@@ -628,7 +679,8 @@
         "1 map à gauche",
         "1 map en bas",
         "4 maps à gauche"
-      ]
+      ],
+      "sourceGuideIndex": 0
     },
     {
       "order": 51,
@@ -639,7 +691,8 @@
       "checklist": [
         "3 maps à droite",
         "2 maps en bas"
-      ]
+      ],
+      "sourceGuideIndex": 0
     },
     {
       "order": 52,
@@ -650,7 +703,8 @@
       "checklist": [
         "2 maps en haut",
         "3 maps à gauche"
-      ]
+      ],
+      "sourceGuideIndex": 0
     },
     {
       "order": 53,
@@ -661,7 +715,8 @@
       "checklist": [
         "1 map à droite",
         "3 maps en bas"
-      ]
+      ],
+      "sourceGuideIndex": 0
     },
     {
       "order": 54,
@@ -672,7 +727,8 @@
       "checklist": [
         "3 maps en haut",
         "1 map à gauche"
-      ]
+      ],
+      "sourceGuideIndex": 0
     },
     {
       "order": 55,
@@ -683,7 +739,8 @@
       "checklist": [
         "Zaap de Brâkmar",
         "Zaapi vers l'Atelier des bricoleurs"
-      ]
+      ],
+      "sourceGuideIndex": 0
     },
     {
       "order": 56,
@@ -695,7 +752,8 @@
         "Zaap des Routes Rocailleuses",
         "3 maps en haut",
         "1 map à droite"
-      ]
+      ],
+      "sourceGuideIndex": 0
     },
     {
       "order": 57,
@@ -708,7 +766,8 @@
         "Paire de skis rustiques jetables",
         "Transporteur frigostien vers les Larmes d'Ouronigrides",
         "1 map en haut"
-      ]
+      ],
+      "sourceGuideIndex": 0
     },
     {
       "order": 58,
@@ -741,7 +800,8 @@
         "Zaap du Coin des Bouftous",
         "4 maps en haut",
         "1 map à droite"
-      ]
+      ],
+      "sourceGuideIndex": 0
     },
     {
       "order": 59,
@@ -758,7 +818,8 @@
         "Canopée du Kimbo\n : avec l'\nIdole de Thomahon Arboricole\n (voir \nEtape 61)",
         "Épave du Grolandais violent\n : avec l'\nIdole de Thomahon Marine\n (voir \nEtape 62)",
         "Hypogée de l'Obsidiantre\n : avec l'\nIdole de Thomahon d'Obsidienne\n (voir \nEtape 63)"
-      ]
+      ],
+      "sourceGuideIndex": 0
     },
     {
       "order": 60,
@@ -766,7 +827,8 @@
       "coords": "[4,-6]",
       "zone": null,
       "text": "Effectuez le donjon\nRepaire de Sphincter Cell\n.\n\nAttention, avant le boss, chacun doit double cliquer sur l'\nIdole de Thomahon Nauséabonde\n pour l'activer.\n\nAstuce :\n\n- https://www.dofuspourlesnoobs.com/donjon-des-rats-du-chacircteau-damakna.html\n\nRetournez à la liste des donjons à l'\nEtape 59.",
-      "checklist": []
+      "checklist": [],
+      "sourceGuideIndex": 0
     },
     {
       "order": 61,
@@ -774,7 +836,8 @@
       "coords": "[-54,16]",
       "zone": null,
       "text": "Effectuez le donjon\nCanopée du Kimbo\n.\n\nAttention, avant le boss, chacun doit double cliquer sur l'\nIdole de Thomahon Arboricole\n pour l'activer.\n\nAstuces :\n\n- https://www.dofuspourlesnoobs.com/canopeacutee-du-kimbo.html\n\nRetournez à la liste des donjons à l'\nEtape 59.",
-      "checklist": []
+      "checklist": [],
+      "sourceGuideIndex": 0
     },
     {
       "order": 62,
@@ -782,7 +845,8 @@
       "coords": "[-60,-84]",
       "zone": null,
       "text": "Effectuez le donjon\nÉpave du Grolandais violent\n.\n\nAttention, avant le boss, chacun doit double cliquer sur l'\nIdole de Thomahon Marine\n pour l'activer.\n\nAstuces :\n\n- Pousser ou tacler\nBen le Ripate\n proche du\nHamrack\n pour le délocke.\n\n- Tenter de faire du ret PM sur l'\nHamrack\n pour le boost en PM.\n\nRetournez à la liste des donjons à l'\nEtape 59.",
-      "checklist": []
+      "checklist": [],
+      "sourceGuideIndex": 0
     },
     {
       "order": 63,
@@ -790,7 +854,8 @@
       "coords": "[-71,-83]",
       "zone": null,
       "text": "Effectuez le donjon\nHypogée de l'Obsidiantre\n.\n\nAttention, avant le boss, chacun doit double cliquer sur l'\nIdole de Thomahon d'Obsidienne\n pour l'activer.\n\nAstuces :\n\n- Il faut do pou un allié sur l'\nObsidiantre\n pour le délocke.\n\n- Au tour 5 la\nPougnette\n explose et OS ses ennemis à +7PO.\n\nRetournez à la liste des donjons à l'\nEtape 59.",
-      "checklist": []
+      "checklist": [],
+      "sourceGuideIndex": 0
     },
     {
       "order": 64,
@@ -805,7 +870,8 @@
         "3 maps en haut",
         "8 maps à droite",
         "1 map en haut"
-      ]
+      ],
+      "sourceGuideIndex": 0
     },
     {
       "order": 65,
@@ -813,7 +879,8 @@
       "coords": "[-13,-62]",
       "zone": null,
       "text": "Cliquez sur les ossements ci-dessous :\n\nPrenez le Zaap du Village des Eleveurs et allez dans les Marécages nauséabonds en [-6,-3].",
-      "checklist": []
+      "checklist": [],
+      "sourceGuideIndex": 0
     },
     {
       "order": 66,
@@ -826,7 +893,8 @@
         "1 map à gauche",
         "6 maps en haut",
         "10 maps à gauche"
-      ]
+      ],
+      "sourceGuideIndex": 0
     },
     {
       "order": 67,
@@ -854,7 +922,8 @@
         "Zaap du Coin des Bouftous",
         "4 maps en haut",
         "1 map à droite"
-      ]
+      ],
+      "sourceGuideIndex": 0
     },
     {
       "order": 68,
@@ -873,7 +942,8 @@
         "1 map à gauche",
         "6 maps en haut",
         "10 maps à gauche"
-      ]
+      ],
+      "sourceGuideIndex": 0
     },
     {
       "order": 69,
@@ -881,7 +951,8 @@
       "coords": "[14,-32]",
       "zone": null,
       "text": "Effectuez le donjon\nGalerie du Phossile\n.\n\nAttention, avant le boss, chacun doit double cliquer sur l'\nIdole de Foluk Dorée\n pour l'activer.\n\nAstuces :\n\n- C'est un donjon avec 5 vagues.\n\n- Commencez par le\nPhossile\n car il OS au CAC au tour 5.\n\nRetournez à la liste des donjons à l'\nEtape 68.",
-      "checklist": []
+      "checklist": [],
+      "sourceGuideIndex": 0
     },
     {
       "order": 70,
@@ -897,7 +968,8 @@
         "Portail",
         "Zaap de la Route des âmes",
         "2 maps en bas"
-      ]
+      ],
+      "sourceGuideIndex": 0
     },
     {
       "order": 71,
@@ -913,7 +985,8 @@
         "1 map à gauche",
         "6 maps en haut",
         "10 maps à gauche"
-      ]
+      ],
+      "sourceGuideIndex": 0
     },
     {
       "order": 72,
@@ -927,7 +1000,8 @@
         "3 maps en haut",
         "3 maps à droite",
         "1 map en haut"
-      ]
+      ],
+      "sourceGuideIndex": 0
     },
     {
       "order": 73,
@@ -935,7 +1009,8 @@
       "coords": "[-32,-12]",
       "zone": null,
       "text": "Parlez au Terre d'Amakna pour lancer un combat faisable à plusieurs.\n\nAstuce :\n\n- Si vous êtes plusieurs, choisissez de Battre en retraite et trouver de l'aide avant le combat.\n\nPrenez le Zaap du Village des Eleveurs et allez dans les Marécages nauséabonds en [-6,-3].",
-      "checklist": []
+      "checklist": [],
+      "sourceGuideIndex": 0
     },
     {
       "order": 74,
@@ -947,7 +1022,8 @@
         "Zaap du Village ensevelli",
         "1 map à gauche",
         "3 maps en bas"
-      ]
+      ],
+      "sourceGuideIndex": 0
     },
     {
       "order": 75,
@@ -955,7 +1031,8 @@
       "coords": "[-78,-70]",
       "zone": null,
       "text": "Allez drop 5\nGlobe Mystique\n à 12% sur les monstres de la zone Forêt pétrifiée.\n\nPrenez le Zaap du Village des Eleveurs et allez dans les Marécages nauséabonds en [-6,-3].",
-      "checklist": []
+      "checklist": [],
+      "sourceGuideIndex": 0
     },
     {
       "order": 76,
@@ -967,7 +1044,8 @@
         "Zaap de la Cité d'Astrub",
         "6 maps à droite",
         "10 maps en haut"
-      ]
+      ],
+      "sourceGuideIndex": 0
     },
     {
       "order": 77,
@@ -981,7 +1059,8 @@
         "2 maps à droite",
         "2 maps en haut",
         "2 maps à droite"
-      ]
+      ],
+      "sourceGuideIndex": 0
     },
     {
       "order": 78,
@@ -994,7 +1073,8 @@
         "1 map à droite",
         "4 maps en bas",
         "6 maps à droite"
-      ]
+      ],
+      "sourceGuideIndex": 0
     },
     {
       "order": 79,
@@ -1007,7 +1087,8 @@
         "Zaapi vers le Quai de la voie du temple",
         "1 map en haut",
         "1 map à gauche"
-      ]
+      ],
+      "sourceGuideIndex": 0
     },
     {
       "order": 80,
@@ -1021,7 +1102,8 @@
         "3 maps en haut",
         "2 maps à droite",
         "1 map en haut"
-      ]
+      ],
+      "sourceGuideIndex": 0
     },
     {
       "order": 81,
@@ -1033,7 +1115,8 @@
         "Zaap des Routes Rocailleuses",
         "3 maps en haut",
         "1 map à droite"
-      ]
+      ],
+      "sourceGuideIndex": 0
     },
     {
       "order": 82,
@@ -1041,7 +1124,8 @@
       "coords": "[-19,-23]",
       "zone": null,
       "text": "Montez à l'échelle.\n\nParlez à Mama Ayuto et Dire que vous avez besoin...\n\nDescendez l'échelle au centre.\n\nParlez à Girle Pylote.\n\nUne fois téléporté, passez à l'étape suivante.",
-      "checklist": []
+      "checklist": [],
+      "sourceGuideIndex": 0
     },
     {
       "order": 83,
@@ -1049,7 +1133,8 @@
       "coords": "[26,28]",
       "zone": null,
       "text": "Montez les escaliers.\n\nCliquez sur les 4 piliers.\n\nDouble cliquez sur\nConque des Regrets\n dans vos objets de quête.\n\nParlez à Furye et Utiliser le Voile Astral... pour lancer un combat tactique seul.\n\nExplications :\n\n- [lien vidéo YouTube explicatif du combat]\n\nUne fois vaincue, parlez à l'âme de Furye.\n\nPrenez le Zaap du Village des Eleveurs et allez dans les Marécages nauséabonds en [-6,-3].",
-      "checklist": []
+      "checklist": [],
+      "sourceGuideIndex": 0
     },
     {
       "order": 84,
@@ -1061,7 +1146,8 @@
         "Zaap des Routes Rocailleuses",
         "3 maps en haut",
         "1 map à droite"
-      ]
+      ],
+      "sourceGuideIndex": 0
     },
     {
       "order": 85,
@@ -1069,7 +1155,8 @@
       "coords": "[-19,-23]",
       "zone": null,
       "text": "Montez à l'échelle.\n\nDescendez l'échelle au centre.\n\nParlez à Girle Pylote.\n\nUne fois téléporté, allez 1 map en haut.\n\nPrenez la porte.\n\nCliquez sur le cercle d'eau au milieu.\n\nParlez à Aguabrial et Rester en place, debout... pour finir la quête\nUne âme en colère\n.\n\nFélicitations ! Vous obtenez le\nDofus Turquoise\n.",
-      "checklist": []
+      "checklist": [],
+      "sourceGuideIndex": 0
     }
   ]
 }

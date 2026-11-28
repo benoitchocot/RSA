@@ -1,10 +1,12 @@
 {
   "routeStepId": 10,
-  "sourceGuide": {
-    "name": "[GP7] Ocre d'Ambre",
-    "url": "https://ganymede-app.com/guides/104",
-    "author": "Supa"
-  },
+  "sourceGuides": [
+    {
+      "name": "[GP7] Ocre d'Ambre",
+      "url": "https://ganymede-app.com/guides/104",
+      "author": "Supa"
+    }
+  ],
   "microSteps": [
     {
       "order": 1,
@@ -26,7 +28,8 @@
         "Le nouveau monde\n et \nL'île des naufragés\n (Guide \nOtomaï 1).",
         "Protéger et sévir\n (Guide \nJusticiers et plus)",
         "Attention à la Bête !\n (Guide \n[GP1] Incarnam Astrub)"
-      ]
+      ],
+      "sourceGuideIndex": 0
     },
     {
       "order": 2,
@@ -49,7 +52,8 @@
         "2 maps à droite",
         "1 map en bas",
         "1 map à droite"
-      ]
+      ],
+      "sourceGuideIndex": 0
     },
     {
       "order": 3,
@@ -64,7 +68,8 @@
         "Allez dans la section Monde des Douze et défilez vers le bas puis cliquez sur Village de la Canopée.",
         "Faites un Double clic en [-54,16] pour vous rendre au Zaap du Village de la Canopée en autopilote afin de le mémoriser.",
         "Faites un Double clic en [-55,15] pour vous rendre devant la Maison d'Otomaï en autopilote."
-      ]
+      ],
+      "sourceGuideIndex": 0
     },
     {
       "order": 4,
@@ -82,7 +87,8 @@
         "2 maps à gauche",
         "2 maps en bas",
         "1 map à gauche"
-      ]
+      ],
+      "sourceGuideIndex": 0
     },
     {
       "order": 5,
@@ -95,7 +101,8 @@
         "1 map à droite",
         "7 maps en haut",
         "1 map à gauche"
-      ]
+      ],
+      "sourceGuideIndex": 0
     },
     {
       "order": 6,
@@ -106,7 +113,8 @@
       "checklist": [
         "Zaap du Village d'Amakna",
         "2 maps à droite"
-      ]
+      ],
+      "sourceGuideIndex": 0
     },
     {
       "order": 7,
@@ -125,7 +133,8 @@
         "2 maps à gauche",
         "2 maps en bas",
         "1 map à gauche"
-      ]
+      ],
+      "sourceGuideIndex": 0
     },
     {
       "order": 8,
@@ -133,7 +142,8 @@
       "coords": "[-5,10]",
       "zone": null,
       "text": "Entrez dans le crâne.\n\nPrenez le passage à gauche.\n\nParlez à Bworknroll.\n\nDouble cliquez sur la\nPotion de Jykel\n dans vos objets de quête.\n\nUne fois téléporté, passez à l'étape suivante.",
-      "checklist": []
+      "checklist": [],
+      "sourceGuideIndex": 0
     },
     {
       "order": 9,
@@ -145,7 +155,8 @@
         "Ressortez",
         "Zaap du Village côtier",
         "Faites un Double Clic en [-59,15] pour vous rendre devant la \nGrotte Hesque\n en autopilote."
-      ]
+      ],
+      "sourceGuideIndex": 0
     },
     {
       "order": 10,
@@ -160,7 +171,8 @@
         "1 map à gauche",
         "4 maps en haut",
         "1 map à droite"
-      ]
+      ],
+      "sourceGuideIndex": 0
     },
     {
       "order": 11,
@@ -174,7 +186,8 @@
         "2 maps en haut",
         "1 map à gauche",
         "1 map en bas"
-      ]
+      ],
+      "sourceGuideIndex": 0
     },
     {
       "order": 12,
@@ -191,7 +204,8 @@
         "1 map en bas",
         "1 map à droite",
         "1 map en haut"
-      ]
+      ],
+      "sourceGuideIndex": 0
     },
     {
       "order": 13,
@@ -210,7 +224,8 @@
         "1 map en haut",
         "2 maps à gauche",
         "1 map en bas"
-      ]
+      ],
+      "sourceGuideIndex": 0
     },
     {
       "order": 14,
@@ -222,7 +237,8 @@
         "Ressortez",
         "2 maps à gauche",
         "1 map en bas"
-      ]
+      ],
+      "sourceGuideIndex": 0
     },
     {
       "order": 15,
@@ -236,7 +252,8 @@
         "5 maps en haut",
         "4 maps à droite",
         "1 map en haut"
-      ]
+      ],
+      "sourceGuideIndex": 0
     },
     {
       "order": 16,
@@ -246,7 +263,8 @@
       "text": "Cliquez sur la petite statue Pandawa ci-dessous :\n\nParlez au Moskito agaçant pour lancer un combat de 3 vagues faisable à plusieurs.\n\nUne fois fini, recliquez sur la petite statue Pandawa.\n\nParlez à l'Esprit serein.\n\nPlacez vous sur l'une des cases autour de la lumière ci-dessous :\n\nExaminer la Lumière dorée pour Toucher la lumière.\n\n\nEnsuite allez en [24,-33]\n\n2 maps en bas",
       "checklist": [
         "2 maps en bas"
-      ]
+      ],
+      "sourceGuideIndex": 0
     },
     {
       "order": 17,
@@ -257,7 +275,8 @@
       "checklist": [
         "1 map à droite",
         "2 maps en bas"
-      ]
+      ],
+      "sourceGuideIndex": 0
     },
     {
       "order": 18,
@@ -268,7 +287,8 @@
       "checklist": [
         "1 map en bas",
         "1 map à droite"
-      ]
+      ],
+      "sourceGuideIndex": 0
     }
   ]
 }
