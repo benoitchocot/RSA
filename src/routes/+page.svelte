@@ -12,17 +12,20 @@
 	import { dungeonKey } from '$lib/types';
 	import routeData from '$lib/data/route.json';
 	import preparationData from '$lib/data/preparation.json';
-	import ocreAmbreStep10 from '$lib/data/pilot/ocre-ambre-step10.json';
-	import ocreAmbreStep16 from '$lib/data/pilot/ocre-ambre-step16.json';
 
 	const route = routeData as unknown as Step[];
 	const preparation = preparationData as unknown as PreparationItem[];
 	const dungeonGroups = buildDungeonGroups(route);
 
-	const pilotDetails = [ocreAmbreStep10, ocreAmbreStep16] as unknown as DetailedRouteStep[];
-	const detailsByStepId: Record<number, DetailedRouteStep> = Object.fromEntries(
-		pilotDetails.map((d) => [d.routeStepId, d])
-	);
+	// Charge automatiquement tous les fichiers de détail pas-à-pas
+	// (un fichier par zone/étape, voir src/lib/data/pilot/) : ajouter un
+	// nouveau fichier dans ce dossier suffit, pas besoin de toucher ce fichier.
+	const detailModules = import.meta.glob('../lib/data/pilot/*.json', { eager: true });
+	const detailsByStepId: Record<number, DetailedRouteStep> = {};
+	for (const mod of Object.values(detailModules)) {
+		const detail = (mod as { default: DetailedRouteStep }).default;
+		detailsByStepId[detail.routeStepId] = detail;
+	}
 
 	type TabId = 'route' | 'preparation' | 'donjons';
 

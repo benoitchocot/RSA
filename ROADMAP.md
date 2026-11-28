@@ -166,14 +166,24 @@ Décision : approche pilote avant généralisation.
 - [x] Catalogue des ~90 guides GP Ganymede sauvegardé dans
       `src/lib/data/ganymede-catalog.json` (sans URL pour la plupart,
       à résoudre guide par guide)
-- [ ] **En cours** : extraction de `related_quests`/`related_achievements`
-      pour les 58 étapes de route.json (tâche en arrière-plan) — nécessaire
-      pour faire correspondre route↔guide Ganymede de façon fiable
-- [ ] **En cours** : 2e zone pilote de généralisation, "Dofus Emeraude"
-      (étape de route 6, cas plus simple sans découpage) → vérifie que la
-      généralisation marche sur un 2e cas avant de lancer les ~38 autres
-- [ ] Généraliser aux ~38 guides restants (par vagues, en tâches en
-      arrière-plan, sur plusieurs sessions)
+- [x] `related_quests`/`related_achievements` remplis pour 55/58 et 49/58
+      des étapes de route.json (3 étapes légitimement vides : 1, 47, 57)
+- [x] **2e zone généralisée avec succès** : "Dofus Emeraude" (étape de
+      route 6, guide `[GP19]` entier, 52 micro-étapes, pas de découpage
+      nécessaire contrairement à Ocre d'Ambre — cas plus simple, confirme
+      que la méthode généralise bien à un 2e guide)
+- [x] `detailsByStepId` dans `+page.svelte` chargé dynamiquement via
+      `import.meta.glob('../lib/data/pilot/*.json')` : ajouter un nouveau
+      fichier de zone suffit désormais, plus besoin de modifier
+      `+page.svelte` à chaque nouvelle zone
+- [ ] Anomalie notée (à traiter plus tard) : la quête "Arrête-la si tu
+      peux" (étape de route 16) appartient au guide `[GP38] Forêt
+      Maléfique et ses secrets`, pas à `[GP7] Ocre d'Ambre` déjà utilisé —
+      une étape de route peut donc nécessiter PLUSIEURS guides sources,
+      pas toujours un seul
+- [ ] Généraliser aux ~38 guides restants (2/40 faits : Ocre d'Ambre,
+      Dofus Emeraude) — par vagues, en tâches en arrière-plan, sur
+      plusieurs sessions
 
 Note usage : contenu Ganymede copié à usage strictement personnel/local
 (pas de republication), avec attribution conservée (auteur + lien source).
