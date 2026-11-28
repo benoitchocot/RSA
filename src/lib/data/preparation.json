@@ -1,0 +1,153 @@
+[
+  {
+    "id": 1,
+    "title": "Monter les métiers",
+    "notes": [],
+    "options": [
+      {
+        "label": "Option 1",
+        "items": [
+          "Paysan 200",
+          "Alchimiste 40",
+          "Mineur 40",
+          "Bricoleur 30",
+          "Sculpteur 10",
+          "Façonneur 10"
+        ]
+      },
+      {
+        "label": "Alternative",
+        "items": [
+          "Alchimiste 200",
+          "Paysan 100",
+          "Mineur 40",
+          "Bricoleur 30",
+          "Sculpteur 10",
+          "Façonneur 10"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "title": "Mariage",
+    "notes": [],
+    "options": []
+  },
+  {
+    "id": 3,
+    "title": "Prépa stuffs",
+    "notes": [],
+    "options": []
+  },
+  {
+    "id": 4,
+    "title": "Parchottage",
+    "notes": [],
+    "options": []
+  },
+  {
+    "id": 5,
+    "title": "Sorts communs",
+    "notes": [],
+    "options": []
+  },
+  {
+    "id": 6,
+    "title": "Chasse de portails de dimensions",
+    "notes": [],
+    "options": []
+  },
+  {
+    "id": 7,
+    "title": "Préparer les Dragobon et autre Shigekax et Tatouage et consommable point de guilde !",
+    "notes": [],
+    "options": []
+  },
+  {
+    "id": 8,
+    "title": "Préparer les tablettes de Tontankama",
+    "notes": [],
+    "options": []
+  },
+  {
+    "id": 9,
+    "title": "Acheter Carte de Cania pour Emeraude (Quêtes : Les bandits de Cania)",
+    "notes": [],
+    "options": []
+  },
+  {
+    "id": 10,
+    "title": "Capture Boss Émeraude",
+    "notes": [],
+    "options": []
+  },
+  {
+    "id": 11,
+    "title": "Achat ressources",
+    "notes": [],
+    "options": []
+  },
+  {
+    "id": 12,
+    "title": "Achat clefs des donjons à faire plusieurs fois (+ donjon dimensions)",
+    "notes": [],
+    "options": []
+  },
+  {
+    "id": 13,
+    "title": "Capture Boss de donjon pour Ocre",
+    "notes": [],
+    "options": []
+  },
+  {
+    "id": 14,
+    "title": "Capture Archis",
+    "notes": [],
+    "options": []
+  },
+  {
+    "id": 15,
+    "title": "Préparer les Brandades pour gestion initiative",
+    "notes": [],
+    "options": []
+  },
+  {
+    "id": 16,
+    "title": "Explo Merkator pour TP",
+    "notes": [],
+    "options": []
+  },
+  {
+    "id": 17,
+    "title": "Ouvrir Henual en avance pour ne pas refaire les dalles",
+    "notes": [],
+    "options": []
+  },
+  {
+    "id": 18,
+    "title": "Potion de téléportation",
+    "notes": [],
+    "options": []
+  },
+  {
+    "id": 19,
+    "title": "Utiliser une DD pour déplacement",
+    "notes": [],
+    "options": []
+  },
+  {
+    "id": 20,
+    "title": "Save All DJ",
+    "notes": [],
+    "options": []
+  },
+  {
+    "id": 21,
+    "title": "Préparer ses barres de raccourcis",
+    "notes": [
+      "Exemples d'images fournis par le guide (3 pages) non importés ici."
+    ],
+    "options": []
+  }
+]

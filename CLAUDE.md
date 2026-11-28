@@ -28,6 +28,18 @@ premier dans toute nouvelle session sur ce projet.
   `ROADMAP.md` pour les URLs) : le contenu brut n'est pas encore importé,
   c'est l'objet de la Phase 1.
 
+## Données et persistance
+
+- Données de route : `src/lib/data/route.json` (58 étapes) et
+  `src/lib/data/preparation.json` (21 items), extraites du guide
+  dofusyelle.com (Route + Préparation uniquement — Donjons/Ressources pas
+  encore faits, voir ROADMAP.md Phase 2/3). **Pas encore relu/validé
+  manuellement.**
+- Progression utilisateur persistée via `@tauri-apps/plugin-store`
+  (`src/lib/persistence.ts`), fichier réel :
+  `~/.local/share/com.benoit.rsaoverlay/progress.json`. Clé de done :
+  `"<route|preparation>:<id>"`.
+
 ## Fenêtre overlay
 
 Configurée dans `src-tauri/tauri.conf.json` : `decorations: false`,

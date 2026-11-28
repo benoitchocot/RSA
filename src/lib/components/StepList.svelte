@@ -1,0 +1,225 @@
+<script lang="ts">
+	import type { Step, StepCategory } from '$lib/types';
+
+	let {
+		steps,
+		category,
+		done,
+		ontoggle
+	}: {
+		steps: Step[];
+		category: StepCategory;
+		done: Record<string, boolean>;
+		ontoggle: (key: string) => void;
+	} = $props();
+
+	let expanded = $state<Set<number>>(new Set());
+
+	function keyOf(step: Step): string {
+		return `${category}:${step.id}`;
+	}
+
+	function toggleExpanded(id: number) {
+		const next = new Set(expanded);
+		if (next.has(id)) {
+			next.delete(id);
+		} else {
+			next.add(id);
+		}
+		expanded = next;
+	}
+</script>
+
+<ul class="steps">
+	{#each steps as step (step.id)}
+		{@const key = keyOf(step)}
+		{@const isDone = done[key] ?? false}
+		{@const isOpen = expanded.has(step.id)}
+		<li class="step" class:done={isDone}>
+			<div class="step-row">
+				<button
+					class="checkbox"
+					type="button"
+					aria-label={`Étape ${step.id} terminée`}
+					onclick={() => ontoggle(key)}
+				>
+					{isDone ? '✓' : ''}
+				</button>
+				<button class="step-main" type="button" onclick={() => toggleExpanded(step.id)}>
+					<span class="step-number">{step.id}</span>
+					<span class="step-title">{step.title}</span>
+					<span class="step-meta">
+						{#if step.zone}<span class="badge zone">{step.zone}</span>{/if}
+						{#if step.quest_count}<span class="badge">{step.quest_count} quêtes</span>{/if}
+						{#if step.dungeon_count}<span class="badge">{step.dungeon_count} donjons</span>{/if}
+						{#each step.tags as tag}<span class="badge warn">{tag}</span>{/each}
+					</span>
+				</button>
+				<span class="chevron" class:open={isOpen}>▾</span>
+			</div>
+
+			{#if isOpen}
+				<div class="step-details">
+					{#each step.notes as note}
+						<p class="note">{note}</p>
+					{/each}
+					{#if step.dungeons.length}
+						<div class="detail-group">
+							<h4>Donjons</h4>
+							<ul>
+								{#each step.dungeons as d}
+									<li>{d.name}</li>
+								{/each}
+							</ul>
+						</div>
+					{/if}
+					{#if step.related_quests.length}
+						<div class="detail-group">
+							<h4>Quêtes concernées</h4>
+							<ul>
+								{#each step.related_quests as q}
+									<li>{q}</li>
+								{/each}
+							</ul>
+						</div>
+					{/if}
+					{#if step.related_achievements.length}
+						<div class="detail-group">
+							<h4>Succès concernés</h4>
+							<ul>
+								{#each step.related_achievements as a}
+									<li>{a}</li>
+								{/each}
+							</ul>
+						</div>
+					{/if}
+				</div>
+			{/if}
+		</li>
+	{/each}
+</ul>
+
+<style>
+	.steps {
+		list-style: none;
+		margin: 0;
+		padding: 0;
+		display: flex;
+		flex-direction: column;
+		gap: 0.25rem;
+	}
+
+	.step {
+		border-radius: 8px;
+		background: rgba(255, 255, 255, 0.04);
+	}
+
+	.step.done {
+		opacity: 0.55;
+	}
+
+	.step-row {
+		display: flex;
+		align-items: center;
+		gap: 0.5rem;
+		padding: 0.4rem 0.5rem;
+	}
+
+	.checkbox {
+		flex: 0 0 auto;
+		width: 1.4rem;
+		height: 1.4rem;
+		border-radius: 4px;
+		border: 1px solid rgba(255, 255, 255, 0.3);
+		background: transparent;
+		color: #6ee7a0;
+		font-weight: bold;
+		cursor: pointer;
+		padding: 0;
+	}
+
+	.step-main {
+		flex: 1 1 auto;
+		display: flex;
+		align-items: baseline;
+		gap: 0.5rem;
+		min-width: 0;
+		background: transparent;
+		border: none;
+		color: inherit;
+		text-align: left;
+		cursor: pointer;
+		padding: 0;
+	}
+
+	.step-number {
+		flex: 0 0 auto;
+		font-variant-numeric: tabular-nums;
+		opacity: 0.6;
+	}
+
+	.step-title {
+		flex: 1 1 auto;
+		font-weight: 600;
+		overflow: hidden;
+		text-overflow: ellipsis;
+		white-space: nowrap;
+	}
+
+	.step-meta {
+		flex: 0 0 auto;
+		display: flex;
+		gap: 0.25rem;
+	}
+
+	.badge {
+		font-size: 0.7rem;
+		padding: 0.1rem 0.4rem;
+		border-radius: 999px;
+		background: rgba(255, 255, 255, 0.1);
+		white-space: nowrap;
+	}
+
+	.badge.zone {
+		background: rgba(110, 170, 255, 0.25);
+	}
+
+	.badge.warn {
+		background: rgba(255, 170, 80, 0.3);
+	}
+
+	.chevron {
+		flex: 0 0 auto;
+		opacity: 0.5;
+		transition: transform 0.15s;
+	}
+
+	.chevron.open {
+		transform: rotate(180deg);
+	}
+
+	.step-details {
+		padding: 0 0.5rem 0.6rem 2.4rem;
+		font-size: 0.85rem;
+		display: flex;
+		flex-direction: column;
+		gap: 0.4rem;
+	}
+
+	.note {
+		margin: 0;
+		opacity: 0.9;
+	}
+
+	.detail-group h4 {
+		margin: 0 0 0.2rem 0;
+		font-size: 0.75rem;
+		text-transform: uppercase;
+		opacity: 0.6;
+	}
+
+	.detail-group ul {
+		margin: 0;
+		padding-left: 1.1rem;
+	}
+</style>

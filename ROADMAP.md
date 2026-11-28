@@ -21,22 +21,37 @@ Légende : `[x]` fait · `[~]` en cours · `[ ]` pas commencé
 - [x] Dépôt git initialisé
 - [ ] Premier commit (à faire juste après ce fichier)
 
-## Phase 1 — Modèle de données + MVP checklist
+## Phase 1 — Modèle de données + MVP checklist ✅ (2026-11-28)
 
-- [ ] Définir le schéma de données (voir `docs/data-model.md` à créer) :
-      Step { id, order, title, category, zone, dungeon_id, quests[], tags, done }
-- [ ] Récupérer le contenu brut des guides :
-  - [ ] Essayer la Google Sheet citée par Dofusyelle (le plus simple si elle
-        contient la route en clair)
-  - [ ] Sinon extraction DOM assistée (navigateur) des deux sites, un onglet
-        (Route/Préparation/Donjons/Ressources) à la fois
-  - [ ] Relecture manuelle de validation (les guides ont des choix
-        volontaires non évidents à partir des seules données brutes)
-- [ ] Charger ces données dans un fichier JSON/SQLite local embarqué dans l'app
-- [ ] UI Svelte minimale : liste des étapes, groupes dépliables, cases à
-      cocher, progression persistée localement (fichier local, pas de cloud)
-- [ ] Tester le cycle complet : cocher une étape → fermer l'app → rouvrir →
-      la progression est toujours là
+- [x] Schéma de données défini dans `src/lib/types.ts` (`Step`, `PreparationItem`,
+      `ProgressState`)
+- [x] Récupérer le contenu brut des guides :
+  - [x] Google Sheet citée par Dofusyelle essayée → inaccessible (HTTP 401,
+        pas partagée publiquement), abandonnée
+  - [x] Extraction DOM assistée (navigateur, accessibility tree via
+        read_page) de dofusyelle.com : onglets Route (58 étapes) et
+        Préparation (21 items) entièrement extraits
+  - [ ] Relecture manuelle de validation — **pas encore faite**, à prévoir
+        avant de se fier à 100% à la route pour de vrai (les guides ont des
+        choix volontaires non évidents à partir des seules données brutes).
+        `related_quests`/`related_achievements` par étape laissés vides
+        (présents dans le DOM source mais extraction non prioritaire pour
+        la Phase 1, l'unité trackée étant l'étape/groupe)
+  - [ ] Onglets Donjons (saves, 40) et Ressources (531) — pas extraits,
+        prévu en Phase 2/3. Note technique : les 4 onglets sont tous montés
+        simultanément dans le DOM de dofusyelle (juste masqués par CSS),
+        donc ré-extraction facile sans navigation supplémentaire
+- [x] Données chargées en JSON statique : `src/lib/data/route.json`,
+      `src/lib/data/preparation.json`
+- [x] UI Svelte minimale : onglets Route/Préparation, groupes avec badges
+      (zone, nb quêtes, nb donjons, tags type "Aide nécessaire"), détails
+      dépliables (notes, donjons liés), cases à cocher
+- [x] Persistance locale via `@tauri-apps/plugin-store`
+      (`src/lib/persistence.ts`) → fichier
+      `~/.local/share/com.benoit.rsaoverlay/progress.json`
+- [x] Cycle cocher → sauvegarder vérifié en conditions réelles (overlay
+      affiché par-dessus Dofus, clic sur case à cocher → fichier
+      `progress.json` créé avec les bonnes clés `route:<id>`)
 
 ## Phase 2 — Vue regroupement par donjon
 

@@ -1,156 +1,145 @@
 <script lang="ts">
-  import { invoke } from "@tauri-apps/api/core";
+	import { onMount } from 'svelte';
+	import { getCurrentWindow } from '@tauri-apps/api/window';
+	import StepList from '$lib/components/StepList.svelte';
+	import PreparationList from '$lib/components/PreparationList.svelte';
+	import { loadProgress, saveProgress } from '$lib/persistence';
+	import type { PreparationItem, ProgressState, Step, StepCategory } from '$lib/types';
+	import routeData from '$lib/data/route.json';
+	import preparationData from '$lib/data/preparation.json';
 
-  let name = $state("");
-  let greetMsg = $state("");
+	const route = routeData as unknown as Step[];
+	const preparation = preparationData as unknown as PreparationItem[];
 
-  async function greet(event: Event) {
-    event.preventDefault();
-    // Learn more about Tauri commands at https://tauri.app/develop/calling-rust/
-    greetMsg = await invoke("greet", { name });
-  }
+	let activeTab = $state<StepCategory>('route');
+	let progress = $state<ProgressState>({ done: {} });
+	let loaded = $state(false);
+
+	const routeDoneCount = $derived(route.filter((s) => progress.done[`route:${s.id}`]).length);
+	const preparationDoneCount = $derived(
+		preparation.filter((s) => progress.done[`preparation:${s.id}`]).length
+	);
+
+	onMount(async () => {
+		progress = await loadProgress();
+		loaded = true;
+	});
+
+	function toggle(key: string) {
+		const done = { ...progress.done, [key]: !progress.done[key] };
+		progress = { done };
+		if (loaded) saveProgress(progress);
+	}
+
+	function closeWindow() {
+		getCurrentWindow().close();
+	}
 </script>
 
-<main class="container">
-  <h1>Welcome to Tauri + Svelte</h1>
+<div class="app">
+	<header class="titlebar" data-tauri-drag-region>
+		<span class="titlebar-title" data-tauri-drag-region>RSA Overlay — Rush Sylvestre</span>
+		<button class="titlebar-close" onclick={closeWindow} aria-label="Fermer">✕</button>
+	</header>
 
-  <div class="row">
-    <a href="https://vite.dev" target="_blank">
-      <img src="/vite.svg" class="logo vite" alt="Vite Logo" />
-    </a>
-    <a href="https://tauri.app" target="_blank">
-      <img src="/tauri.svg" class="logo tauri" alt="Tauri Logo" />
-    </a>
-    <a href="https://svelte.dev" target="_blank">
-      <img src="/svelte.svg" class="logo svelte-kit" alt="SvelteKit Logo" />
-    </a>
-  </div>
-  <p>Click on the Tauri, Vite, and SvelteKit logos to learn more.</p>
+	<nav class="tabs">
+		<button class:active={activeTab === 'route'} onclick={() => (activeTab = 'route')}>
+			Route <span class="count">{routeDoneCount}/{route.length}</span>
+		</button>
+		<button class:active={activeTab === 'preparation'} onclick={() => (activeTab = 'preparation')}>
+			Préparation <span class="count">{preparationDoneCount}/{preparation.length}</span>
+		</button>
+	</nav>
 
-  <form class="row" onsubmit={greet}>
-    <input id="greet-input" placeholder="Enter a name..." bind:value={name} />
-    <button type="submit">Greet</button>
-  </form>
-  <p>{greetMsg}</p>
-</main>
+	<main class="content">
+		{#if activeTab === 'route'}
+			<StepList steps={route} category="route" done={progress.done} ontoggle={toggle} />
+		{:else}
+			<PreparationList items={preparation} done={progress.done} ontoggle={toggle} />
+		{/if}
+	</main>
+</div>
 
 <style>
-.logo.vite:hover {
-  filter: drop-shadow(0 0 2em #747bff);
-}
+	:global(html),
+	:global(body) {
+		margin: 0;
+		height: 100%;
+		background: transparent;
+		font-family: Inter, Avenir, Helvetica, Arial, sans-serif;
+		color: #f0f0f0;
+	}
 
-.logo.svelte-kit:hover {
-  filter: drop-shadow(0 0 2em #ff3e00);
-}
+	.app {
+		display: flex;
+		flex-direction: column;
+		height: 100vh;
+		border-radius: 10px;
+		overflow: hidden;
+		background: rgba(20, 20, 24, 0.88);
+		border: 1px solid rgba(255, 255, 255, 0.08);
+	}
 
-:root {
-  font-family: Inter, Avenir, Helvetica, Arial, sans-serif;
-  font-size: 16px;
-  line-height: 24px;
-  font-weight: 400;
+	.titlebar {
+		display: flex;
+		align-items: center;
+		justify-content: space-between;
+		padding: 0.5rem 0.6rem;
+		background: rgba(255, 255, 255, 0.04);
+		font-size: 0.85rem;
+		font-weight: 600;
+		-webkit-user-select: none;
+		user-select: none;
+	}
 
-  color: #0f0f0f;
-  background-color: #f6f6f6;
+	.titlebar-close {
+		background: transparent;
+		border: none;
+		color: inherit;
+		opacity: 0.6;
+		cursor: pointer;
+		font-size: 0.9rem;
+		line-height: 1;
+		padding: 0.1rem 0.3rem;
+	}
 
-  font-synthesis: none;
-  text-rendering: optimizeLegibility;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
-  -webkit-text-size-adjust: 100%;
-}
+	.titlebar-close:hover {
+		opacity: 1;
+		color: #ff6b6b;
+	}
 
-.container {
-  margin: 0;
-  padding-top: 10vh;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  text-align: center;
-}
+	.tabs {
+		display: flex;
+		gap: 0.25rem;
+		padding: 0.4rem 0.6rem;
+		border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+	}
 
-.logo {
-  height: 6em;
-  padding: 1.5em;
-  will-change: filter;
-  transition: 0.75s;
-}
+	.tabs button {
+		flex: 1;
+		background: transparent;
+		border: none;
+		color: inherit;
+		opacity: 0.6;
+		padding: 0.35rem 0.5rem;
+		border-radius: 6px;
+		cursor: pointer;
+		font-size: 0.85rem;
+	}
 
-.logo.tauri:hover {
-  filter: drop-shadow(0 0 2em #24c8db);
-}
+	.tabs button.active {
+		opacity: 1;
+		background: rgba(255, 255, 255, 0.08);
+	}
 
-.row {
-  display: flex;
-  justify-content: center;
-}
+	.count {
+		opacity: 0.6;
+		font-variant-numeric: tabular-nums;
+	}
 
-a {
-  font-weight: 500;
-  color: #646cff;
-  text-decoration: inherit;
-}
-
-a:hover {
-  color: #535bf2;
-}
-
-h1 {
-  text-align: center;
-}
-
-input,
-button {
-  border-radius: 8px;
-  border: 1px solid transparent;
-  padding: 0.6em 1.2em;
-  font-size: 1em;
-  font-weight: 500;
-  font-family: inherit;
-  color: #0f0f0f;
-  background-color: #ffffff;
-  transition: border-color 0.25s;
-  box-shadow: 0 2px 2px rgba(0, 0, 0, 0.2);
-}
-
-button {
-  cursor: pointer;
-}
-
-button:hover {
-  border-color: #396cd8;
-}
-button:active {
-  border-color: #396cd8;
-  background-color: #e8e8e8;
-}
-
-input,
-button {
-  outline: none;
-}
-
-#greet-input {
-  margin-right: 5px;
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    color: #f6f6f6;
-    background-color: #2f2f2f;
-  }
-
-  a:hover {
-    color: #24c8db;
-  }
-
-  input,
-  button {
-    color: #ffffff;
-    background-color: #0f0f0f98;
-  }
-  button:active {
-    background-color: #0f0f0f69;
-  }
-}
-
+	.content {
+		flex: 1 1 auto;
+		overflow-y: auto;
+		padding: 0.5rem;
+	}
 </style>
