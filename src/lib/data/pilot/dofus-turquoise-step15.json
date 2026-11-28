@@ -1,0 +1,1075 @@
+{
+  "routeStepId": 15,
+  "sourceGuide": {
+    "name": "[GP33] Dofus Turquoise",
+    "url": "https://ganymede-app.com/guides/131",
+    "author": "Fladam"
+  },
+  "microSteps": [
+    {
+      "order": 1,
+      "ganymedeStepNumber": 1,
+      "coords": "[-6,-3]",
+      "zone": null,
+      "text": "Ce guide couvrira l'entièreté des éléments nécessaires à l'obtention du\nDofus Turquoise\n.\n\nIl est conseillé d'être autour du niveau 180 si vous voulez tout faire d'un coup.\n\nCe guide vous demandera de faire 12 donjons, ce qui nécessite d'avoir les accès suivants :\n\naccès Otomaï.\n\naccès à Frigost 2.\n\nVérifiez aussi que vous avez fait la quête\nLa magicienne des marécages\n.",
+      "checklist": [
+        "accès Otomaï.",
+        "accès à Frigost 2."
+      ]
+    },
+    {
+      "order": 2,
+      "ganymedeStepNumber": 2,
+      "coords": null,
+      "zone": null,
+      "text": "Prévoyez les ressources suivantes :\n\nOn dirait le Sud\n :\n\n5\nPierre de Topaze\n\n1\nÉtoffe de Kaniglou\n\n15\nOs de Sramouraï\n\n1\nOreille du Fu Mansot\n\n1\nTalon d'achille de l'Abrakleur sombre\n\nLa bénédiction de Viti\n :\n\n10\nCorne de Berserkoffre\n\n5\nSubstrat de Bosquet\n\n10\nPlume de Gobvious\n\n1\nChaussette trouée de Dramak\n (2 pour tout le guide)\n\n3\nCoquille de Dragoss Ardoise\n\n10\nPeau de Don Duss Ang\n\n5\nKouartz\n (10 pour tout le guide)\n\n10\nCanine de Mergranlou\n\n10\nCoquille de Dragoss Charbon\n\n1\nPeau de Moon\n\n8\nEstomac de Black Wo Wabbit\n\n5\nBakélélite\n\n1\nCarapace du Mantiscore\n\n3\nLaine de Dardalaine\n\n3\nÉcorce de Liroye Merline",
+      "checklist": [
+        "5 \nPierre de Topaze",
+        "1 \nÉtoffe de Kaniglou",
+        "15 \nOs de Sramouraï",
+        "1 \nOreille du Fu Mansot",
+        "1 \nTalon d'achille de l'Abrakleur sombre",
+        "10 \nCorne de Berserkoffre",
+        "5 \nSubstrat de Bosquet",
+        "10 \nPlume de Gobvious",
+        "1 \nChaussette trouée de Dramak\n (2 pour tout le guide)",
+        "3 \nCoquille de Dragoss Ardoise",
+        "10 \nPeau de Don Duss Ang",
+        "5 \nKouartz\n (10 pour tout le guide)",
+        "10 \nCanine de Mergranlou",
+        "10 \nCoquille de Dragoss Charbon",
+        "1 \nPeau de Moon",
+        "8 \nEstomac de Black Wo Wabbit",
+        "5 \nBakélélite",
+        "1 \nCarapace du Mantiscore",
+        "3 \nLaine de Dardalaine",
+        "3 \nÉcorce de Liroye Merline"
+      ]
+    },
+    {
+      "order": 3,
+      "ganymedeStepNumber": 3,
+      "coords": null,
+      "zone": null,
+      "text": "(Suite ressources)\n\nLa bénédiction de Thomahon\n :\n\n5\nMagnésite\n\n10\nAile de Dragodinde\n\n10\nPoil de Rat d'Égoutant\n\n10\nFleur de Gloutoblop\n\n1\nCarniflore\n\n5\nKouartz\n (10 pour tout le guide)\n\n10\nPeau de Don Dorgan\n\n10\nMoustache du Mufafah\n\n10\nOreille de Rhinoféroce\n\n1\nChaussette trouée de Dramak\n (2 pour tout le guide)\n\n5\nKriptonite\n (10 pour tout le guide)\n\n3\nRotule du Disciple Zoth\n\n3\nAile Atrophiée de Tofu Dodu\n\n200\nPépite\n (600 pour tout le guide)\n\n1\nFeuille de Blop Multicolore Royal\n\n10\nDuvet de Truchon\n\n5\nÉbonite\n\n10\nTronc de Kokoko\n\n5\nLait de Tortue\n\n10\nCasque Cassé du Chafer\n\n1\nPlume du Kwakwa",
+      "checklist": [
+        "5 \nMagnésite",
+        "10 \nAile de Dragodinde",
+        "10 \nPoil de Rat d'Égoutant",
+        "10 \nFleur de Gloutoblop",
+        "1 \nCarniflore",
+        "5 \nKouartz\n (10 pour tout le guide)",
+        "10 \nPeau de Don Dorgan",
+        "10 \nMoustache du Mufafah",
+        "10 \nOreille de Rhinoféroce",
+        "1 \nChaussette trouée de Dramak\n (2 pour tout le guide)",
+        "5 \nKriptonite\n (10 pour tout le guide)",
+        "3 \nRotule du Disciple Zoth",
+        "3 \nAile Atrophiée de Tofu Dodu",
+        "200 \nPépite\n (600 pour tout le guide)",
+        "1 \nFeuille de Blop Multicolore Royal",
+        "10 \nDuvet de Truchon",
+        "5 \nÉbonite",
+        "10 \nTronc de Kokoko",
+        "5 \nLait de Tortue",
+        "10 \nCasque Cassé du Chafer",
+        "1 \nPlume du Kwakwa"
+      ]
+    },
+    {
+      "order": 4,
+      "ganymedeStepNumber": 4,
+      "coords": null,
+      "zone": null,
+      "text": "Suite des ressources :\n\nLa bénédiction de Foluk\n :\n\n3\nCorne de Dragoss Calcaire\n\n3\nCorne de Rhinoféroce\n\n5\nSubstrat de Fascine\n\n1\nGroin de Dragon Cochon\n\n3\nÉchasse de Molette\n\n10\nPoils de Smilomouth\n\n10\nCarpelle de Brouture\n\n10\nCroupion de Truchmuche\n\n5\nKriptonite\n (10 pour tout le guide)\n\n1\nLaine du Royalmouth\n\n5\nSubstrat de Fourré\n\n10\nCalumet Zoth\n\n3\nMorpion de Truchideur\n\n3\nArête géante du Shamansot\n\n1\nPixel de Fraktale\n\n400\nPépite\n (600 pour tout le guide)\n\nPrenez le Zaap du Village des Eleveurs et allez dans les Marécages nauséabonds en [-6,-3].",
+      "checklist": [
+        "3 \nCorne de Dragoss Calcaire",
+        "3 \nCorne de Rhinoféroce",
+        "5 \nSubstrat de Fascine",
+        "1 \nGroin de Dragon Cochon",
+        "3 \nÉchasse de Molette",
+        "10 \nPoils de Smilomouth",
+        "10 \nCarpelle de Brouture",
+        "10 \nCroupion de Truchmuche",
+        "5 \nKriptonite\n (10 pour tout le guide)",
+        "1 \nLaine du Royalmouth",
+        "5 \nSubstrat de Fourré",
+        "10 \nCalumet Zoth",
+        "3 \nMorpion de Truchideur",
+        "3 \nArête géante du Shamansot",
+        "1 \nPixel de Fraktale",
+        "400 \nPépite\n (600 pour tout le guide)"
+      ]
+    },
+    {
+      "order": 5,
+      "ganymedeStepNumber": 5,
+      "coords": "[-6,-3]",
+      "zone": null,
+      "text": "Entrez dans la maison.\n\nParlez à Mériana et Parler du Dofus Turquoise pour lancer la quête\nPlongeon et dragon\n.\n\nEnsuite allez en [-1,33]\n\nZaap de la Plaine des Scarafeuilles\n\n2 maps à droite\n\n9 maps en bas\n\n2 maps à gauche",
+      "checklist": [
+        "Zaap de la Plaine des Scarafeuilles",
+        "2 maps à droite",
+        "9 maps en bas",
+        "2 maps à gauche"
+      ]
+    },
+    {
+      "order": 6,
+      "ganymedeStepNumber": 6,
+      "coords": "[-1,33]",
+      "zone": null,
+      "text": "Entrez dans le portail bleu.\n\nPrenez la porte.\n\nParlez à Fwoued pour Présenter la clef et rentrer.\n\nEnsuite, allez sur n'importe quelle dalle avec un chiffre romain.\n\nDans le labyrinthe, prenez toutes les portes pour aller au centre en [4,35].\n\nParlez à Fwoued puis passez à l'étape suivante.",
+      "checklist": []
+    },
+    {
+      "order": 7,
+      "ganymedeStepNumber": 7,
+      "coords": "[-1,33]",
+      "zone": null,
+      "text": "Réalisez le donjon\nAntre du Dragon Cochon\n.\n\nAstuce :\n\n- Le\nDragon Cochon\n lance le sort Etourderie Mortelle qui dure 2 tours et OS si vous utilisez des PA.\n\nAttention ne sortez pas à la fin !\n\nCliquez sur le socle ci-dessous pour obtenir la\nClef Dentée\n :\n\nEnsuite allez en [-14,-13]\n\nRessortez\n\nZaap de la Montagne des Craqueleurs\n\n1 map en haut\n\n1 map à gauche\n\n3 maps en haut\n\n8 maps à gauche\n\n1 map en haut",
+      "checklist": [
+        "Ressortez",
+        "Zaap de la Montagne des Craqueleurs",
+        "1 map en haut",
+        "1 map à gauche",
+        "3 maps en haut",
+        "8 maps à gauche",
+        "1 map en haut"
+      ]
+    },
+    {
+      "order": 8,
+      "ganymedeStepNumber": 8,
+      "coords": "[-14,-13]",
+      "zone": null,
+      "text": "Réalisez le donjon\nClairière du Chêne Mou\n.\n\nAttention ne sortez pas à la fin !\n\nPrenez le passage en haut à gauche.\n\nParlez à l'Arbre du Bosquet puis Attaquer l'arbre pour lancer un combat.\n\nRépétez l'opération jusqu'à être transformé en Abraknyde.\n\nCliquez sur la stèle au centre pour obtenir la\nClef Griffue\n.\n\nEnsuite allez en [-19,-23]\n\nRessortez\n\nZaap des Routes Rocailleuses\n\n3 maps en haut\n\n1 map à droite",
+      "checklist": [
+        "Ressortez",
+        "Zaap des Routes Rocailleuses",
+        "3 maps en haut",
+        "1 map à droite"
+      ]
+    },
+    {
+      "order": 9,
+      "ganymedeStepNumber": 9,
+      "coords": "[-19,-23]",
+      "zone": null,
+      "text": "Montez à l'échelle.\n\nParlez à Mama Ayuto et Dire que vous venez...\n\nDescendez l'échelle au centre.\n\nParlez à Girle Pylote.\n\nUne fois téléporté, allez 1 maps en haut.",
+      "checklist": []
+    },
+    {
+      "order": 10,
+      "ganymedeStepNumber": 10,
+      "coords": "[25,26]",
+      "zone": null,
+      "text": "Cliquez sur les 2 socles à gauche et à droite de la porte.\n\nEntrez dans le temple.\n\nCliquez sur l'eau au centre de la map pour lancer un combat faisable à plusieurs.\n\nUne fois fini, recliquez sur l'eau.\n\nParlez à Aguabrial et Répondre que vous êtes envoyé par Mériana puis Répondre que vous ne voulez rien...\n\nParlez à Ereziah Melkewel.\n\nPrenez le Zaap du Village des Eleveurs et allez dans les Marécages nauséabonds en [-6,-3].",
+      "checklist": []
+    },
+    {
+      "order": 11,
+      "ganymedeStepNumber": 11,
+      "coords": "[-6,-3]",
+      "zone": null,
+      "text": "Entrez dans la maison.\n\nParlez à Mériana et Résumer votre conversation... pour finir la quête\nPlongeon et dragon\n.\n\nContinuez de lui parler pour lancer la quête\nExtinction des feux\n.\n\nEnsuite allez en [3,-21]\n\nZaap de la Cité d'Astrub\n\n1 map à gauche\n\n3 maps en haut\n\n1 map à gauche",
+      "checklist": [
+        "Zaap de la Cité d'Astrub",
+        "1 map à gauche",
+        "3 maps en haut",
+        "1 map à gauche"
+      ]
+    },
+    {
+      "order": 12,
+      "ganymedeStepNumber": 12,
+      "coords": "[3,-21]",
+      "zone": null,
+      "text": "Entrez dans l'Atelier des alchimistes.\n\nParlez au Mage Ax pour Dire que vous venez...\n\nEnsuite allez en [6,13]\n\nZaap du Bord de la forêt maléfique\n\n7 maps à droite",
+      "checklist": [
+        "Zaap du Bord de la forêt maléfique",
+        "7 maps à droite"
+      ]
+    },
+    {
+      "order": 13,
+      "ganymedeStepNumber": 13,
+      "coords": "[6,13]",
+      "zone": null,
+      "text": "Parlez à Géo Trouvetrou.\n\nEnsuite allez en [-1,-12]\n\nZaap de la Montagne des Craqueleurs\n\n2 maps à droite\n\n4 maps en haut\n\n2 maps à droite",
+      "checklist": [
+        "Zaap de la Montagne des Craqueleurs",
+        "2 maps à droite",
+        "4 maps en haut",
+        "2 maps à droite"
+      ]
+    },
+    {
+      "order": 14,
+      "ganymedeStepNumber": 14,
+      "coords": "[-1,-12]",
+      "zone": null,
+      "text": "Cliquez sur la tombe ci-dessous :\n\nParlez à Snuffles.\n\nEnsuite allez en [-3,-12]\n\n2 maps à gauche",
+      "checklist": [
+        "2 maps à gauche"
+      ]
+    },
+    {
+      "order": 15,
+      "ganymedeStepNumber": 15,
+      "coords": "[-3,-12]",
+      "zone": null,
+      "text": "Cliquez sur la tombe avec les noix de coco ci-dessous :\n\nParlez au Feu Courroucé et Se défendre pour lancer un combat faisable à plusieurs.\n\nEnsuite allez en [-4,0]\n\nZaap du Village d'Amakna\n\n2 maps à gauche",
+      "checklist": [
+        "Zaap du Village d'Amakna",
+        "2 maps à gauche"
+      ]
+    },
+    {
+      "order": 16,
+      "ganymedeStepNumber": 16,
+      "coords": "[-4,0]",
+      "zone": null,
+      "text": "Parlez au Garde d'Amakna.\n\nEntrez dans le Temple Sram.\n\nTraversez la première salle.\n\nAllez 1 map à droite.",
+      "checklist": []
+    },
+    {
+      "order": 17,
+      "ganymedeStepNumber": 17,
+      "coords": "[-4,0]",
+      "zone": null,
+      "text": "Cliquez sur la lanterne suspendue ci-dessous :\n\nParlez à l'Obscurantus Solitaire et Se défendre pour lancer un combat faisable à plusieurs.\n\nEnsuite allez en [3,-21]\n\nZaap de la Cité d'Astrub\n\n1 map à gauche\n\n3 maps en haut\n\n1 map à gauche",
+      "checklist": [
+        "Zaap de la Cité d'Astrub",
+        "1 map à gauche",
+        "3 maps en haut",
+        "1 map à gauche"
+      ]
+    },
+    {
+      "order": 18,
+      "ganymedeStepNumber": 18,
+      "coords": "[3,-21]",
+      "zone": null,
+      "text": "Entrez dans l'Atelier des alchimistes.\n\nParlez au Mage Ax pour Montrer la peau d'Obscurantus.\n\nEnsuite allez en [-76,-40]\n\nZaap de La Bourgade\n\n1 map en bas\n\n2 maps à droite",
+      "checklist": [
+        "Zaap de La Bourgade",
+        "1 map en bas",
+        "2 maps à droite"
+      ]
+    },
+    {
+      "order": 19,
+      "ganymedeStepNumber": 19,
+      "coords": "[-76,-40]",
+      "zone": null,
+      "text": "Entrez dans l'Atelier des tailleurs.\n\nParlez à Drachir Garfield.\n\nEnsuite allez en [20,-27]\n\nZaap du Village de Pandala\n\nSortez\n\n2 maps en bas",
+      "checklist": [
+        "Zaap du Village de Pandala",
+        "Sortez",
+        "2 maps en bas"
+      ]
+    },
+    {
+      "order": 20,
+      "ganymedeStepNumber": 20,
+      "coords": "[20,-27]",
+      "zone": null,
+      "text": "Entrez dans la maison de droite.\n\nParlez à Surivitna pour Dire que vous avez besoin...\n\nEnsuite allez en [3,-21]\n\nZaap de la Cité d'Astrub\n\n1 map à gauche\n\n3 maps en haut\n\n1 map à gauche",
+      "checklist": [
+        "Zaap de la Cité d'Astrub",
+        "1 map à gauche",
+        "3 maps en haut",
+        "1 map à gauche"
+      ]
+    },
+    {
+      "order": 21,
+      "ganymedeStepNumber": 21,
+      "coords": "[3,-21]",
+      "zone": null,
+      "text": "Entrez dans l'Atelier des alchimistes.\n\nParlez au Mage Ax pour Donner les composants...\n\nPrenez le Zaap du Village des Eleveurs et allez dans les Marécages nauséabonds en [-6,-3].",
+      "checklist": []
+    },
+    {
+      "order": 22,
+      "ganymedeStepNumber": 22,
+      "coords": "[-6,-3]",
+      "zone": null,
+      "text": "Entrez dans la maison.\n\nParlez à Mériana pour Montrer le voile astral créé par le Mage Ax.\n\nEnsuite allez en [-19,-23]\n\nZaap des Routes Rocailleuses\n\n3 maps en haut\n\n1 map à droite",
+      "checklist": [
+        "Zaap des Routes Rocailleuses",
+        "3 maps en haut",
+        "1 map à droite"
+      ]
+    },
+    {
+      "order": 23,
+      "ganymedeStepNumber": 23,
+      "coords": "[-19,-23]",
+      "zone": null,
+      "text": "Montez à l'échelle.\n\nParlez à Mama Ayuto pour Dire que Mériana...\n\nDescendez l'échelle au centre.\n\nParlez à Girle Pylote pour lancer un combat faisable à plusieurs.\n\nUne fois terminé, reparlez lui.\n\nUne fois téléporté, montez les escaliers.\n\nDouble cliquez sur le\nParchemin de Mériana\n puis le\nParchemin de Mama Ayuto\n dans vos objets de quête.\n\nCliquez sur l'arche et passez à l'étape suivante.",
+      "checklist": []
+    },
+    {
+      "order": 24,
+      "ganymedeStepNumber": 24,
+      "coords": "[26,28]",
+      "zone": null,
+      "text": "Parlez à l'Esprit de Bolgrot et Endosser le voile astral... pour lancer un combat tactique seul.\n\nExplications :\n\n- Le son de cette vidéo est un peu faible mais elle rapidement le combat.\n\n- Sinon il y a Lien suspect et désactivé de résolution du combat sur le site de Barbofus.\n\nRessortez et prenez le Zaap du Village des Eleveurs et allez dans les Marécages nauséabonds en [-6,-3].",
+      "checklist": [
+        "Ressortez et prenez le Zaap du Village des Eleveurs et allez dans les Marécages nauséabonds en [-6,-3]."
+      ]
+    },
+    {
+      "order": 25,
+      "ganymedeStepNumber": 25,
+      "coords": "[-6,-3]",
+      "zone": null,
+      "text": "Entrez dans la maison.\n\nParlez à Mériana et Montrer la Larme Brûlante d'Aguabrial pour finir la quête\nExtinction des feux\n.\n\nContinuez de lui parler pour lancer la quête\nOn dirait le Sud\n.\n\nEnsuite allez en [-35,-56]\n\nZaap de Bonta\n\n4 maps à gauche",
+      "checklist": [
+        "Zaap de Bonta",
+        "4 maps à gauche"
+      ]
+    },
+    {
+      "order": 26,
+      "ganymedeStepNumber": 26,
+      "coords": "[-35,-56]",
+      "zone": null,
+      "text": "Entrez dans la Taverne du Feubuk.\n\nAchetez à Nek Feubuk une\nBière du Feubuk\n.\n\nParlez à Riome pour lancer un combat faisable à plusieurs.\n\nUne fois terminé, reparlez lui.\n\nVérifiez que vous avez les ressources suivantes :\n\n5\nPierre de Topaze\n\n1\nÉtoffe de Kaniglou\n\n15\nOs de Sramouraï\n\n1\nOreille du Fu Mansot\n\n1\nTalon d'achille de l'Abrakleur sombre\n\nEnsuite allez en [-30,-56]\n\nZaap de Bonta\n\n1 map à droite",
+      "checklist": [
+        "Zaap de Bonta",
+        "1 map à droite"
+      ]
+    },
+    {
+      "order": 27,
+      "ganymedeStepNumber": 27,
+      "coords": "[-30,-56]",
+      "zone": null,
+      "text": "Entrez dans l'Atelier des forgerons.\n\nParlez à Riome pour lancer un combat faisable à plusieurs.\n\nUne fois terminé, parlez à la Pupuce puis Suivre la puce.\n\nEnsuite allez en [-32,-55]\n\nRessortez\n\n1 map en bas\n\n2 maps à gauche",
+      "checklist": [
+        "Ressortez",
+        "1 map en bas",
+        "2 maps à gauche"
+      ]
+    },
+    {
+      "order": 28,
+      "ganymedeStepNumber": 28,
+      "coords": "[-32,-55]",
+      "zone": null,
+      "text": "Parlez à la Pupuce pour Continuer à suivre la puce.\n\nEnsuite allez en [-35,-57]\n\n2 maps à gauche\n\n2 maps en haut\n\n1 map à gauche",
+      "checklist": [
+        "2 maps à gauche",
+        "2 maps en haut",
+        "1 map à gauche"
+      ]
+    },
+    {
+      "order": 29,
+      "ganymedeStepNumber": 29,
+      "coords": "[-35,-57]",
+      "zone": null,
+      "text": "Parlez à la Pupuce pour Suivre la puce encore une fois.\n\nEnsuite allez en [-36,-60]\n\n3 maps en haut\n\n1 map à gauche",
+      "checklist": []
+    },
+    {
+      "order": 30,
+      "ganymedeStepNumber": 30,
+      "coords": "[-36,-60]",
+      "zone": null,
+      "text": "Parlez à Joris Jurgen pour Le saluer et s'en aller.\n\nPrenez le Zaap du Village des Eleveurs et allez dans les Marécages nauséabonds en [-6,-3].",
+      "checklist": []
+    },
+    {
+      "order": 31,
+      "ganymedeStepNumber": 31,
+      "coords": "[-6,-3]",
+      "zone": null,
+      "text": "Entrez dans la maison.\n\nParlez à Mériana pour Montrer la pelle enchantée.\n\nEnsuite allez en [1,34]\n\nZaap de la Plaine des Scarafeuilles\n\n2 maps à droite\n\n10 maps en bas",
+      "checklist": [
+        "Zaap de la Plaine des Scarafeuilles",
+        "2 maps à droite",
+        "10 maps en bas"
+      ]
+    },
+    {
+      "order": 32,
+      "ganymedeStepNumber": 32,
+      "coords": "[1,34]",
+      "zone": null,
+      "text": "Parlez à la Disciple de Pytch.\n\nEnsuite allez en [-1,34]\n\n2 maps à gauche",
+      "checklist": [
+        "2 maps à gauche"
+      ]
+    },
+    {
+      "order": 33,
+      "ganymedeStepNumber": 33,
+      "coords": "[-1,34]",
+      "zone": null,
+      "text": "Equipez la\nPelle du Clan Terra\n dans vos équipements.\n\nCliquez sur le buisson sous l'arbre ci-dessous :\n\nPrenez le Zaap du Village des Eleveurs et allez dans les Marécages nauséabonds en [-6,-3].",
+      "checklist": []
+    },
+    {
+      "order": 34,
+      "ganymedeStepNumber": 34,
+      "coords": "[-6,-3]",
+      "zone": null,
+      "text": "Entrez dans la maison.\n\nParlez à Mériana et Montrer le Totem du Sud pour finir la quête\nOn dirait le Sud\n.\n\nContinuez de lui parler pour lancer la quête\nLa méchante sorcière de l'Est\n.\n\nEnsuite allez en [-54,-76] dans le Berceau d'Alma.\n\nZaap de La Bourgade\n\nPaire de skis rustiques jetables\n\nTransporteur frigostien vers le Berceau d'Alma\n\n2 maps en haut\n\n2 maps à droite",
+      "checklist": [
+        "Zaap de La Bourgade",
+        "Paire de skis rustiques jetables",
+        "Transporteur frigostien vers le Berceau d'Alma",
+        "2 maps en haut",
+        "2 maps à droite"
+      ]
+    },
+    {
+      "order": 35,
+      "ganymedeStepNumber": 35,
+      "coords": "[-54,-76]",
+      "zone": null,
+      "text": "Cliquez sur le tonneau enfoui.\n\nParlez au Spectre de Badmorva pour Dire que vous avez besoin... puis Répondre que c'est une possibilité...\n\nAllez tuer les monstres plus bas.\n\nAstuce :\n\n- Vous pouvez faire les 4 salles du donjon\nÉpave du Grolandais violent\n, vous aurez besoin de battre le boss plus tard.\n\n7\nHarpirate\n\n7\nVigie pirate\n\n7\nFantomalamère\n\n7\nFancrôme\n\n7\nFantômat\n\n7\nFantimonier\n\nEnsuite retournez en [-54,-76]",
+      "checklist": [
+        "7\nHarpirate",
+        "7 \nVigie pirate",
+        "7 \nFantomalamère",
+        "7 \nFancrôme",
+        "7 \nFantômat",
+        "7 \nFantimonier"
+      ]
+    },
+    {
+      "order": 36,
+      "ganymedeStepNumber": 36,
+      "coords": "[-54,-76]",
+      "zone": null,
+      "text": "Parlez au Spectre de Badmorva.\n\nEnsuite allez en [27,-30]\n\nZaap du Village de Pandala\n\nSortez\n\n7 maps à droite\n\n1 map en haut",
+      "checklist": [
+        "Zaap du Village de Pandala",
+        "Sortez",
+        "7 maps à droite",
+        "1 map en haut"
+      ]
+    },
+    {
+      "order": 37,
+      "ganymedeStepNumber": 37,
+      "coords": "[27,-30]",
+      "zone": null,
+      "text": "Parlez au Disciple de Viti pour lancer la quête\nLa bénédiction de Viti\n.\n\nVérifiez que vous avez les ressources suivantes :\n\n10\nCorne de Berserkoffre\n\n5\nSubstrat de Bosquet\n\n10\nPlume de Gobvious\n\n1\nChaussette trouée de Dramak\n\n3\nCoquille de Dragoss Ardoise\n\n10\nPeau de Don Duss Ang\n\n5\nKouartz\n\n10\nCanine de Mergranlou\n\n10\nCoquille de Dragoss Charbon\n\n1\nPeau de Moon\n\n8\nEstomac de Black Wo Wabbit\n\n5\nBakélélite\n\n1\nCarapace du Mantiscore\n\n3\nLaine de Dardalaine\n\n3\nÉcorce de Liroye Merline\n\nEnsuite allez en [6,3]\n\nZaap du Coin des Bouftous\n\n4 maps en haut\n\n1 map à droite",
+      "checklist": [
+        "10 \nCorne de Berserkoffre",
+        "5 \nSubstrat de Bosquet",
+        "10 \nPlume de Gobvious",
+        "1 \nChaussette trouée de Dramak",
+        "3 \nCoquille de Dragoss Ardoise",
+        "10 \nPeau de Don Duss Ang",
+        "5 \nKouartz",
+        "10 \nCanine de Mergranlou",
+        "10 \nCoquille de Dragoss Charbon",
+        "1 \nPeau de Moon",
+        "8 \nEstomac de Black Wo Wabbit",
+        "5 \nBakélélite",
+        "1 \nCarapace du Mantiscore",
+        "3 \nLaine de Dardalaine",
+        "3 \nÉcorce de Liroye Merline",
+        "Zaap du Coin des Bouftous",
+        "4 maps en haut",
+        "1 map à droite"
+      ]
+    },
+    {
+      "order": 38,
+      "ganymedeStepNumber": 38,
+      "coords": "[6,3]",
+      "zone": null,
+      "text": "Utilisez l'Atelier pour fabriquer les idoles suivantes :\n\nIdole de Viti Roussie\n\nIdole de Viti Végétale\n\nIdole de Viti Glacée\n\nEffectuez les donjons suivant dans l'ordre que vous préférez :\n\nFabrique de foux d'artifice\n : avec l'\nIdole de Viti Roussie\n (voir\nEtape 39)\n\nExcavation du Mansot Royal\n : avec l'\nIdole de Viti Glacée\n (voir\nEtape 40)\n\nLaboratoire du Tynril\n : avec l'\nIdole de Viti Végétale\n (voir\nEtape 41)\n\nAttention ! Les idoles modifient le combat contre un boss, lisez leurs effets avant de lancer le combat.\n\nUne fois les donjons finis, allez en [27,-30] et passez à l'\nEtape 42.\n\nZaap du Village de Pandala\n\nSortez\n\n7 maps à droite\n\n1 map en haut",
+      "checklist": [
+        "Idole de Viti Roussie",
+        "Idole de Viti Végétale",
+        "Idole de Viti Glacée",
+        "Fabrique de foux d'artifice\n : avec l'\nIdole de Viti Roussie\n (voir \nEtape 39)",
+        "Excavation du Mansot Royal\n : avec l'\nIdole de Viti Glacée\n (voir \nEtape 40)",
+        "Laboratoire du Tynril\n : avec l'\nIdole de Viti Végétale\n (voir \nEtape 41)",
+        "Zaap du Village de Pandala",
+        "Sortez",
+        "7 maps à droite",
+        "1 map en haut"
+      ]
+    },
+    {
+      "order": 39,
+      "ganymedeStepNumber": 39,
+      "coords": "[14,-32]",
+      "zone": null,
+      "text": "Effectuez le donjon\nFabrique de foux d'artifice\n.\n\nAttention, avant le boss, chacun doit double cliquer sur l'\nIdole de Viti Roussie\n pour l'activer.\n\nAstuces :\n\n- Pour délocke les monstres, il faut éteindre les feux.\n\n- Passez sur un glyphe bleu invoqué par le\nFounoroshi\n pour obtenir l'état Extinction des Feux.\n\n- Avec cet état, passez sur un glyphe marron à côté d'un feu pour l'éteindre.\n\n- Si au tour 2 aucun feu n'a été éteint vous serez OS.\n\n- Le\nFounoroshi\n ne doit pas commencer son tour à votre CAC s'il l'a déjà fini le tour précédent.\n\nRetournez à la liste des donjons à l'\nEtape 38.",
+      "checklist": []
+    },
+    {
+      "order": 40,
+      "ganymedeStepNumber": 40,
+      "coords": "[-64,-55]",
+      "zone": null,
+      "text": "Effectuez le donjon\nExcavation du Mansot Royal\n.\n\nAttention, avant le boss, chacun doit double cliquer sur l'\nIdole de Viti Glacée\n pour l'activer.\n\nAstuces :\n\n- Soignez vous au CAC du\nMansot Royal\n pour le délocke.\n\n- Tuez le en premier pour éviter qu'il se boost après la mort de ses alliés.\n\nRetournez à la liste des donjons à l'\nEtape 38.",
+      "checklist": []
+    },
+    {
+      "order": 41,
+      "ganymedeStepNumber": 41,
+      "coords": "[-53,20]",
+      "zone": null,
+      "text": "Effectuez le donjon\nLaboratoire du Tynril\n.\n\nAttention, avant le boss, chacun doit double cliquer sur l'\nIdole de Viti Végétale\n pour l'activer.\n\nAstuces :\n\n- Les Tynrils possèdent 200% res sauf dans un élément différent à chaque fois.\n\n- Ils retirent 2000% résistance dans leur élément à 0% de res.\n\n- Ils ne frappent que en mélée.\n\n- Ils changent de place avec un autre tynril chaque tour.\n\n- Si 2 Tynrils sont côte à côte, ils se reconstitueront tout leur HP.\n\nRetournez à la liste des donjons à l'\nEtape 38.",
+      "checklist": []
+    },
+    {
+      "order": 42,
+      "ganymedeStepNumber": 42,
+      "coords": "[27,-30]",
+      "zone": null,
+      "text": "Parlez au Disciple de Viti pour finir la quête\nLa bénédiction de Viti\n.\n\nContinuez de lui parlez pour obtenir la\nBénédiction de Viti\n.\n\nEquipez votre\nPelle du Clan Terra\n.\n\nEnsuite allez en [11,-13]\n\nZaap de la Cité d'Astrub\n\n5 maps en bas\n\n6 maps à droite",
+      "checklist": [
+        "Zaap de la Cité d'Astrub",
+        "5 maps en bas",
+        "6 maps à droite"
+      ]
+    },
+    {
+      "order": 43,
+      "ganymedeStepNumber": 43,
+      "coords": "[11,-13]",
+      "zone": null,
+      "text": "Cliquez sur le rocher ci-dessous :\n\nPrenez le Zaap du Village des Eleveurs et allez dans les Marécages nauséabonds en [-6,-3].",
+      "checklist": []
+    },
+    {
+      "order": 44,
+      "ganymedeStepNumber": 44,
+      "coords": "[-6,-3]",
+      "zone": null,
+      "text": "Entrez dans la maison.\n\nParlez à Mériana et Montrer le totem de l'Est pour finir la quête\nLa méchante sorcière de l'Est\n.\n\nContinuez de lui parler pour lancer la quête\nAutel du Nord\n.\n\nEnsuite allez en [-19,-23]\n\nZaap des Routes Rocailleuses\n\n3 maps en haut\n\n1 map à droite",
+      "checklist": [
+        "Zaap des Routes Rocailleuses",
+        "3 maps en haut",
+        "1 map à droite"
+      ]
+    },
+    {
+      "order": 45,
+      "ganymedeStepNumber": 45,
+      "coords": "[-19,-23]",
+      "zone": null,
+      "text": "Montez à l'échelle.\n\nParlez à Chignole.\n\nDescendez l'échelle au centre.\n\nEntrez dans la tente.\n\nParlez à Chignole pour Accepter.\n\nEnsuite allez en [-29,36]\n\nZaap de Brâkmar\n\nZaapi vers l'Atelier des bricoleurs",
+      "checklist": [
+        "Zaap de Brâkmar",
+        "Zaapi vers l'Atelier des bricoleurs"
+      ]
+    },
+    {
+      "order": 46,
+      "ganymedeStepNumber": 46,
+      "coords": "[-29,36]",
+      "zone": null,
+      "text": "Entrez dans l'Atelier des bricoleurs.\n\nParlez à Fidji Merline pour Lui demander si elle...\n\nEnsuite allez en [-27,-3]\n\nZaap de la Route des Roulottes\n\n1 map à droite\n\nPrenez 6 fois le Kart de Satanusse\n\n3 maps en haut\n\n1 map à gauche",
+      "checklist": [
+        "Zaap de la Route des Roulottes",
+        "1 map à droite",
+        "Prenez 6 fois le Kart de Satanusse",
+        "3 maps en haut",
+        "1 map à gauche"
+      ]
+    },
+    {
+      "order": 47,
+      "ganymedeStepNumber": 47,
+      "coords": "[-27,-3]",
+      "zone": null,
+      "text": "Parlez à Nobir.\n\nEnsuite allez en [-25,-6]\n\n1 map à droite\n\n3 maps en haut\n\n1 map à droite",
+      "checklist": [
+        "1 map à droite",
+        "3 maps en haut",
+        "1 map à droite"
+      ]
+    },
+    {
+      "order": 48,
+      "ganymedeStepNumber": 48,
+      "coords": "[-25,-6]",
+      "zone": null,
+      "text": "Parlez à l'Automate Miniature.\n\nEnsuite allez en [-27,-3]\n\n1 map à gauche\n\n3 maps en bas\n\n1 map à gauche",
+      "checklist": [
+        "1 map à gauche",
+        "3 maps en bas",
+        "1 map à gauche"
+      ]
+    },
+    {
+      "order": 49,
+      "ganymedeStepNumber": 49,
+      "coords": "[-27,-3]",
+      "zone": null,
+      "text": "Parlez à Nobir.\n\nEnsuite allez en [-22,-4]\n\n4 maps à droite\n\n1 map en haut\n\n1 map à droite",
+      "checklist": [
+        "4 maps à droite",
+        "1 map en haut",
+        "1 map à droite"
+      ]
+    },
+    {
+      "order": 50,
+      "ganymedeStepNumber": 50,
+      "coords": "[-22,-4]",
+      "zone": null,
+      "text": "Parlez à l'Automate Miniature.\n\nEnsuite allez en [-27,-3]\n\n1 map à gauche\n\n1 map en bas\n\n4 maps à gauche",
+      "checklist": [
+        "1 map à gauche",
+        "1 map en bas",
+        "4 maps à gauche"
+      ]
+    },
+    {
+      "order": 51,
+      "ganymedeStepNumber": 51,
+      "coords": "[-27,-3]",
+      "zone": null,
+      "text": "Parlez à Nobir.\n\nEnsuite allez en [-24,-1]\n\n3 maps à droite\n\n2 maps en bas",
+      "checklist": [
+        "3 maps à droite",
+        "2 maps en bas"
+      ]
+    },
+    {
+      "order": 52,
+      "ganymedeStepNumber": 52,
+      "coords": "[-24,-1]",
+      "zone": null,
+      "text": "Parlez à l'Automate Miniature.\n\nEnsuite allez en [-27,-3]\n\n2 maps en haut\n\n3 maps à gauche",
+      "checklist": [
+        "2 maps en haut",
+        "3 maps à gauche"
+      ]
+    },
+    {
+      "order": 53,
+      "ganymedeStepNumber": 53,
+      "coords": "[-27,-3]",
+      "zone": null,
+      "text": "Parlez à Nobir.\n\nEnsuite allez en [-26,0]\n\n1 map à droite\n\n3 maps en bas",
+      "checklist": [
+        "1 map à droite",
+        "3 maps en bas"
+      ]
+    },
+    {
+      "order": 54,
+      "ganymedeStepNumber": 54,
+      "coords": "[-26,0]",
+      "zone": null,
+      "text": "Parlez à l'Automate Miniature.\n\nEnsuite allez en [-27,-3]\n\n3 maps en haut\n\n1 map à gauche",
+      "checklist": [
+        "3 maps en haut",
+        "1 map à gauche"
+      ]
+    },
+    {
+      "order": 55,
+      "ganymedeStepNumber": 55,
+      "coords": "[-27,-3]",
+      "zone": null,
+      "text": "Parlez à Nobir.\n\nEnsuite allez en [-29,36]\n\nZaap de Brâkmar\n\nZaapi vers l'Atelier des bricoleurs",
+      "checklist": [
+        "Zaap de Brâkmar",
+        "Zaapi vers l'Atelier des bricoleurs"
+      ]
+    },
+    {
+      "order": 56,
+      "ganymedeStepNumber": 56,
+      "coords": "[-29,36]",
+      "zone": null,
+      "text": "Entrez dans l'Atelier des bricoleurs.\n\nParlez à Fidji Merline pour lui Annoncer que...\n\nEnsuite allez en [-19,-23]\n\nZaap des Routes Rocailleuses\n\n3 maps en haut\n\n1 map à droite",
+      "checklist": [
+        "Zaap des Routes Rocailleuses",
+        "3 maps en haut",
+        "1 map à droite"
+      ]
+    },
+    {
+      "order": 57,
+      "ganymedeStepNumber": 57,
+      "coords": "[-19,-23]",
+      "zone": null,
+      "text": "Montez à l'échelle.\n\nDescendez l'échelle au centre.\n\nEntrez dans la tente.\n\nParlez à Chignole pour lancer un combat faisable à plusieurs.\n\nAstuces :\n\n- Vous êtes accompagnés d'un\nAutomate Brigandin\n.\n\n- La quête se met à jour que sur le personnage qui a lancé le combat.\n\nUne fois fini, reparlez lui.\n\nRessortez et remontez l'échelle.\n\nParlez à Mama Ayuto et Dire que vous avez...\n\nEnsuite allez en [-69,-88] dans les Larmes d'Ouronigride.\n\nZaap de La Bourgade\n\nPaire de skis rustiques jetables\n\nTransporteur frigostien vers les Larmes d'Ouronigrides\n\n1 map en haut",
+      "checklist": [
+        "Zaap de La Bourgade",
+        "Paire de skis rustiques jetables",
+        "Transporteur frigostien vers les Larmes d'Ouronigrides",
+        "1 map en haut"
+      ]
+    },
+    {
+      "order": 58,
+      "ganymedeStepNumber": 58,
+      "coords": "[-69,-88]",
+      "zone": null,
+      "text": "Parlez au Disciple de Thomahon pour lancer la quête\nLa bénédiction de Thomahon\n.\n\nVérifiez que vous avez les ressources suivantes :\n\n5\nMagnésite\n\n10\nAile de Dragodinde\n\n10\nPoil de Rat d'Égoutant\n\n10\nFleur de Gloutoblop\n\n1\nCarniflore\n\n5\nKouartz\n\n10\nPeau de Don Dorgan\n\n10\nMoustache du Mufafah\n\n10\nOreille de Rhinoféroce\n\n1\nChaussette trouée de Dramak\n\n5\nKriptonite\n\n3\nRotule du Disciple Zoth\n\n3\nAile Atrophiée de Tofu Dodu\n\n200\nPépite\n\n1\nFeuille de Blop Multicolore Royal\n\n10\nDuvet de Truchon\n\n5\nÉbonite\n\n10\nTronc de Kokoko\n\n5\nLait de Tortue\n\n10\nCasque Cassé du Chafer\n\n1\nPlume du Kwakwa\n\nEnsuite allez en [6,3]\n\nZaap du Coin des Bouftous\n\n4 maps en haut\n\n1 map à droite",
+      "checklist": [
+        "5 \nMagnésite",
+        "10 \nAile de Dragodinde",
+        "10 \nPoil de Rat d'Égoutant",
+        "10 \nFleur de Gloutoblop",
+        "1 \nCarniflore",
+        "5 \nKouartz",
+        "10 \nPeau de Don Dorgan",
+        "10 \nMoustache du Mufafah",
+        "10 \nOreille de Rhinoféroce",
+        "1 \nChaussette trouée de Dramak",
+        "5 \nKriptonite",
+        "3 \nRotule du Disciple Zoth",
+        "3 \nAile Atrophiée de Tofu Dodu",
+        "200 \nPépite",
+        "1 \nFeuille de Blop Multicolore Royal",
+        "10 \nDuvet de Truchon",
+        "5 \nÉbonite",
+        "10 \nTronc de Kokoko",
+        "5 \nLait de Tortue",
+        "10 \nCasque Cassé du Chafer",
+        "1 \nPlume du Kwakwa",
+        "Zaap du Coin des Bouftous",
+        "4 maps en haut",
+        "1 map à droite"
+      ]
+    },
+    {
+      "order": 59,
+      "ganymedeStepNumber": 59,
+      "coords": "[6,3]",
+      "zone": null,
+      "text": "Utilisez l'Atelier pour fabriquer les idoles suivantes :\n\nIdole de Thomahon Nauséabonde\n\nIdole de Thomahon Marine\n\nIdole de Thomahon Arboricole\n\nIdole de Thomahon d'Obsidienne\n\nEffectuez les donjons suivant dans l'ordre que vous préférez :\n\nRepaire de Sphincter Cell\n : avec l'\nIdole de Thomahon Nauséabonde\n (voir\nEtape 60)\n\nCanopée du Kimbo\n : avec l'\nIdole de Thomahon Arboricole\n (voir\nEtape 61)\n\nÉpave du Grolandais violent\n : avec l'\nIdole de Thomahon Marine\n (voir\nEtape 62)\n\nHypogée de l'Obsidiantre\n : avec l'\nIdole de Thomahon d'Obsidienne\n (voir\nEtape 63)\n\nAttention ! Les idoles modifient le combat contre un boss, lisez leurs effets avant de lancer le combat.\n\nUne fois les donjons finis, allez en [-69,-88] dans les Larmes d'Ouronigrides et passez à l'\nEtape 64.",
+      "checklist": [
+        "Idole de Thomahon Nauséabonde",
+        "Idole de Thomahon Marine",
+        "Idole de Thomahon Arboricole",
+        "Idole de Thomahon d'Obsidienne",
+        "Repaire de Sphincter Cell\n : avec l'\nIdole de Thomahon Nauséabonde\n (voir \nEtape 60)",
+        "Canopée du Kimbo\n : avec l'\nIdole de Thomahon Arboricole\n (voir \nEtape 61)",
+        "Épave du Grolandais violent\n : avec l'\nIdole de Thomahon Marine\n (voir \nEtape 62)",
+        "Hypogée de l'Obsidiantre\n : avec l'\nIdole de Thomahon d'Obsidienne\n (voir \nEtape 63)"
+      ]
+    },
+    {
+      "order": 60,
+      "ganymedeStepNumber": 60,
+      "coords": "[4,-6]",
+      "zone": null,
+      "text": "Effectuez le donjon\nRepaire de Sphincter Cell\n.\n\nAttention, avant le boss, chacun doit double cliquer sur l'\nIdole de Thomahon Nauséabonde\n pour l'activer.\n\nAstuce :\n\n- https://www.dofuspourlesnoobs.com/donjon-des-rats-du-chacircteau-damakna.html\n\nRetournez à la liste des donjons à l'\nEtape 59.",
+      "checklist": []
+    },
+    {
+      "order": 61,
+      "ganymedeStepNumber": 61,
+      "coords": "[-54,16]",
+      "zone": null,
+      "text": "Effectuez le donjon\nCanopée du Kimbo\n.\n\nAttention, avant le boss, chacun doit double cliquer sur l'\nIdole de Thomahon Arboricole\n pour l'activer.\n\nAstuces :\n\n- https://www.dofuspourlesnoobs.com/canopeacutee-du-kimbo.html\n\nRetournez à la liste des donjons à l'\nEtape 59.",
+      "checklist": []
+    },
+    {
+      "order": 62,
+      "ganymedeStepNumber": 62,
+      "coords": "[-60,-84]",
+      "zone": null,
+      "text": "Effectuez le donjon\nÉpave du Grolandais violent\n.\n\nAttention, avant le boss, chacun doit double cliquer sur l'\nIdole de Thomahon Marine\n pour l'activer.\n\nAstuces :\n\n- Pousser ou tacler\nBen le Ripate\n proche du\nHamrack\n pour le délocke.\n\n- Tenter de faire du ret PM sur l'\nHamrack\n pour le boost en PM.\n\nRetournez à la liste des donjons à l'\nEtape 59.",
+      "checklist": []
+    },
+    {
+      "order": 63,
+      "ganymedeStepNumber": 63,
+      "coords": "[-71,-83]",
+      "zone": null,
+      "text": "Effectuez le donjon\nHypogée de l'Obsidiantre\n.\n\nAttention, avant le boss, chacun doit double cliquer sur l'\nIdole de Thomahon d'Obsidienne\n pour l'activer.\n\nAstuces :\n\n- Il faut do pou un allié sur l'\nObsidiantre\n pour le délocke.\n\n- Au tour 5 la\nPougnette\n explose et OS ses ennemis à +7PO.\n\nRetournez à la liste des donjons à l'\nEtape 59.",
+      "checklist": []
+    },
+    {
+      "order": 64,
+      "ganymedeStepNumber": 64,
+      "coords": "[-69,-88]",
+      "zone": null,
+      "text": "Parlez au Disciple de Thomahon pour finir la quête\nLa bénédiction de Thomahon\n.\n\nVous obtenez la\nBénédiction de Thomahon\n.\n\nEquipez la\nPelle du Clan Terra\n dans vos équipements.\n\nEnsuite allez en [-13,-62]\n\nZaap de la Cité d'Astrub\n\n5 maps à gauche\n\nDiligence vers le Cimetière des Héros\n\n3 maps en haut\n\n8 maps à droite\n\n1 map en haut",
+      "checklist": [
+        "Zaap de la Cité d'Astrub",
+        "5 maps à gauche",
+        "Diligence vers le Cimetière des Héros",
+        "3 maps en haut",
+        "8 maps à droite",
+        "1 map en haut"
+      ]
+    },
+    {
+      "order": 65,
+      "ganymedeStepNumber": 65,
+      "coords": "[-13,-62]",
+      "zone": null,
+      "text": "Cliquez sur les ossements ci-dessous :\n\nPrenez le Zaap du Village des Eleveurs et allez dans les Marécages nauséabonds en [-6,-3].",
+      "checklist": []
+    },
+    {
+      "order": 66,
+      "ganymedeStepNumber": 66,
+      "coords": "[-6,-3]",
+      "zone": null,
+      "text": "Entrez dans la maison.\n\nParlez à Mériana et Montrer le totem du Nord pour finir la quête\nAutel du Nord\n.\n\nContinuez de lui parler pour lancer la quête\nIl était une foi dans l'Ouest\n.\n\nEnsuite allez en [-57,12]\n\nZaap du Village Côtier\n\n1 map à gauche\n\n6 maps en haut\n\n10 maps à gauche",
+      "checklist": [
+        "Zaap du Village Côtier",
+        "1 map à gauche",
+        "6 maps en haut",
+        "10 maps à gauche"
+      ]
+    },
+    {
+      "order": 67,
+      "ganymedeStepNumber": 67,
+      "coords": "[-57,12]",
+      "zone": null,
+      "text": "Parlez 2 fois au Disciple de Foluk puis Répondre que vous avez... pour lancer la quête\nLa bénédiction de Foluk\n.\n\nVérifiez que vous avez les ressources suivantes :\n\n3\nCorne de Dragoss Calcaire\n\n3\nCorne de Rhinoféroce\n\n5\nSubstrat de Fascine\n\n1\nGroin de Dragon Cochon\n\n3\nÉchasse de Molette\n\n10\nPoils de Smilomouth\n\n10\nCarpelle de Brouture\n\n400\nPépite\n\n10\nCroupion de Truchmuche\n\n5\nKriptonite\n\n1\nLaine du Royalmouth\n\n5\nSubstrat de Fourré\n\n10\nCalumet Zoth\n\n3\nMorpion de Truchideur\n\n3\nArête géante du Shamansot\n\n1\nPixel de Fraktale\n\nEnsuite allez en [6,3]\n\nZaap du Coin des Bouftous\n\n4 maps en haut\n\n1 map à droite",
+      "checklist": [
+        "3 \nCorne de Dragoss Calcaire",
+        "3 \nCorne de Rhinoféroce",
+        "5 \nSubstrat de Fascine",
+        "1 \nGroin de Dragon Cochon",
+        "3 \nÉchasse de Molette",
+        "10 \nPoils de Smilomouth",
+        "10 \nCarpelle de Brouture",
+        "400 \nPépite",
+        "10 \nCroupion de Truchmuche",
+        "5 \nKriptonite",
+        "1 \nLaine du Royalmouth",
+        "5 \nSubstrat de Fourré",
+        "10 \nCalumet Zoth",
+        "3 \nMorpion de Truchideur",
+        "3 \nArête géante du Shamansot",
+        "1 \nPixel de Fraktale",
+        "Zaap du Coin des Bouftous",
+        "4 maps en haut",
+        "1 map à droite"
+      ]
+    },
+    {
+      "order": 68,
+      "ganymedeStepNumber": 68,
+      "coords": "[6,3]",
+      "zone": null,
+      "text": "Utilisez l'Atelier pour fabriquer les idoles suivantes :\n\nIdole de Foluk Dorée\n\nIdole de Foluk Griffée\n\nIdole de Foluk Féérique\n\nEffectuez les donjons suivant dans l'ordre que vous préférez :\n\nGalerie du Phossile\n : avec l'\nIdole de Foluk Dorée\n (voir\nEtape 69)\n\nAntre du Korriandre\n : avec l'\nIdole de Foluk Féérique\n (voir\nEtape 70)\n\nGrotte de Kanigroula\n : avec l'\nIdole de Foluk Griffée\n (voir\nEtape 71)\n\nAttention ! Les idoles modifient le combat contre un boss, lisez leurs effets avant de lancer le combat.\n\nUne fois les donjons finis, allez en [-57,12] et passez à l'\nEtape 72.\n\nZaap du Village Côtier\n\n1 map à gauche\n\n6 maps en haut\n\n10 maps à gauche\n\nNOTE DU TRADUCTEUR RSA : Le donjon Antre du Korriandre (Etape 70, idole Féérique) et le donjon Grotte de Kanigroula (Etape 71, idole Griffée) sont volontairement EXCLUS de cette route (consigne Rush Sylvestre : \"Tout faire sauf Kanigroula et Korriandre\"). Faites uniquement la Galerie du Phossile (Etape 69) parmi les 3 donjons listés ci-dessus, puis continuez.",
+      "checklist": [
+        "Idole de Foluk Dorée",
+        "Idole de Foluk Griffée",
+        "Idole de Foluk Féérique",
+        "Galerie du Phossile\n : avec l'\nIdole de Foluk Dorée\n (voir \nEtape 69)",
+        "Antre du Korriandre\n : avec l'\nIdole de Foluk Féérique\n (voir \nEtape 70) -- A NE PAS FAIRE (exclu par la route)",
+        "Grotte de Kanigroula\n : avec l'\nIdole de Foluk Griffée\n (voir \nEtape 71) -- A NE PAS FAIRE (exclu par la route)",
+        "Zaap du Village Côtier",
+        "1 map à gauche",
+        "6 maps en haut",
+        "10 maps à gauche"
+      ]
+    },
+    {
+      "order": 69,
+      "ganymedeStepNumber": 69,
+      "coords": "[14,-32]",
+      "zone": null,
+      "text": "Effectuez le donjon\nGalerie du Phossile\n.\n\nAttention, avant le boss, chacun doit double cliquer sur l'\nIdole de Foluk Dorée\n pour l'activer.\n\nAstuces :\n\n- C'est un donjon avec 5 vagues.\n\n- Commencez par le\nPhossile\n car il OS au CAC au tour 5.\n\nRetournez à la liste des donjons à l'\nEtape 68.",
+      "checklist": []
+    },
+    {
+      "order": 70,
+      "ganymedeStepNumber": 72,
+      "coords": "[-57,12]",
+      "zone": null,
+      "text": "Parlez au Disciple de Foluk pour finir la quête\nLa bénédiction de Foluk\n.\n\nContinuez de lui parler pour mettre à jour la quête\nIl était une foi dans l'Ouest\n.\n\nEnsuite allez en [-1,-1] en Incarnam.\n\nZaap de la Cité d'Astrub\n\n1 map à droite\n\n1 map en haut\n\nEntrez dans le Temple des Douze\n\nPortail\n\nZaap de la Route des âmes\n\n2 maps en bas",
+      "checklist": [
+        "Zaap de la Cité d'Astrub",
+        "1 map à droite",
+        "1 map en haut",
+        "Entrez dans le Temple des Douze",
+        "Portail",
+        "Zaap de la Route des âmes",
+        "2 maps en bas"
+      ]
+    },
+    {
+      "order": 71,
+      "ganymedeStepNumber": 73,
+      "coords": "[-1,-1]",
+      "zone": null,
+      "text": "Parlez au Pêcheur Gobelin pour Lui demander son nom.\n\nEnsuite allez en [-57,12]\n\n2 maps en haut\n\n5 maps à droite\n\nPortail vers Astrub\n\nZaap du Village Côtier\n\n1 map à gauche\n\n6 maps en haut\n\n10 maps à gauche",
+      "checklist": [
+        "2 maps en haut",
+        "5 maps à droite",
+        "Portail vers Astrub",
+        "Zaap du Village Côtier",
+        "1 map à gauche",
+        "6 maps en haut",
+        "10 maps à gauche"
+      ]
+    },
+    {
+      "order": 72,
+      "ganymedeStepNumber": 74,
+      "coords": "[-57,12]",
+      "zone": null,
+      "text": "Parlez au Disciple de Foluk.\n\nEnsuite allez en [-32,-12]\n\nZaap du Village des Dopeuls\n\n1 map à gauche\n\n3 maps en haut\n\n3 maps à droite\n\n1 map en haut",
+      "checklist": [
+        "Zaap du Village des Dopeuls",
+        "1 map à gauche",
+        "3 maps en haut",
+        "3 maps à droite",
+        "1 map en haut"
+      ]
+    },
+    {
+      "order": 73,
+      "ganymedeStepNumber": 75,
+      "coords": "[-32,-12]",
+      "zone": null,
+      "text": "Parlez au Terre d'Amakna pour lancer un combat faisable à plusieurs.\n\nAstuce :\n\n- Si vous êtes plusieurs, choisissez de Battre en retraite et trouver de l'aide avant le combat.\n\nPrenez le Zaap du Village des Eleveurs et allez dans les Marécages nauséabonds en [-6,-3].",
+      "checklist": []
+    },
+    {
+      "order": 74,
+      "ganymedeStepNumber": 76,
+      "coords": "[-6,-3]",
+      "zone": null,
+      "text": "Entrez dans la maison.\n\nParlez à Mériana et Montrer le Totem de l'Ouest pour finir la quête\nIl était une foi dans l'Ouest\n.\n\nContinuez de lui parler pour lancer la quête\nUne âme en colère\n.\n\nEnsuite allez en [-78,-70]\n\nZaap du Village ensevelli\n\n1 map à gauche\n\n3 maps en bas",
+      "checklist": [
+        "Zaap du Village ensevelli",
+        "1 map à gauche",
+        "3 maps en bas"
+      ]
+    },
+    {
+      "order": 75,
+      "ganymedeStepNumber": 77,
+      "coords": "[-78,-70]",
+      "zone": null,
+      "text": "Allez drop 5\nGlobe Mystique\n à 12% sur les monstres de la zone Forêt pétrifiée.\n\nPrenez le Zaap du Village des Eleveurs et allez dans les Marécages nauséabonds en [-6,-3].",
+      "checklist": []
+    },
+    {
+      "order": 76,
+      "ganymedeStepNumber": 78,
+      "coords": "[-6,-3]",
+      "zone": null,
+      "text": "Entrez dans la maison.\n\nParlez à Mériana pour Montrer les globes mystiques.\n\nEnsuite allez en [11,-28]\n\nZaap de la Cité d'Astrub\n\n6 maps à droite\n\n10 maps en haut",
+      "checklist": [
+        "Zaap de la Cité d'Astrub",
+        "6 maps à droite",
+        "10 maps en haut"
+      ]
+    },
+    {
+      "order": 77,
+      "ganymedeStepNumber": 79,
+      "coords": "[11,-28]",
+      "zone": null,
+      "text": "Parlez à Verak.\n\nCe qui peut lancer un combat faisable à plusieurs.\n\nAstuce :\n\n- Si vous êtes plusieurs et que l'un des personnages se fait agresser, rejoignez le tous pour obtenir le\nGlobe de Verak\n sur les autres.\n\nEnsuite allez en [11,-5]\n\nZaap du Port de Madrestam\n\n1 map en bas\n\n2 maps à droite\n\n2 maps en haut\n\n2 maps à droite",
+      "checklist": [
+        "Zaap du Port de Madrestam",
+        "1 map en bas",
+        "2 maps à droite",
+        "2 maps en haut",
+        "2 maps à droite"
+      ]
+    },
+    {
+      "order": 78,
+      "ganymedeStepNumber": 80,
+      "coords": "[11,-5]",
+      "zone": null,
+      "text": "Parlez à Kelpe.\n\nCe qui peut lancer un combat faisable à plusieurs.\n\nAstuce :\n\n- Si vous êtes plusieurs et que l'un des personnages se fait agresser, rejoignez le tous pour obtenir le\nGlobe de Kelpe\n sur les autres.\n\nEnsuite allez en [6,28]\n\nZaap de la Plaine des Scarafeuilles\n\n1 map à droite\n\n4 maps en bas\n\n6 maps à droite",
+      "checklist": [
+        "Zaap de la Plaine des Scarafeuilles",
+        "1 map à droite",
+        "4 maps en bas",
+        "6 maps à droite"
+      ]
+    },
+    {
+      "order": 79,
+      "ganymedeStepNumber": 81,
+      "coords": "[6,28]",
+      "zone": null,
+      "text": "Parlez à Goémus.\n\nCe qui peut lancer un combat faisable à plusieurs.\n\nAstuce :\n\n- Si vous êtes plusieurs et que l'un des personnages se fait agresser, rejoignez le tous pour obtenir le\nGlobe de Goémus\n sur les autres.\n\nEnsuite allez en [21,22]\n\nZaap de Sufokia\n\nZaapi vers le Quai de la voie du temple\n\n1 map en haut\n\n1 map à gauche",
+      "checklist": [
+        "Zaap de Sufokia",
+        "Zaapi vers le Quai de la voie du temple",
+        "1 map en haut",
+        "1 map à gauche"
+      ]
+    },
+    {
+      "order": 80,
+      "ganymedeStepNumber": 82,
+      "coords": "[21,22]",
+      "zone": null,
+      "text": "Parlez à Norie.\n\nCe qui peut lancer un combat faisable à plusieurs.\n\nAstuce :\n\n- Si vous êtes plusieurs et que l'un des personnages se fait agresser, rejoignez le tous pour obtenir le\nGlobe de Norie\n sur les autres.\n\nEnsuite allez en [-33,-12]\n\nZaap du Village des Dopeuls\n\n1 map à gauche\n\n3 maps en haut\n\n2 maps à droite\n\n1 map en haut",
+      "checklist": [
+        "Zaap du Village des Dopeuls",
+        "1 map à gauche",
+        "3 maps en haut",
+        "2 maps à droite",
+        "1 map en haut"
+      ]
+    },
+    {
+      "order": 81,
+      "ganymedeStepNumber": 83,
+      "coords": "[-33,-12]",
+      "zone": null,
+      "text": "Parlez à Cyanog.\n\nCe qui peut lancer un combat faisable à plusieurs.\n\nAstuce :\n\n- Si vous êtes plusieurs et que l'un des personnages se fait agresser, rejoignez le tous pour obtenir le\nGlobe de Cyanog\n sur les autres.\n\nEnsuite allez en [-19,-23]\n\nZaap des Routes Rocailleuses\n\n3 maps en haut\n\n1 map à droite",
+      "checklist": [
+        "Zaap des Routes Rocailleuses",
+        "3 maps en haut",
+        "1 map à droite"
+      ]
+    },
+    {
+      "order": 82,
+      "ganymedeStepNumber": 84,
+      "coords": "[-19,-23]",
+      "zone": null,
+      "text": "Montez à l'échelle.\n\nParlez à Mama Ayuto et Dire que vous avez besoin...\n\nDescendez l'échelle au centre.\n\nParlez à Girle Pylote.\n\nUne fois téléporté, passez à l'étape suivante.",
+      "checklist": []
+    },
+    {
+      "order": 83,
+      "ganymedeStepNumber": 85,
+      "coords": "[26,28]",
+      "zone": null,
+      "text": "Montez les escaliers.\n\nCliquez sur les 4 piliers.\n\nDouble cliquez sur\nConque des Regrets\n dans vos objets de quête.\n\nParlez à Furye et Utiliser le Voile Astral... pour lancer un combat tactique seul.\n\nExplications :\n\n- [lien vidéo YouTube explicatif du combat]\n\nUne fois vaincue, parlez à l'âme de Furye.\n\nPrenez le Zaap du Village des Eleveurs et allez dans les Marécages nauséabonds en [-6,-3].",
+      "checklist": []
+    },
+    {
+      "order": 84,
+      "ganymedeStepNumber": 86,
+      "coords": "[-6,-3]",
+      "zone": null,
+      "text": "Entrez dans la maison.\n\nParlez à Mériana pour Annoncer que l'âme de Furye...\n\nEnsuite allez en [-19,-23]\n\nZaap des Routes Rocailleuses\n\n3 maps en haut\n\n1 map à droite",
+      "checklist": [
+        "Zaap des Routes Rocailleuses",
+        "3 maps en haut",
+        "1 map à droite"
+      ]
+    },
+    {
+      "order": 85,
+      "ganymedeStepNumber": 87,
+      "coords": "[-19,-23]",
+      "zone": null,
+      "text": "Montez à l'échelle.\n\nDescendez l'échelle au centre.\n\nParlez à Girle Pylote.\n\nUne fois téléporté, allez 1 map en haut.\n\nPrenez la porte.\n\nCliquez sur le cercle d'eau au milieu.\n\nParlez à Aguabrial et Rester en place, debout... pour finir la quête\nUne âme en colère\n.\n\nFélicitations ! Vous obtenez le\nDofus Turquoise\n.",
+      "checklist": []
+    }
+  ]
+}

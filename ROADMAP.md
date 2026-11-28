@@ -193,9 +193,22 @@ Décision : approche pilote avant généralisation.
       même groupe d'onglets Chrome et peuvent se fermer l'onglet l'un de
       l'autre sans erreur visible. Toujours sérialiser ces extractions
       (voir CLAUDE.md)
-- [ ] Généraliser aux ~37 guides restants (3/40 faits : Ocre d'Ambre,
-      Dofus Emeraude, Dofus Pourpre ; Dofus Turquoise en cours) — par
-      vagues sérialisées, sur plusieurs sessions
+- [x] **4e zone généralisée** : "Dofus Turquoise" (étape de route 15, guide
+      `[GP33]`, auteur Fladam, 85 micro-étapes, étapes Ganymede 70-71
+      exclues comme demandé par la note "sauf Kanigroula et Korriandre").
+      Écart corrigé : `related_quests` de route.json (id=15) complété avec
+      "Une âme en colère" (manquante côté Dofusyelle mais nécessaire pour
+      obtenir réellement le Dofus Turquoise d'après le guide Ganymede) +
+      note explicative ajoutée
+- [ ] Qualité mineure à revoir un jour : pour ~12 micro-étapes de ce
+      fichier (Ganymede 24-28, 77-83), le champ `checklist` est une
+      reconstruction heuristique plutôt que capturé depuis les données
+      brutes (erreur d'association pendant l'extraction) — le `text` lui
+      est fiable à 100%, seule la granularité des cases à cocher en
+      pâtit légèrement pour ces étapes précises
+- [ ] Généraliser aux ~36 guides restants (4/40 faits : Ocre d'Ambre,
+      Dofus Emeraude, Dofus Pourpre, Dofus Turquoise) — par vagues
+      sérialisées, sur plusieurs sessions
 
 Note usage : contenu Ganymede copié à usage strictement personnel/local
 (pas de republication), avec attribution conservée (auteur + lien source).
