@@ -1,11 +1,13 @@
 <script lang="ts">
-	import { onMount } from 'svelte';
+	import { onDestroy, onMount } from 'svelte';
 	import { getCurrentWindow } from '@tauri-apps/api/window';
 	import StepList from '$lib/components/StepList.svelte';
 	import PreparationList from '$lib/components/PreparationList.svelte';
 	import DungeonList from '$lib/components/DungeonList.svelte';
 	import { loadProgress, saveProgress } from '$lib/persistence';
+	import { initWindowState } from '$lib/windowState';
 	import { buildDungeonGroups } from '$lib/dungeonGroups';
+	import { matches } from '$lib/search';
 	import type { PreparationItem, ProgressState, Step } from '$lib/types';
 	import { dungeonKey } from '$lib/types';
 	import routeData from '$lib/data/route.json';
@@ -20,6 +22,7 @@
 	let activeTab = $state<TabId>('route');
 	let progress = $state<ProgressState>({ done: {} });
 	let loaded = $state(false);
+	let searchQuery = $state('');
 
 	const routeDoneCount = $derived(route.filter((s) => progress.done[`route:${s.id}`]).length);
 	const preparationDoneCount = $derived(
@@ -29,9 +32,28 @@
 		dungeonGroups.filter((g) => progress.done[dungeonKey(g.key)]).length
 	);
 
+	const filteredRoute = $derived(
+		route.filter((s) => matches(searchQuery, s.title, s.zone, ...s.tags))
+	);
+	const filteredPreparation = $derived(
+		preparation.filter((item) => matches(searchQuery, item.title))
+	);
+	const filteredDungeonGroups = $derived(
+		dungeonGroups.filter(
+			(g) => matches(searchQuery, g.name) || g.steps.some((s) => matches(searchQuery, s.title))
+		)
+	);
+
+	let cleanupWindowState: (() => void) | undefined;
+
 	onMount(async () => {
 		progress = await loadProgress();
 		loaded = true;
+		cleanupWindowState = await initWindowState();
+	});
+
+	onDestroy(() => {
+		cleanupWindowState?.();
 	});
 
 	function toggle(key: string) {
@@ -63,13 +85,17 @@
 		</button>
 	</nav>
 
+	<div class="search">
+		<input type="search" placeholder="Rechercher…" bind:value={searchQuery} />
+	</div>
+
 	<main class="content">
 		{#if activeTab === 'route'}
-			<StepList steps={route} category="route" done={progress.done} ontoggle={toggle} />
+			<StepList steps={filteredRoute} category="route" done={progress.done} ontoggle={toggle} />
 		{:else if activeTab === 'preparation'}
-			<PreparationList items={preparation} done={progress.done} ontoggle={toggle} />
+			<PreparationList items={filteredPreparation} done={progress.done} ontoggle={toggle} />
 		{:else}
-			<DungeonList groups={dungeonGroups} done={progress.done} ontoggle={toggle} />
+			<DungeonList groups={filteredDungeonGroups} done={progress.done} ontoggle={toggle} />
 		{/if}
 	</main>
 </div>
@@ -149,6 +175,25 @@
 	.count {
 		opacity: 0.6;
 		font-variant-numeric: tabular-nums;
+	}
+
+	.search {
+		padding: 0.4rem 0.6rem 0;
+	}
+
+	.search input {
+		width: 100%;
+		box-sizing: border-box;
+		background: rgba(255, 255, 255, 0.06);
+		border: 1px solid rgba(255, 255, 255, 0.1);
+		border-radius: 6px;
+		color: inherit;
+		padding: 0.35rem 0.5rem;
+		font-size: 0.85rem;
+	}
+
+	.search input::placeholder {
+		color: rgba(240, 240, 240, 0.4);
 	}
 
 	.content {

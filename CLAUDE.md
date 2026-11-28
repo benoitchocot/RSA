@@ -45,3 +45,27 @@ premier dans toute nouvelle session sur ce projet.
 Configurée dans `src-tauri/tauri.conf.json` : `decorations: false`,
 `alwaysOnTop: true`, `transparent: true`. Vérifié manuellement que la
 fenêtre s'affiche bien par-dessus le client Dofus sous Cinnamon/X11.
+
+Position/taille mémorisées entre lancements (`src/lib/windowState.ts`).
+**Piège rencontré** : `data-tauri-drag-region` nécessite la permission
+`core:window:allow-start-dragging` dans `capabilities/default.json` —
+sans elle, erreur `window.start_dragging not allowed` en boucle dans les
+logs et dérive erratique de la position de fenêtre. Si une fenêtre Tauri
+se comporte bizarrement (position, drag), toujours vérifier les logs
+`npm run tauri dev` en premier.
+
+## Test de l'UI native (pas le navigateur)
+
+Cette app est une fenêtre native (WebKitGTK), pas une page Chrome : les
+outils `mcp__claude-in-chrome__*` ne s'appliquent pas. Pour vérifier
+visuellement : `gnome-screenshot` + `wmctrl -a "RSA Overlay"` fonctionnent
+bien (lecture seule, sans risque). Pour simuler un clic/frappe avec
+`xdotool`, la machine de l'utilisateur a un setup **multi-écrans** où les
+coordonnées wmctrl/gnome-screenshot ne se correspondent pas simplement
+(un clic calculé à partir d'un screenshot a fini dans la fenêtre Dofus
+au lieu de l'overlay). Un second essai avec des coordonnées pourtant
+recalculées depuis un crop pixel-exact n'a pas non plus atteint sa cible.
+**Ne pas s'acharner à deviner des coordonnées** : pour toute vérification
+qui nécessite un clic précis (pas juste un screenshot), demander à
+l'utilisateur de cliquer lui-même plutôt que de risquer un clic perdu
+dans sa partie Dofus en cours.

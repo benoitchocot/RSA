@@ -74,13 +74,31 @@ Légende : `[x]` fait · `[~]` en cours · `[ ]` pas commencé
 - [ ] Onglet Ressources : liste agrégée des objets à looter/acheter,
       cochables, quantité par personnage si plusieurs persos
 
-## Phase 4 — Confort overlay
+## Phase 4 — Confort overlay (en cours, 2026-11-28)
 
 - [ ] Raccourci clavier global pour basculer le mode click-through
 - [ ] Raccourci pour afficher/masquer l'overlay
-- [ ] Repositionnement/redimensionnement mémorisé entre sessions
-- [ ] Recherche/filtre texte dans la liste
+- [x] Repositionnement/redimensionnement mémorisé entre sessions
+      (`src/lib/windowState.ts`, débounce 400ms sur les événements
+      move/resize). **Bug trouvé et corrigé en route** : la permission
+      `core:window:allow-start-dragging` manquait dans
+      `capabilities/default.json`, ce qui spammait des erreurs
+      `window.start_dragging not allowed` en boucle et faisait dériver la
+      fenêtre de façon erratique (vue une fois à (1162,3014), hors zone
+      normale). Toujours vérifier les logs `tauri dev` après un ajout
+      touchant au drag/resize de fenêtre
+- [x] Recherche/filtre texte (accent-insensible, `src/lib/search.ts`) sur
+      Route/Préparation/Donjons — **affichage non re-vérifié visuellement
+      après la correction du bug ci-dessus** (une tentative de clic natif
+      via xdotool n'a pas atteint le champ), à confirmer manuellement
 - [ ] Export/import JSON de la progression (sauvegarde manuelle)
+
+Note process : un clic natif mal calibré (`xdotool`) a une fois cliqué
+dans Dofus au lieu de l'overlay (setup multi-écrans), sans dégât confirmé
+par l'utilisateur. Pour toute vérification nécessitant un clic précis sur
+l'app native (pas juste un screenshot en lecture seule), privilégier une
+confirmation manuelle rapide par l'utilisateur plutôt que de re-deviner
+des coordonnées à l'aveugle.
 
 ## Idées pour plus tard (hors scope immédiat)
 
