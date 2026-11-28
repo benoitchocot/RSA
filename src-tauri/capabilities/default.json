@@ -7,6 +7,9 @@
     "core:default",
     "opener:default",
     "store:default",
-    "core:window:allow-start-dragging"
+    "core:window:allow-start-dragging",
+    "core:window:allow-set-position",
+    "core:window:allow-set-size",
+    "clipboard-manager:allow-write-text"
   ]
 }

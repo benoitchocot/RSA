@@ -1,5 +1,6 @@
 <script lang="ts">
 	import { openUrl } from '@tauri-apps/plugin-opener';
+	import { writeText } from '@tauri-apps/plugin-clipboard-manager';
 	import type { DetailedRouteStep } from '$lib/types';
 
 	let {
@@ -42,12 +43,36 @@
 	function openSource() {
 		openUrl(detail.sourceGuide.url);
 	}
+
+	let copiedText = $state<string | null>(null);
+	let copiedTimer: ReturnType<typeof setTimeout> | undefined;
+
+	function copyToClipboard(text: string) {
+		writeText(text);
+		copiedText = text;
+		if (copiedTimer) clearTimeout(copiedTimer);
+		copiedTimer = setTimeout(() => (copiedText = null), 1200);
+	}
+
+	function coordsValue(coords: string): string {
+		// "[-82,37]" -> "-82,37"
+		return coords.replace(/^\[|\]$/g, '');
+	}
 </script>
 
 <div class="detailed">
 	<div class="progress-row">
 		<span class="position">Étape {index + 1} / {total}</span>
-		{#if current.coords}<span class="badge">{current.coords}</span>{/if}
+		{#if current.coords}
+			<button
+				class="badge coords"
+				type="button"
+				title="Cliquer pour copier les coordonnées"
+				onclick={() => copyToClipboard(coordsValue(current.coords ?? ''))}
+			>
+				{copiedText === coordsValue(current.coords) ? 'Copié !' : current.coords}
+			</button>
+		{/if}
 		{#if current.zone}<span class="badge zone">{current.zone}</span>{/if}
 	</div>
 
@@ -118,10 +143,21 @@
 		border-radius: 999px;
 		background: rgba(255, 170, 80, 0.3);
 		white-space: nowrap;
+		border: none;
+		color: inherit;
+		font-family: inherit;
 	}
 
 	.badge.zone {
 		background: rgba(110, 170, 255, 0.25);
+	}
+
+	.badge.coords {
+		cursor: pointer;
+	}
+
+	.badge.coords:hover {
+		background: rgba(255, 170, 80, 0.5);
 	}
 
 	.progress-bar {

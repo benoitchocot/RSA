@@ -156,12 +156,24 @@ Décision : approche pilote avant généralisation.
       fiables via les outils Chrome, sans toucher au bureau réel. Les
       appels Tauri (store, fenêtre) échouent silencieusement dans ce
       contexte mais le rendu/logique UI reste testable
-- [ ] Généraliser aux ~40 guides restants (par vagues, en tâches en
-      arrière-plan, sur plusieurs sessions) — pas commencé, en attente de
-      validation du pilote par l'utilisateur
-- [ ] Récupérer `related_quests` pour toutes les étapes de route (vide
-      actuellement) pour pouvoir faire le matching étape↔guide Ganymede
-      automatiquement plutôt qu'au cas par cas
+- [x] Pilote validé par l'utilisateur après correction de 2 bugs (texte
+      noir sur noir — règle CSS globale élaguée par le compilateur Svelte ;
+      position de fenêtre — permission manquante, même famille que le bug
+      de drag)
+- [x] Clic-pour-copier les coordonnées `[x,y]` dans le presse-papier
+      (`@tauri-apps/plugin-clipboard-manager`) — format exact à confirmer
+      avec l'utilisateur (quel format colle réellement en jeu ?)
+- [x] Catalogue des ~90 guides GP Ganymede sauvegardé dans
+      `src/lib/data/ganymede-catalog.json` (sans URL pour la plupart,
+      à résoudre guide par guide)
+- [ ] **En cours** : extraction de `related_quests`/`related_achievements`
+      pour les 58 étapes de route.json (tâche en arrière-plan) — nécessaire
+      pour faire correspondre route↔guide Ganymede de façon fiable
+- [ ] **En cours** : 2e zone pilote de généralisation, "Dofus Emeraude"
+      (étape de route 6, cas plus simple sans découpage) → vérifie que la
+      généralisation marche sur un 2e cas avant de lancer les ~38 autres
+- [ ] Généraliser aux ~38 guides restants (par vagues, en tâches en
+      arrière-plan, sur plusieurs sessions)
 
 Note usage : contenu Ganymede copié à usage strictement personnel/local
 (pas de republication), avec attribution conservée (auteur + lien source).

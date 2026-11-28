@@ -34,8 +34,38 @@
       "\"Attention à la bête\"",
       "Enfin accéder à Pandala et finir le succès “Mais où sont les Dofus”."
     ],
-    "related_quests": [],
-    "related_achievements": []
+    "related_quests": [
+      "Réponses à tout.",
+      "Le village dans les nuages.",
+      "Espoirs et tragédies.",
+      "Dans la gueule du Milimilou.",
+      "Destination Astrub.",
+      "Les principes d'Archie m'aident.",
+      "On marche sur des oeufs.",
+      "Conseil de classe.",
+      "Quête de classe.",
+      "Ça sent le gaz.",
+      "Balade en forêt.",
+      "L'histoire en mouvement",
+      "Restauration rapide",
+      "De vrais rat de bibliothèque",
+      "Légende d'automne",
+      "Aventure Miniature",
+      "Bûcherons en détresse",
+      "Mieux vaut ne pas se fier à la première impression",
+      "Attention à la bête",
+      "Le réceptacle des Dofus",
+      "Un sage parmi les sages",
+      "Protection divine",
+      "Voir le Dark Vlad et mourir... ou pas",
+      "La magicienne des marécages"
+    ],
+    "related_achievements": [
+      "En route pour l'aventure",
+      "Un citoyen modèle",
+      "La Grande bibliothèque",
+      "Mais où sont les Dofus"
+    ]
   },
   {
     "id": 3,
@@ -48,7 +78,9 @@
     "notes": [
       "Prendre l'alignement Bontarien auprès d'Amayiro. Faire la 1ère quête “Entraînement avec Tarche”."
     ],
-    "related_quests": [],
+    "related_quests": [
+      "Entrainement avec Tarche"
+    ],
     "related_achievements": []
   },
   {
@@ -73,8 +105,48 @@
       "Une fois \"Chaud du slip\" terminé, pas nécessaire de terminer \"Dépôt de ravitaillement\".",
       "Aide 3 personnes Monologue du vaccin pour ouvrir la bête. Mini Donjon \"Il préfère la mort en mer\"."
     ],
-    "related_quests": [],
-    "related_achievements": []
+    "related_quests": [
+      "La terre banquise.",
+      "La maire de glace.",
+      "Les Monologues du vaccin",
+      "Full Contact.",
+      "Pêche en eaux gelées. - s'arrêter au farm",
+      "Hôtel de glace.",
+      "Bricole Girl.",
+      "La fonte des glaces. - bloqué par Les Monologues",
+      "La marche de l'impératrice - s'arrêter au farm",
+      "Promenons-nous dans les bois.",
+      "Les chasseurs. - s'arrêter au donjon",
+      "Les Monologues du vaccin",
+      "La fonte des glaces.",
+      "Pêche en eaux gelées",
+      "La marche de l'impératrice",
+      "L'ombre et la glace. - faire que le farm Mansot",
+      "Les chasseurs. - s'arrêter au donjon",
+      "La pêche à Mel.",
+      "Mel odieuse.",
+      "Mel au drame.",
+      "Il est frais mon pichon.",
+      "L'essentiel est dans lac gelé",
+      "La destinée",
+      "Malédiction !",
+      "L'ombre et la glace.",
+      "Lumière sur l'ombre. - pas besoin de finir",
+      "Il préfère la mort en mer.",
+      "Chauffage à moindre frais.",
+      "A la recherche de Dan Lavy.",
+      "A qui profite le boufmouth.",
+      "Dépôt de ravitaillement. - pas besoin de finir",
+      "Chaud du S.L.I.P.",
+      "Mission Solution."
+    ],
+    "related_achievements": [
+      "Fri Carré",
+      "La maire dénie",
+      "Jouer au docteur",
+      "Les survivants de Frigost",
+      "Les carrières de Glace"
+    ]
   },
   {
     "id": 5,
@@ -87,8 +159,16 @@
     "notes": [
       "S'arreter devant le Meulou"
     ],
-    "related_quests": [],
-    "related_achievements": []
+    "related_quests": [
+      "Le mort dort.",
+      "Faire le mort.",
+      "La bête intérieure.",
+      "Allumer le feu."
+    ],
+    "related_achievements": [
+      "Les landes mortes",
+      "Hurlements de rire"
+    ]
   },
   {
     "id": 6,
@@ -107,8 +187,19 @@
       "Préparer les DD en avance - Toutes les quêtes s'enchaînent jusqu'aux Bandits, laisser en suspend si besoin.",
       "Nécessite PdA Boostache - Draegnerys - Kanniboule - Nelween - Wa Wobot + 9 Avis de recherche < 130."
     ],
-    "related_quests": [],
-    "related_achievements": []
+    "related_quests": [
+      "Retourner voir le Dark Vlad, toujours sans mourir.",
+      "Qui botte le cul des Culs Bottés ?",
+      "Le voleur d'âmes.",
+      "L'amour perdu de Nabur.",
+      "Naissance d'une vocation.",
+      "Les bandits de Cania.",
+      "Draconanthropie.",
+      "Ultime réminiscence."
+    ],
+    "related_achievements": [
+      "Vert Emeraude"
+    ]
   },
   {
     "id": 7,
@@ -144,8 +235,46 @@
       "Quêtes 1 à 33. S'arréter devant l'Abraknyde Ancestral",
       "NE PAS TUER DIKKE TARAK ALI 30"
     ],
-    "related_quests": [],
-    "related_achievements": []
+    "related_quests": [
+      "Entraînement avec Tarche.",
+      "La serveuse Dame Cloude.",
+      "Ned le dentiste.",
+      "Entraînement avec Torche.",
+      "Cartes spéciales d'Amayiro.",
+      "À vol d'oiseau.",
+      "Pas de fainéants dans les rangs !",
+      "Première visite à Brâkmar.",
+      "Un sanglier un peu trop agressif...",
+      "Du repos mais pas trop...",
+      "Recouvrement de dette à la Tabasse.",
+      "Pot l'agent double.",
+      "De la poudre aux yeux de Brâkmar.",
+      "Une brèche à Bonta.",
+      "D'égouts temps.",
+      "L'élite squelettique.",
+      "La foire du Trool suspectée.",
+      "Le Tabi d'Amayiro.",
+      "Le fantôme de Tsog.",
+      "Des anneaux sur le bout des doigts.",
+      "La fureur du Holbaïd.",
+      "Des capes Bontariennes.",
+      "Corvée de patate.",
+      "Lyeno, Abraknyde malgré lui.",
+      "Au service de Danathor.",
+      "Amayiro à l'ombre du Champo.",
+      "Le décès de Rimaraf.",
+      "Poison de scorbute pour la prison.",
+      "Dike Tarak, la menace.",
+      "Des combats pas très légaux.",
+      "Mission de reconnaissance au cimetière.",
+      "Vengeance par procuration."
+    ],
+    "related_achievements": [
+      "Garde à vous",
+      "Chef oui Chef",
+      "Adjuré Glandu",
+      "Major de promotion canapé"
+    ]
   },
   {
     "id": 8,
@@ -189,8 +318,17 @@
       "\"Regret d'Eternailles\"",
       "\"Comment perdre ses Plumes\""
     ],
-    "related_quests": [],
-    "related_achievements": []
+    "related_quests": [
+      "Le livre des Taures",
+      "Taures et détours",
+      "Le trésor de Totankama",
+      "Il faut battre le lait quand il est chaud",
+      "Regrets d'éternailles",
+      "L'anneau de Tot"
+    ],
+    "related_achievements": [
+      "Pourpre Profond"
+    ]
   },
   {
     "id": 9,
@@ -204,8 +342,13 @@
       "Pourfaire les 4 salles pour le farm mob. S'arreter devant la reine nyé",
       "\"Arak-Hai en pagaille\""
     ],
-    "related_quests": [],
-    "related_achievements": []
+    "related_quests": [
+      "C'est tout simple",
+      "Arak-Hai en pagaille"
+    ],
+    "related_achievements": [
+      "L'arbre qui cache la forêt"
+    ]
   },
   {
     "id": 10,
@@ -231,8 +374,16 @@
     "notes": [
       "S'arreter devant Damadrya"
     ],
-    "related_quests": [],
-    "related_achievements": []
+    "related_quests": [
+      "Le dofus et l'alchimiste",
+      "La raison du plus fort",
+      "Après lui le déluge",
+      "Comme un Corbac sur sa branche",
+      "Rester planté là"
+    ],
+    "related_achievements": [
+      "Ocre d'Ambre"
+    ]
   },
   {
     "id": 11,
@@ -250,8 +401,13 @@
     "notes": [
       "S'arreter au chêne mou"
     ],
-    "related_quests": [],
-    "related_achievements": []
+    "related_quests": [
+      "Munster lève le mystère",
+      "L'art de la langue de bois"
+    ],
+    "related_achievements": [
+      "L'arbre qui cache la forêt"
+    ]
   },
   {
     "id": 12,
@@ -284,8 +440,53 @@
       "Lancer les 3 premières quêtes d'ordres. Les plus faciles sont l'ordre de l'Oeil Attentif.",
       "Ali 57 = Need 4 perso Bucheron 150 + Alchi 150 + Sadi 56 + Fleur"
     ],
-    "related_quests": [],
-    "related_achievements": []
+    "related_quests": [
+      "Vengeance par procuration.",
+      "La lettre anonyme.",
+      "Tabi t'a fleuri.",
+      "Des badges pour la bonne cause.",
+      "Leçon de cuisine.",
+      "Ras le bol de Lenglad.",
+      "Dapyus n'est pas doué.",
+      "C'est stupéfiant.",
+      "Vin diou.",
+      "Les Ecas ne flippent pas.",
+      "Plaine de chats.",
+      "À l'endroit, à l'envers.",
+      "Dans la gueule du chacha.",
+      "Alimentaire mon cher.",
+      "Bouc à misère.",
+      "Flagrant délire.",
+      "Quand y'en a marre de Brâkmar.",
+      "La capture.",
+      "Le port salue.",
+      "L'équipe ment.",
+      "Une partie de cache-cache.",
+      "Pour vivre heureux.",
+      "La tactique des gens d'armes.",
+      "La panoplie du milicien.",
+      "Ambition ambigüe.",
+      "Trâknar.",
+      "La Grafioze.",
+      "Attaque à retardement.",
+      "Une rumeur intéressante.",
+      "Investigations à Moon.",
+      "Manière douce.",
+      "Histoires de tortues.",
+      "Bandanarthrie.",
+      "Apprentissage : Disciple de Silvosse",
+      "Apprentissage : Espion Silencieux",
+      "Apprentissage : Chasseur de Renégats"
+    ],
+    "related_achievements": [
+      "Major de promotion canapé",
+      "Aspirateur",
+      "Lieutenant Colon",
+      "Ohé Ohé Capitaine abandonné",
+      "A vos ordres",
+      "Jusqu'à nouvel ordre",
+      "Maintien de l'ordre"
+    ]
   },
   {
     "id": 13,
@@ -320,8 +521,20 @@
       "\"Sous le bois de sa colère\"",
       "Puis faire full Domakuro et s'arrêter devant le Founoroshi."
     ],
-    "related_quests": [],
-    "related_achievements": []
+    "related_quests": [
+      "Dites-le avec des fleurs",
+      "Infâme Pourriture",
+      "Le saule du promeneur",
+      "À la croisée des mondes",
+      "Sous le bois de sa colère",
+      "Au nom de l'Art",
+      "La jetée des enfants perdus",
+      "Le festival de la lanterne"
+    ],
+    "related_achievements": [
+      "De quel bois je me chauffe",
+      "Les grands esprits se rencontrent"
+    ]
   },
   {
     "id": 14,
@@ -339,8 +552,15 @@
     "notes": [
       "Finir le Dofus"
     ],
-    "related_quests": [],
-    "related_achievements": []
+    "related_quests": [
+      "Regrets d'éternailles",
+      "Le trésor de Totankama",
+      "Une âme en peine",
+      "Le pouvoir derrière le trône"
+    ],
+    "related_achievements": [
+      "Pourpre Profond"
+    ]
   },
   {
     "id": 15,
@@ -386,7 +606,16 @@
     "notes": [
       "Tout faire sauf Kanigroula et Korriandre"
     ],
-    "related_quests": [],
+    "related_quests": [
+      "Plongeon et Dragon",
+      "Extinction des feux",
+      "On dirait le sud",
+      "La méchante sorcière de l'Est",
+      "La bénédiction de Viti",
+      "Autel du Nord",
+      "La bénédiction de Thomahon",
+      "Il était une fois dans l’ouest"
+    ],
     "related_achievements": []
   },
   {
@@ -406,8 +635,15 @@
       "S'arrêter au moment du donjon Demeure des Esprit.",
       "NE PAS RENTRER"
     ],
-    "related_quests": [],
-    "related_achievements": []
+    "related_quests": [
+      "Rester planté là.",
+      "Pas de fumée sans feu.",
+      "Arrête la si tu peux",
+      "Quand les esprits s'échauffent."
+    ],
+    "related_achievements": [
+      "Ocre d'Ambre"
+    ]
   },
   {
     "id": 17,
@@ -425,8 +661,14 @@
     "notes": [
       "Terminer la série jusqu'à obtenir le Domakuro"
     ],
-    "related_quests": [],
-    "related_achievements": []
+    "related_quests": [
+      "Le festival de la lanterne",
+      "L'équilibre des forces",
+      "Sang d'Encre"
+    ],
+    "related_achievements": [
+      "Les grands esprits se rencontrent"
+    ]
   },
   {
     "id": 18,
@@ -449,8 +691,14 @@
       "Après le Domakuro, le Dorigami s'enchaîne sans pré-requis extérieur.",
       "Attention à ne pas sortir trop vite du donjon Koumiho ya plein de ptites flammes"
     ],
-    "related_quests": [],
-    "related_achievements": []
+    "related_quests": [
+      "Maudite disparition",
+      "Requiem pour un Yokai",
+      "Jusqu'à leur dernier soupir"
+    ],
+    "related_achievements": [
+      "Le gardien de l'immaculé"
+    ]
   },
   {
     "id": 19,
@@ -466,8 +714,14 @@
       "\"Deux souffles une inspiration\"",
       "\"l'Épopée du moine Pèlerin\"."
     ],
-    "related_quests": [],
-    "related_achievements": []
+    "related_quests": [
+      "Main dans la main",
+      "Deux souffles une inspiration",
+      "L'épopée du moine pélerin"
+    ],
+    "related_achievements": [
+      "Un rêve en clair-obscur"
+    ]
   },
   {
     "id": 20,
@@ -480,8 +734,13 @@
     "notes": [
       "Finir la série de quête"
     ],
-    "related_quests": [],
-    "related_achievements": []
+    "related_quests": [
+      "Quand les esprits s'échauffent.",
+      "Le serment de l'ambre."
+    ],
+    "related_achievements": [
+      "Ocre d'Ambre"
+    ]
   },
   {
     "id": 21,
@@ -497,8 +756,17 @@
       "Quêtes 65 à 70. Farm Alhyène obligatoirement en dehors du donjon. S'arreter devant Kanigroula",
       "Aide de 2 personnages quête ali 69 \"Un sombre pouvoir\""
     ],
-    "related_quests": [],
-    "related_achievements": []
+    "related_quests": [
+      "Bandanarthrie.",
+      "Course-poursuite.",
+      "À la poursuite d'Octolliard rouge.",
+      "Une Corne Edfrit sans sel.",
+      "Un sombre pouvoir.",
+      "Le subterfuge de la corne."
+    ],
+    "related_achievements": [
+      "Ohé Ohé Capitaine abandonné"
+    ]
   },
   {
     "id": 22,
@@ -511,8 +779,14 @@
     "notes": [
       "(Chachyène de vie necessaire pour les sentiers de la guerre (Cauchemar)). S'arreter devant Kanigroula"
     ],
-    "related_quests": [],
-    "related_achievements": []
+    "related_quests": [
+      "L'accusé de la réception.",
+      "Les monstres aboient, la diligence casse.",
+      "Chachyène de vie."
+    ],
+    "related_achievements": [
+      "La voyageuse imprudente"
+    ]
   },
   {
     "id": 23,
@@ -533,7 +807,11 @@
       "S'arréter au Korriandre",
       "\"Chachyène de vie\""
     ],
-    "related_quests": [],
+    "related_quests": [
+      "Il était une fois dans l'Ouest",
+      "La bénédiction de Foluk",
+      "Chachyène de vie."
+    ],
     "related_achievements": []
   },
   {
@@ -550,8 +828,29 @@
       "Quêtes 70 à 85 + Ordre 4. S'arreter devant le Korriandre (Ali) et devant Ougah (Ordre)",
       "Ali 75 \"Si j'avais un marteau.\" : aide de 3 perso pour dalle + combat. Ali 76 \"Esprit es-tu la\": aide."
     ],
-    "related_quests": [],
-    "related_achievements": []
+    "related_quests": [
+      "Le subterfuge de la corne.",
+      "Un coupable idéal.",
+      "Un peu de juge hot.",
+      "De drôles de témoins.",
+      "Sram d'Égoutant.",
+      "Si j'avais un marteau.",
+      "Esprit, es-tu là ?",
+      "Vol du Temps.",
+      "La mémoire en lambeaux.",
+      "Pense-bête.",
+      "L'Éclat de l'Aube.",
+      "Ingérence en Amakna.",
+      "Petites faveurs entre amis.",
+      "Les gardiens de la galerie.",
+      "Le plateau de Leng.",
+      "Gelé à pierre fendre.",
+      "Apprentissage : Assassin Suprême"
+    ],
+    "related_achievements": [
+      "Commande et ment",
+      "Colonel Chachabert"
+    ]
   },
   {
     "id": 25,
@@ -564,8 +863,13 @@
     "notes": [
       "S'arreter devant le Korriandre"
     ],
-    "related_quests": [],
-    "related_achievements": []
+    "related_quests": [
+      "L'art de la langue de bois.",
+      "Les derniers d'entre nous."
+    ],
+    "related_achievements": [
+      "L'arbre qui cache la forêt"
+    ]
   },
   {
     "id": 26,
@@ -583,8 +887,14 @@
     "notes": [
       "Terminer le Dofus"
     ],
-    "related_quests": [],
-    "related_achievements": []
+    "related_quests": [
+      "Une âme en colère",
+      "Il était une fois dans l’Ouest",
+      "La bénédiction de Foluk"
+    ],
+    "related_achievements": [
+      "Bleu Turquoise"
+    ]
   },
   {
     "id": 27,
@@ -603,8 +913,12 @@
       "Finir Farm Blérice de Mission solution",
       "\"Mission solution\""
     ],
-    "related_quests": [],
-    "related_achievements": []
+    "related_quests": [
+      "Mission Solution"
+    ],
+    "related_achievements": [
+      "L'Âme de Glace"
+    ]
   },
   {
     "id": 28,
@@ -630,8 +944,28 @@
       "\"Un pouvoir mérydique\"",
       "S'ARRÊTER DEVANT L'OUGAH."
     ],
-    "related_quests": [],
-    "related_achievements": []
+    "related_quests": [
+      "Barnabé dans l’espace",
+      "La colère des dieux",
+      "Chaque chose en son temps.",
+      "Aux frontières du réel.",
+      "Ce sera mieux avant.",
+      "Cauchemars prémonitoires.",
+      "Partie de chasse.",
+      "Quatre contre un.",
+      "Rêves translucides.",
+      "Veilleur sous surveillance.",
+      "La source de tous les maux.",
+      "Les sentiers de la guerre.",
+      "Les quatre volontés.",
+      "Les racines du mal.",
+      "Un pouvoir mérydique."
+    ],
+    "related_achievements": [
+      "Eliocalypse : Résonance",
+      "L'Avenir du futur",
+      "Je suis malade, complètement malade"
+    ]
   },
   {
     "id": 29,
@@ -645,8 +979,12 @@
       "Finir la quête.",
       "\"Les derniers d'entre nous\""
     ],
-    "related_quests": [],
-    "related_achievements": []
+    "related_quests": [
+      "Les derniers d'entre nous."
+    ],
+    "related_achievements": [
+      "L’arbre qui cache la forêt"
+    ]
   },
   {
     "id": 30,
@@ -683,8 +1021,13 @@
       "Terminer la série de quête",
       "Mississitude, combat un peu complexe"
     ],
-    "related_quests": [],
-    "related_achievements": []
+    "related_quests": [
+      "La dernière pierre.",
+      "Les coûts du sort."
+    ],
+    "related_achievements": [
+      "Quatre sur Six"
+    ]
   },
   {
     "id": 31,
@@ -697,8 +1040,16 @@
     "notes": [
       "S'arreter au fléau de burin dès qu'on rencontre Volkaragnar"
     ],
-    "related_quests": [],
-    "related_achievements": []
+    "related_quests": [
+      "Ne tirez pas sur le messager.",
+      "À la rescousse des magypus.",
+      "Dernier contact.",
+      "La voix des morts.",
+      "Le fléau de Burin."
+    ],
+    "related_achievements": [
+      "La Fratrie des oubliés"
+    ]
   },
   {
     "id": 32,
@@ -712,8 +1063,14 @@
       "Necessaire pour ébène. S'arréter pour drop zone missiz",
       "\"les ennemis des mes ennemis sont mes ennemis\""
     ],
-    "related_quests": [],
-    "related_achievements": []
+    "related_quests": [
+      "Frappez, ami, et entrez.",
+      "De Brikke et de Brokke",
+      "Les ennemis de mes ennemis sont mes ennemis"
+    ],
+    "related_achievements": [
+      "Là-bas sous la montagne"
+    ]
   },
   {
     "id": 33,
@@ -726,8 +1083,12 @@
     "notes": [
       "S'arreter au drop des sacrifices. Si possible lier le drop aux salles des donjons Missiz, Tal Kasha."
     ],
-    "related_quests": [],
-    "related_achievements": []
+    "related_quests": [
+      "L'arme fatale."
+    ],
+    "related_achievements": [
+      "L'armée des morts"
+    ]
   },
   {
     "id": 34,
@@ -740,8 +1101,12 @@
     "notes": [
       "Continuer le succès l'Âme de Glace jusqu'au Nileza"
     ],
-    "related_quests": [],
-    "related_achievements": []
+    "related_quests": [
+      "Chaud et froid."
+    ],
+    "related_achievements": [
+      "L'Âme de glace"
+    ]
   },
   {
     "id": 35,
@@ -768,8 +1133,27 @@
       "Ne pas rentrer.",
       "Ali 86 \"L'ascension de Qu'Tan\" : Oeuf d'araignée + Qutan. Ali 93 \"Je panse donc j'essuie\" : Combat."
     ],
-    "related_quests": [],
-    "related_achievements": []
+    "related_quests": [
+      "Gelé à pierre fendre.",
+      "L’ascension de Qu'Tan.",
+      "Il ne faut pas se fier aux apparences.",
+      "On se calme.",
+      "Tout est bien qui finit mal.",
+      "Ça fait froid dans le dos.",
+      "Cambriolage à durée déterminée.",
+      "C'est toujours dur le matin.",
+      "Je panse donc j'essuie.",
+      "L'aube des morts-vivants.",
+      "Un chemin tout tracé.",
+      "Enigma.",
+      "À glacer le sang.",
+      "À l'ombre des murs.",
+      "Fée d'hiver."
+    ],
+    "related_achievements": [
+      "Colonel Chachabert",
+      "Travail d'intérêt général"
+    ]
   },
   {
     "id": 36,
@@ -783,8 +1167,15 @@
       "S'arrêter au moment de rencontrer le Roi Dazak.",
       "Ne pas commencer le donjon."
     ],
-    "related_quests": [],
-    "related_achievements": []
+    "related_quests": [
+      "De Brikke et de Brokke.",
+      "Les Ninsoumis.",
+      "La bible des rancunes.",
+      "Les ennemis de mes ennemis sont mes ennemis."
+    ],
+    "related_achievements": [
+      "La-bas sous la montagne"
+    ]
   },
   {
     "id": 37,
@@ -812,8 +1203,28 @@
       "\"Une dernière volonté\"",
       "Les risques du métier à lancer avant Belladonne"
     ],
-    "related_quests": [],
-    "related_achievements": []
+    "related_quests": [
+      "Dis, scierie ?",
+      "Colonie de vaillance.",
+      "Dans la gueule du Trankilou.",
+      "Association de fureteurs.",
+      "La complote des P.O.M.S.",
+      "Un événement inattendu.",
+      "L'île maudite.",
+      "Chercher un Marteau-Aigri dans une galerie d'Ereboria.",
+      "La fin des maningances.",
+      "Les risques du métier",
+      "La sorcière exilée.",
+      "La graine de la révolte.",
+      "Par l'héritage qui vous lie.",
+      "Une dernière volonté."
+    ],
+    "related_achievements": [
+      "L'enfant regardait tomber la neige",
+      "Un clan hétéroclite",
+      "Conseiller en patrimoine",
+      "Le bouquet final"
+    ]
   },
   {
     "id": 38,
@@ -844,8 +1255,19 @@
       "\"De l'encre spectaculaire\"",
       "RESSOURCES NEKINEKO"
     ],
-    "related_quests": [],
-    "related_achievements": []
+    "related_quests": [
+      "Deux souffles, une inspiration.",
+      "En ce jardin qui nous unit.",
+      "Quand l'éveil n'est qu'un songe",
+      "Par ce serment s’écrit le monde.",
+      "De l'encre spectaculaire",
+      "Une bien étrange prophétie",
+      "Si loin, si proches",
+      "Le dernier rempart"
+    ],
+    "related_achievements": [
+      "Un rêve en clair-obscur"
+    ]
   },
   {
     "id": 39,
@@ -858,8 +1280,12 @@
     "notes": [
       "S'arreter à Ilyzaelle"
     ],
-    "related_quests": [],
-    "related_achievements": []
+    "related_quests": [
+      "Une dernière volonté."
+    ],
+    "related_achievements": [
+      "Conseiller en patrimoine"
+    ]
   },
   {
     "id": 40,
@@ -908,8 +1334,31 @@
       "Continuer jusqu'à l'étape de songe de",
       "\"Prise de conscience\""
     ],
-    "related_quests": [],
-    "related_achievements": []
+    "related_quests": [
+      "Le navire aux esclaves.",
+      "Briser ses chaines.",
+      "Une boite pour les asservir tous.",
+      "Le vent se lève.",
+      "Tournent les vents.",
+      "Avis de tempête.",
+      "Les racines du mal.",
+      "Un pouvoir mérydique.",
+      "Mort et renouveau.",
+      "Le jour le plus long.",
+      "Au-delà de la gloire.",
+      "Voyage au bout de l'Externam.",
+      "Les quatres volontés",
+      "La garde meurt mais ne se rend pas",
+      "L'avis de la Mort.",
+      "La guerre de Cania n'aura pas lieu",
+      "Prise de conscience"
+    ],
+    "related_achievements": [
+      "Prisonniers de la mer",
+      "Jugement dernier",
+      "Je suis malade, complétement malade",
+      "La guerre éternelle"
+    ]
   },
   {
     "id": 41,
@@ -927,8 +1376,15 @@
     "notes": [
       "Finir la série de quête"
     ],
-    "related_quests": [],
-    "related_achievements": []
+    "related_quests": [
+      "Les risques du métier.",
+      "Pour que la flamme vacille.",
+      "L'heure des adieux."
+    ],
+    "related_achievements": [
+      "Le bouquet final",
+      "Conseiller en patrimoine"
+    ]
   },
   {
     "id": 42,
@@ -943,8 +1399,12 @@
       "\"Le poid de son regard\"",
       "\"Prise de conscience\""
     ],
-    "related_quests": [],
-    "related_achievements": []
+    "related_quests": [
+      "Le poid de son regard"
+    ],
+    "related_achievements": [
+      "Démons et merveilles"
+    ]
   },
   {
     "id": 43,
@@ -970,7 +1430,11 @@
     "notes": [
       "S'arreter après les songes"
     ],
-    "related_quests": [],
+    "related_quests": [
+      "L'épée du rocher.",
+      "Le forgeur de légende.",
+      "Jusqu'au bout du rêve."
+    ],
     "related_achievements": []
   },
   {
@@ -987,8 +1451,13 @@
       "+ Finir",
       "\"Prise de conscience\""
     ],
-    "related_quests": [],
-    "related_achievements": []
+    "related_quests": [
+      "Gobstination d'un Grobelin.",
+      "Cultures et turpitudes."
+    ],
+    "related_achievements": [
+      "L'arbre qui cache la forêt"
+    ]
   },
   {
     "id": 45,
@@ -1006,7 +1475,11 @@
     "notes": [
       "Pre-recquis pour Dom de Pin"
     ],
-    "related_quests": [],
+    "related_quests": [
+      "Toute possession dépossède.",
+      "Le chant du Pandamonium.",
+      "Le début de la fin."
+    ],
     "related_achievements": []
   },
   {
@@ -1025,8 +1498,16 @@
     "notes": [
       "Jusqu'aux totem de Maimane"
     ],
-    "related_quests": [],
-    "related_achievements": []
+    "related_quests": [
+      "Le poid de son regard",
+      "La danse de la dissonance.",
+      "Descendre aux cendres.",
+      "Un héritage tourmenté.",
+      "Les totems de maimane"
+    ],
+    "related_achievements": [
+      "Eliocalypse Reminiscence"
+    ]
   },
   {
     "id": 47,
@@ -1086,8 +1567,33 @@
       "S'arreter AVANT le Nidas",
       "OPTI QUETE FARM"
     ],
-    "related_quests": [],
-    "related_achievements": []
+    "related_quests": [
+      "La garde meurt mais ne se rend pas",
+      "À plus dans l'muldobus.",
+      "Frais de porc inclus.",
+      "Il a fui, il a tout compris.",
+      "La valse des manuels.",
+      "Nos amies les bêtes.",
+      "Shyriiwook.",
+      "À armes égales.",
+      "La pêche aux infos",
+      "Il y a de l'électricité dans l'eau.",
+      "Topo le petite robot.",
+      "Piège de crystal.",
+      "Koffrologie.",
+      "Trésorphelinat.",
+      "Malladie.",
+      "Les grandes galeries",
+      "Espionnage industriel",
+      "Le dragon Blanc",
+      "Examen de passage",
+      "Le pays gris."
+    ],
+    "related_achievements": [
+      "Chasse aux chasseurs",
+      "La mer en héritage",
+      "Blanc Ivoire"
+    ]
   },
   {
     "id": 49,
@@ -1124,8 +1630,19 @@
       "Dofus Ébène",
       "S'arreter devant Solar"
     ],
-    "related_quests": [],
-    "related_achievements": []
+    "related_quests": [
+      "Jusqu'au bout du rêve.",
+      "À la recherche de Crocoburio.",
+      "Le creuset de Mériana",
+      "Une douloureuse séparation",
+      "Le dragon noir",
+      "La vengeance du dernier empereur",
+      "L’oeuf de Crocabulia",
+      "Un nouvel héritier"
+    ],
+    "related_achievements": [
+      "Noir d'ébène"
+    ]
   },
   {
     "id": 50,
@@ -1143,8 +1660,12 @@
     "notes": [
       "Finir le Dofus"
     ],
-    "related_quests": [],
-    "related_achievements": []
+    "related_quests": [
+      "Les totems de maimane"
+    ],
+    "related_achievements": [
+      "Eliocalypse : Réminiscence"
+    ]
   },
   {
     "id": 51,
@@ -1168,8 +1689,12 @@
       "Commencer par le Sigil de Jiva (Farm Brulame) Puis Reset son alignement en Brakmarien.",
       "Faire également le Sigil de Sumens"
     ],
-    "related_quests": [],
-    "related_achievements": []
+    "related_quests": [
+      "Qui nous protège des protecteurs"
+    ],
+    "related_achievements": [
+      "Quêtes de Silvosse"
+    ]
   },
   {
     "id": 52,
@@ -1182,7 +1707,9 @@
     "notes": [
       "Finir le Dofus"
     ],
-    "related_quests": [],
+    "related_quests": [
+      "Un nouvel héritier"
+    ],
     "related_achievements": []
   },
   {
@@ -1213,8 +1740,18 @@
     "notes": [
       "Lors de \"Une voie de cristal\" ne pas refaire le Meno, parler au Pichon devant le donjon !"
     ],
-    "related_quests": [],
-    "related_achievements": []
+    "related_quests": [
+      "Casse en Enutrosor.",
+      "Nordalie",
+      "Le bonheur est dans le spray",
+      "Une voix de crystal.",
+      "Le mort dans l'âme.",
+      "Le guerrier noir.",
+      "Il est temps de mourir."
+    ],
+    "related_achievements": [
+      "Blanc Ivoire"
+    ]
   },
   {
     "id": 54,
@@ -1235,8 +1772,13 @@
       "Aller jusqu'au Comte dans",
       "\"Le givre des révélations\""
     ],
-    "related_quests": [],
-    "related_achievements": []
+    "related_quests": [
+      "Chaud et Froid",
+      "Le givre des révélations"
+    ],
+    "related_achievements": [
+      "L'âme de glace"
+    ]
   },
   {
     "id": 55,
@@ -1254,8 +1796,16 @@
       "\"Au détour d'un rêve perdu\"",
       "\"Entretemps une renaissance\""
     ],
-    "related_quests": [],
-    "related_achievements": []
+    "related_quests": [
+      "Dans la gueule du dragon",
+      "S'armer contre le destin",
+      "La fin ou le commencement",
+      "Au détour d'un rêve perdu",
+      "Entretemps une renaissance"
+    ],
+    "related_achievements": [
+      "Six sur Six"
+    ]
   },
   {
     "id": 56,
@@ -1275,8 +1825,13 @@
       "\"Qui nous protège des protecteurs\"",
       "Aller jusqu'à l'étape qui demande à récupérer le Dom de Pin"
     ],
-    "related_quests": [],
-    "related_achievements": []
+    "related_quests": [
+      "La bête au bois dormant",
+      "Qui nous protège des protecteurs"
+    ],
+    "related_achievements": [
+      "Quêtes de Silvosse"
+    ]
   },
   {
     "id": 57,
@@ -1309,7 +1864,11 @@
     ],
     "tags": [],
     "notes": [],
-    "related_quests": [],
-    "related_achievements": []
+    "related_quests": [
+      "Flovoraison."
+    ],
+    "related_achievements": [
+      "En attendant le printemps"
+    ]
   }
 ]

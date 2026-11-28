@@ -114,15 +114,6 @@
 </div>
 
 <style>
-	:global(html),
-	:global(body) {
-		margin: 0;
-		height: 100%;
-		background: transparent;
-		font-family: Inter, Avenir, Helvetica, Arial, sans-serif;
-		color: #f0f0f0;
-	}
-
 	.app {
 		display: flex;
 		flex-direction: column;
@@ -131,6 +122,8 @@
 		overflow: hidden;
 		background: rgba(20, 20, 24, 0.88);
 		border: 1px solid rgba(255, 255, 255, 0.08);
+		color: #f0f0f0;
+		font-family: Inter, Avenir, Helvetica, Arial, sans-serif;
 	}
 
 	.titlebar {
