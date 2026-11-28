@@ -57,15 +57,42 @@ se comporte bizarrement (position, drag), toujours vérifier les logs
 ## Test de l'UI native (pas le navigateur)
 
 Cette app est une fenêtre native (WebKitGTK), pas une page Chrome : les
-outils `mcp__claude-in-chrome__*` ne s'appliquent pas. Pour vérifier
-visuellement : `gnome-screenshot` + `wmctrl -a "RSA Overlay"` fonctionnent
-bien (lecture seule, sans risque). Pour simuler un clic/frappe avec
-`xdotool`, la machine de l'utilisateur a un setup **multi-écrans** où les
-coordonnées wmctrl/gnome-screenshot ne se correspondent pas simplement
-(un clic calculé à partir d'un screenshot a fini dans la fenêtre Dofus
-au lieu de l'overlay). Un second essai avec des coordonnées pourtant
-recalculées depuis un crop pixel-exact n'a pas non plus atteint sa cible.
-**Ne pas s'acharner à deviner des coordonnées** : pour toute vérification
-qui nécessite un clic précis (pas juste un screenshot), demander à
-l'utilisateur de cliquer lui-même plutôt que de risquer un clic perdu
-dans sa partie Dofus en cours.
+outils `mcp__claude-in-chrome__*` ne s'appliquent pas directement. Pour
+vérifier visuellement : `gnome-screenshot` + `wmctrl -a "RSA Overlay"`
+fonctionnent bien (lecture seule, sans risque). Pour simuler un clic natif
+avec `xdotool` sur la fenêtre elle-même, la machine de l'utilisateur a un
+setup **multi-écrans** où les coordonnées wmctrl/gnome-screenshot ne se
+correspondent pas simplement (un clic calculé à partir d'un screenshot a
+fini dans la fenêtre Dofus au lieu de l'overlay, une deuxième fois avec
+des coordonnées pourtant recalculées depuis un crop pixel-exact).
+
+**Solution qui marche bien** : pendant `npm run tauri dev`, le serveur Vite
+sous-jacent tourne sur `http://127.0.0.1:1420` — l'ouvrir dans un onglet
+Chrome normal permet d'utiliser tous les outils `mcp__claude-in-chrome__*`
+(clic, screenshot, lecture de page) de façon fiable, sans jamais toucher
+au bureau réel ni risquer un clic perdu dans la partie Dofus en cours.
+Limite : les appels aux API Tauri (store, fenêtre, opener) échouent
+silencieusement dans ce contexte (pas de pont IPC Tauri), donc la
+persistance et `getCurrentWindow()` ne sont pas testables ainsi — mais
+tout le reste (rendu, navigation, interactions, logique réactive) l'est.
+Pour tester la persistance réelle ou le comportement de la fenêtre native,
+revenir à `gnome-screenshot`/`wmctrl`, et pour un clic précis sur la
+fenêtre native elle-même, demander à l'utilisateur de cliquer plutôt que
+deviner des coordonnées.
+
+## Extraction de texte web (scraping)
+
+Pour extraire du texte d'une page tierce à copier tel quel (ex: guides
+Ganymede), **toujours utiliser `javascript_tool` avec `element.innerText`**,
+jamais `read_page` (arbre d'accessibilité) : ce dernier ne respecte pas
+l'ordre de lecture visuel sur certains sites et produit du texte dans le
+désordre (vécu sur ganymede-app.com). `read_page` reste bon pour explorer
+la structure (trouver des refs, des boutons) mais pas pour du texte à
+afficher tel quel à l'utilisateur.
+
+`javascript_tool` tronque aussi silencieusement les réponses longues
+(~1000-1500 caractères, signalé seulement par `[TRUNCATED]` dans le texte
+retourné, pas une erreur) : toujours récupérer un seul élément à la fois
+(éviter `JSON.stringify` sur un tableau de plusieurs objets volumineux),
+et vérifier l'absence de `[TRUNCATED]` dans chaque réponse avant de s'en
+servir.

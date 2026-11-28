@@ -46,3 +46,24 @@ export interface DungeonGroup {
 export function dungeonKey(pathOrName: string): string {
 	return `dungeon:${pathOrName}`;
 }
+
+export interface MicroStep {
+	order: number;
+	ganymedeStepNumber: number;
+	coords: string | null;
+	zone: string | null;
+	text: string;
+	checklist: string[];
+}
+
+export interface SourceGuide {
+	name: string;
+	url: string;
+	author: string;
+}
+
+export interface DetailedRouteStep {
+	routeStepId: number;
+	sourceGuide: SourceGuide;
+	microSteps: MicroStep[];
+}

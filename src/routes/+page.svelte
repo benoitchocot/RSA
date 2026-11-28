@@ -8,14 +8,21 @@
 	import { initWindowState } from '$lib/windowState';
 	import { buildDungeonGroups } from '$lib/dungeonGroups';
 	import { matches } from '$lib/search';
-	import type { PreparationItem, ProgressState, Step } from '$lib/types';
+	import type { DetailedRouteStep, PreparationItem, ProgressState, Step } from '$lib/types';
 	import { dungeonKey } from '$lib/types';
 	import routeData from '$lib/data/route.json';
 	import preparationData from '$lib/data/preparation.json';
+	import ocreAmbreStep10 from '$lib/data/pilot/ocre-ambre-step10.json';
+	import ocreAmbreStep16 from '$lib/data/pilot/ocre-ambre-step16.json';
 
 	const route = routeData as unknown as Step[];
 	const preparation = preparationData as unknown as PreparationItem[];
 	const dungeonGroups = buildDungeonGroups(route);
+
+	const pilotDetails = [ocreAmbreStep10, ocreAmbreStep16] as unknown as DetailedRouteStep[];
+	const detailsByStepId: Record<number, DetailedRouteStep> = Object.fromEntries(
+		pilotDetails.map((d) => [d.routeStepId, d])
+	);
 
 	type TabId = 'route' | 'preparation' | 'donjons';
 
@@ -91,7 +98,13 @@
 
 	<main class="content">
 		{#if activeTab === 'route'}
-			<StepList steps={filteredRoute} category="route" done={progress.done} ontoggle={toggle} />
+			<StepList
+				steps={filteredRoute}
+				category="route"
+				done={progress.done}
+				ontoggle={toggle}
+				{detailsByStepId}
+			/>
 		{:else if activeTab === 'preparation'}
 			<PreparationList items={filteredPreparation} done={progress.done} ontoggle={toggle} />
 		{:else}

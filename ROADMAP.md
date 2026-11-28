@@ -100,6 +100,72 @@ l'app native (pas juste un screenshot en lecture seule), privilégier une
 confirmation manuelle rapide par l'utilisateur plutôt que de re-deviner
 des coordonnées à l'aveugle.
 
+## Phase 5 — Détail pas-à-pas façon Ganymede (en cours, 2026-11-28)
+
+Changement de direction majeur demandé par l'utilisateur : les étapes de
+route actuelles (une ligne résumée) ne suffisent pas, il veut le même
+niveau de détail qu'un guide Ganymede (chaque micro-étape, coordonnées,
+texte complet) pour ne jamais avoir à sortir de l'app.
+
+Découverte clé : Ganymede a un catalogue de ~90 guides "GP" (Guide
+Principal) qui forment un parcours complet niveau 1-200, chaînés par
+prérequis jusqu'au Dofus Sylvestre (`GP87`). Un guide GP correspond
+souvent exactement à une zone de notre route (ex: `GP7 Ocre d'Ambre` =
+notre zone "Dofus Ocre d'Ambre"). Mais la branche de prérequis complète
+pour Sylvestre représente ~40 guides et plusieurs milliers de micro-étapes
+("Étape") individuelles — un vrai projet de récupération de contenu, pas
+un ajustement cosmétique.
+
+Décision : approche pilote avant généralisation.
+
+- [x] Modèle de données étendu : `MicroStep`, `SourceGuide`,
+      `DetailedRouteStep` dans `src/lib/types.ts`
+- [x] Composant `DetailedStepView.svelte` : mode lecture façon Ganymede
+      (une micro-étape à la fois, barre de progression, précédent/suivant,
+      cases à cocher par micro-étape, bouton « marquer fait et suivant »,
+      attribution de la source avec lien ouvert dans le navigateur système
+      via `@tauri-apps/plugin-opener`)
+- [x] Intégré dans `StepList.svelte` : bouton « Voir le détail pas-à-pas »
+      visible seulement si des données détaillées existent pour l'étape
+- [x] **Pilote terminé et vérifié** : extraction propre du guide
+      `[GP7] Ocre d'Ambre` (ganymede-app.com/guides/104, auteur Supa) pour
+      nos étapes de route 10 (micro-étapes Ganymede 1-18) et 16
+      (micro-étapes 19-25) → `src/lib/data/pilot/ocre-ambre-step10.json`
+      et `ocre-ambre-step16.json`. Branché dans `+page.svelte`
+      (`detailsByStepId`) et testé visuellement (navigation
+      Précédente/Suivante, marquer fait et avancer, attribution de source)
+- [x] **Bug trouvé et corrigé** : la 1ʳᵉ extraction (via `read_page`, arbre
+      d'accessibilité) produisait du texte dans le désordre ("Il est
+      d'être pour le guide mais il faut être pour le . conseillé niveau
+      40..."). Re-extrait avec `javascript_tool` + `element.innerText`
+      (ordre de lecture DOM réel, correct). **Leçon pour la suite** :
+      toujours utiliser `innerText` via `javascript_tool`, jamais
+      `read_page`, pour extraire du texte de contenu à afficher tel quel
+- [x] **Bug trouvé et corrigé** : le bouton « Marquer fait et suivant » ne
+      faisait pas avancer à l'étape suivante (lecture de l'état `done`
+      après le toggle au lieu d'avant, dans `DetailedStepView.svelte`)
+- [x] **Note technique** : `javascript_tool` tronque silencieusement les
+      réponses longues (~1000-1500 caractères) sans le signaler autrement
+      que par `[TRUNCATED]` dans le texte — toujours récupérer un seul
+      élément à la fois (pas de `JSON.stringify` combiné sur plusieurs
+      objets), et vérifier l'absence de `[TRUNCATED]`
+- [x] **Méthode de vérification UI trouvée** : plutôt que de cliquer à
+      l'aveugle sur la fenêtre native (risqué, cf. incident précédent),
+      ouvrir `http://127.0.0.1:1420` (le serveur Vite sous-jacent) dans un
+      onglet Chrome normal pendant `npm run tauri dev` → interactions
+      fiables via les outils Chrome, sans toucher au bureau réel. Les
+      appels Tauri (store, fenêtre) échouent silencieusement dans ce
+      contexte mais le rendu/logique UI reste testable
+- [ ] Généraliser aux ~40 guides restants (par vagues, en tâches en
+      arrière-plan, sur plusieurs sessions) — pas commencé, en attente de
+      validation du pilote par l'utilisateur
+- [ ] Récupérer `related_quests` pour toutes les étapes de route (vide
+      actuellement) pour pouvoir faire le matching étape↔guide Ganymede
+      automatiquement plutôt qu'au cas par cas
+
+Note usage : contenu Ganymede copié à usage strictement personnel/local
+(pas de republication), avec attribution conservée (auteur + lien source).
+
 ## Idées pour plus tard (hors scope immédiat)
 
 - [ ] Coordonnées de carte (x,y) par étape façon Ganymede

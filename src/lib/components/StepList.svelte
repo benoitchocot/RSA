@@ -1,20 +1,24 @@
 <script lang="ts">
-	import type { Step, StepCategory } from '$lib/types';
+	import type { DetailedRouteStep, Step, StepCategory } from '$lib/types';
 	import { dungeonKey } from '$lib/types';
+	import DetailedStepView from './DetailedStepView.svelte';
 
 	let {
 		steps,
 		category,
 		done,
-		ontoggle
+		ontoggle,
+		detailsByStepId = {}
 	}: {
 		steps: Step[];
 		category: StepCategory;
 		done: Record<string, boolean>;
 		ontoggle: (key: string) => void;
+		detailsByStepId?: Record<number, DetailedRouteStep>;
 	} = $props();
 
 	let expanded = $state<Set<number>>(new Set());
+	let detailedOpen = $state<Set<number>>(new Set());
 
 	function keyOf(step: Step): string {
 		return `${category}:${step.id}`;
@@ -28,6 +32,16 @@
 			next.add(id);
 		}
 		expanded = next;
+	}
+
+	function toggleDetailed(id: number) {
+		const next = new Set(detailedOpen);
+		if (next.has(id)) {
+			next.delete(id);
+		} else {
+			next.add(id);
+		}
+		detailedOpen = next;
 	}
 </script>
 
@@ -61,6 +75,16 @@
 
 			{#if isOpen}
 				<div class="step-details">
+					{#if detailsByStepId[step.id]}
+						<button class="detail-toggle" onclick={() => toggleDetailed(step.id)}>
+							{detailedOpen.has(step.id)
+								? '▲ Masquer le détail pas-à-pas'
+								: '📖 Voir le détail pas-à-pas (Ganymede)'}
+						</button>
+						{#if detailedOpen.has(step.id)}
+							<DetailedStepView detail={detailsByStepId[step.id]} {done} {ontoggle} />
+						{/if}
+					{/if}
 					{#each step.notes as note}
 						<p class="note">{note}</p>
 					{/each}
@@ -218,6 +242,17 @@
 	.note {
 		margin: 0;
 		opacity: 0.9;
+	}
+
+	.detail-toggle {
+		align-self: flex-start;
+		background: rgba(110, 170, 255, 0.15);
+		border: 1px solid rgba(110, 170, 255, 0.3);
+		border-radius: 6px;
+		color: inherit;
+		padding: 0.3rem 0.55rem;
+		font-size: 0.78rem;
+		cursor: pointer;
 	}
 
 	.detail-group h4 {

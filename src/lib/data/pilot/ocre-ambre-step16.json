@@ -1,0 +1,97 @@
+{
+  "routeStepId": 16,
+  "sourceGuide": {
+    "name": "[GP7] Ocre d'Ambre",
+    "url": "https://ganymede-app.com/guides/104",
+    "author": "Supa"
+  },
+  "microSteps": [
+    {
+      "order": 1,
+      "ganymedeStepNumber": 19,
+      "coords": "[26,-30]",
+      "zone": null,
+      "text": "Placez vous sur l'une des cases autour de la lumière ci-dessous :\n\nExaminer la Lumière dorée pour Toucher la lumière.\n\nEffectuez le donjon\nBambusaie de Damadrya\n.\n\nAttention ne sortez pas à la fin !\n\nAstuce :\n\n- Si vous faites d'autres quêtes en même temps validez les car la Lumière dorée vous fait sortir.\n\nParlez à Damadrya pour Retrouver peu à peu...\n\nPlacez vous comme avant sur une cellule adjacente à la Lumière dorée.\n\nExaminer la Lumière dorée pour Toucher la lumière.\n\nEnsuite allez en [-14,-59]\n\n1 map à gauche\n\n5 maps en haut",
+      "checklist": [
+        "1 map à gauche",
+        "5 maps en haut"
+      ]
+    },
+    {
+      "order": 2,
+      "ganymedeStepNumber": 20,
+      "coords": "[-14,-59]",
+      "zone": null,
+      "text": "Parlez au Trooll profanateur et Envoyer les trois monstres en Externam pour lancer un combat faisable à plusieurs.\n\nUne fois fini, parlez au Fantôme déraciné.\n\nPlacez vous sur une cellule adjacente à la Pousse de bambou comme ci-dessous :\n\nExaminer la Pousse de bambou pour Prendre délicatement...\n\nEnsuite allez en [24,-35]\n\nZaap du Village de Pandala\n\nSortez\n\n5 maps en haut\n\n4 maps à droite\n\n1 map en haut",
+      "checklist": [
+        "Zaap du Village de Pandala",
+        "Sortez",
+        "5 maps en haut",
+        "4 maps à droite",
+        "1 map en haut"
+      ]
+    },
+    {
+      "order": 3,
+      "ganymedeStepNumber": 21,
+      "coords": "[24,-35]",
+      "zone": null,
+      "text": "Cliquez sur la petite statue Pandawa comme à l'\nEtape 16.\n\nParlez à l'Âme renaissante.\n\nÉquipez l'\nAnneau Ocre\n dans vos équipements.\n\nDouble cliquez sur l'\nAmbre spirituel\n dans vos objets de quête.\n\nParlez à l'Esprit serein pour finir la quête\nRester planté là\n.\n\nContinuez de lui parler pour lancer la quête\nPas de fumée sans feu\n.\n\nAstuces :\n\n- Il faut être niveau 130 pour lancer la quête.\n\n- Pensez à rééquiper votre anneau habituel à partir de cette étape.\n\nEnsuite allez en [-4,15]\n\nZaap du Bord de la forêt maléfique\n\n4 maps à gauche\n\n2 maps en bas\n\n1 map à droite",
+      "checklist": [
+        "Zaap du Bord de la forêt maléfique",
+        "4 maps à gauche",
+        "2 maps en bas",
+        "1 map à droite"
+      ]
+    },
+    {
+      "order": 4,
+      "ganymedeStepNumber": 22,
+      "coords": "[-4,15]",
+      "zone": null,
+      "text": "Parlez à Hell Mina pour lancer la quête\nArrête-la si tu peux\n.\n\nAstuces :\n\n- Cette quête est présente dans le guide\n[GP38] Forêt Maléfique et ses secrets de l'étape 19 à l'étape 27.\n\n- Reprenez ce guide quand vous êtes sur la map de sortie du donjon\nTertre du long sommeil\n.\n\nParlez à Karnhell et Tendre votre main sans crainte puis Ramasser une pierre moussue et la jeter hors de la salle.\n\nDouble cliquez sur l'\nEnchanterelle\n.\n\n\nAstuces :\n\n- L'\nEnchanterelle\n est drop à l'étape 27 du guide\nForêt Maléfique et ses secrets.\n\n- Si le Sceau de Terrakourial n'apparaît pas après utilisation de l'\nEnchanterelle\n, faites une déco-reco.\n\nParlez au Sceau de Terrakourial et Tenter d'étouffer le feu... pour lancer un combat seul.\n\nUne fois fini, reparlez lui pour Constater que la chaleur...\n\nEnsuite allez en [-6,18]\n\nSortez du donjon\n\n3 maps à gauche\n\n1 map en haut",
+      "checklist": [
+        "Sortez du donjon",
+        "3 maps à gauche",
+        "1 map en haut"
+      ]
+    },
+    {
+      "order": 5,
+      "ganymedeStepNumber": 23,
+      "coords": "[-6,18]",
+      "zone": null,
+      "text": "Entrez dans la maison.\n\nPlacez vous sur la case face au mur comme ci-dessous pour lancer un combat seul :\n\nAstuces :\n\n- Le\nPantin des Blairouiche\n est invulnérable.\n\n- Il invoque une copie de lui même qui possède moins de vie.\n\n- Taper au cac vous renverra énormément de dégâts mais le rendra vulnérable pour 1 tour.\n\n- Utilisez une invocation comme le\nChafer\n ou l'\nArakne\n pour taper au CAC la copie.\n\n- Sinon utilisez flammèche ou des boucliers/invulnérabilités pour limiter le renvoi de dégât.\n\nUne fois fini, descendez les escaliers.\n\nCliquez sur la flamme froide au centre de la carte.\n\nParlez à l'Esprit boutefeu et Demander à la créature quel est cet endroit pour finir la quête\nPas de fumée sans feu\n.\n\nContinuez de lui parler pour lancer la quête\nQuand les esprits s'échauffent\n.\n\nAstuce :\n\n- Il faut être niveau 150 pour lancer la quête.\n\nCliquez sur la caisse pour sortir.\n\nEnsuite allez en [-77,-67]\n\nRessortez\n\nZaap du Village enseveli\n\n1 map à gauche\n\n6 maps en bas\n\n1 map à droite",
+      "checklist": [
+        "Ressortez",
+        "Zaap du Village enseveli",
+        "1 map à gauche",
+        "6 maps en bas",
+        "1 map à droite"
+      ]
+    },
+    {
+      "order": 6,
+      "ganymedeStepNumber": 24,
+      "coords": "[-77,-67]",
+      "zone": null,
+      "text": "Parlez à l'Esprit boutefeu et Marchander pour qu'il cesse... puis Constater que les créatures... pour lancer un combat faisable à plusieurs.\n\nAstuce :\n\n- Choisissez de S'enfuir pour mettre à jour le combat sur les autres personnages avant de le lancer.\n\nUne fois fini, reparlez lui pour Dire à l'esprit qu'il a gagné dans le but de l'amadouer.\n\nEnsuite allez en [20,-27]\n\nZaap du Village de Pandala\n\nSortez\n\n2 maps en bas",
+      "checklist": [
+        "Zaap du Village de Pandala",
+        "Sortez",
+        "2 maps en bas"
+      ]
+    },
+    {
+      "order": 7,
+      "ganymedeStepNumber": 25,
+      "coords": "[20,-27]",
+      "zone": null,
+      "text": "Entrez dans la maison de droite.\n\nParlez à Surivitna et Dire que vous avez un problème avec un esprit qui nourrit des flammes spectrales.\n\nVérifiez que vous avez 12\nDélice des Kitsous\n.\n\nEnsuite allez en [39,-44]\n\nZaap du Mont des Tombeaux\n\n1 map à gauche",
+      "checklist": [
+        "Zaap du Mont des Tombeaux",
+        "1 map à gauche"
+      ]
+    }
+  ]
+}

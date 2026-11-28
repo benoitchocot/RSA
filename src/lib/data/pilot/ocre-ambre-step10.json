@@ -1,0 +1,274 @@
+{
+  "routeStepId": 10,
+  "sourceGuide": {
+    "name": "[GP7] Ocre d'Ambre",
+    "url": "https://ganymede-app.com/guides/104",
+    "author": "Supa"
+  },
+  "microSteps": [
+    {
+      "order": 1,
+      "ganymedeStepNumber": 1,
+      "coords": "[-82,37]",
+      "zone": null,
+      "text": "Il est conseillé d'être niveau 40 pour commencer le guide mais il faut être niveau 160 pour le finir.\n\nCe guide couvre les 8 quêtes ci-dessous du succès : Ocre d'Ambre.\n\nLe Dofus et l'alchimiste\n\nLa raison du plus fort\n\nAprès lui, le déluge\n\nComme un corbac sur sa branche\n\nRester planté là\n\nPas de fumée sans feu\n\nQuand les esprits s'échauffent\n\nLe serment de l'ambre\n\nPrérequis :\n\nGuide\n[GP4] Mais où sont les dofus ?.\n\nSort : Capture d'âme qui s'obtient en parlant à l'Esprit volatile à la fin du donjon\nNid du Kwakwa\n.\n\nPrérequis pour la partie niveau 40 :\n\nLe nouveau monde\n et\nL'île des naufragés\n (Guide\nOtomaï 1).\n\nProtéger et sévir\n (Guide\nJusticiers et plus)\n\nAttention à la Bête !\n (Guide\n[GP1] Incarnam Astrub)\n\nPrérequis pour la partie niveau 150 :\nArrête-la si tu peux\n (Guide\nForêt Maléfique et ses secrets)",
+      "checklist": [
+        "Le Dofus et l'alchimiste",
+        "La raison du plus fort",
+        "Après lui, le déluge",
+        "Comme un corbac sur sa branche",
+        "Rester planté là",
+        "Pas de fumée sans feu",
+        "Quand les esprits s'échauffent",
+        "Le serment de l'ambre",
+        "Guide \n[GP4] Mais où sont les dofus ?.",
+        "Sort : Capture d'âme qui s'obtient en parlant à l'Esprit volatile à la fin du donjon \nNid du Kwakwa\n.",
+        "Le nouveau monde\n et \nL'île des naufragés\n (Guide \nOtomaï 1).",
+        "Protéger et sévir\n (Guide \nJusticiers et plus)",
+        "Attention à la Bête !\n (Guide \n[GP1] Incarnam Astrub)"
+      ]
+    },
+    {
+      "order": 2,
+      "ganymedeStepNumber": 2,
+      "coords": null,
+      "zone": null,
+      "text": "Prévoyez les ressources suivantes pour la partie niveau 90 :\n\nComme un corbac sur sa branche\n :\n\n30\nAmbre\n\n6\nAmbre d'Abraknyde\n\n6\nAmbre d'Abraknyde Sombre\n\n6\nMétaria jaune\n\n1\nSubstrat de Futaie\n\nPrévoyez les ressources suivantes pour la partie niveau 170 :\n\nQuand les esprits s'échauffent\n :\n\n12\nDélice des Kitsous\n\nEnsuite allez en [-6,-3]\n\nZaap du Village des Eleveurs\n\n6 maps à droite\n\n3 maps en haut\n\n1 map à droite\n\n2 maps en haut\n\n2 maps à droite\n\n1 map en bas\n\n1 map à droite",
+      "checklist": [
+        "30 \nAmbre",
+        "6 \nAmbre d'Abraknyde",
+        "6 \nAmbre d'Abraknyde Sombre",
+        "6 \nMétaria jaune",
+        "1 \nSubstrat de Futaie",
+        "12 \nDélice des Kitsous",
+        "Zaap du Village des Eleveurs",
+        "6 maps à droite",
+        "3 maps en haut",
+        "1 map à droite",
+        "2 maps en haut",
+        "2 maps à droite",
+        "1 map en bas",
+        "1 map à droite"
+      ]
+    },
+    {
+      "order": 3,
+      "ganymedeStepNumber": 3,
+      "coords": "[-6,-3]",
+      "zone": null,
+      "text": "Entrez dans la maison.\n\nParlez à Mériana et Parler du Dofus Ocre pour lancer la quête\nLe Dofus et l'alchimiste\n.\n\nAstuces :\n\n- Il faut être niveau 40 pour lancer la quête.\n\n- Pour continuer la quête, il faut avoir fait les quêtes\nLe nouveau monde\n et\nL'île des naufragés\n qui se trouvent dans le guide\nOtomaï 1.\n\nEnsuite allez en [-55,15] dans le Village de la Canopée :\n\nZaap du Village côtier\n\nOuvrez votre carte du monde en appuyant sur la touche \"M\".\n\nCliquez sur l'icone de globe en haut à gauche pour ouvrir le menu déroulant des zones.\n\nAllez dans la section Monde des Douze et défilez vers le bas puis cliquez sur Village de la Canopée.\n\nFaites un Double clic en [-54,16] pour vous rendre au Zaap du Village de la Canopée en autopilote afin de le mémoriser.\n\nFaites un Double clic en [-55,15] pour vous rendre devant la Maison d'Otomaï en autopilote.",
+      "checklist": [
+        "Zaap du Village côtier",
+        "Ouvrez votre carte du monde en appuyant sur la touche \"M\".",
+        "Cliquez sur l'icone de globe en haut à gauche pour ouvrir le menu déroulant des zones.",
+        "Allez dans la section Monde des Douze et défilez vers le bas puis cliquez sur Village de la Canopée.",
+        "Faites un Double clic en [-54,16] pour vous rendre au Zaap du Village de la Canopée en autopilote afin de le mémoriser.",
+        "Faites un Double clic en [-55,15] pour vous rendre devant la Maison d'Otomaï en autopilote."
+      ]
+    },
+    {
+      "order": 4,
+      "ganymedeStepNumber": 4,
+      "coords": "[-55,15]",
+      "zone": null,
+      "text": "CANOPEE\n\nEntrez dans la maison.\n\nParlez à Otomaï pour finir la quête\nLe Dofus et l'alchimiste\n.\n\nContinuez de lui parler et En savoir plus sur lui pour lancer les quêtes suivantes :\n\nL'éternelle moisson\n : Quête pour le\nDofus Ocre\n dans le guide\n[GP8] DOFUS OCRE.\n\nLa raison du plus fort\n : Quête pour la suite du succès.\n\nEnsuite allez en [-5,10]\n\nSortez\n\nZaap du Bord de la forêt maléfique\n\n5 maps en haut\n\nPortail des Bworks\n\n2 maps à gauche\n\n2 maps en bas\n\n1 map à gauche",
+      "checklist": [
+        "L'éternelle moisson\n : Quête pour le \nDofus Ocre\n dans le guide \n[GP8] DOFUS OCRE.",
+        "La raison du plus fort\n : Quête pour la suite du succès.",
+        "Sortez",
+        "Zaap du Bord de la forêt maléfique",
+        "5 maps en haut",
+        "Portail des Bworks",
+        "2 maps à gauche",
+        "2 maps en bas",
+        "1 map à gauche"
+      ]
+    },
+    {
+      "order": 5,
+      "ganymedeStepNumber": 5,
+      "coords": "[-5,10]",
+      "zone": null,
+      "text": "Entrez dans la grotte en forme de crâne.\n\nAllez 1 map à gauche.\n\nParlez à Bworknroll pour Compatir brièvement et lui demander si des Bworks de la Forêt Maléfique se sont réfugiés ici.\n\nEnsuite allez en [-5,3]\n\nSortez de la grotte\n\n1 map à droite\n\n7 maps en haut\n\n1 map à gauche",
+      "checklist": [
+        "Sortez de la grotte",
+        "1 map à droite",
+        "7 maps en haut",
+        "1 map à gauche"
+      ]
+    },
+    {
+      "order": 6,
+      "ganymedeStepNumber": 6,
+      "coords": "[-5,3]",
+      "zone": null,
+      "text": "Effectuez le donjon\nAkadémie des Gobs\n.\n\nAttention ne sortez pas à la fin !\n\nParlez au Directeur Grunob (voir astuce) pour S'excuser de lui avoir... puis Prendre le document et quitter les lieux.\n\nDouble cliquez sur le\nCarnet de Jykel\n.\n\nAstuce :\n\n- Si vous faites aussi la quête\nDe joyeux petits arbres\n, choisissez de Lui souhaiter le bonjour... puis récupérez le\nPinceau dégarni\n dans l'armoire en haut à droite.\n\nPour la suite, il faut avoir fait les quêtes\nProtéger et sévir\n du guide\nJusticiers et plus et\nAttention à la Bête !\n du guide\n[GP1] Incarnam Astrub.\n\nEnsuite allez en [0,0]\n\nZaap du Village d'Amakna\n\n2 maps à droite",
+      "checklist": [
+        "Zaap du Village d'Amakna",
+        "2 maps à droite"
+      ]
+    },
+    {
+      "order": 7,
+      "ganymedeStepNumber": 7,
+      "coords": "[0,0]",
+      "zone": null,
+      "text": "Entrez dans le Kanojedo.\n\nDescendez les escaliers.\n\nParlez à Fléchette Mauve pour La suivre jusqu'à la base des Justiciers.\n\nAllez 2 maps à gauche.\n\nEnfin allez 1 map en bas.\n\nParlez à Bwodigardh pour Essayer de trouver Jykel pour décoincer la situation.\n\nEntrez dans la pièce en haut à droite.\n\nParlez à Jykel.\n\nReparlez à Bwodigardh pour lancer un combat seul.\n\nUne fois fini, reparlez lui.\n\nEnsuite parlez aux PNJ suivant dans l'ordre :\n\nJykel\n\nBwodigardh\n\nJykel\n\nEnsuite allez en [-5,10]\n\nSortez de la Base des Justiciers\n\nZaap du Bord de la forêt maléfique\n\n5 maps en haut\n\nPortail des Bworks\n\n2 maps à gauche\n\n2 maps en bas\n\n1 map à gauche",
+      "checklist": [
+        "Jykel",
+        "Bwodigardh",
+        "Jykel",
+        "Sortez de la Base des Justiciers",
+        "Zaap du Bord de la forêt maléfique",
+        "5 maps en haut",
+        "Portail des Bworks",
+        "2 maps à gauche",
+        "2 maps en bas",
+        "1 map à gauche"
+      ]
+    },
+    {
+      "order": 8,
+      "ganymedeStepNumber": 8,
+      "coords": "[-5,10]",
+      "zone": null,
+      "text": "Entrez dans le crâne.\n\nPrenez le passage à gauche.\n\nParlez à Bworknroll.\n\nDouble cliquez sur la\nPotion de Jykel\n dans vos objets de quête.\n\nUne fois téléporté, passez à l'étape suivante.",
+      "checklist": []
+    },
+    {
+      "order": 9,
+      "ganymedeStepNumber": 9,
+      "coords": "[-55,15]",
+      "zone": null,
+      "text": "Parlez à Jykel pour lancer un combat seul.\n\nUne fois fini, reparlez lui pour Boire la potion sans discuter.\n\nUne fois téléporté, reparlez lui pour finir la quête\nLa raison du plus fort\n.\n\nParlez à Otomaï et Annoncer à Otomaï que ses craintes... pour lancer la quête\nAprès lui, le déluge\n.\n\n\nEnsuite allez en [-59,15]\n\nRessortez\n\nZaap du Village côtier\n\nFaites un Double Clic en [-59,15] pour vous rendre devant la\nGrotte Hesque\n en autopilote.",
+      "checklist": [
+        "Ressortez",
+        "Zaap du Village côtier",
+        "Faites un Double Clic en [-59,15] pour vous rendre devant la \nGrotte Hesque\n en autopilote."
+      ]
+    },
+    {
+      "order": 10,
+      "ganymedeStepNumber": 10,
+      "coords": "[-59,15]",
+      "zone": null,
+      "text": "Effectuez le donjon\nGrotte Hesque\n.\n\nAttention ne sortez pas à la fin !\n\nCliquez sur le corail ci-dessous pour récupérer un\nAmbre antédiluvien\n :\n\nEquipez l'\nAnneau Ocre\n.\n\nDouble cliquez sur l'\nAmbre antédiluvien\n.\n\n\nEnsuite allez en [-5,-13]\n\nRessortez\n\nZaap de la Montagne des Craqueleurs\n\n1 map en haut\n\n1 map à gauche\n\n4 maps en haut\n\n1 map à droite",
+      "checklist": [
+        "Ressortez",
+        "Zaap de la Montagne des Craqueleurs",
+        "1 map en haut",
+        "1 map à gauche",
+        "4 maps en haut",
+        "1 map à droite"
+      ]
+    },
+    {
+      "order": 11,
+      "ganymedeStepNumber": 11,
+      "coords": "[-5,-13]",
+      "zone": null,
+      "text": "Entrez dans l'Atelier des forgemages.\n\nParlez à Hel Munster et Évoquer l'ambre enchanté pour finir la quête\nAprès lui, le déluge\n.\n\nContinuez de lui parler pour lancer la quête\nComme un corbac sur sa branche\n.\n\nAstuce :\n\n- Il faut être niveau 70 pour lancer la quête.\n\nEnsuite allez en [-9,-14]\n\nSortez\n\n3 maps à gauche\n\n2 maps en haut\n\n1 map à gauche\n\n1 map en bas",
+      "checklist": [
+        "Sortez",
+        "3 maps à gauche",
+        "2 maps en haut",
+        "1 map à gauche",
+        "1 map en bas"
+      ]
+    },
+    {
+      "order": 12,
+      "ganymedeStepNumber": 12,
+      "coords": "[-9,-14]",
+      "zone": null,
+      "text": "Parlez à Tronkny Baussope pour Dire que vous venez de la part...\n\nParlez à l'Abraknyde Ancestral pour lancer un combat seul.\n\nUne fois fini, reparlez lui et suivez les lignes de dialogues suivantes :\n\nFaire miroiter un Dofus.\n\nAccepter le marché.\n\nParlez à Tronkny Baussope pour sortir.\n\nEnsuite allez en [-6,-15]\n\n1 map à gauche\n\n1 maps en haut\n\n3 maps à droite\n\n1 map en bas\n\n1 map à droite\n\n1 map en haut",
+      "checklist": [
+        "Faire miroiter un Dofus.",
+        "Accepter le marché.",
+        "1 map à gauche",
+        "1 maps en haut",
+        "3 maps à droite",
+        "1 map en bas",
+        "1 map à droite",
+        "1 map en haut"
+      ]
+    },
+    {
+      "order": 13,
+      "ganymedeStepNumber": 13,
+      "coords": "[-6,-15]",
+      "zone": null,
+      "text": "Effectuez le donjon\nAntre de la Reine Nyée\n.\n\nVérifiez que vous avez les ressources suivantes :\n\n30\nAmbre\n\n6\nAmbre d'Abraknyde\n\n6\nAmbre d'Abraknyde Sombre\n\n6\nMétaria jaune\n\n1\nSubstrat de Futaie\n\nEnsuite allez en [-9,-14]\n\n1 map en bas\n\n1 map à gauche\n\n1 map en haut\n\n2 maps à gauche\n\n1 map en bas",
+      "checklist": [
+        "30 \nAmbre",
+        "6 \nAmbre d'Abraknyde",
+        "6 \nAmbre d'Abraknyde Sombre",
+        "6 \nMétaria jaune",
+        "1 \nSubstrat de Futaie",
+        "1 map en bas",
+        "1 map à gauche",
+        "1 map en haut",
+        "2 maps à gauche",
+        "1 map en bas"
+      ]
+    },
+    {
+      "order": 14,
+      "ganymedeStepNumber": 14,
+      "coords": "[-9,-14]",
+      "zone": null,
+      "text": "Parlez à Tronkny Baussope pour Demander à Tronkny de...\n\nParlez à l'Abraknyde Ancestral.\n\nUne fois téléporté, reparlez lui pour Attendre qu'il honore sa part du marché.\n\nCliquez sur l'Athanor sylvestre ci-dessous pour fabriquer l'\nAmbre enchanté\n :\n\nReparlez à l'Abraknyde Ancestral pour Montrer ce que... puis Se défendre... pour lancer un combat seul.\n\nAstuces :\n\n- Le combat peut être difficile selon votre équipement/niveau.\n\n- Il est conseillé d'équiper un\nDokoko\n et/ou un\nDofus Émeraude\n.\n\nUne fois fini, reparlez lui.\n\nÉquipez l'\nAnneau Ocre\n dans vos équipements.\n\nDouble cliquez sur l'\nAmbre enchanté\n dans vos objets de quête.\n\nAstuce :\n\n- Pensez à rééquiper votre anneau habituel une fois ceci fait.\n\nEnsuite allez en [-11,-13]\n\nRessortez\n\n2 maps à gauche\n\n1 map en bas",
+      "checklist": [
+        "Ressortez",
+        "2 maps à gauche",
+        "1 map en bas"
+      ]
+    },
+    {
+      "order": 15,
+      "ganymedeStepNumber": 15,
+      "coords": "[-11,-13]",
+      "zone": null,
+      "text": "Parlez à Silvosse puis Reconnaître sa voix et comprendre que... pour finir la quête\nComme un corbac sur sa branche\n.\n\nContinuez de lui parler pour lancer la quête\nRester planté là\n.\n\nAstuce :\n\n- Il faut être niveau 90 pour lancer la suite.\n\nEnsuite allez en [24,-35]\n\nZaap du Village de Pandala\n\nSortez\n\n5 maps en haut\n\n4 maps à droite\n\n1 map en haut",
+      "checklist": [
+        "Zaap du Village de Pandala",
+        "Sortez",
+        "5 maps en haut",
+        "4 maps à droite",
+        "1 map en haut"
+      ]
+    },
+    {
+      "order": 16,
+      "ganymedeStepNumber": 16,
+      "coords": "[24,-35]",
+      "zone": null,
+      "text": "Cliquez sur la petite statue Pandawa ci-dessous :\n\nParlez au Moskito agaçant pour lancer un combat de 3 vagues faisable à plusieurs.\n\nUne fois fini, recliquez sur la petite statue Pandawa.\n\nParlez à l'Esprit serein.\n\nPlacez vous sur l'une des cases autour de la lumière ci-dessous :\n\nExaminer la Lumière dorée pour Toucher la lumière.\n\n\nEnsuite allez en [24,-33]\n\n2 maps en bas",
+      "checklist": [
+        "2 maps en bas"
+      ]
+    },
+    {
+      "order": 17,
+      "ganymedeStepNumber": 17,
+      "coords": "[24,-33]",
+      "zone": null,
+      "text": "Placez vous sur l'une des cases autour de la lumière ci-dessous :\n\nExaminer la Lumière dorée pour Toucher la lumière.\n\nEnsuite allez en [25,-31]\n\n1 map à droite\n\n2 maps en bas",
+      "checklist": [
+        "1 map à droite",
+        "2 maps en bas"
+      ]
+    },
+    {
+      "order": 18,
+      "ganymedeStepNumber": 18,
+      "coords": "[25,-31]",
+      "zone": null,
+      "text": "Placez vous sur l'une des cases autour de la lumière ci-dessous :\n\nExaminer la Lumière dorée pour Toucher la lumière.\n\nEnsuite allez en [26,-30]\n\n1 map en bas\n\n1 map à droite",
+      "checklist": [
+        "1 map en bas",
+        "1 map à droite"
+      ]
+    }
+  ]
+}
