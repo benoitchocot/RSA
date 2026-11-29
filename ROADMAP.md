@@ -395,18 +395,41 @@ Décision : approche pilote avant généralisation.
       requise à l'étape Ganymede 84 (non trouvé dans la plage extraite) —
       probablement un prérequis déjà rempli à ce stade de la route, pas
       vérifié
-- [ ] **Piste précisée pour l'étape 56 (pas encore extraite)** : contrairement
-      à l'étape 51 (qui ne prenait que 2 sigils sur 11), la route 56 a
-      besoin du succès "Qui nous protège des protecteurs" COMPLET —
-      confirmé par l'étape Ganymede 95 de `[GP86]` qui referme la liste
-      des 11 sigils en faisant le donjon **Tour de Solar** (Sigil de
-      Djaul) et finit l'achievement. Volume restant à extraire : les 9
-      sigils non couverts par l'étape 51 (Silvosse, Ulgrude, Silouate,
-      Rosal, Hécate, Pouchecot, Raval, Brumaire, Djaul → étapes Ganymede
-      70 à 95, ~26 étapes), chacun avec son propre mini-farm (même
-      structure que les 5 farms de l'étape 44). Ensuite la route continue
-      probablement vers "La bête au bois dormant" dans un autre guide
-      (pas identifié) avant de rejoindre le Dom de Pin (`[GP85]`)
+- [x] **Étape 56 généralisée** : "Quêtes de Silvosse" (suite de l'étape 51
+      dans le même guide `[GP86]`), 28 micro-étapes (Ganymede 70-98, sans
+      l'étape 84 qui redonne le Sigil de Sumens déjà couvert par
+      `silvosse-step51.json`). Couvre les 8 derniers sigils (Silvosse,
+      Ulgrude, Silouate, Rosal, Hécate, Pouchecot, Raval, Brumaire — pas
+      9, Sumens étant déjà fait) puis la fabrication du Ménologium
+      (étapes 96-98).
+      **Découverte majeure pour la suite du projet** : l'achievement
+      complet "L'arbre qui cache la forêt" ne se termine PAS à l'étape 95
+      (fin des sigils) comme supposé, mais à l'étape **112** (toute fin du
+      guide, combat final contre Silvosse avec le Dofus Verdoyant), qui
+      enchaîne directement sur `[GP87] DOFUS SYLVESTRE : Etape 2` — c'est
+      littéralement la toute fin de la route Sylvestre. MAIS l'étape
+      Ganymede 99 (juste après notre point d'arrêt à 98) exige d'avoir
+      déjà équipé le **Dom de Pin**, qui est l'objectif de la route
+      **57** ("Récupérer le Dom de Pin") — donc la suite de ce guide
+      (étapes 99-112) ne peut être extraite comme simple continuation de
+      l'étape 56 : elle dépend de l'étape 57 et correspond probablement
+      en fait au contenu réel de l'étape **58** ("Récupérer le
+      Sylvestre", la toute dernière étape de la route).
+      **Confirmé** (vérifié route.json directement) : l'étape 58 a pour
+      `related_quests` exactement `["Flovoraison."]` et pour
+      `related_achievements` `["En attendant le printemps"]` — qui est le
+      sous-titre EXACT de `[GP87] DOFUS SYLVESTRE` dans le catalogue.
+      Donc : **GP86 étapes 99-112 + GP87 étapes 1-2 (guide entier, 2
+      étapes) = contenu de l'étape de route 58**, la toute dernière de la
+      route Rush Sylvestre. L'étape 57 ("Récupérer le Dom de Pin", donjon
+      Akadémie des Gobs) est séparée, guide `[GP85] Dom de Pin` (4 étapes,
+      prérequis Valonia 3 + Secret des Dofus Prologue — une chaîne de
+      prérequis encore plus en amont, probablement hors scope réaliste du
+      Rush). Pas extrait cette session (hors périmètre du mandat), mais
+      le chemin est maintenant entièrement balisé pour une prochaine
+      session : étape 58 est une extraction courte et autonome (guide
+      GP86 fin + GP87 en entier, ~16 étapes au total), à faire en
+      priorité vu sa valeur symbolique (la fin du Rush)
 - [x] **Étape 50 généralisée** : "Dofus Cauchemar", guide
       `[GP80] Dofus du Cauchemar`, https://ganymede-app.com/guides/2023,
       auteur Ganymede, 49 micro-étapes (Ganymede 1, puis 8 à 55). Les
