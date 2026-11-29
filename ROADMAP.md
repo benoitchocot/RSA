@@ -319,13 +319,42 @@ Décision : approche pilote avant généralisation.
       (lance une quête différente "Ancré dans nos âmes" dès l'étape 5) —
       elle appartient probablement à l'étape de route 44 qui la liste
       explicitement comme à finir
-- [ ] Généraliser aux ~23 guides restants (17/40 faits) — par vagues
+- [x] **Étape 52 généralisée** : "Dofus Ébène" (route id=52, quête "Un
+      nouvel héritier"), guide `[GP61] Dofus Ébène`,
+      https://ganymede-app.com/guides/705, auteur Mazette — étapes
+      Ganymede 131 à 142 (fin du guide, 142 étapes au total, 12
+      micro-étapes). Chevauchement repéré : l'étape Ganymede 134 fait le
+      donjon "Tour de Solar", qui est aussi un des deux donjons listés
+      pour l'étape de route 51 ("Quêtes de Silvosse") — probablement la
+      même progression physique, à vérifier quand l'étape 51 sera traitée
+      pour ne pas la refaire deux fois
+- [x] **Catalogue enrichi** : URLs de ~86 guides GP résolues d'un coup via
+      les liens de `https://ganymede-app.com/tree?view=list` (voir
+      `ganymede-catalog.json`) — plus besoin de chercher un guide par un
+      guide à chaque nouvelle zone, gain de temps important
+- [ ] **Piste non terminée (abandonnée faute de temps cette session)** :
+      "Valonia" (routes id=39 et 41) → guide `[GP77] VALONIA 3`,
+      https://ganymede-app.com/guides/2035, 79 étapes au total. Coupure
+      identifiée : route 39 = Ganymede 1-69 (s'arrête au donjon Belvédère
+      d'Ilyzaelle, étape 69, cohérent avec la note "S'arreter à
+      Ilyzaelle") ; route 41 = Ganymede 70-79 (reprend au Palais de Bonta).
+      Ce guide couvre bien les 2 achievements attendus ("Conseiller en
+      patrimoine" + "Le bouquet final"). Pas encore extrait (69+10 étapes,
+      gros guide) — la coupure est déjà déterminée, il ne reste qu'à
+      extraire le texte
+- [ ] **Piste non aboutie** : "Quêtes Necronyx" (route id=33, quête
+      "L'arme fatale", achievement "L'armée des morts") — guide Ganymede
+      non identifié après recherche dans GP60 (Royaume des Martegel) et
+      GP59 (Fratrie des Oubliés), aucun des deux ne contient ces termes.
+      À rechercher autrement (peut-être un guide communautaire non-GP, ou
+      un nom d'achievement différent de celui affiché par Dofusyelle)
+- [ ] Généraliser aux ~21 guides restants (18/40 faits) — par vagues
       sérialisées, sur plusieurs sessions. Rester attentif aux
       chevauchements inter-guides (Damadrya, Demeure des Esprits,
-      Korriandre...) et au fait qu'une même quête/zone peut être répartie
-      sur des étapes de route non contiguës — **toujours vérifier qu'une
-      quête "manquante" n'appartient pas à une étape de route PLUS LOIN
-      avant de l'ajouter quelque part**
+      Korriandre, Tour de Solar...) et au fait qu'une même quête/zone peut
+      être répartie sur des étapes de route non contiguës — **toujours
+      vérifier qu'une quête "manquante" n'appartient pas à une étape de
+      route PLUS LOIN avant de l'ajouter quelque part**
 - [x] **Étape 25 vérifiée, pas de contenu à produire** : "Quêtes de
       Silvosse" (route id=25) liste exactement les 2 mêmes quêtes que les
       étapes 11 et 29 ("L'art de la langue de bois", "Les derniers d'entre
