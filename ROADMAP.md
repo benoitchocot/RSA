@@ -548,18 +548,36 @@ Décision : approche pilote avant généralisation.
       la quête "Poison de scorbute pour la prison" attendue). Fin exacte à
       l'étape 146 (quête "Vengeance par procuration" terminée), juste
       avant que le guide n'enchaîne sur "La lettre anonyme" (étape de
-      route 12). Petit chevauchement de nom repéré : donjon "Domaine
-      Ancestral" (étape 144) porte le même nom que celui déjà utilisé pour
-      `silvosse-step11.json` — probablement 2 donjons distincts du même
-      nom générique (pas vérifié), à garder en tête
-- [ ] Généraliser aux ~12 guides restants (31/40 faits — reste surtout
-      Alignement Bonta id=12/21/24/35/47, Frigost id=4, Necronyx id=33,
-      Pandala 3, Ivoire, et la fin de route 57/58) — par vagues
-      sérialisées, sur plusieurs sessions. Rester attentif aux
-      chevauchements inter-guides (Damadrya, Demeure des Esprits,
-      Korriandre, Tour de Solar, Domaine Ancestral...) et au fait qu'une
-      même quête/zone peut être répartie sur des étapes de route non contiguës
-      — **toujours vérifier qu'une quête "manquante" n'appartient pas à
+      route 12). Donjon "Domaine Ancestral" (étape 144) : **élucidé**, pas
+      un homonyme — voir entrée dédiée plus bas (même donjon que
+      `silvosse-step11.json`, coordonnées identiques)
+- [x] **Alignement Bonta route id=12, partiellement généralisée (65
+      micro-étapes, Ganymede 147-228 sur le même guide `[GP9]`)** : couvre
+      13 des 36 quêtes attendues (jusqu'à "Dans la gueule du chacha"
+      incluse) + la 2e quête d'ordre (Œil Attentif, "Apprentissage : Espion
+      Silencieux", choisie car seule correspondant aux related_quests —
+      les 2 autres ordres de ce tier ne correspondent à aucune quête
+      attendue). Checklist laissée à `[]` partout pour ce fichier (volume),
+      le `text` complet reste la priorité et n'est jamais sacrifié.
+      **Point de reprise exact pour la suite de cette même étape** :
+      continuer à l'étape Ganymede 229 (juste après le lancement de
+      "Alimentaire mon cher"). **Question ouverte non résolue** : d'où
+      viennent "Apprentissage : Disciple de Silvosse" et "Apprentissage :
+      Chasseur de Renégats" (aussi dans les related_quests de cette
+      étape) ? Pas trouvées dans ce tier d'ordre (2e) — probablement liées
+      à la "première quête d'ordre" sautée à l'étape de route 7, ou à une
+      "troisième quête d'ordre" plus loin dans ce même guide (mentionnée à
+      l'étape 197) — à vérifier avant de considérer Bonta 7+12 réellement
+      complets sur le plan des quêtes d'ordre
+- [ ] Généraliser aux ~12 guides restants (31/40 faits, dont Bonta id=12
+      partiel — reste surtout la fin de Bonta id=12 + id=21/24/35/47,
+      Frigost id=4, Necronyx id=33, Pandala 3, Ivoire, et la fin de route
+      57/58) — par vagues sérialisées, sur plusieurs sessions. Rester
+      attentif aux chevauchements inter-guides (Damadrya, Demeure des
+      Esprits, Korriandre, Tour de Solar, Domaine Ancestral...) et au fait
+      qu'une même quête/zone peut être répartie sur des étapes de route
+      non contiguës — **toujours vérifier qu'une quête "manquante"
+      n'appartient pas à
       une étape de route PLUS LOIN avant de l'ajouter quelque part**
 - [x] **Élucidé : "Domaine Ancestral" n'est pas un homonyme, c'est le même
       donjon** (coordonnées identiques `[-9,-14]` dans `silvosse-step11.json`

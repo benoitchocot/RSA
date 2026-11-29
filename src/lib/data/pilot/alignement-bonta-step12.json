@@ -1,0 +1,597 @@
+{
+  "routeStepId": 12,
+  "sourceGuides": [
+    {
+      "name": "[GP9] Alignement Bontarien",
+      "url": "https://ganymede-app.com/guides/516",
+      "author": "Ganymede"
+    }
+  ],
+  "microSteps": [
+    {
+      "order": 1,
+      "ganymedeStepNumber": 147,
+      "coords": "[-36,-60]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans le Palais de Bonta.\n\nTraversez la première salle.\n\nPuis allez 1 map à droite.\n\nParlez à Danathor.\n\nEnsuite allez en [-33,-54] et passez à l'Etape 149.\n\nRessortez\n\n1 map à droite\n\nZaapi vers l'Atelier des tailleurs",
+      "checklist": []
+    },
+    {
+      "order": 2,
+      "ganymedeStepNumber": 149,
+      "coords": "[-33,-54]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans l'Atelier des tailleurs.\n\nParlez à Paro Cabanne pour Demander une prédiction sur les élections.\n\nEnsuite allez en [-16,-7]\n\nZaap du Village des Eleveurs\n\n7 maps en haut\n\n1 map à droite\n\n1 map en haut\n\n1 map à gauche",
+      "checklist": []
+    },
+    {
+      "order": 3,
+      "ganymedeStepNumber": 150,
+      "coords": "[-16,-7]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Cliquez sur la zone d'eau pour obtenir 1 Bave de Crapopo :\n\nEnsuite allez en [-22,12]\n\nZaap de la Route des Roulottes\n\n3 maps à droite",
+      "checklist": []
+    },
+    {
+      "order": 4,
+      "ganymedeStepNumber": 151,
+      "coords": "[-22,12]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans le chapiteau.\n\nEffectuez les 2 premières salles du donjon Chapiteau des Magik Riktus.\n\nVérifiez que vous avez drop une Poussière magik sur le Bozoteur.\n\nEnsuite allez en [-33,-54]\n\nRessortez\n\nZaap de Bonta\n\nZaapi vers l'Atelier des tailleurs",
+      "checklist": []
+    },
+    {
+      "order": 5,
+      "ganymedeStepNumber": 153,
+      "coords": "[-36,-60]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans le Palais de Bonta.\n\nTraversez la première salle.\n\nPuis allez 1 map à droite.\n\nParlez à Danathor pour finir la quête La lettre anonyme.\n\nReparlez lui pour lancer la quête Tabi t'a fleuri ?.\n\nEnsuite allez en [-34,-61] et passez à l'Etape 155.\n\nRessortez\n\n2 maps à droite\n\n1 map en haut\n\n[Note RSA : choix fait à l'étape 114 = \"empoisonné Rimaraf\", branche retenue en cohérence avec ce choix. Étapes alternatives 148, 152 (bis), 154 non incluses (autre branche).]",
+      "checklist": []
+    },
+    {
+      "order": 6,
+      "ganymedeStepNumber": 155,
+      "coords": "[-34,-61]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Grace Malcean.\n\nEnsuite allez en [-29,-54]\n\n1 map en bas\n\n1 map à gauche\n\nZaapi vers l'Atelier des alchimistes",
+      "checklist": []
+    },
+    {
+      "order": 7,
+      "ganymedeStepNumber": 156,
+      "coords": "[-29,-54]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans l'Atelier des alchimistes.\n\nParlez à Merlan l'Enchaîneur.\n\nVérifiez que vous avez un Gland.\n\nEnsuite allez en [-15,-59]\n\nZaap des Plaines Rocheuses\n\n12 maps en haut\n\n2 maps à droite",
+      "checklist": []
+    },
+    {
+      "order": 8,
+      "ganymedeStepNumber": 157,
+      "coords": "[-15,-59]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à l'écureuil miraculeux pour lui donner le Gland.\n\nEnsuite allez en [-34,-61]\n\nZaap de Bonta\n\nZaapi vers l'Hôtel de vente des cosmétiques\n\n1 map en haut\n\n1 map à droite",
+      "checklist": []
+    },
+    {
+      "order": 9,
+      "ganymedeStepNumber": 158,
+      "coords": "[-34,-61]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez au Tabi de Grace Malcean pour finir la quête Tabi t'a fleuri ?.\n\nEnsuite allez en [-32,-57]\n\n1 map en bas\n\n1 map à gauche\n\nZaapi vers la Milice",
+      "checklist": []
+    },
+    {
+      "order": 10,
+      "ganymedeStepNumber": 159,
+      "coords": "[-32,-57]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Amayiro pour lancer la quête Des badges pour la bonne cause.\n\nEnsuite allez en [-20,39]\n\nZaap de Brâkmar\n\nZaapi vers l'Atelier des pêcheurs\n\n2 maps à droite",
+      "checklist": []
+    },
+    {
+      "order": 11,
+      "ganymedeStepNumber": 160,
+      "coords": "[-20,39]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez au Membre de Commando Brâkmarien pour lancer un combat faisable à plusieurs.\n\nEnsuite allez en [-32,-57]\n\nZaap de Bonta\n\nZaapi vers la Milice",
+      "checklist": []
+    },
+    {
+      "order": 12,
+      "ganymedeStepNumber": 161,
+      "coords": "[-32,-57]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Amayiro pour finir la quête Des badges pour la bonne cause.\n\nReparlez lui pour lancer la quête Leçon de cuisine.\n\nSuivez le chemin ci-dessous :",
+      "checklist": []
+    },
+    {
+      "order": 13,
+      "ganymedeStepNumber": 162,
+      "coords": "[-32,-57]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Rei Nisuc.\n\nEnsuite allez en [31,8]\n\nZaap de la Plage de la Tortue\n\n4 maps à gauche\n\n4 maps en haut",
+      "checklist": []
+    },
+    {
+      "order": 14,
+      "ganymedeStepNumber": 163,
+      "coords": "[31,8]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Tuez 3 Trukikol pour drop 3 Boules de Trukikol à 100% de taux de drop.\n\nEnsuite allez en [35,12]\n\nZaap de la Plage de la Tortue",
+      "checklist": []
+    },
+    {
+      "order": 15,
+      "ganymedeStepNumber": 164,
+      "coords": "[35,12]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Allez drop 1 Cervelle de tortue à 50% sur les tortues dans la zone Plage de la Tortue.\n\nEnsuite vous avez 5 minutes pour allez en [-32,-57]\n\nZaap de Bonta\n\nZaapi vers la Milice",
+      "checklist": []
+    },
+    {
+      "order": 16,
+      "ganymedeStepNumber": 165,
+      "coords": "[-32,-57]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Suivez le chemin de l'Etape 161.\n\nParlez à Rei Nisuc pour finir la quête Leçon de cuisine.\n\nRevenez 2 maps en arrières.",
+      "checklist": []
+    },
+    {
+      "order": 17,
+      "ganymedeStepNumber": 166,
+      "coords": "[-32,-57]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Amayiro pour lancer la quête Ras le bol de Lenglad.\n\nEnsuite allez en [-35,-58]\n\nZaapi vers l'Hôtel de vente des cosmétiques\n\n2 maps en bas",
+      "checklist": []
+    },
+    {
+      "order": 18,
+      "ganymedeStepNumber": 167,
+      "coords": "[-35,-58]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à William Lenglad pour lancer un combat faisable à plusieurs.\n\nEnsuite allez en [-32,-57]\n\n2 maps en haut\n\nZaapi vers la Milice",
+      "checklist": []
+    },
+    {
+      "order": 19,
+      "ganymedeStepNumber": 168,
+      "coords": "[-32,-57]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Amayiro pour finir la quête Ras le bol de Lenglad.\n\nReparlez lui pour lancer la quête Dapyus n'est pas doué.\n\nEnsuite allez en [-25,33]\n\nZaap de Brâkmar\n\nZaapi vers la Milice",
+      "checklist": []
+    },
+    {
+      "order": 20,
+      "ganymedeStepNumber": 169,
+      "coords": "[-25,33]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Montez 3 fois les escaliers.\n\nParlez à Houé Dapyus.\n\nDescendez 1 fois les escaliers.\n\nParlez au Garde de la Prison à gauche de l'escalier pour lancer un combat faisable à plusieurs.\n\nCliquez sur le levier ci dessous pour l'Actionner :\n\nMontez 1 fois les escaliers.\n\nParlez à Houé Dapyus pour obtenir Houé Dapyus en personnage suiveur.\n\nEnsuite allez en [-32,-57]\n\nZaap de Bonta\n\nZaapi vers la Milice",
+      "checklist": []
+    },
+    {
+      "order": 21,
+      "ganymedeStepNumber": 170,
+      "coords": "[-32,-57]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Amayiro pour finir la quête Dapyus n'est pas doué.\n\nReparlez lui pour lancer la quête C'est stupéfiant.\n\nEnsuite allez en [-16,2]\n\nZaap du Village des Eleveurs\n\n1 map en bas",
+      "checklist": []
+    },
+    {
+      "order": 22,
+      "ganymedeStepNumber": 171,
+      "coords": "[-16,2]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Thelma Geur.\n\nEnsuite allez en [-6,13]\n\nZaap du Bord de la forêt maléfique\n\n5 maps à gauche",
+      "checklist": []
+    },
+    {
+      "order": 23,
+      "ganymedeStepNumber": 172,
+      "coords": "[-6,13]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Wid.\n\nEnsuite allez en [-32,-57]\n\nZaap de Bonta\n\nZaapi vers la Milice",
+      "checklist": []
+    },
+    {
+      "order": 24,
+      "ganymedeStepNumber": 173,
+      "coords": "[-32,-57]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Amayiro.\n\nDescendez les escaliers.\n\nParlez à Wid.\n\nEnsuite allez en [-17,8] dans le donjon Caverne du Koulosse.\n\nZaap du Village des Eleveurs\n\nAutopilote en [-16,8]\n\n1 map à gauche",
+      "checklist": []
+    },
+    {
+      "order": 25,
+      "ganymedeStepNumber": 174,
+      "coords": "[-17,8]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Astuce :\n\n- Pour parler au Garde Koalak et entrer dans le donjon, placez vous une case en face de ce dernier.\n\nEffectuez le donjon Caverne du Koulosse.\n\nAttention ne sortez pas à la fin !\n\nParlez au Koulosse pour Lui ordonner de mettre fin...\n\nEnsuite allez en [-32,-57]\n\nRessortez\n\nZaap de Bonta\n\nZaapi vers la Milice",
+      "checklist": []
+    },
+    {
+      "order": 26,
+      "ganymedeStepNumber": 175,
+      "coords": "[-32,-57]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Descendez les escaliers.\n\nParlez à Wid.\n\nRemontez les escaliers.\n\nParlez à Amayiro pour finir la quête C'est stupéfiant.\n\nReparlez lui pour lancer la quête Vin diou.\n\nEnsuite passez à l'étape suivante.",
+      "checklist": []
+    },
+    {
+      "order": 27,
+      "ganymedeStepNumber": 176,
+      "coords": "[-32,-57]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "En passant alignement 40, vous débloquez la deuxième quête d'ordre.\n\nVous retrouverez toutes les quêtes d'ordre aux étapes ci-dessous :\n\nOrdre du Cœur Vaillant : Etape 177 à Etape 183.\n\nOrdre de l'Œil Attentif : Etape 184 à Etape 189.\n\nOrdre de l'Esprit Salvateur : Etape 190 à Etape 196.\n\nEnsuite allez en [-34,-58]\n\nRessortez\n\n2 maps en haut\n\n2 maps à gauche\n\n1 map en bas\n\n[Note RSA : branche retenue = Ordre de l'Œil Attentif (étapes 184-189), qui finit la quête \"Apprentissage : Espion Silencieux\" présente dans les related_quests de cette étape de route. Les 2 autres ordres (Cœur Vaillant -> \"Apprentissage : Écuyer\", Esprit Salvateur -> \"Apprentissage : Apprenti Éclairé\") ne correspondent à aucune quête attendue ici et ne sont pas inclus. Note pour une session future : \"Apprentissage : Disciple de Silvosse\" et \"Apprentissage : Chasseur de Renégats\" (aussi dans les related_quests de cette étape) ne proviennent pas de ce choix d'ordre de 2e tier - probablement liés à la \"première quête d'ordre\" sautée à l'étape de route 7 (voir ROADMAP.md), ou à la \"troisième quête d'ordre\" plus loin dans ce guide - à vérifier.]",
+      "checklist": []
+    },
+    {
+      "order": 28,
+      "ganymedeStepNumber": 184,
+      "coords": "[-34,-58]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la Tour des ordres.\n\nPuis prenez le passage sous les escaliers.\n\nDescendez les escaliers.\n\nEnfin allez à gauche.\n\nParlez à Ebru of El et Devenir Espion Silencieux pour lancer la quête Apprentissage : Espion Silencieux.\n\nEnsuite allez en [-28,32]\n\nZaap de Brâkmar\n\nZaapi vers l'Atelier des bûcherons",
+      "checklist": []
+    },
+    {
+      "order": 29,
+      "ganymedeStepNumber": 185,
+      "coords": "[-28,32]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Guerrier Bishom Pot.\n\nEnsuite allez en [1,32]\n\nZaap de la Plaine des Scarafeuilles\n\n2 maps à droite\n\n8 maps en bas",
+      "checklist": []
+    },
+    {
+      "order": 30,
+      "ganymedeStepNumber": 186,
+      "coords": "[1,32]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez au Renégat bontarien et Leur annoncer... pour lancer un combat faisable à plusieurs.\n\nEnsuite allez en [0,26]\n\n6 maps en haut\n\n1 map à gauche",
+      "checklist": []
+    },
+    {
+      "order": 31,
+      "ganymedeStepNumber": 187,
+      "coords": "[0,26]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez au Renégat bontarien et Les combattres pour lancer un combat faisable à plusieurs.\n\nEnsuite allez en [14,21]\n\nZaap du Rivage sufokien\n\n1 map en haut\n\n4 maps à droite",
+      "checklist": []
+    },
+    {
+      "order": 32,
+      "ganymedeStepNumber": 188,
+      "coords": "[14,21]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez au Chef des renégats bontariens et Le combattre pour lancer un combat faisable à plusieurs.\n\nEnsuite allez en [-34,-57]\n\nZaap de Bonta\n\n1 map en haut\n\n3 maps à gauche",
+      "checklist": []
+    },
+    {
+      "order": 33,
+      "ganymedeStepNumber": 189,
+      "coords": "[-34,-57]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la Tour des ordres.\n\nTraversez la première salle.\n\nAllez 1 map à gauche.\n\nParlez à Ebru of El et Faire un rapport... pour finir la quête Apprentissage : Espion Silencieux.\n\n(Si vous allez parlez au Roi Beldarion en [-36,-60], vous pourrez récupérer un ornement.)\n\nPour la suite des quêtes d'alignement, allez à l'Etape 197.",
+      "checklist": []
+    },
+    {
+      "order": 34,
+      "ganymedeStepNumber": 197,
+      "coords": "[-31,-56]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Cette partie couvre les quêtes d'alignement 41 à 60 ainsi que la troisième quête d'ordre.\n\nPrévoyez les ressources suivantes :\n\nLes Ecas ne flippent pas :\n\n1 Cuir de Porsalu\n\nPlaine de chats :\n\n1 Corde d'escalade\n\nDans la gueule du chacha :\n\n5 Planche à Pâtisserie\n\nAlimentaire mon cher :\n\n9 Pemmican aux Haricots\n\n1 Ceinture de Sécurité\n\nBouc à misère :\n\n1 Saphir\n\nL'équipe ment :\n\n8 Bois d'Érable\n\n12 Bois de Frêne\n\n2 Kriptonite (4 au total)\n\nUne partie de cache-cache :\n\n8 Poils d'Arakne Malade\n\n4 Défense du Sanglier\n\n1 Bière du Chabrûlé\n\n1 Aile de Raie\n\n1 Philtre d'Amour\n\n1 Slip de Rechange du Captain Chafer\n\nPour vivre heureux :\n\n6 Bois de Noisetier (26 au total)\n\n1 Blague de Soufre\n\n2 Étoffe Zoth\n\nLa panoplie du milicien :\n\n2 Kriptonite (4 au total)\n\n20 Bois de Noisetier (26 au total)\n\nAmbition ambigüe :\n\n5 Planche de Gravure\n\n3 Kobalite\n\nAmbition ambigüe :\n\n1 Cocon de Ver à Soie\n\n5 Sépale de Nerbe\n\nLa Grafioze :\n\n2 Ailes de Scarafeuille Blanc\n\n2 Ailes de Scarafeuille Rouge\n\n1 Poudre de Perlinpainpain\n\n1 Patte d'Arakne Majeure\n\n1 Ambre\n\nEnsuite allez en [-29,-59]\n\nZaap de Bonta\n\nZaapi vers l'Hôtel de vente des créatures\n\n1 map à droite",
+      "checklist": []
+    },
+    {
+      "order": 35,
+      "ganymedeStepNumber": 198,
+      "coords": "[-29,-59]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la Taverne de la Bagrutte.\n\nParlez à Bagrutta Ventrepierre.\n\nRessortez de la Taverne de la Bagrutte.\n\nParlez à Tertofi Ablaru.\n\nEnsuite allez en [-30,-56]\n\n1 map à gauche\n\nZaapi vers l'Atelier des forgerons",
+      "checklist": []
+    },
+    {
+      "order": 36,
+      "ganymedeStepNumber": 199,
+      "coords": "[-30,-56]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans l'Atelier des forgerons.\n\nParlez à Kosuke Ichazum.\n\nEnsuite allez en [-30,-53]\n\nRessortez\n\n3 maps en bas",
+      "checklist": []
+    },
+    {
+      "order": 37,
+      "ganymedeStepNumber": 200,
+      "coords": "[-30,-53]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Hersa Griffe Sombre.\n\nEnsuite allez au donjon Garde-manger du Rat Blanc.\n\n1 map en haut\n\nZaapi vers l'Atelier des pêcheurs\n\n1 map en haut\n\n1 map à gauche\n\nEntrée des égouts\n\n3 maps en haut\n\n1 map à gauche\n\n1 map en haut",
+      "checklist": []
+    },
+    {
+      "order": 38,
+      "ganymedeStepNumber": 201,
+      "coords": "[-34,-59]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Effectuez le donjon Garde-manger du Rat Blanc.\n\nSur le Rat Blanc, vous obtenez un Grelot d'Hersa.\n\nEnsuite allez en [-30,-53]\n\nRessortez\n\nZaap de Bonta\n\nZaapi vers l'Atelier des chasseurs\n\n1 map en haut",
+      "checklist": []
+    },
+    {
+      "order": 39,
+      "ganymedeStepNumber": 202,
+      "coords": "[-30,-53]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Hersa Griffe Sombre.\n\nEnsuite allez en [-32,-57]\n\n1 map en bas\n\nZaapi vers la Milice",
+      "checklist": []
+    },
+    {
+      "order": 40,
+      "ganymedeStepNumber": 203,
+      "coords": "[-32,-57]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Amayiro pour finir la quête Vin diou.\n\nReparlez lui pour lancer la quête Les Ecas ne flippent pas.\n\nEnsuite allez en [-35,-56]\n\nRessortez\n\n1 map en bas\n\n3 maps à gauche",
+      "checklist": []
+    },
+    {
+      "order": 41,
+      "ganymedeStepNumber": 204,
+      "coords": "[-35,-56]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la Taverne du Feubuk.\n\nParlez à Nek Feubuk.\n\nEnsuite allez en [-35,-55]\n\nRessortez\n\n1 map à droite\n\n1 map en bas\n\n1 map à gauche",
+      "checklist": []
+    },
+    {
+      "order": 42,
+      "ganymedeStepNumber": 205,
+      "coords": "[-35,-55]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la Taverne de la Tabasse.\n\nParlez à Garret Abass.\n\nEnsuite allez en [-29,-53]\n\nRessortez\n\n1 map à droite\n\n1 map en bas\n\nZaapi vers l'Atelier des alchimistes\n\n1 map en bas",
+      "checklist": []
+    },
+    {
+      "order": 43,
+      "ganymedeStepNumber": 206,
+      "coords": "[-29,-53]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Shere Hacanon.\n\nEnsuite allez en [-32,-57]\n\n1 map en haut\n\nZaapi vers la Milice",
+      "checklist": []
+    },
+    {
+      "order": 44,
+      "ganymedeStepNumber": 207,
+      "coords": "[-32,-57]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Amayiro.\n\nEnsuite allez en [-4,24]\n\nZaap de la Plaine des Scarafeuilles\n\n3 maps à gauche",
+      "checklist": []
+    },
+    {
+      "order": 45,
+      "ganymedeStepNumber": 208,
+      "coords": "[-4,24]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans le Kanojedo.\n\nDescendez par l'échelle.\n\nTuez un Draguaindrop pour drop une Écaille de Draguaindrop.\n\nVérifiez que vous avez un Cuir de Porsalu.\n\nEnsuite allez en [5,1]\n\nRessortez\n\nZaap du Coin des Bouftous\n\n6 maps en haut",
+      "checklist": []
+    },
+    {
+      "order": 46,
+      "ganymedeStepNumber": 209,
+      "coords": "[5,1]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans l'Atelier des cordonniers.\n\nParlez à Bowisse pour Donner les ressources...\n\nEnsuite allez en [-32,-57]\n\nZaap de Bonta\n\nZaapi vers la Milice",
+      "checklist": []
+    },
+    {
+      "order": 47,
+      "ganymedeStepNumber": 210,
+      "coords": "[-32,-57]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Amayiro pour finir la quête Les Ecas ne flippent pas.\n\nReparlez lui pour lancer la quête Plaine de chats.\n\nEnsuite allez en [-17,-41]\n\nZaap des Plaines Rocheuses\n\n5 maps en bas\n\n1 map à droite\n\n1 map en bas\n\n1 map à gauche",
+      "checklist": []
+    },
+    {
+      "order": 48,
+      "ganymedeStepNumber": 211,
+      "coords": "[-17,-41]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez au Bandit des plaines pour soit :\n\nLeur flanquer une rouste : ce qui lance un combat faisable à plusieurs puis reparlez lui.\n\nLes soudoyer avec 1000 kamas chacun : ce qui vous coute 3000 kamas.\n\nEnsuite allez en [-30,-53]\n\nZaap de Bonta\n\nZaapi vers l'Atelier des chasseurs\n\n1 map en haut",
+      "checklist": []
+    },
+    {
+      "order": 49,
+      "ganymedeStepNumber": 212,
+      "coords": "[-30,-53]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Hersa Griffe Sombre.\n\nVérifiez que vous avez une Corde d'escalade.\n\nEnsuite allez en [-12,-44]\n\nZaap des Plaines Rocheuses\n\n5 maps à droite\n\n3 maps en bas",
+      "checklist": []
+    },
+    {
+      "order": 50,
+      "ganymedeStepNumber": 213,
+      "coords": "[-12,-44]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Cliquez sur la trappe ci-dessous :\n\nCliquez pour changer de pièce sans succès.\n\nEnsuite allez en [-32,-57]\n\nRessortez\n\nZaap de Bonta\n\nZaapi vers la Milice",
+      "checklist": []
+    },
+    {
+      "order": 51,
+      "ganymedeStepNumber": 214,
+      "coords": "[-32,-57]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Amayiro pour finir la quête Plaine de chats.\n\nReparlez lui pour lancer la quête À l'endroit, à l'envers.\n\nEnsuite allez en [-29,-46]\n\nZaapi vers l'Atelier des pêcheurs\n\n1 map en bas\n\nPéniche vers les Champs\n\n4 maps en bas\n\n6 maps à droite",
+      "checklist": []
+    },
+    {
+      "order": 52,
+      "ganymedeStepNumber": 215,
+      "coords": "[-29,-46]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Geurle.\n\nAllez aux positions suivantes dans l'ordre :\n\n[-25,-45]\n\n[-21,-42]\n\n[-19,-37]\n\n[-14,-36]\n\n[-10,-35]\n\n[-6,-31]\n\nEn [-6,-31], parlez à Geurle pour lancer un combat faisable à plusieurs.\n\nAstuce :\n\n- Il n'est pas obligé de gagner le combat.\n\nEnsuite allez en [-32,-57]\n\nZaap de Bonta\n\nZaapi vers la Milice",
+      "checklist": []
+    },
+    {
+      "order": 53,
+      "ganymedeStepNumber": 216,
+      "coords": "[-32,-57]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Amayiro.\n\nEnsuite allez en [-33,-55]\n\nZaapi vers l'Atelier des bijoutiers",
+      "checklist": []
+    },
+    {
+      "order": 54,
+      "ganymedeStepNumber": 217,
+      "coords": "[-33,-55]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans l'Atelier des bijoutiers.\n\nParlez à Marge Gondersun.\n\nVous avez 2 choix :\n\nDonner le bijoux à Amayiro en [-32,-57] et gagnez 5000 kamas.\n\nAccepter l'offre de Ekusoyk Ubnan à la Taverne de la Tabasse en [-35,-55] et gagnez 10 000 kamas.\n\nDans les deux cas, ensuite allez en [-32,-57]\n\nRessortez\n\n3 maps à droite\n\n2 map en haut",
+      "checklist": []
+    },
+    {
+      "order": 55,
+      "ganymedeStepNumber": 218,
+      "coords": "[-32,-57]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la Milice.\n\nTraversez la première pièce.\n\nParlez à Amayiro pour lui Donner le faux bijoux. (Uniquement choix 2)\n\nReparlez lui. (choix 1 et 2)\n\nEnsuite allez en [-29,-46]\n\nZaapi vers l'Atelier des pêcheurs\n\n1 map en bas\n\nPéniche vers les Champs\n\n4 maps en bas\n\n6 maps à droite",
+      "checklist": []
+    },
+    {
+      "order": 56,
+      "ganymedeStepNumber": 219,
+      "coords": "[-29,-46]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Maintenant visitez les positions suivantes dans l'ordre :\n\n[-21,-42]\n\n[-14,-36]\n\n[-6,-31]\n\n[-5,-22]\n\nAstuce :\n\n- Utilisez les Zaaps pour vous téléporter plus proche à chaque fois !\n\nEnsuite allez en [-32,-57]\n\nZaap de Bonta\n\nZaapi vers la Milice",
+      "checklist": []
+    },
+    {
+      "order": 57,
+      "ganymedeStepNumber": 220,
+      "coords": "[-32,-57]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Amayiro pour finir la quête À l'endroit, à l'envers.\n\nReparlez lui pour lancer la quête Dans la gueule du chacha.\n\nEnsuite allez en [-30,-53]\n\nZaapi vers l'Atelier des châsseurs\n\n1 map en haut",
+      "checklist": []
+    },
+    {
+      "order": 58,
+      "ganymedeStepNumber": 221,
+      "coords": "[-30,-53]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Hersa Griffe Sombre.\n\nEnsuite allez en [-29,-59]\n\n1 map en bas\n\nZaapi vers l'Hôtel de vente des créatures\n\n1 map à droite",
+      "checklist": []
+    },
+    {
+      "order": 59,
+      "ganymedeStepNumber": 222,
+      "coords": "[-29,-59]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la Taverne de la Bagrutte.\n\nParlez à Ecaline.\n\nEnsuite allez en [-31,-56]\n\nZaap de Bonta",
+      "checklist": []
+    },
+    {
+      "order": 60,
+      "ganymedeStepNumber": 223,
+      "coords": "[-31,-56]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez au Capitaine Alrok.\n\nEnsuite allez en [-32,-58]\n\n2 map en haut\n\n1 map à gauche",
+      "checklist": []
+    },
+    {
+      "order": 61,
+      "ganymedeStepNumber": 224,
+      "coords": "[-32,-58]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Grimpill.\n\nVous avez 2 choix :\n\nDonner les 10 000 kamas.\n\nPrendre la clef de force ce qui lance un combat faisable à plusieurs.\n\nReparlez lui si vous avez fais le second choix.\n\nEnsuite allez en [-32,-57]\n\n1 map en bas",
+      "checklist": []
+    },
+    {
+      "order": 62,
+      "ganymedeStepNumber": 225,
+      "coords": "[-32,-57]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la Milice.\n\nTraversez la première salle.\n\nParlez à Amayiro.\n\n(Même s'il vous demande de faire un choix entre faire un double ou non, la quête continue pareil)\n\nVérifiez que vous avez 5 Planche à Pâtisserie.\n\nEnsuite allez en [-32,-54]\n\nZaapi vers l'Atelier des bricoleurs",
+      "checklist": []
+    },
+    {
+      "order": 63,
+      "ganymedeStepNumber": 226,
+      "coords": "[-32,-54]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans l'Atelier des bricoleurs.\n\nParlez à Liroye Merline pour Demander comment faire...\n\nReparlez lui pour Lui remettre...\n\nVous avez 2 choix :\n\nFaire le prochain combat seul (être level 190 ou plus).\n\nFaire le prochain combat à plusieurs.\n\nAstuce :\n\n- Pour le choix 2, fabriquez X fois la Copie de la clef du repaire des bandits, selon le nombre de personnage en plus de vous qui n'ont pas la quête.\n\nVérifiez que vous avez une Corde d'escalade.\n\nEnsuite allez en [-12,-44]\n\nZaap des Plaines Rocheuses\n\n5 maps à droite\n\n3 maps en bas",
+      "checklist": []
+    },
+    {
+      "order": 64,
+      "ganymedeStepNumber": 227,
+      "coords": "[-12,-44]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Cliquez sur la trappe comme à l'Etape 213.\n\nAstuce :\n\n- Il faut une Corde d'escalade pour descendre.\n\nPrenez le passage à droite.\n\nLancez le combat faisable à plusieurs.\n\nUne fois fini, cliquez sur les documents ci-dessous :\n\nEnsuite allez en [-32,-57]\n\nRessortez\n\nZaap de Bonta\n\nZaapi vers la Milice",
+      "checklist": []
+    },
+    {
+      "order": 65,
+      "ganymedeStepNumber": 228,
+      "coords": "[-32,-57]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Amayiro pour finir la quête Dans la gueule du chacha.\n\nReparlez lui pour lancer la quête Alimentaire mon cher.\n\nVérifiez que vous avez 9 Pemmican aux Haricots et 1 Ceinture de Sécurité.\n\nEnsuite allez en [-33,-56]\n\nRessortez\n\n1 map en bas\n\n1 map à gauche",
+      "checklist": []
+    }
+  ]
+}
