@@ -592,6 +592,1018 @@
       "sourceGuideIndex": 0,
       "text": "Parlez à Amayiro pour finir la quête Dans la gueule du chacha.\n\nReparlez lui pour lancer la quête Alimentaire mon cher.\n\nVérifiez que vous avez 9 Pemmican aux Haricots et 1 Ceinture de Sécurité.\n\nEnsuite allez en [-33,-56]\n\nRessortez\n\n1 map en bas\n\n1 map à gauche",
       "checklist": []
+    },
+    {
+      "order": 66,
+      "ganymedeStepNumber": 229,
+      "coords": "[-33,-56]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "229\nÉtape 229 [-33,-56]\n\nParlez à Finche Aticus pour Donner le repas.\n\nEnsuite allez en [-30,-53]\n\n2 maps à droite\n\nZaapi vers l'Atelier des châsseurs\n\n1 map en haut",
+      "checklist": [
+        "2 maps à droite",
+        "Zaapi vers l'Atelier des châsseurs",
+        "1 map en haut"
+      ]
+    },
+    {
+      "order": 67,
+      "ganymedeStepNumber": 230,
+      "coords": "[-30,-53]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "230\nÉtape 230 [-30,-53]\n\nParlez à Trev Pelsantery.\n\nEnsuite allez en [-29,-53]\n\n1 map à droite",
+      "checklist": [
+        "1 map à droite"
+      ]
+    },
+    {
+      "order": 68,
+      "ganymedeStepNumber": 231,
+      "coords": "[-29,-53]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "231\nÉtape 231 [-29,-53]\n\nParlez à Shere Hacanon.\n\nEnsuite allez en [-32,-57]\n\n1 map en haut\n\nZaapi vers la Milice",
+      "checklist": [
+        "1 map en haut",
+        "Zaapi vers la Milice"
+      ]
+    },
+    {
+      "order": 69,
+      "ganymedeStepNumber": 232,
+      "coords": "[-32,-57]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "232\nÉtape 232 [-32,-57]\n\nMontez les escaliers.\n\nAllez dans la pièce à droite.\n\nParlez à Ture Inge.\n\nEnsuite allez en [-34,-58]\n\nRessortez\n\n2 maps en haut\n\n2 maps à gauche\n\n1 map en bas",
+      "checklist": [
+        "Ressortez",
+        "2 maps en haut",
+        "2 maps à gauche",
+        "1 map en bas"
+      ]
+    },
+    {
+      "order": 70,
+      "ganymedeStepNumber": 233,
+      "coords": "[-34,-58]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "233\nÉtape 233 [-34,-58]\n\nEntrez dans la Tour des ordres.\n\nPuis prenez le passage en bas à droite.\n\nEnfin prenez le passage en haut.\n\nPlacez un personnage devant le garde, comme ceci :\n\nAu même moment, cliquez sur la bibliothèque derrière.\n\nEnsuite allez en [-32,-57]\n\nRessortez\n\n2 maps en haut\n\n1 map à gauche\n\nZaapi vers la Milice",
+      "checklist": [
+        "Ressortez",
+        "2 maps en haut",
+        "1 map à gauche",
+        "Zaapi vers la Milice"
+      ]
+    },
+    {
+      "order": 71,
+      "ganymedeStepNumber": 234,
+      "coords": "[-32,-57]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "234\nÉtape 234 [-32,-57]\n\nMontez les escaliers.\n\nPuis allez dans la pièce à droite.\n\nParlez à Ture Inge.\n\nEnsuite allez en [-34,-58]\n\nRessortez\n\n2 maps en haut\n\n2 maps à gauche\n\n1 map en bas",
+      "checklist": [
+        "Ressortez",
+        "2 maps en haut",
+        "2 maps à gauche",
+        "1 map en bas"
+      ]
+    },
+    {
+      "order": 72,
+      "ganymedeStepNumber": 235,
+      "coords": "[-34,-58]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "235\nÉtape 235 [-34,-58]\n\nParlez à Larry Poller.\n\nEnsuite allez en [-32,-57]\n\n2 maps en haut\n\n1 map à gauche\n\nZaapi vers la Milice",
+      "checklist": [
+        "2 maps en haut",
+        "1 map à gauche",
+        "Zaapi vers la Milice"
+      ]
+    },
+    {
+      "order": 73,
+      "ganymedeStepNumber": 236,
+      "coords": "[-32,-57]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "236\nÉtape 236 [-32,-57]\n\nParlez à Amayiro pour finir la quête \nAlimentaire mon cher\n.\n\nReparlez lui pour lancer la quête \nBouc à misère\n.\n\nEnsuite allez en [-4,0]\n\nZaap du Village d'Amakna\n\n2 maps à gauche",
+      "checklist": [
+        "Zaap du Village d'Amakna",
+        "2 maps à gauche"
+      ]
+    },
+    {
+      "order": 74,
+      "ganymedeStepNumber": 237,
+      "coords": "[-4,0]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "237\nÉtape 237 [-4,0]\n\nEntrez dans le Temple Sram.\n\nParlez à Rigal Main Crochue.\n\nEnsuite allez en [-28,32]\n\nZaap de Brâkmar\n\nZaapi vers l'Atelier des bûcherons",
+      "checklist": [
+        "Zaap de Brâkmar",
+        "Zaapi vers l'Atelier des bûcherons"
+      ]
+    },
+    {
+      "order": 75,
+      "ganymedeStepNumber": 238,
+      "coords": "[-28,32]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "238\nÉtape 238 [-28,32]\n\nParlez au Guerrier Bishom Pot.\n\nVérifiez que vous avez un \nSaphir\n.\n\nEnsuite allez en [-29,36]\n\nZaapi vers l'Atelier des bricoleurs",
+      "checklist": [
+        "Zaapi vers l'Atelier des bricoleurs"
+      ]
+    },
+    {
+      "order": 76,
+      "ganymedeStepNumber": 239,
+      "coords": "[-29,36]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "239\nÉtape 239 [-29,36]\n\nParlez à Rekojel pour Demander l'emplacement...\n\nReparlez lui pour Donner le saphir.\n\nEnsuite allez en [-23,39]\n\nZaapi vers l'Atelier des pêcheurs\n\n1 map à gauche",
+      "checklist": [
+        "Zaapi vers l'Atelier des pêcheurs",
+        "1 map à gauche"
+      ]
+    },
+    {
+      "order": 77,
+      "ganymedeStepNumber": 240,
+      "coords": "[-23,39]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "240\nÉtape 240 [-23,39]\n\nPrévoyez l'aide d'un sram ou d'un perso avec l'ordre œil attentif >= 2.\n\nEntrez dans la maison.\n\nPuis descendez les escaliers.\n\nPlacez les personnages comme ci-dessous :\n\nAstuces :\n\n- Affichez la grille.\n\n- Ne marchez pas sur les cases rouges.\n\n- Placez le premier personnage sur la dalle \"S\".\n\n- Vous, cliquez sur la chaîne avec l'os.\n\n- Vous, passez la grille et cliquez sur le tonneau.\n\nEnsuite allez en [-22,35]\n\nRessortez\n\n1 map à droite\n\nZaapi vers l'Atelier des alchimistes",
+      "checklist": [
+        "Ressortez",
+        "1 map à droite",
+        "Zaapi vers l'Atelier des alchimistes"
+      ]
+    },
+    {
+      "order": 78,
+      "ganymedeStepNumber": 241,
+      "coords": "[-22,35]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "241\nÉtape 241 [-22,35]\n\nEntrez dans l'Atelier des alchimistes.\n\nCliquez sur la bibliothèque ci-dessous :\n\nEnsuite allez en [-4,0]\n\nZaap du Village d'Amakna\n\n2 maps à gauche",
+      "checklist": [
+        "Zaap du Village d'Amakna",
+        "2 maps à gauche"
+      ]
+    },
+    {
+      "order": 79,
+      "ganymedeStepNumber": 242,
+      "coords": "[-4,0]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "242\nÉtape 242 [-4,0]\n\nEntrez dans le Temple Sram.\n\nParlez à Rigal Main Crochue pour Donner le poison et...\n\nEnsuite allez en [-32,-57]\n\nZaap de Bonta\n\nZaapi vers la Milice",
+      "checklist": [
+        "Zaap de Bonta",
+        "Zaapi vers la Milice"
+      ]
+    },
+    {
+      "order": 80,
+      "ganymedeStepNumber": 243,
+      "coords": "[-32,-57]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "243\nÉtape 243 [-32,-57]\n\nParlez à Amayiro pour finir la quête \nBouc à misère\n.\n\nReparlez lui pour lancer la quête \nFlagrant délire\n.\n\nPrévoyez l'aide d'un bricoleur 100 ou plus si vous n'avez pas le métier.\n\nEnsuite allez en [-33,-53]\n\nZaapi vers l'Atelier des tailleurs\n\n1 map en bas",
+      "checklist": [
+        "Zaapi vers l'Atelier des tailleurs",
+        "1 map en bas"
+      ]
+    },
+    {
+      "order": 81,
+      "ganymedeStepNumber": 244,
+      "coords": "[-33,-53]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "244\nÉtape 244 [-33,-53]\n\nSi vous êtes 2, placez-vous comme ceci :\n\nSinon si vous avez le métier, cliquez sur la porte.\n\nUne fois dans la maison, prenez la porte à droite.\n\nCliquez sur la commode à côté du lit ci-dessous :\n\nEnsuite allez en [-34,-58]\n\nRessortez\n\n1 map en haut\n\nZaapi vers l'Hôtel de vente des cosmétiques\n\n2 maps en bas\n\n1 map à droite",
+      "checklist": [
+        "Ressortez",
+        "1 map en haut",
+        "Zaapi vers l'Hôtel de vente des cosmétiques",
+        "2 maps en bas",
+        "1 map à droite"
+      ]
+    },
+    {
+      "order": 82,
+      "ganymedeStepNumber": 245,
+      "coords": "[-34,-58]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "245\nÉtape 245 [-34,-58]\n\nEntrez dans la Tour des ordres.\n\nPuis montez les escaliers.\n\nAllez 1 map à gauche.\n\nRemontez les escaliers.\n\nEnfin prenez la porte en bois à gauche.\n\nParlez à Xarthan pour Le croire sur parole.\n\nEnsuite allez en [-32,-57]\n\nRessortez\n\n2 maps en haut\n\n1 map à gauche\n\nZaapi vers la Milice",
+      "checklist": [
+        "Ressortez",
+        "2 maps en haut",
+        "1 map à gauche",
+        "Zaapi vers la Milice"
+      ]
+    },
+    {
+      "order": 83,
+      "ganymedeStepNumber": 246,
+      "coords": "[-32,-57]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "246\nÉtape 246 [-32,-57]\n\nParlez à Amayiro pour finir la quête \nFlagrant délire\n.\n\nReparlez lui pour lancer la quête \nQuand y'en a marre de Brâkmar\n.\n\nEnsuite allez en [-28,32]\n\nZaap de brâkmar\n\nZaapi vers l'Atelier des bûcherons",
+      "checklist": [
+        "Zaap de brâkmar",
+        "Zaapi vers l'Atelier des bûcherons"
+      ]
+    },
+    {
+      "order": 84,
+      "ganymedeStepNumber": 247,
+      "coords": "[-28,32]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "247\nÉtape 247 [-28,32]\n\nParlez au Guerrier Bishom Pot et dire que Brâkmar est une ville putride en cette saison.\n\nEnsuite allez en [-27,34]\n\n2 maps en bas\n\n1 map à droite",
+      "checklist": [
+        "2 maps en bas",
+        "1 map à droite"
+      ]
+    },
+    {
+      "order": 85,
+      "ganymedeStepNumber": 248,
+      "coords": "[-27,34]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "248\nÉtape 248 [-27,34]\n\nEntrez dans la maison du milieu.\n\nPuis montez les escaliers.\n\nParlez au Chef des voleurs.\n\nVous avez 2 choix :\n\nMonnayer l’information avec 6000 Kamas.\n\nMonnayer l’information avec des baffes ce qui lance un combat faisable à plusieurs.\n\nReparlez lui.\n\nEnsuite allez en [-29,34]\n\nRessortez\n\n2 maps à gauche",
+      "checklist": [
+        "Monnayer l'information avec 6000 Kamas.",
+        "Monnayer l'information avec des baffes ce qui lance un combat faisable à plusieurs.",
+        "Ressortez",
+        "2 maps à gauche"
+      ]
+    },
+    {
+      "order": 86,
+      "ganymedeStepNumber": 249,
+      "coords": "[-29,34]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "249\nÉtape 249 [-29,34]\n\nEntrez dans l'Atelier des bijoutiers.\n\nParlez à Milone Corichel et Proposer 10 000 kamas.\n\nEnsuite allez en [-32,-57]\n\nZaap de Bonta\n\nZaapi vers la Milice",
+      "checklist": [
+        "Zaap de Bonta",
+        "Zaapi vers la Milice"
+      ]
+    },
+    {
+      "order": 87,
+      "ganymedeStepNumber": 250,
+      "coords": "[-32,-57]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "250\nÉtape 250 [-32,-57]\n\nParlez à Amayiro pour finir la quête \nQuand y'en a marre de Brâkmar\n.\n\nReparlez lui pour lancer la quête \nLa capture\n.\n\nEnsuite allez en [-33,-57]\n\nRessortez\n\n1 map à gauche",
+      "checklist": [
+        "Ressortez",
+        "1 map à gauche"
+      ]
+    },
+    {
+      "order": 88,
+      "ganymedeStepNumber": 251,
+      "coords": "[-33,-57]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "251\nÉtape 251 [-33,-57]\n\nParlez à Ruth Banke.\n\nEnsuite allez en [-30,-53]\n\n2 maps à droite\n\nZaapi vers l'Atelier des châsseurs\n\n1 map en haut",
+      "checklist": [
+        "2 maps à droite",
+        "Zaapi vers l'Atelier des châsseurs",
+        "1 map en haut"
+      ]
+    },
+    {
+      "order": 89,
+      "ganymedeStepNumber": 252,
+      "coords": "[-30,-53]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "252\nÉtape 252 [-30,-53]\n\nParlez à Trev Pelsantery.\n\nEnsuite allez en [-31,-60]\n\n1 map en bas\n\nZaapi vers l'Hôtel de vente des créatures\n\n1 map en haut\n\n1 map à gauche",
+      "checklist": [
+        "1 map en bas",
+        "Zaapi vers l'Hôtel de vente des créatures",
+        "1 map en haut",
+        "1 map à gauche"
+      ]
+    },
+    {
+      "order": 90,
+      "ganymedeStepNumber": 253,
+      "coords": "[-31,-60]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "253\nÉtape 253 [-31,-60]\n\nParlez à Sen Eiser.\n\nEnsuite allez en [-35,-57]\n\n1 map à droite\n\n1 map en bas\n\nZaapi vers l'Hôtel de vente des cosmétiques\n\n3 maps en bas",
+      "checklist": [
+        "1 map à droite",
+        "1 map en bas",
+        "Zaapi vers l'Hôtel de vente des cosmétiques",
+        "3 maps en bas"
+      ]
+    },
+    {
+      "order": 91,
+      "ganymedeStepNumber": 254,
+      "coords": "[-35,-57]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "254\nÉtape 254 [-35,-57]\n\nParlez à Galde Avout.\n\nEnsuite allez en [-34,-58]\n\n1 map en haut\n\n1 map à droite",
+      "checklist": [
+        "1 map en haut",
+        "1 map à droite"
+      ]
+    },
+    {
+      "order": 92,
+      "ganymedeStepNumber": 255,
+      "coords": "[-34,-58]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "255\nÉtape 255 [-34,-58]\n\nEntez dans la Tour des ordres.\n\nPuis montez les escaliers.\n\nAllez 1 map à gauche.\n\nRemontez les escaliers.\n\nPuis allez 1 map à droite.\n\nEnfin prenez la porte en bois à gauche.\n\nParlez à Xephirès pour lancer un combat seul ou accompagné d'un PNJ.\n\nAstuces :\n\n- Si vous choisissez d'être accompagné, une \nEspionne d'élite\n sera là pour vous aider.\n\n- Si vous perdez ou abandonnez le combat, allez en [-34,-57] et parlez à Trev Pelsantery pour mettre à jour la quête.\n\nEnsuite allez en [-32,-57]\n\nRessortez\n\n2 maps en haut\n\n1 map à gauche\n\nZaapi vers la Milice",
+      "checklist": [
+        "Ressortez",
+        "2 maps en haut",
+        "1 map à gauche",
+        "Zaapi vers la Milice"
+      ]
+    },
+    {
+      "order": 93,
+      "ganymedeStepNumber": 256,
+      "coords": "[-32,-57]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "256\nÉtape 256 [-32,-57]\n\nParlez à Amayiro pour finir la quête \nLa capture\n.\n\nReparlez lui pour lancer la quête \nLe port salue\n.\n\nEnsuite allez en [-29,-12]\n\nEn arrivant, un combat seul se lance !\n\nZaap de la Cité d'Astrub\n\n5 maps à gauche\n\nDiligence vers les Routes Rocailleuses\n\n1 map à droite\n\n3 maps en bas\n\n1 map à gauche",
+      "checklist": [
+        "Zaap de la Cité d'Astrub",
+        "5 maps à gauche",
+        "Diligence vers les Routes Rocailleuses",
+        "1 map à droite",
+        "3 maps en bas",
+        "1 map à gauche"
+      ]
+    },
+    {
+      "order": 94,
+      "ganymedeStepNumber": 257,
+      "coords": "[-29,-12]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "257\nÉtape 257 [-29,-12]\n\nEn arrivant, un combat seul se lance !\n\nAstuce :\n\n- Vous n'êtes pas obligé de gagner mais vous n'aurez pas la récompense de 2000 kamas ensuite.\n\nEnsuite allez en [-34,-58]\n\nZaap de Bonta\n\nZaapi vers l'Hôtel de vente des cosmétiques\n\n2 maps en bas\n\n1 map à droite",
+      "checklist": [
+        "Zaap de Bonta",
+        "Zaapi vers l'Hôtel de vente des cosmétiques",
+        "2 maps en bas",
+        "1 map à droite"
+      ]
+    },
+    {
+      "order": 95,
+      "ganymedeStepNumber": 258,
+      "coords": "[-34,-58]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "258\nÉtape 258 [-34,-58]\n\nEntrez dans la Tour des ordres.\n\nPuis montez les escaliers.\n\nEnfin suivez le tapis à droite.\n\nParlez à Jerhyn Gholein et Annoncer votre victoire...\n\nEnsuite allez en [-32,-57]\n\nRessortez\n\n2 maps en haut\n\n1 map à gauche\n\nZaapi vers la Milice",
+      "checklist": [
+        "Ressortez",
+        "2 maps en haut",
+        "1 map à gauche",
+        "Zaapi vers la Milice"
+      ]
+    },
+    {
+      "order": 96,
+      "ganymedeStepNumber": 259,
+      "coords": "[-32,-57]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "259\nÉtape 259 [-32,-57]\n\nParlez à Amayiro pour finir la quête \nLe port salue\n.\n\nReparlez lui pour lancer la quête \nL'équipe ment\n.\n\nEnsuite allez en [-30,-56]\n\nZaapi vers l'Atelier des forgerons",
+      "checklist": [
+        "Zaapi vers l'Atelier des forgerons"
+      ]
+    },
+    {
+      "order": 97,
+      "ganymedeStepNumber": 260,
+      "coords": "[-30,-56]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "260\nÉtape 260 [-30,-56]\n\nEntrez dans l'Atelier des forgerons.\n\nParlez à Kosuke Ichazum.\n\nVérifiez que vous avez les ressources suivantes :\n\n8 \nBois d'Érable\n\n12 \nBois de Frêne\n\n1 \nKriptonite\n\nEnsuite allez en [7,-16]\n\nZaap de la Cité d'Astrub\n\n2 maps en bas\n\n2 maps à droite",
+      "checklist": [
+        "8 Bois d'Érable",
+        "12 Bois de Frêne",
+        "1 Kriptonite",
+        "Zaap de la Cité d'Astrub",
+        "2 maps en bas",
+        "2 maps à droite"
+      ]
+    },
+    {
+      "order": 98,
+      "ganymedeStepNumber": 261,
+      "coords": "[7,-16]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "261\nÉtape 261 [7,-16]\n\nEntrez dans l'Atelier des forgerons.\n\nParlez à Latem Sa.\n\nEnsuite allez en [-36,-60]\n\nZaap de Bonta\n\nZaapi vers l'Hôtel de vente des cosmétiques\n\n1 map à gauche",
+      "checklist": [
+        "Zaap de Bonta",
+        "Zaapi vers l'Hôtel de vente des cosmétiques",
+        "1 map à gauche"
+      ]
+    },
+    {
+      "order": 99,
+      "ganymedeStepNumber": 262,
+      "coords": "[-36,-60]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "262\nÉtape 262 [-36,-60]\n\nEntrez dans le Palais de Bonta.\n\nTraversez la première salle.\n\nPuis allez 1 map à droite.\n\nParlez à Danathor.\n\nEnsuite allez en [-32,-57]\n\nRessortez\n\n1 map à droite\n\nZaapi vers la Milice",
+      "checklist": [
+        "Ressortez",
+        "1 map à droite",
+        "Zaapi vers la Milice"
+      ]
+    },
+    {
+      "order": 100,
+      "ganymedeStepNumber": 263,
+      "coords": "[-32,-57]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "263\nÉtape 263 [-32,-57]\n\nParlez à Amayiro pour finir la quête \nL'équipe ment\n.\n\nReparlez lui pour lancer la quête \nUne partie de cache-cache\n.\n\nEnsuite allez en [-30,-56]\n\nZaapi vers l'Atelier des forgerons",
+      "checklist": [
+        "Zaapi vers l'Atelier des forgerons"
+      ]
+    },
+    {
+      "order": 101,
+      "ganymedeStepNumber": 264,
+      "coords": "[-30,-56]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "264\nÉtape 264 [-30,-56]\n\nEntrez dans l'Atelier des forgerons.\n\nParlez à Kosuke Ichazum.\n\nEnsuite allez en [-1,2]\n\nZaap vers le Village d'Amakna\n\n1 map à droite\n\n2 maps en bas",
+      "checklist": [
+        "Zaap vers le Village d'Amakna",
+        "1 map à droite",
+        "2 maps en bas"
+      ]
+    },
+    {
+      "order": 102,
+      "ganymedeStepNumber": 265,
+      "coords": "[-1,2]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "265\nÉtape 265 [-1,2]\n\nEntrez dans l'Atelier des forgerons par la gauche.\n\nParlez à Hanniboul Smisse pour  Lui proposer de travailler...\n\nEnsuite allez en [-2,-3]\n\nRessortez\n\n5 maps en haut\n\n1 map à gauche",
+      "checklist": [
+        "Ressortez",
+        "5 maps en haut",
+        "1 map à gauche"
+      ]
+    },
+    {
+      "order": 103,
+      "ganymedeStepNumber": 266,
+      "coords": "[-2,-3]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "266\nÉtape 266 [-2,-3]\n\nParlez à Otho Laringo.\n\nEnsuite allez en [6,0]\n\nZaap du Port de Madrestam\n\n4 maps en bas\n\n1 map à gauche",
+      "checklist": [
+        "Zaap du Port de Madrestam",
+        "4 maps en bas",
+        "1 map à gauche"
+      ]
+    },
+    {
+      "order": 104,
+      "ganymedeStepNumber": 267,
+      "coords": "[6,0]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "267\nÉtape 267 [6,0]\n\nEntrez dans l'Atelier des forgerons.\n\nParlez à Graham Finame pour Lui proposer de travailler...\n\nEnsuite allez en [3,29]\n\nZaap de la Plaine des Scarafeuilles\n\n4 maps à droite\n\n5 maps en bas",
+      "checklist": [
+        "Zaap de la Plaine des Scarafeuilles",
+        "4 maps à droite",
+        "5 maps en bas"
+      ]
+    },
+    {
+      "order": 105,
+      "ganymedeStepNumber": 268,
+      "coords": "[3,29]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "268\nÉtape 268 [3,29]\n\nEntrez dans l'Atelier des forgerons.\n\nParlez à Norb et Proposer 5000 kamas...\n\nVérifiez que vous avez les ressources suivantes :\n\n4 \nPoils d'Arakne Malade\n\n2 \nDéfense du Sanglier\n\n1 \nBière du Chabrûlé\n\n1 \nAile de Raie\n\n1 \nPhiltre d'Amour\n\n1 \nSlip de Rechange du Captain Chafer\n\nEnsuite allez en [10,11]\n\nZaap du Coin des Bouftous\n\n4 maps en bas\n\n5 maps à droite",
+      "checklist": [
+        "4 Poils d'Arakne Malade",
+        "2 Défense du Sanglier",
+        "1 Bière du Chabrûlé",
+        "1 Aile de Raie",
+        "1 Philtre d'Amour",
+        "1 Slip de Rechange du Captain Chafer",
+        "Zaap du Coin des Bouftous",
+        "4 maps en bas",
+        "5 maps à droite"
+      ]
+    },
+    {
+      "order": 106,
+      "ganymedeStepNumber": 269,
+      "coords": "[10,11]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "269\nÉtape 269 [10,11]\n\nParlez à Bellus Sel.\n\nUne fois dans la grotte, traversez la première salle.\n\nAstuce :\n\n- Il faudra à nouveau 4 \nPoils d'Arakne Malade\n et 2 \nDéfense du Sanglier\n pour rentrer dans la grotte.\n\nParlez à Nara.\n\nReparlez lui pour donner 1 \nAile de Raie\n et 1 \nBière du Chabrûlé\n.\n\nReparlez lui pour donner 1 \nPhiltre d'Amour\n.\n\nReparlez lui.\n\nEquipez le \nSlip de Rechange du Captain Chafer\n.\n\nReparlez lui et suivez les lignes de dialogue suivantes :\n\nSe mettre en slip \n\nSe mettre à quatre pattes \n\nLui dire d'aller se faire voir\n\nCe qui termine la quête \nUne partie de cache-cache\n.\n\nParlez à Nara pour lancer la quête \nPour vivre heureux\n.\n\nEnsuite allez en [-1,-4]\n\nZaap vers le Village d'Amakna\n\n4 maps en haut\n\n1 map à droite",
+      "checklist": [
+        "Se mettre en slip",
+        "Se mettre à quatre pattes",
+        "Lui dire d'aller se faire voir",
+        "Zaap vers le Village d'Amakna",
+        "4 maps en haut",
+        "1 map à droite"
+      ]
+    },
+    {
+      "order": 107,
+      "ganymedeStepNumber": 270,
+      "coords": "[-1,-4]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "270\nÉtape 270 [-1,-4]\n\nEntrez dans le Temple Enutrof.\n\nParlez à Setag.\n\nVous avez 2 choix, choisissez le moins cher :\n\nDonner 3000 kamas.\n\nDonner 1 \nSouvenir d'Enutrof\n.\n\nReparlez lui.\n\nEnsuite allez en [-2,-5]\n\nRessortez\n\n1 map à gauche\n\n1 map en haut",
+      "checklist": [
+        "Donner 3000 kamas.",
+        "Donner 1 Souvenir d'Enutrof.",
+        "Ressortez",
+        "1 map à gauche",
+        "1 map en haut"
+      ]
+    },
+    {
+      "order": 108,
+      "ganymedeStepNumber": 271,
+      "coords": "[-2,-5]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "271\nÉtape 271 [-2,-5]\n\nEntrez dans la grotte.\n\nPuis allez 2 maps à gauche.\n\nEnfin allez 1 maps à droite.\n\nIl suffit de passer sur la map pour mettre à jour la quête \nPour vivre heureux\n.\n\nEnsuite allez en [1,0]\n\nZaap du Village d'Amakna\n\n3 maps à droite",
+      "checklist": [
+        "Zaap du Village d'Amakna",
+        "3 maps à droite"
+      ]
+    },
+    {
+      "order": 109,
+      "ganymedeStepNumber": 272,
+      "coords": "[1,0]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "272\nÉtape 272 [1,0]\n\nCliquez sur la case ci-dessous :\n\n(Il suffit d'arriver dans le souterrain)\n\nPrévoyez l'aide de 4 personnages en plus de vous.\n\nEnsuite allez en [1,32]\n\nRessortez\n\nZaap de la Plaine des Scarafeuilles\n\n2 maps à droite\n\n8 maps en bas",
+      "checklist": [
+        "Ressortez",
+        "Zaap de la Plaine des Scarafeuilles",
+        "2 maps à droite",
+        "8 maps en bas"
+      ]
+    },
+    {
+      "order": 110,
+      "ganymedeStepNumber": 273,
+      "coords": "[1,32]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "273\nÉtape 273 [1,32]\n\nEntrez dans la mine.\n\nActionner le levier à droite.\n\nPassez la grille.\n\nPlacez 2 persos comme ci-dessous :\n\nAllez à la prochaine map.\n\nPlacez 2 persos comme ci-dessous :\n\nEnfin, allez à la dernière map.\n\nActionnez le levier.\n\nPrenez le passage derrière le chariot.\n\n(Il suffit de visiter la map)\n\nVérifiez que vous avez les ressources suivantes :\n\n4 \nPoils d'Arakne Malade\n\n2 \nDéfense du Sanglier\n\nEnsuite allez en [10,11]\n\nRessortez\n\nZaap du Coin des Bouftous\n\n4 maps en bas\n\n5 maps à droite",
+      "checklist": [
+        "4 Poils d'Arakne Malade",
+        "2 Défense du Sanglier",
+        "Ressortez",
+        "Zaap du Coin des Bouftous",
+        "4 maps en bas",
+        "5 maps à droite"
+      ]
+    },
+    {
+      "order": 111,
+      "ganymedeStepNumber": 274,
+      "coords": "[10,11]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "274\nÉtape 274 [10,11]\n\nParlez à Bellus Sel.\n\nUne fois dans la grotte, traversez la première salle.\n\nParlez à Nara.\n\nVérifiez que vous avez les ressources suivantes :\n\n6 \nBois de Noisetier\n\n1 \nBlague de Soufre\n (Ernest Laye en [-77,-45])\n\n1 \nKriptonite\n\n2 \nÉtoffe Zoth\n\nEnsuite allez en [-18,14]\n\nZaap vers le Village des Eleveurs\n\n1 map à gauche\n\n6 maps en bas\n\nLabyrinthe\n\nPassage vers la Vallée de la Morh’Kitu",
+      "checklist": [
+        "6 Bois de Noisetier",
+        "1 Blague de Soufre (Ernest Laye en [-77,-45])",
+        "1 Kriptonite",
+        "2 Étoffe Zoth",
+        "Zaap vers le Village des Eleveurs",
+        "1 map à gauche",
+        "6 maps en bas",
+        "Labyrinthe",
+        "Passage vers la Vallée de la Morh'Kitu"
+      ]
+    },
+    {
+      "order": 112,
+      "ganymedeStepNumber": 275,
+      "coords": "[-18,14]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "275\nÉtape 275 [-18,14]\n\nEntrez dans la mine.\n\nPuis allez tout au fond.\n\nCliquez sur la petite caisse ci-dessous pour obtenir la \nCaisse de vieux outils\n.\n\nEnsuite allez en [-13,-46]\n\nZaap des Plaines Rocheuses\n\n1 map en bas\n\n4 maps à droite",
+      "checklist": [
+        "Zaap des Plaines Rocheuses",
+        "1 map en bas",
+        "4 maps à droite"
+      ]
+    },
+    {
+      "order": 113,
+      "ganymedeStepNumber": 276,
+      "coords": "[-13,-46]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "276\nÉtape 276 [-13,-46]\n\nAllez drop 5 \nMorceau de Truche\n à 100% sur les truches dans la zone Cirque de Cania.\n\nVérifiez que vous avez toujours les ressources de l'\nEtape 274.\n\nEnsuite allez en [1,32]\n\nZaap de la Plaine des Scarafeuilles\n\n2 maps à droite\n\n8 maps en bas",
+      "checklist": [
+        "Zaap de la Plaine des Scarafeuilles",
+        "2 maps à droite",
+        "8 maps en bas"
+      ]
+    },
+    {
+      "order": 114,
+      "ganymedeStepNumber": 277,
+      "coords": "[1,32]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "277\nÉtape 277 [1,32]\n\nParlez à Nara.\n\nUne fois téléporté, reparlez lui.\n\nEnsuite allez en [-32,-57]\n\nRessortez\n\nZaap de Bonta\n\nZaapi vers la Milice",
+      "checklist": [
+        "Ressortez",
+        "Zaap de Bonta",
+        "Zaapi vers la Milice"
+      ]
+    },
+    {
+      "order": 115,
+      "ganymedeStepNumber": 278,
+      "coords": "[-32,-57]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "278\nÉtape 278 [-32,-57]\n\nParlez à Amayiro pour finir la quête \nPour vivre heureux\n.\n\nReparlez lui pour lancer la quête \nLa tactique des gens d'armes\n.\n\nEnsuite allez en [-35,-58]\n\nZaapi vers l'Hôtel de vente des cosmétiques\n\n2 maps en bas",
+      "checklist": [
+        "Zaapi vers l'Hôtel de vente des cosmétiques",
+        "2 maps en bas"
+      ]
+    },
+    {
+      "order": 116,
+      "ganymedeStepNumber": 279,
+      "coords": "[-35,-58]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "279\nÉtape 279 [-35,-58]\n\nParlez à William Lenglad et Saluer le trublion pour lancer un combat faisable à plusieurs.\n\nUne fois le \nCaleçon de Lenglad\n obtenue, allez en [-32,-57]\n\n2 maps en haut\n\nZaapi vers la Milice",
+      "checklist": [
+        "2 maps en haut",
+        "Zaapi vers la Milice"
+      ]
+    },
+    {
+      "order": 117,
+      "ganymedeStepNumber": 280,
+      "coords": "[-32,-57]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "280\nÉtape 280 [-32,-57]\n\nParlez à Amayiro.\n\nEnsuite allez en [-34,-58]\n\nZaapi vers l'Hôtel de vente des cosmétiques\n\n2 maps en bas\n\n1 map à droite",
+      "checklist": [
+        "Zaapi vers l'Hôtel de vente des cosmétiques",
+        "2 maps en bas",
+        "1 map à droite"
+      ]
+    },
+    {
+      "order": 118,
+      "ganymedeStepNumber": 281,
+      "coords": "[-34,-58]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "281\nÉtape 281 [-34,-58]\n\nEntrez dans la Tour des ordres.\n\nPuis montez les escaliers.\n\nEnfin suivez le tapis vers la droite.\n\nParlez à Jerhyn Gholein et Annoncer venir au sujet...\n\nEnsuite allez en [21,-27]\n\nZaap de Pandala\n\nRessortez\n\n2 maps en bas\n\n1 map à droite",
+      "checklist": [
+        "Zaap de Pandala",
+        "Ressortez",
+        "2 maps en bas",
+        "1 map à droite"
+      ]
+    },
+    {
+      "order": 119,
+      "ganymedeStepNumber": 282,
+      "coords": "[21,-27]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "282\nÉtape 282 [21,-27]\n\nEntrez dans la Bibliothèque.\n\nParlez à Narber Rihen Levihawa.\n\nEnsuite allez en [26,-24]\n\nRessortez\n\n5 maps à droite\n\n3 maps en bas",
+      "checklist": [
+        "Ressortez",
+        "5 maps à droite",
+        "3 maps en bas"
+      ]
+    },
+    {
+      "order": 120,
+      "ganymedeStepNumber": 283,
+      "coords": "[26,-24]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "283\nÉtape 283 [26,-24]\n\nEffectuez les 3 premières salles du donjon \nAtelier du Tanukouï San\n.\n\nDans la salle 4, prenez l'échelle ci-dessous :\n\nParlez à Dréna Nassema pour lancer un combat faisable à plusieurs.\n\nUne fois fini, vous obtenez le \nTacticien\n en personnage suiveur.\n\nEnsuite allez en [-34,-58]\n\nRessortez\n\nZaap de Bonta\n\nZaapi vers l'Hôtel de vente des cosmétiques\n\n2 maps en bas\n\n1 map à droite",
+      "checklist": [
+        "Ressortez",
+        "Zaap de Bonta",
+        "Zaapi vers l'Hôtel de vente des cosmétiques",
+        "2 maps en bas",
+        "1 map à droite"
+      ]
+    },
+    {
+      "order": 121,
+      "ganymedeStepNumber": 284,
+      "coords": "[-34,-58]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "284\nÉtape 284 [-34,-58]\n\nEntrez dans la Tour des ordres.\n\nPuis montez les escaliers.\n\nEnfin suivez le tapis vers la droite.\n\nParlez à Jerhyn Gholein et Présenter Dréna Nassema.\n\nEnsuite allez en [-32,-57]\n\nZaap de Bonta\n\nZaapi vers la Milice",
+      "checklist": [
+        "Zaap de Bonta",
+        "Zaapi vers la Milice"
+      ]
+    },
+    {
+      "order": 122,
+      "ganymedeStepNumber": 285,
+      "coords": "[-32,-57]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "285\nÉtape 285 [-32,-57]\n\nParlez à Amayiro pour finir la quête \nLa tactique des gens d'armes\n.\n\nReparlez lui pour lancer la quête \nLa panoplie du milicien\n.\n\nEnsuite allez en [3,29]\n\nZaap de la Plaine des Scarafeuilles\n\n4 maps à droite\n\n5 maps en bas",
+      "checklist": [
+        "Zaap de la Plaine des Scarafeuilles",
+        "4 maps à droite",
+        "5 maps en bas"
+      ]
+    },
+    {
+      "order": 123,
+      "ganymedeStepNumber": 286,
+      "coords": "[3,29]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "286\nÉtape 286 [3,29]\n\nEntrez dans l'Atelier des forgerons.\n\nParlez à Norb.\n\nVous avez 2 choix :\n\nCombattre l’Eniripsa avant qu’il ne s’enfuie ce qui lance un combat.\n\nPrendre la poudre d’escampette ce qui évite le combat.\n\nReparlez lui.\n\nEnsuite allez en [15,21]\n\nZaap du Rivage sufokien\n\n4 maps à droite\n\n2 maps en haut\n\n1 map à droite\n\n1 map en bas",
+      "checklist": [
+        "Combattre l'Eniripsa avant qu'il ne s'enfuie ce qui lance un combat.",
+        "Prendre la poudre d'escampette ce qui évite le combat.",
+        "Zaap du Rivage sufokien",
+        "4 maps à droite",
+        "2 maps en haut",
+        "1 map à droite",
+        "1 map en bas"
+      ]
+    },
+    {
+      "order": 124,
+      "ganymedeStepNumber": 287,
+      "coords": "[15,21]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "287\nÉtape 287 [15,21]\n\nEntrez dans la cale du bateau.\n\nCliquez sur le coffre pour lancer un combat faisable à plusieurs.\n\nUne fois fini, vérifiez que vous avez les ressources suivantes :\n\n2 \nKriptonite\n\n20 \nBois de Noisetier\n\nPrévoyez l'aide de 3 personnages en plus de vous.\n\nEnsuite allez en [1,32]\n\nZaap de la Plaine des Scarafeuilles\n\n2 maps à droite\n\n8 maps en bas",
+      "checklist": [
+        "2 Kriptonite",
+        "20 Bois de Noisetier",
+        "Zaap de la Plaine des Scarafeuilles",
+        "2 maps à droite",
+        "8 maps en bas"
+      ]
+    },
+    {
+      "order": 125,
+      "ganymedeStepNumber": 288,
+      "coords": "[1,32]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "288\nÉtape 288 [1,32]\n\nEntrez dans la mine.\n\nActionner le levier du milieu.\n\nPassez la grille.\n\nLancez le combat faisable à plusieurs.\n\nAstuces :\n\n- La \nLame Vorpale\n peut OS à 2 PO si elle crit.\n\n- les \nPousse-cailloux\n ont un sort qui renvoi les dégats sauf ceux des armes.\n\nUne fois le combat fini, passez à l'étape suivante.",
+      "checklist": []
+    },
+    {
+      "order": 126,
+      "ganymedeStepNumber": 289,
+      "coords": "[1,32]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "289\nÉtape 289 [1,32]\n\nDans la salle, il faudra allez dans les portes pour lancer un combat \"tactique\" seul.\n\nLa porte de gauche, vous donne la lettre N : envoyez 1 perso.\n\nLa porte du milieu, vous donne la lettre A : envoyez 2 persos.\n\nLa porte à droite, vous donne la lettre R : envoyez 1 perso.\n\n(Si vous êtes plus, envoyez les autres personnages dans des portes aléatoires.)\n\nAstuces :\n\n- Pour le combat de la lettre N, il suffit de le tuer.\n\n- Pour le combat de la lettre A, il faut tenir 11 tours.\n\n- Pour le combat de la lettre R, vous avez 6 tours pour le tuer.\n\nUne fois que tout le monde à une lettre, allez dans la prochaine salle.",
+      "checklist": []
+    },
+    {
+      "order": 127,
+      "ganymedeStepNumber": 290,
+      "coords": "[1,32]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "290\nÉtape 290 [1,32]\n\nPlacez les persos avec les bonnes lettres sur les 4 dalles de la salle.\n\nAstuces :\n\n- Ne marchez pas sur les trous.\n\n- Si vous tombez, juste remontez et revenez dans la salle.\n\n- 1 personnage par dalle.\n\nUne fois la grille ouverte, passez à la prochaine salle.",
+      "checklist": []
+    },
+    {
+      "order": 128,
+      "ganymedeStepNumber": 291,
+      "coords": "[1,32]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "291\nÉtape 291 [1,32]\n\nLancez le combat faisable à plusieurs.\n\nAstuces :\n\n- La \nLame Vorpale\n peut OS à 2 PO si elle crit.\n\n- les \nPousse-cailloux\n ont un sort qui renvoi les dégats sauf ceux des armes.\n\nUne fois fini, parlez à Nara pour finir la quête \nLa panoplie du milicien\n.\n\nEnsuite allez en [-32,-57]\n\nRessortez\n\nZaap de Bonta\n\nZaapi vers la Milice",
+      "checklist": [
+        "Ressortez",
+        "Zaap de Bonta",
+        "Zaapi vers la Milice"
+      ]
+    },
+    {
+      "order": 129,
+      "ganymedeStepNumber": 292,
+      "coords": "[-32,-57]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "292\nÉtape 292 [-32,-57]\n\nParlez à Amayiro pour lancer la quête \nAmbition ambigüe\n.\n\nEnsuite allez en [-36,-60]\n\nZaapi vers l'Hôtel de vente des cosmétiques\n\n1 map à gauche",
+      "checklist": [
+        "Zaapi vers l'Hôtel de vente des cosmétiques",
+        "1 map à gauche"
+      ]
+    },
+    {
+      "order": 130,
+      "ganymedeStepNumber": 293,
+      "coords": "[-36,-60]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "293\nÉtape 293 [-36,-60]\n\nEntrez dans le Palais de Bonta.\n\nTraversez la première salle.\n\nPuis allez 1 map à droite.\n\nParlez à Danathor.\n\nEnsuite allez en [-34,-58]\n\nRessortez\n\n2 maps à droite\n\n2 maps en bas",
+      "checklist": [
+        "Ressortez",
+        "2 maps à droite",
+        "2 maps en bas"
+      ]
+    },
+    {
+      "order": 131,
+      "ganymedeStepNumber": 294,
+      "coords": "[-34,-58]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "294\nÉtape 294 [-34,-58]\n\nParlez à Larry Poller et L’interroger sur la magie bwork.\n\nEnsuite allez en [-1,9]\n\nZaap du Bord de la forêt maléfique\n\n4 maps en haut",
+      "checklist": [
+        "Zaap du Bord de la forêt maléfique",
+        "4 maps en haut"
+      ]
+    },
+    {
+      "order": 132,
+      "ganymedeStepNumber": 295,
+      "coords": "[-1,9]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "295\nÉtape 295 [-1,9]\n\nEntrez dans le Temple Sadida.\n\nParlez à Epuop Tik.\n\nEnsuite allez en [-6,7]\n\nRessortez\n\n1 map en haut\n\nPortail des Bworks\n\n4 maps à gauche\n\n1 map en haut",
+      "checklist": [
+        "Ressortez",
+        "1 map en haut",
+        "Portail des Bworks",
+        "4 maps à gauche",
+        "1 map en haut"
+      ]
+    },
+    {
+      "order": 133,
+      "ganymedeStepNumber": 296,
+      "coords": "[-6,7]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "296\nÉtape 296 [-6,7]\n\nParlez à Jibworknouille.\n\nEnsuite allez en [-35,-57]\n\nZaap de Bonta\n\nZaapi vers l'Hôtel de vente des cosmétiques\n\n3 maps en bas",
+      "checklist": [
+        "Zaap de Bonta",
+        "Zaapi vers l'Hôtel de vente des cosmétiques",
+        "3 maps en bas"
+      ]
+    },
+    {
+      "order": 134,
+      "ganymedeStepNumber": 297,
+      "coords": "[-35,-57]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "297\nÉtape 297 [-35,-57]\n\nEntrez dans la Bibliothèque.\n\nParlez à Marcelle Rouste et Confirmer d'un ton résolu.\n\nVérifiez que vous avez les ressources ci-dessous :\n\n5 \nPlanche de Gravure\n\n3 \nKobalite\n\nEnsuite allez en [-32,-54]\n\nRessortez\n\n3 maps en haut\n\nZaapi vers l'Atelier des bricoleurs",
+      "checklist": [
+        "5 Planche de Gravure",
+        "3 Kobalite",
+        "Ressortez",
+        "3 maps en haut",
+        "Zaapi vers l'Atelier des bricoleurs"
+      ]
+    },
+    {
+      "order": 135,
+      "ganymedeStepNumber": 298,
+      "coords": "[-32,-54]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "298\nÉtape 298 [-32,-54]\n\nEntrez dans l'Atelier des bricoleurs.\n\nParlez à Liroye Merline et Demander comment...\n\nAchetez ou fabriquez un \nSeau de Pinces à Linge\n avec le métier bricoleur 137.\n\nEnsuite allez en [-6,7]\n\nZaap du Bord de la forêt maléfique\n\n5 maps en haut\n\nPortail des Bworks\n\n4 maps à gauche\n\n1 map en haut",
+      "checklist": [
+        "Zaap du Bord de la forêt maléfique",
+        "5 maps en haut",
+        "Portail des Bworks",
+        "4 maps à gauche",
+        "1 map en haut"
+      ]
+    },
+    {
+      "order": 136,
+      "ganymedeStepNumber": 299,
+      "coords": "[-6,7]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "299\nÉtape 299 [-6,7]\n\nParlez à Jibworknouille et Lui mettre une pince à linge sur le nez.\n\nVérifiez que vous avez les ressources suivantes :\n\n1 \nCocon de Ver à Soie\n\n5 \nSépale de Nerbe\n\nEnsuite allez en [6,-21]\n\nZaap de la Cité d'Astrub\n\n2 maps à droite\n\n3 maps haut\n\n1 map à gauche",
+      "checklist": [
+        "1 Cocon de Ver à Soie",
+        "5 Sépale de Nerbe",
+        "Zaap de la Cité d'Astrub",
+        "2 maps à droite",
+        "3 maps haut",
+        "1 map à gauche"
+      ]
+    },
+    {
+      "order": 137,
+      "ganymedeStepNumber": 300,
+      "coords": "[6,-21]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "300\nÉtape 300 [6,-21]\n\nParlez à Maskara et Demander le rafistolage de la poupée.\n\nEnsuite allez en [1,1]\n\nZaap du Village d'Amakna\n\n3 maps à droite\n\n1 map en bas",
+      "checklist": [
+        "Zaap du Village d'Amakna",
+        "3 maps à droite",
+        "1 map en bas"
+      ]
+    },
+    {
+      "order": 138,
+      "ganymedeStepNumber": 301,
+      "coords": "[1,1]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "301\nÉtape 301 [1,1]\n\nParlez à Aga Dou.\n\nEnsuite allez en [6,-21]\n\nZaap de la Cité d'Astrub\n\n2 maps à droite\n\n3 maps haut\n\n1 map à gauche",
+      "checklist": [
+        "Zaap de la Cité d'Astrub",
+        "2 maps à droite",
+        "3 maps haut",
+        "1 map à gauche"
+      ]
+    },
+    {
+      "order": 139,
+      "ganymedeStepNumber": 302,
+      "coords": "[6,-21]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "302\nÉtape 302 [6,-21]\n\nParlez à Maskara pour Donner le matériel...\n\nPrévoyez l'aide des personnages suivant :\n\n1 perso avec l’attitude Fleurs.\n\n1 perso bûcheron 150.\n\n1 perso alchimiste 150.\n\n1 Sadida niveau 55.\n\nAstuces :\n\n- Vous pouvez être l'un des personnages.\n\n- L'attitude Fleur s'obtient en faisant la quête \nT'as les boules\n.\n\nEnsuite allez en [-17,-3]\n\nZaap du Village des Eleveurs\n\n4 maps en haut\n\n1 map à gauche",
+      "checklist": [
+        "1 perso avec l'attitude Fleurs.",
+        "1 perso bûcheron 150.",
+        "1 perso alchimiste 150.",
+        "1 Sadida niveau 55.",
+        "Zaap du Village des Eleveurs",
+        "4 maps en haut",
+        "1 map à gauche"
+      ]
+    },
+    {
+      "order": 140,
+      "ganymedeStepNumber": 303,
+      "coords": "[-17,-3]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "303\nÉtape 303 [-17,-3]\n\nPlacez les persos comme ci-dessous :\n\nAstuces :\n\n- Si vous êtes l'un des persos pas besoin d'être sur la dalle au milieu.\n\n- Si plusieurs personnages font la quête, il suffit que chacun quitte sa case et revienne dessus l'un après l'autre.\n\nEnsuite allez en [-36,-60]\n\nZaap de Bonta\n\nZaapi vers l'Hôtel de vente des cosmétiques\n\n1 map à gauche",
+      "checklist": [
+        "Zaap de Bonta",
+        "Zaapi vers l'Hôtel de vente des cosmétiques",
+        "1 map à gauche"
+      ]
+    },
+    {
+      "order": 141,
+      "ganymedeStepNumber": 304,
+      "coords": "[-36,-60]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "304\nÉtape 304 [-36,-60]\n\nEntrez dans le Palais de Bonta.\n\nTraversez la première salle.\n\nPuis allez 1 map à droite.\n\nParlez à Danathor pour finir la quête \nAmbition ambigüe\n.\n\nEnsuite allez en [-32,-57]\n\nRessortez\n\n1 map à droite\n\nZaapi vers la Milice",
+      "checklist": [
+        "Ressortez",
+        "1 map à droite",
+        "Zaapi vers la Milice"
+      ]
     }
   ]
 }

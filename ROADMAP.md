@@ -559,16 +559,26 @@ Décision : approche pilote avant généralisation.
       les 2 autres ordres de ce tier ne correspondent à aucune quête
       attendue). Checklist laissée à `[]` partout pour ce fichier (volume),
       le `text` complet reste la priorité et n'est jamais sacrifié.
-      **Point de reprise exact pour la suite de cette même étape** :
-      continuer à l'étape Ganymede 229 (juste après le lancement de
-      "Alimentaire mon cher"). **Question ouverte non résolue** : d'où
-      viennent "Apprentissage : Disciple de Silvosse" et "Apprentissage :
-      Chasseur de Renégats" (aussi dans les related_quests de cette
-      étape) ? Pas trouvées dans ce tier d'ordre (2e) — probablement liées
-      à la "première quête d'ordre" sautée à l'étape de route 7, ou à une
-      "troisième quête d'ordre" plus loin dans ce même guide (mentionnée à
-      l'étape 197) — à vérifier avant de considérer Bonta 7+12 réellement
-      complets sur le plan des quêtes d'ordre
+      **Question ouverte non résolue** : d'où viennent "Apprentissage :
+      Disciple de Silvosse" et "Apprentissage : Chasseur de Renégats"
+      (aussi dans les related_quests de cette étape) ? Pas trouvées dans ce
+      tier d'ordre (2e) — probablement liées à la "première quête d'ordre"
+      sautée à l'étape de route 7, ou à une "troisième quête d'ordre" plus
+      loin dans ce même guide (mentionnée à l'étape 197) — à vérifier avant
+      de considérer Bonta 7+12 réellement complets sur le plan des quêtes
+      d'ordre
+  - [x] **Suite route 12 : Ganymede 229-304 ajoutées (141 micro-étapes au
+        total dans le fichier)**, checklists cette fois capturées (pas
+        laissées à `[]`). Couvre maintenant 24 des 36 quêtes (jusqu'à
+        "Ambition ambigüe" finie à l'étape 304, juste avant "Trâknar").
+        Note : l'étape 302 confirme "Ali 57 = Need 4 perso Bucheron 150 +
+        Alchi 150 + Sadi 56 + Fleur" de route.json. **Point de reprise
+        exact** : continuer à l'étape Ganymede 305 (lance "Trâknar").
+        Restent à couvrir : Trâknar, La Grafioze, Attaque à retardement,
+        Une rumeur intéressante, Investigations à Moon, Manière douce,
+        Histoires de tortues, Bandanarthrie, + 3 quêtes Apprentissage
+        (12 quêtes au total, voir question ouverte ci-dessus pour 2 d'entre
+        elles)
 - [ ] Généraliser aux ~12 guides restants (31/40 faits, dont Bonta id=12
       partiel — reste surtout la fin de Bonta id=12 + id=21/24/35/47,
       Frigost id=4, Necronyx id=33, Pandala 3, Ivoire, et la fin de route
