@@ -1604,6 +1604,631 @@
         "1 map à droite",
         "Zaapi vers la Milice"
       ]
+    },
+    {
+      "ganymedeStepNumber": 305,
+      "coords": "[-32,-57]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Amayiro pour lancer la quête \nTrâknar\n.\n\nEnsuite allez en [-28,32]\n\nZaap de Brâkmar\n\nZaapi vers l'Atelier des bûcherons",
+      "checklist": [],
+      "order": 142
+    },
+    {
+      "ganymedeStepNumber": 306,
+      "coords": "[-28,32]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez au Guerrier Bishom Pot.\n\nEnsuite allez en [-25,33]\n\nZaapi vers la Milice",
+      "checklist": [
+        "Zaapi vers la Milice"
+      ],
+      "order": 143
+    },
+    {
+      "ganymedeStepNumber": 307,
+      "coords": "[-25,33]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Descendez les escaliers.\n\nPrenez le passage en haut.\n\nCliquez sur le livre rouge ci-dessous :\n\nEnsuite allez en [-32,-57]\n\nRessortez\n\nZaap de Bonta\n\nZaapi vers la Milice",
+      "checklist": [
+        "Ressortez",
+        "Zaap de Bonta",
+        "Zaapi vers la Milice"
+      ],
+      "order": 144
+    },
+    {
+      "ganymedeStepNumber": 308,
+      "coords": "[-32,-57]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Amayiro.\n\nEnsuite allez en [-17,39]\n\nZaap de Brâkmar\n\nZaapi vers l'Atelier des alchimistes\n\n1 map en bas\n\n3 maps à droite\n\n2 maps en bas\n\n1 map à droite",
+      "checklist": [
+        "Zaap de Brâkmar",
+        "Zaapi vers l'Atelier des alchimistes",
+        "1 map en bas",
+        "3 maps à droite",
+        "2 maps en bas",
+        "1 map à droite"
+      ],
+      "order": 145
+    },
+    {
+      "ganymedeStepNumber": 309,
+      "coords": "[-17,39]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez au Commandant Kad pour lancer un combat seul.\n\nAstuce :\n\n- Vous n'êtes pas obligé de gagner le combat.\n\nUne fois fini, allez en [-32,-57]\n\nZaap de Bonta\n\nZaapi vers la Milice",
+      "checklist": [
+        "Zaap de Bonta",
+        "Zaapi vers la Milice"
+      ],
+      "order": 146
+    },
+    {
+      "ganymedeStepNumber": 310,
+      "coords": "[-32,-57]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Amayiro pour finir la quête \nTrâknar\n.\n\nReparlez lui pour lancer la quête \nLa Grafioze\n.\n\nEnsuite allez en [-36,-60]\n\nZaapi vers l'Hôtel de vente des cosmétiques\n\n1 map à gauche",
+      "checklist": [
+        "Zaapi vers l'Hôtel de vente des cosmétiques",
+        "1 map à gauche"
+      ],
+      "order": 147
+    },
+    {
+      "ganymedeStepNumber": 311,
+      "coords": "[-36,-60]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans le Palais de Bonta.\n\nTraversez la première salle.\n\nPuis allez 1 map à droite.\n\nParlez à Danathor.\n\nEnsuite allez en [1,-18]\n\nZaap de la Cité d'Astrub\n\n4 maps à gauche",
+      "checklist": [
+        "Zaap de la Cité d'Astrub",
+        "4 maps à gauche"
+      ],
+      "order": 148
+    },
+    {
+      "ganymedeStepNumber": 312,
+      "coords": "[1,-18]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Touh Flowa.\n\nVérifiez que vous avez les ressources suivantes :\n\n2 \nAiles de Scarafeuille Blanc\n\n2 \nAiles de Scarafeuille Rouge\n\n1 \nPoudre de Perlinpainpain\n\n1 \nPatte d'Arakne Majeure\n\n1 \nAmbre\n\nAstuce :\n\n- Un seul personnage a besoin de ramener les ressources.\n\nPrévoyez l'aide d'un Sadida si vous n'en êtes pas un vous même.\n\nEnsuite allez en [-12,-6]\n\nZaap du Village des Eleveurs\n\n4 maps en haut\n\n4 maps à droite\n\n3 maps en haut",
+      "checklist": [
+        "2 \nAiles de Scarafeuille Blanc",
+        "2 \nAiles de Scarafeuille Rouge",
+        "1 \nPoudre de Perlinpainpain",
+        "1 \nPatte d'Arakne Majeure",
+        "1 \nAmbre",
+        "Zaap du Village des Eleveurs",
+        "4 maps en haut",
+        "4 maps à droite",
+        "3 maps en haut"
+      ],
+      "order": 149
+    },
+    {
+      "ganymedeStepNumber": 313,
+      "coords": "[-12,-6]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la grotte à gauche.\n\nPlacez le Sadida, ou vous même si vous l'êtes, sur la case ci-dessous :\n\nTraversez la grille.\n\nLancez le combat faisable à plusieurs.\n\nUne fois fini, passez à l'étape suivante.",
+      "checklist": [],
+      "order": 150
+    },
+    {
+      "ganymedeStepNumber": 314,
+      "coords": "[-12,-6]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Cliquez sur les 4 totems.\n\nAstuce :\n\n- Les totems blancs nécessitent les \nAiles de Scarafeuille Blanc\n et les totems rouges les \nAiles de Scarafeuille Rouge\n.\n\nPlacez vous sur la dalle pour ouvrir la grille.\n\nTraversez la grille.\n\nLancez le combat faisable à plusieurs.\n\nUne fois fini, passez à l'étape suivante.",
+      "checklist": [],
+      "order": 151
+    },
+    {
+      "ganymedeStepNumber": 315,
+      "coords": "[-12,-6]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Cliquez sur les 3 totems.\n\nAstuces :\n\n- Le totem à gauche nécessite la \nPoudre de Perlinpainpain\n.\n\n- Le totem au milieu nécessite l'\nAmbre\n.\n\n- Le totem à droite nécessite la \nPatte d'Arakne Majeure\n.\n\nPlacez vous sur la dalle pour ouvrir la grille.\n\nTraversez la grille.\n\nLancez le combat faisable à plusieurs.\n\nUne fois fini, cliquez sur le livre au centre pour avoir un \nVieux Grimoire Bwork\n.\n\nEnsuite allez en [-36,-60]\n\nRessortez\n\nZaap de Bonta\n\nZaapi vers l'Hôtel de vente des cosmétiques\n\n1 map à gauche",
+      "checklist": [
+        "Ressortez",
+        "Zaap de Bonta",
+        "Zaapi vers l'Hôtel de vente des cosmétiques",
+        "1 map à gauche"
+      ],
+      "order": 152
+    },
+    {
+      "ganymedeStepNumber": 316,
+      "coords": "[-36,-60]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans le Palais de Bonta.\n\nTraversez la première salle.\n\nPuis allez 1 map à droite.\n\nParlez à Danathor pour finir la quête \nLa Grafioze\n.\n\nEnsuite allez en [-32,-57]\n\nRessortez\n\n1 map à droite\n\nZaapi vers la Milice",
+      "checklist": [
+        "Ressortez",
+        "1 map à droite",
+        "Zaapi vers la Milice"
+      ],
+      "order": 153
+    },
+    {
+      "ganymedeStepNumber": 317,
+      "coords": "[-32,-57]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Amayiro pour lancer la quête \nAttaque à retardement\n.\n\nEnsuite allez en [-22,33]\n\nZaap de Brâkmar\n\nZaapi vers l'Atelier des alchimistes\n\n2 maps en haut",
+      "checklist": [
+        "Zaap de Brâkmar",
+        "Zaapi vers l'Atelier des alchimistes",
+        "2 maps en haut"
+      ],
+      "order": 154
+    },
+    {
+      "ganymedeStepNumber": 318,
+      "coords": "[-22,33]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la Tour des ordres.\n\nMontez 2 fois les escaliers.\n\nPrenez le passage à gauche.\n\nEnfin allez 1 map à droite.\n\nCliquez sur la valise ouverte ci-dessous :\n\nEnsuite allez en [-25,33]\n\nRessortez\n\n3 maps à gauche",
+      "checklist": [
+        "Ressortez",
+        "3 maps à gauche"
+      ],
+      "order": 155
+    },
+    {
+      "ganymedeStepNumber": 319,
+      "coords": "[-25,33]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la Milice.\n\nPuis descendez les escaliers.\n\nParlez à Kapi Taigne.\n\nEnsuite allez en [-29,36]\n\nMontez les escaliers\n\nZaapi vers l'Atelier des bricoleurs",
+      "checklist": [
+        "Montez les escaliers",
+        "Zaapi vers l'Atelier des bricoleurs"
+      ],
+      "order": 156
+    },
+    {
+      "ganymedeStepNumber": 320,
+      "coords": "[-29,36]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Rekojel pour Se renseigner sur le plan d'attaque.\n\nEnsuite allez en [-21,39]\n\nZaapi vers l'Atelier des pêcheurs\n\n1 map à droite",
+      "checklist": [
+        "Zaapi vers l'Atelier des pêcheurs",
+        "1 map à droite"
+      ],
+      "order": 157
+    },
+    {
+      "ganymedeStepNumber": 321,
+      "coords": "[-21,39]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la Taverne de la Misère.\n\nParlez à Malicia Misère.\n\nEnsuite allez en [-22,33]\n\nRessortez\n\n1 map à gauche\n\nZaapi vers l'Atelier des alchimistes\n\n2 maps en haut",
+      "checklist": [
+        "Ressortez",
+        "1 map à gauche",
+        "Zaapi vers l'Atelier des alchimistes",
+        "2 maps en haut"
+      ],
+      "order": 158
+    },
+    {
+      "ganymedeStepNumber": 322,
+      "coords": "[-22,33]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la Tour des ordres.\n\nSuivez le chemin ci-dessous :\n\n1 map à gauche\n\n1 map à droite\n\ndescendez les escaliers\n\n1 map à gauche\n\nParlez à Ledrob Terceséc pour Lui jeter la patte à la figure.\n\nCliquez sur la caisse ci-dessous :\n\nEnsuite allez en [-32,-57]\n\nZaap de Bonta\n\nZaapi vers la Milice",
+      "checklist": [
+        "1 map à gauche",
+        "1 map à droite",
+        "descendez les escaliers",
+        "1 map à gauche",
+        "Zaap de Bonta",
+        "Zaapi vers la Milice"
+      ],
+      "order": 159
+    },
+    {
+      "ganymedeStepNumber": 323,
+      "coords": "[-32,-57]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Amayiro pour finir la quête \nAttaque à retardement\n.\n\nReparlez lui pour lancer la quête \nUne rumeur intéressante\n.\n\nEnsuite passez à l'étape suivante.",
+      "checklist": [],
+      "order": 160
+    },
+    {
+      "ganymedeStepNumber": 324,
+      "coords": "[-32,-57]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "En passant alignement 60, vous débloquez la troisième quête d'ordre.\n\nVous retrouverez toutes les quêtes d'ordre aux étapes ci-dessous :\n\nOrdre du Cœur Vaillant : \nEtape 325 à \nEtape 330.\n\nOrdre de l'Œil Attentif : \nEtape 331 à \nEtape 338.\n\nOrdre de l'Esprit Salvateur : \nEtape 339 à \nEtape 347.\n\nEnsuite allez en [-34,-58]\n\nRessortez\n\n2 maps en haut\n\n2 maps à gauche\n\n1 map en bas",
+      "checklist": [
+        "Ordre du Cœur Vaillant : \nEtape 325 à \nEtape 330.",
+        "Ordre de l'Œil Attentif : \nEtape 331 à \nEtape 338.",
+        "Ordre de l'Esprit Salvateur : \nEtape 339 à \nEtape 347.",
+        "Ressortez",
+        "2 maps en haut",
+        "2 maps à gauche",
+        "1 map en bas"
+      ],
+      "order": 161
+    },
+    {
+      "ganymedeStepNumber": 331,
+      "coords": "[-34,-58]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la Tour des ordres.\n\nPuis prenez le passage sous les escaliers.\n\nDescendez les escaliers.\n\nEnfin prenez le passage en bas à gauche.\n\nParlez à Ebru of El et Devenir Chasseur de Renégats pour lancer la quête \nApprentissage : Chasseur de Renégats\n.\n\n[Note RSA : les branches \"Ordre du Cœur Vaillant\" (325-330, donne \"Apprentissage : Chevalier de l'Espoir\") et \"Ordre de l'Esprit Salvateur\" (339-347, donne \"Apprentissage : Adepte des Écrits\") sont volontairement sautées, non nécessaires pour cette étape de route.]\n\nEnsuite allez en [-36,-60]\n\nRessortez\n\n2 maps en haut\n\n2 maps à gauche",
+      "checklist": [
+        "Ressortez",
+        "2 maps en haut",
+        "2 maps à gauche"
+      ],
+      "order": 162
+    },
+    {
+      "ganymedeStepNumber": 332,
+      "coords": "[-36,-60]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans le Palais de Bonta.\n\nTraversez la première salle.\n\nParlez à Jed Reivrepel.\n\nRevenez une salle en arrière.\n\nParlez au Garde du Palais.\n\nEnfin retournez dans la salle du trône et passez à l'étape suivante.",
+      "checklist": [],
+      "order": 163
+    },
+    {
+      "ganymedeStepNumber": 333,
+      "coords": "[-36,-60]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Allez 1 map à droite.\n\nParlez à Rei Rosert.\n\nParlez à Danathor.\n\nRetournez dans la salle du trône.\n\nParlez au Roi Beldarion et Poser des questions...\n\nEnsuite allez en [-32,-57]\n\nRessortez\n\n1 map à droite\n\nZaapi vers la Milice",
+      "checklist": [
+        "Ressortez",
+        "1 map à droite",
+        "Zaapi vers la Milice"
+      ],
+      "order": 164
+    },
+    {
+      "ganymedeStepNumber": 334,
+      "coords": "[-32,-57]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Suivez le chemin ci-dessous :\n\nParlez à Rei Nisuc.\n\nPrévoyez les ressources suivantes :\n\n2 \nViande Macérée\n\n16 \nPomme de Terre\n\n2 \nHaricot\n\nEnsuite allez en [-2,-1]\n\nZaap du Village d'Amakna\n\n1 map en haut",
+      "checklist": [
+        "2 \nViande Macérée",
+        "16 \nPomme de Terre",
+        "2 \nHaricot",
+        "Zaap du Village d'Amakna",
+        "1 map en haut"
+      ],
+      "order": 165
+    },
+    {
+      "ganymedeStepNumber": 335,
+      "coords": "[-2,-1]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la maison.\n\nParlez à Bol Pokuz.\n\nReparlez lui pour Donner les ingrédients...\n\nEnsuite allez en [-3,-4]\n\nRessortez\n\n3 maps en haut\n\n1 map à gauche",
+      "checklist": [
+        "Ressortez",
+        "3 maps en haut",
+        "1 map à gauche"
+      ],
+      "order": 166
+    },
+    {
+      "ganymedeStepNumber": 336,
+      "coords": "[-3,-4]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Cliquez sur la case ci-dessous :\n\nTraversez les 2 premières salles.\n\nUne fois arrivé sur la map ci-dessous, suivez le chemin plus bas :\n\nPrenez 2 fois le passage en haut à droite. (cercle rouge)\n\nPuis 1 fois le passage en bas. (cercle bleu)\n\nEnfin 1 fois le passage en haut à droite. (cercle rouge)\n\nAstuce :\n\n- Vous êtes sur la bonne route si la map est différente après avoir pris 2 fois le passage en haut à droite.",
+      "checklist": [],
+      "order": 167
+    },
+    {
+      "ganymedeStepNumber": 337,
+      "coords": "[-3,-4]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Roidébur Ghonde et Le raisonner par la force pour lancer un combat faisable à plusieurs.\n\nUne fois fini, cliquez sur le coffre ci-dessous :\n\nEnsuite allez en [-34,-57]\n\nZaap de Bonta\n\n1 map en haut\n\n3 maps à gauche",
+      "checklist": [
+        "Zaap de Bonta",
+        "1 map en haut",
+        "3 maps à gauche"
+      ],
+      "order": 168
+    },
+    {
+      "ganymedeStepNumber": 338,
+      "coords": "[-34,-57]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la Tour des ordres.\n\nTraversez la première salle.\n\nAllez 1 map en bas à gauche.\n\nParlez à Ebru of El et Donner la cuillère magique pour finir la quête \nApprentissage : Chasseur de Renégats\n.\n\n(Si vous allez parler au Roi Beldarion en [-36,-60], vous pourrez récupérer un ornement.)\n\nPour la suite des quêtes d'alignement, allez à l'\nEtape 348.",
+      "checklist": [],
+      "order": 169
+    },
+    {
+      "ganymedeStepNumber": 348,
+      "coords": "[-34,-58]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Cette partie couvre les quêtes d'alignement 61 à 80 ainsi que la quatrième quête d'ordre.\n\nPrévoyez les ressources suivantes :\n\nUne rumeur intéressante\n :\n\n1 \nGriffe de Phorrêveur\n\n1 \nPeau de Métaphorreur\n\n1 \nCorne de Père Phorreur\n\n1 \nŒil de Phozami\n\nInvestigations à Moon\n :\n\n1 \nFourbacoiffe\n\n1 \nBouteille de Gloutoburg\n\nManière douce\n :\n\n12 \nRequin Marteau-Faucille\n\n3 \nBâton de Crabe\n\n2 \nCitron\n\n4 \nFeuille de Salace\n\n1 \nHuile de Fantimonier\n\n10 \nCerise\n\nHistoires de tortues\n :\n\n1 \nCorde d'escalade\n\nBandanarthrie\n :\n\n5 \nÉtoffe de Kurookin\n\n5 \nConcombre\n\n3 \nDuvet du Kilibriss\n\n1 \nÉtoffe de Firefoux\n\n1 \nFil de Soie\n\n1 \nTeinture Magique de Rougeur\n\n1 \nTeinture Magique Orange\n\n3 \nSang de Wabbit Garou\n\n30 \nLotte\n\n[Note RSA : le guide liste aussi d'autres quêtes de ce palier (Une Corne Edfrit sans sel, Un sombre pouvoir, Un peu de juge hot, Sram d'Égoutant, Esprit es-tu là ?, Vol du Temps, La mémoire en lambeaux, Pense-bête) non nécessaires pour cette étape de route — leurs ressources listées par le guide original ne sont pas reprises ici.]\n\nEnsuite allez en [12,24]\n\nZaap de Sufokia\n\n1 map en haut\n\n1 map à gauche\n\n1 map en haut",
+      "checklist": [],
+      "order": 170
+    },
+    {
+      "ganymedeStepNumber": 349,
+      "coords": "[12,24]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la Taverne du Ripate.\n\nParlez au Tavernier du Ripate pour Se renseigner sur la corne.\n\nReparlez lui pour Donner les restes de Phorreurs.\n\nEnsuite allez en [4,1]\n\nZaap de Sufokia\n\n1 map à droite\n\nPrenez 2 fois le Portail Eliotrope pour Se rendre en Amakna\n\n1 map en bas",
+      "checklist": [
+        "Zaap de Sufokia",
+        "1 map à droite",
+        "Prenez 2 fois le Portail Eliotrope pour Se rendre en Amakna",
+        "1 map en bas"
+      ],
+      "order": 171
+    },
+    {
+      "ganymedeStepNumber": 350,
+      "coords": "[4,1]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la Bibliothèque.\n\nParlez à Harry Stote pour Lui parler d'une corne... et Ecouter l'histoire.\n\nEnsuite allez en [2,-1]\n\nRessortez\n\n2 maps en haut\n\n2 maps à gauche",
+      "checklist": [
+        "Ressortez",
+        "2 maps en haut",
+        "2 maps à gauche"
+      ],
+      "order": 172
+    },
+    {
+      "ganymedeStepNumber": 351,
+      "coords": "[2,-1]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la Taverne d'Amakna par la porte au milieu.\n\nPuis prenez la porte à droite.\n\nParlez à Laura Soho pour Se renseigner sur la Corne Edfrit.\n\nEnsuite allez en [-32,-57]\n\nZaap de Bonta\n\nZaapi vers la Milice",
+      "checklist": [
+        "Zaap de Bonta",
+        "Zaapi vers la Milice"
+      ],
+      "order": 173
+    },
+    {
+      "ganymedeStepNumber": 352,
+      "coords": "[-32,-57]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Amayiro pour finir la quête \nUne rumeur intéressante\n.\n\nReparlez lui pour lancer la quête \nInvestigations à Moon\n.\n\nVérifiez que vous avez les ressources suivantes :\n\n1 \nFourbacoiffe\n\n1 \nBouteille de Gloutoburg\n (achat ou craft alchimiste 151)\n\nEnsuite allez en [31,8]\n\nZaap de la Plage de la Tortue\n\n4 maps à gauche\n\n4 maps en haut",
+      "checklist": [
+        "1 \nFourbacoiffe",
+        "1 \nBouteille de Gloutoburg\n (achat ou craft alchimiste 151)",
+        "Zaap de la Plage de la Tortue",
+        "4 maps à gauche",
+        "4 maps en haut"
+      ],
+      "order": 174
+    },
+    {
+      "ganymedeStepNumber": 353,
+      "coords": "[31,8]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Equipez la \nFourbacoiffe\n dans vos équipements.\n\nDouble cliquez sur la \nBouteille de Gloutoburg\n dans vos consommables.\n\nCliquez sur la case ci-dessous :\n\nUne fois dans le passage secret, parlez à Turorte et Demander comment...\n\nEnsuite allez en [-32,-57]\n\n1 map à gauche\n\nZaap de Bonta\n\nZaapi vers la Milice",
+      "checklist": [
+        "1 map à gauche",
+        "Zaap de Bonta",
+        "Zaapi vers la Milice"
+      ],
+      "order": 175
+    },
+    {
+      "ganymedeStepNumber": 354,
+      "coords": "[-32,-57]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Amayiro pour finir la quête \nInvestigations à Moon\n.\n\nReparlez lui pour lancer la quête \nManière douce\n.\n\nAchetez ou fabriquez une \nSalace de poissons\n avec le métier de pêcheur 153.\n\nVérifiez que vous avez les ressources suivantes pour la faire :\n\n12 \nRequin Marteau-Faucille\n\n3 \nBâton de Crabe\n\n2 \nCitron\n\n4 \nFeuille de Salace\n\n1 \nHuile de Fantimonier\n\n10 \nCerise\n\nEnsuite allez en [33,12]\n\nZaap de la Plage de la Tortue\n\n2 maps à gauche",
+      "checklist": [
+        "12 \nRequin Marteau-Faucille",
+        "3 \nBâton de Crabe",
+        "2 \nCitron",
+        "4 \nFeuille de Salace",
+        "1 \nHuile de Fantimonier",
+        "10 \nCerise",
+        "Zaap de la Plage de la Tortue",
+        "2 maps à gauche"
+      ],
+      "order": 176
+    },
+    {
+      "ganymedeStepNumber": 355,
+      "coords": "[33,12]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Gropinson Cruaulé pour Demander des informations sur l'alimentation...\n\nEnsuite allez en [31,8]\n\n2 maps à gauche\n\n4 maps en haut",
+      "checklist": [
+        "2 maps à gauche",
+        "4 maps en haut"
+      ],
+      "order": 177
+    },
+    {
+      "ganymedeStepNumber": 356,
+      "coords": "[31,8]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Equipez votre \nFourbacoiffe\n dans vos équipements.\n\nVous devriez toujours avoir le boost : \nFièvre du Gloutoburg\n sinon utilisez une autre \nBouteille de Gloutoburg\n.\n\nPrenez le passage comme à l'\nEtape 353.\n\nParlez à Turorte pour Offrir la salace de poissons.\n\nEnsuite allez en [-32,-57]\n\n1 map à gauche\n\nZaap de Bonta\n\nZaapi vers la Milice",
+      "checklist": [
+        "1 map à gauche",
+        "Zaap de Bonta",
+        "Zaapi vers la Milice"
+      ],
+      "order": 178
+    },
+    {
+      "ganymedeStepNumber": 357,
+      "coords": "[-32,-57]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Amayiro pour finir la quête \nManière douce\n.\n\nReparlez lui pour lancer la quête \nHistoires de tortues\n.\n\nVérifiez que vous avez une \nCorde d'escalade\n.\n\nEnsuite allez en [9,21]\n\nZaap du Rivage sufokien\n\n1 map à gauche\n\n1 map en haut",
+      "checklist": [
+        "Zaap du Rivage sufokien",
+        "1 map à gauche",
+        "1 map en haut"
+      ],
+      "order": 179
+    },
+    {
+      "ganymedeStepNumber": 358,
+      "coords": "[9,21]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Oshimo pour Demander des précisions sur Turorte.\n\nEnsuite allez en [11,19]\n\n2 maps à droite\n\n2 maps en haut",
+      "checklist": [
+        "2 maps à droite",
+        "2 maps en haut"
+      ],
+      "order": 180
+    },
+    {
+      "ganymedeStepNumber": 359,
+      "coords": "[11,19]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Placez vous sur la case ci-dessous :\n\nParlez au Bwak de feu pour lancer un combat faisable à plusieurs.\n\nEnsuite allez en [9,21]\n\n2 maps à gauche\n\n2 maps en bas",
+      "checklist": [
+        "2 maps à gauche",
+        "2 maps en bas"
+      ],
+      "order": 181
+    },
+    {
+      "ganymedeStepNumber": 360,
+      "coords": "[9,21]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Oshimo pour Demander des précisions sur Turorte.\n\nEnsuite allez en [25,-4]\n\nZaap de l'île de la Cawotte",
+      "checklist": [
+        "Zaap de l'île de la Cawotte"
+      ],
+      "order": 182
+    },
+    {
+      "ganymedeStepNumber": 361,
+      "coords": "[25,-4]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Lenald des Temps Anciens pour finir la quête \nHistoires de tortues\n.\n\nEnsuite allez en [-32,-57]\n\nZaap de Bonta\n\nZaapi vers la Milice",
+      "checklist": [
+        "Zaap de Bonta",
+        "Zaapi vers la Milice"
+      ],
+      "order": 183
+    },
+    {
+      "ganymedeStepNumber": 362,
+      "coords": "[-32,-57]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Amayiro pour lancer la quête \nBandanarthrie\n.\n\nEnsuite allez en [3,-6]\n\nZaap du Port de Madrestam\n\nEntrez dans la grotte\n\n1 map à droite\n\n1 map en haut\n\n2 maps en haut à gauche",
+      "checklist": [
+        "Zaap du Port de Madrestam",
+        "Entrez dans la grotte",
+        "1 map à droite",
+        "1 map en haut",
+        "2 maps en haut à gauche"
+      ],
+      "order": 184
+    },
+    {
+      "ganymedeStepNumber": 363,
+      "coords": "[3,-6]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Effectuez le donjon \nRepaire de Sphincter Cell\n.\n\nVous obtenez un \nBandana Troué\n sur le \nSphincter Cell\n.\n\nEnsuite allez en [-32,-57]\n\nZaap de Bonta\n\nZaapi vers la Milice",
+      "checklist": [
+        "Zaap de Bonta",
+        "Zaapi vers la Milice"
+      ],
+      "order": 185
+    },
+    {
+      "ganymedeStepNumber": 364,
+      "coords": "[-32,-57]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Amayiro.\n\nEnsuite allez en [-33,-54]\n\nZaapi vers l'Atelier des taileurs",
+      "checklist": [
+        "Zaapi vers l'Atelier des taileurs"
+      ],
+      "order": 186
+    },
+    {
+      "ganymedeStepNumber": 365,
+      "coords": "[-33,-54]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans l'Atelier des tailleurs.\n\nParlez à Paro Cabanne pour Demander à arranger le Bandana Troué.\n\nEnsuite allez en [2,2]\n\nZaap du Village d'Amakna\n\n4 maps à droite\n\n2 maps en bas",
+      "checklist": [
+        "Zaap du Village d'Amakna",
+        "4 maps à droite",
+        "2 maps en bas"
+      ],
+      "order": 187
+    },
+    {
+      "ganymedeStepNumber": 366,
+      "coords": "[2,2]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans l'Atelier des tailleurs.\n\nParlez à Sosh pour Demander à arranger le Bandana Troué.\n\nEnsuite allez en [13,21]\n\nZaap du Rivage sufokien\n\n1 map en haut\n\n3 maps à droite",
+      "checklist": [
+        "Zaap du Rivage sufokien",
+        "1 map en haut",
+        "3 maps à droite"
+      ],
+      "order": 188
+    },
+    {
+      "ganymedeStepNumber": 367,
+      "coords": "[13,21]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Effectuez le donjon \nDonjon des Forgerons\n.\n\nVous obtenez un \nManuel du Tailleur pour les Nuls\n sur le \nCoffre des Forgerons\n.\n\nVérifiez que vous avez les ressources suivantes :\n\n5 \nÉtoffe de Kurookin\n\n5 \nConcombre\n\n3 \nDuvet du Kilibriss\n\n1 \nÉtoffe de Firefoux\n\n1 \nFil de Soie\n\n1 \nTeinture Magique de Rougeur\n\n1 \nTeinture Magique Orange\n\n3 \nSang de Wabbit Garou\n\n30 \nLotte\n\nFabriquez une \nTeinture Orange Sanguine\n avec le métier alchimiste 155.\n\nEnsuite allez en [2,2]\n\nZaap du Village d'Amakna\n\n4 maps à droite\n\n2 maps en bas",
+      "checklist": [
+        "5 \nÉtoffe de Kurookin",
+        "5 \nConcombre",
+        "3 \nDuvet du Kilibriss",
+        "1 \nÉtoffe de Firefoux",
+        "1 \nFil de Soie",
+        "1 \nTeinture Magique de Rougeur",
+        "1 \nTeinture Magique Orange",
+        "3 \nSang de Wabbit Garou",
+        "30 \nLotte",
+        "Zaap du Village d'Amakna",
+        "4 maps à droite",
+        "2 maps en bas"
+      ],
+      "order": 189
+    },
+    {
+      "ganymedeStepNumber": 368,
+      "coords": "[2,2]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans l'Atelier des tailleurs.\n\nParlez à Sosh.\n\nFabriquez un \nTissu de Rapiéçage\n avec le métier de tailleur 1.\n\nReparlez lui pour finir la quête \nBandanarthrie\n.\n\nEnsuite allez en [-32,-57]\n\nZaap de Bonta\n\nZaapi vers la Milice",
+      "checklist": [
+        "Zaap de Bonta",
+        "Zaapi vers la Milice"
+      ],
+      "order": 190
     }
   ]
 }
