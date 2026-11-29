@@ -366,12 +366,14 @@ Décision : approche pilote avant généralisation.
       finit "Mission Solution" ET lance "Chaud et froid" dans la même
       réplique — c'est la frontière exacte avec la route 34, qui elle
       continue dans un guide différent (`[GP50] DDG-FRIGOST 3`)
-- [ ] **Piste Frigost route 34 (pas encore extraite)** : `[GP50]
-      DDG-FRIGOST 3`, https://ganymede-app.com/guides/113, 121 étapes.
-      D'après une reconnaissance précédente, finit "Chaud et froid" à son
-      étape 85 (lieu-dit Harebourg, PNJ Nileza — cohérent avec la note
-      "jusqu'au Nileza"), à vérifier en premier avant d'extraire. Route
-      id=4 (39 quêtes, début de la chaîne Frigost) reste aussi à traiter,
+- [x] **Étape 34 généralisée** : "Frigost : L'Âme de glace" (route id=34,
+      "Continuer l'Âme de Glace jusqu'au Nileza"), guide `[GP50]
+      DDG-FRIGOST 3`, https://ganymede-app.com/guides/113, auteur Ganymede
+      — étapes Ganymede 1 à 85 (85 micro-étapes, guide commencé depuis le
+      début). Confirmé : l'étape 85 finit "Chaud et froid" à Harebourg
+      (PNJ Nileza), cohérent avec la note "jusqu'au Nileza". La chaîne
+      Frigost des routes 27+34 est donc entièrement généralisée ; route
+      id=4 (39 quêtes, tout début de la chaîne Frigost) reste à traiter,
       hors scope de cette session
 - [x] **Étape 44 généralisée** : "Gobstination d'un Grobelin" (route id=44,
       2 quêtes), suite de `silvosse-step9/29.json` dans le même guide
@@ -447,7 +449,7 @@ Décision : approche pilote avant généralisation.
       zones (dont "Belvédère d'Ilyzaelle", point d'arrêt de la route 39
       Valonia, et "Tour de Solar", déjà vu pour la route 56) — le joueur
       choisit un donjon par catégorie, pas de doublon forcé
-- [ ] Généraliser aux ~16 guides restants (24/40 faits) — par vagues
+- [ ] Généraliser aux ~15 guides restants (25/40 faits) — par vagues
       sérialisées, sur plusieurs sessions. Rester attentif aux
       chevauchements inter-guides (Damadrya, Demeure des Esprits,
       Korriandre, Tour de Solar...) et au fait qu'une même quête/zone peut

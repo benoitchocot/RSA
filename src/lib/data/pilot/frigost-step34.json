@@ -1,0 +1,1143 @@
+{
+  "routeStepId": 34,
+  "sourceGuides": [
+    {
+      "name": "[GP50] DDG-FRIGOST 3",
+      "url": "https://ganymede-app.com/guides/113",
+      "author": "Ganymede"
+    }
+  ],
+  "microSteps": [
+    {
+      "order": 1,
+      "ganymedeStepNumber": 1,
+      "coords": null,
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Ce guide est la suite du guide \n[GP43] DDG-FRIGOST 2 : Etape 1 pour l'obtentions du \nDofus des Glaces\n.\n\nIl est conseillé d'être au niveau 190 pour faire cette partie là.\n\nVérifiez que vous avez la quête \nChaud et froid\n lancée.\n\nSinon allez la prendre auprès de Maire Cantille en [-77,-42].\n\nVérifiez que vous avez la quête \nAu fion du trou\n lancée.\n\nSinon allez la prendre auprès de Lucette Brifian en [-77,-42].\n\nSi vous avez fait la quête \nStar ski et Dutch\n, rachetez quelques skis.",
+      "checklist": []
+    },
+    {
+      "order": 2,
+      "ganymedeStepNumber": 2,
+      "coords": null,
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Prévoyez les ressources suivantes :\n\nChaud et froid\n :\n\n3 \nPlume de Dodox\n\n3 \nSang de Karkanik\n\n3 \nCuir d'Empaillé\n\n3 \nLarme de Givrefoux\n\n3 \nVolve de Mérulor\n\nPour ceux ayant déjà le Zaap de l'Entrée du château de Harebourg, allez en [-68,-78] puis à l'étape suivante.\n\nSinon allez en [-68,-75]\n\nZaap de La Bourgade\n\nPaire de skis rustiques jetables\n\nTransporteur frigostien vers le Mont Torrideau\n\n1 map à gauche\n\n1 map en haut\n\n3 maps à gauche\n\n1 map en haut\n\n2 maps à gauche\n\n1 map en haut\n\n2 maps à droite\n\nMontez les escaliers de gauche",
+      "checklist": [
+        "3 \nPlume de Dodox",
+        "3 \nSang de Karkanik",
+        "3 \nCuir d'Empaillé",
+        "3 \nLarme de Givrefoux",
+        "3 \nVolve de Mérulor",
+        "Zaap de La Bourgade",
+        "Paire de skis rustiques jetables",
+        "Transporteur frigostien vers le Mont Torrideau",
+        "1 map à gauche",
+        "1 map en haut",
+        "3 maps à gauche",
+        "1 map en haut",
+        "2 maps à gauche",
+        "1 map en haut",
+        "2 maps à droite",
+        "Montez les escaliers de gauche"
+      ]
+    },
+    {
+      "order": 3,
+      "ganymedeStepNumber": 3,
+      "coords": "[-68,-78]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "HAREBOURG\n\nParlez à Mina Spirite et Demander comment se rendre utile pour lancer la quête \nLes derniers rescapés\n.\n\nReparlez lui pour Lui dire que vous êtes en mission pour Cantile.\n\nReparlez lui pour Demander comment se rendre utile pour lancer la quête \nMutinerie chez les Armutins\n.\n\nParlez au Baron d'Ouillard pour Dire que vous cherchez l'aventure et Accepter pour lancer la quête \nLa vie de château\n.\n\nCe qui lance aussi la quête \nLe tour de guet\n.\n\nReparlez lui pour Demander comment se rendre utile pour lancer la quête \nLa fifille à son papa\n.\n\nEnsuite allez en [-67,-77]\n\n1 map à droite",
+      "checklist": [
+        "1 map à droite"
+      ]
+    },
+    {
+      "order": 4,
+      "ganymedeStepNumber": 4,
+      "coords": "[-67,-77]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "HAREBOURG\n\nParlez à Ness Gessé pour Demander si Diana...\n\nEnsuite allez en [-65,-76]\n\n1 map à droite",
+      "checklist": [
+        "1 map à droite"
+      ]
+    },
+    {
+      "order": 5,
+      "ganymedeStepNumber": 5,
+      "coords": "[-65,-76]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "HAREBOURG\n\nParlez à Darwin Chester et Demander comment se rendre utile pour lancer la quête \nRappel à la vie\n.\n\nParlez à Karla Shnikoff et Demander comment se rendre utile pour lancer la quête \nMoteur à explosion\n.\n\nEnsuite allez en [-61,-81]\n\n1 map en bas\n\nPassez sous le pont\n\n3 maps à droite\n\n1 map en haut",
+      "checklist": [
+        "1 map en bas",
+        "Passez sous le pont",
+        "3 maps à droite",
+        "1 map en haut"
+      ]
+    },
+    {
+      "order": 6,
+      "ganymedeStepNumber": 6,
+      "coords": "[-61,-81]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "HAREBOURG\n\nCliquez sur la porte de la nacelle.\n\nPrenez la porte à droite.\n\nCliquez sur la caisse ci-dessous :\n\nEnsuite allez en [-60,-80]\n\n1 map en bas\n\nPorte de la nacelle\n\n1 map à droite\n\n1 map en bas",
+      "checklist": [
+        "1 map en bas",
+        "Porte de la nacelle",
+        "1 map à droite",
+        "1 map en bas"
+      ]
+    },
+    {
+      "order": 7,
+      "ganymedeStepNumber": 7,
+      "coords": "[-60,-80]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "HAREBOURG\n\nParlez à Liymenske pour Montrer le scaphandre...\n\nEnsuite allez en [-60,-73]\n\nZaap de l'Entrée du château de Harebourg\n\n4 maps à droite",
+      "checklist": [
+        "Zaap de l'Entrée du château de Harebourg",
+        "4 maps à droite"
+      ]
+    },
+    {
+      "order": 8,
+      "ganymedeStepNumber": 8,
+      "coords": "[-60,-73]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "HAREBOURG\n\nCliquez sur la caisse brisée ci-dessous :\n\nDouble cliquez sur l'\nExtrait du Carnet du Professeur Imagarihs\n dans vos objets de quête.\n\nEnsuite allez en [-58,-72]\n\n2 maps à droite\n\nEntrez dans la tour\n\nDescendez 2 fois les escaliers\n\n1 map en bas à droite",
+      "checklist": [
+        "2 maps à droite",
+        "Entrez dans la tour",
+        "Descendez 2 fois les escaliers",
+        "1 map en bas à droite"
+      ]
+    },
+    {
+      "order": 9,
+      "ganymedeStepNumber": 9,
+      "coords": "[-58,-72]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "HAREBOURG\n\nParlez au Professeur Imagarishs.\n\nParlez à la Biofente pour lancer un combat faisable à plusieurs.\n\nAstuces :\n\n- Tapez la \nBiofiente\n dans l'élément air.\n\n- Evitez de jouez en mêlée.\n\n- La \nBiofiente\n retire 50% résistance et met pesanteur en ligne à 6PO.\n\n- Elle vole aussi des PA et PM.\n\nUne fois vaincu, reparlez au Professeur Imagarishs.\n\nEnsuite allez en [-61,-69]\n\n1 map à gauche\n\n1 map en bas\n\n2 maps à gauche\n\n1 map en haut",
+      "checklist": [
+        "1 map à gauche",
+        "1 map en bas",
+        "2 maps à gauche",
+        "1 map en haut"
+      ]
+    },
+    {
+      "order": 10,
+      "ganymedeStepNumber": 10,
+      "coords": "[-61,-69]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "HAREBOURG\n\nCliquez sur la plante bleu au milieu pour récupérer une \nFeuilles de paie\n.\n\nEn suivant le chemin plus bas, allez drop 5 \nRésidu d'alchillusion\n à 100% sur les monstres de la zone Jardin d'Hiver.\n\nEnsuite allez en [-51,-78]\n\n1 map en haut\n\n1 map à droite\n\n1 map en haut\n\n4 maps à droite\n\n1 map en bas\n\n2 maps à droite",
+      "checklist": [
+        "1 map en haut",
+        "1 map à droite",
+        "1 map en haut",
+        "4 maps à droite",
+        "1 map en bas",
+        "2 maps à droite"
+      ]
+    },
+    {
+      "order": 11,
+      "ganymedeStepNumber": 11,
+      "coords": "[-51,-78]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "HAREBOURG\n\nParlez à Idrissa Boteur.\n\nVous obtenez \nIdrissa Boteur\n en personnage suiveur.\n\nEnsuite allez en [-49,-82]\n\nEn arrivant, un combat faisable à plusieurs se lance.\n\n1 map à droite\n\n1 map en haut\n\n2 maps à droite",
+      "checklist": [
+        "1 map à droite",
+        "1 map en haut",
+        "2 maps à droite"
+      ]
+    },
+    {
+      "order": 12,
+      "ganymedeStepNumber": 12,
+      "coords": "[-49,-82]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "HAREBOURG\n\nEn arrivant, un combat faisable à plusieurs se lance.\n\nCliquez sur le bord du rempart ci-dessous :\n\nEnsuite allez en [-53,-84]\n\n1 map en haut\n\n2 maps à gauche\n\n1 map en bas\n\nEntrez dans la porte à gauche\n\nDescendez les escaliers\n\nPrenez l'échelle\n\n1 map à droite",
+      "checklist": [
+        "1 map en haut",
+        "2 maps à gauche",
+        "1 map en bas",
+        "Entrez dans la porte à gauche",
+        "Descendez les escaliers",
+        "Prenez l'échelle",
+        "1 map à droite"
+      ]
+    },
+    {
+      "order": 13,
+      "ganymedeStepNumber": 13,
+      "coords": "[-53,-84]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "HAREBOURG\n\nParlez à Idrissa Boteur pour lancer un combat faisable à plusieurs.\n\nUne fois vaincu, reparlez lui.\n\nEnsuite allez en [-54,-86]\n\n1 map à gauche\n\nMontez à l'échelle\n\nMontez les escaliers\n\nSortez du bâtiment",
+      "checklist": [
+        "1 map à gauche",
+        "Montez à l'échelle",
+        "Montez les escaliers",
+        "Sortez du bâtiment"
+      ]
+    },
+    {
+      "order": 14,
+      "ganymedeStepNumber": 14,
+      "coords": "[-54,-86]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "HAREBOURG\n\nCliquez sur la caisse ci-dessous :\n\nEnsuite allez en [-49,-82]\n\n1 map en haut\n\n1 map à droite\n\n1 map en bas\n\n1 map à droite",
+      "checklist": [
+        "1 map en haut",
+        "1 map à droite",
+        "1 map en bas",
+        "1 map à droite"
+      ]
+    },
+    {
+      "order": 15,
+      "ganymedeStepNumber": 15,
+      "coords": "[-49,-82]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "HAREBOURG\n\nCliquez sur la petite caisse\n\nEnsuite allez en [-53,-84]\n\n1 map en haut\n\n2 maps à gauche\n\n1 map en bas\n\nEntrez dans la porte à gauche\n\nDescendez les escaliers\n\nPrenez l'échelle\n\n1 map à droite",
+      "checklist": [
+        "1 map en haut",
+        "2 maps à gauche",
+        "1 map en bas",
+        "Entrez dans la porte à gauche",
+        "Descendez les escaliers",
+        "Prenez l'échelle",
+        "1 map à droite"
+      ]
+    },
+    {
+      "order": 16,
+      "ganymedeStepNumber": 16,
+      "coords": "[-53,-84]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "HAREBOURG\n\nParlez à Idrissa Boteur.\n\nEnsuite allez en [-51,-86]\n\n1 map à gauche\n\nMontez à l'échelle\n\nMontez les escaliers\n\nSortez du bâtiment\n\n1 map en haut\n\n1 map à droite\n\n1 map en haut à droite\n\n1 map en bas à droite",
+      "checklist": [
+        "1 map à gauche",
+        "Montez à l'échelle",
+        "Montez les escaliers",
+        "Sortez du bâtiment",
+        "1 map en haut",
+        "1 map à droite",
+        "1 map en haut à droite",
+        "1 map en bas à droite"
+      ]
+    },
+    {
+      "order": 17,
+      "ganymedeStepNumber": 17,
+      "coords": "[-51,-86]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "HAREBOURG\n\nParlez à Idrissa Boteur pour lancer un combat et abandonnez dés le tour 1.\n\nEnsuite allez en [-73,-84]\n\nZaap de l'Entrée du château de Harebourg\n\n3 maps à gauche",
+      "checklist": [
+        "Zaap de l'Entrée du château de Harebourg",
+        "3 maps à gauche"
+      ]
+    },
+    {
+      "order": 18,
+      "ganymedeStepNumber": 18,
+      "coords": "[-73,-84]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "HAREBOURG\n\nParlez au Pilote de la compagnie Asfog et Fils pour Demander s'il a emmené Diana puis Accepter.\n\nUne fois téléporté, allez en [-62,-90]\n\n2 maps à droite\n\n1 map en bas\n\n1 map à droite\n\n1 map en bas\n\n1 map à droite",
+      "checklist": [
+        "2 maps à droite",
+        "1 map en bas",
+        "1 map à droite",
+        "1 map en bas",
+        "1 map à droite"
+      ]
+    },
+    {
+      "order": 19,
+      "ganymedeStepNumber": 19,
+      "coords": "[-62,-90]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "HAREBOURG\n\nParlez à Emma Sculai.\n\nEnsuite allez en [-66,-93]\n\n1 map à gauche\n\n1 map en haut\n\n1 map à gauche\n\n2 maps en haut\n\n1 map à gauche",
+      "checklist": [
+        "1 map à gauche",
+        "1 map en haut",
+        "1 map à gauche",
+        "2 maps en haut",
+        "1 map à gauche"
+      ]
+    },
+    {
+      "order": 20,
+      "ganymedeStepNumber": 20,
+      "coords": "[-66,-93]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "HAREBOURG\n\nParlez au Pilote de la compagnie Asfog et Fils pour Demander si des hommes...\n\nEnsuite allez en [-70,-88]\n\n4 maps en bas",
+      "checklist": [
+        "4 maps en bas"
+      ]
+    },
+    {
+      "order": 21,
+      "ganymedeStepNumber": 21,
+      "coords": "[-70,-88]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "HAREBOURG\n\nParlez au Messager Grippé pour lancer un combat faisable à plusieurs.\n\nEnsuite allez en [-69,-85]\n\n1 map en bas (par les escaliers)\n\n1 map à gauche\n\n1 map en bas\n\n2 maps à droite\n\n2 maps en bas",
+      "checklist": [
+        "1 map en bas (par les escaliers)",
+        "1 map à gauche",
+        "1 map en bas",
+        "2 maps à droite",
+        "2 maps en bas"
+      ]
+    },
+    {
+      "order": 22,
+      "ganymedeStepNumber": 22,
+      "coords": "[-69,-85]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "HAREBOURG\n\nParlez à Merrin Lencastré.\n\nEnsuite allez en [-65,-76]\n\nZaap de l'Entrée du château de Harebourg\n\n1 map à droite",
+      "checklist": [
+        "Zaap de l'Entrée du château de Harebourg",
+        "1 map à droite"
+      ]
+    },
+    {
+      "order": 23,
+      "ganymedeStepNumber": 23,
+      "coords": "[-65,-76]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "HAREBOURG\n\nParlez à Karla Shnikoff et Faire un rapport... pour finir la quête \nMoteur à explosion\n.\n\nReparlez lui pour Demander une bougie magique...\n\nEnsuite allez en [-69,-89]\n\n5 maps à gauche\n\n4 maps à droite",
+      "checklist": [
+        "5 maps à gauche",
+        "4 maps à droite"
+      ]
+    },
+    {
+      "order": 24,
+      "ganymedeStepNumber": 24,
+      "coords": "[-69,-89]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "HAREBOURG\n\nCliquez sur le pic de glace.\n\nEnsuite allez en [-50,-81]\n\n1 map à droite\n\n1 map à gauche",
+      "checklist": [
+        "1 map à droite",
+        "1 map à gauche"
+      ]
+    },
+    {
+      "order": 25,
+      "ganymedeStepNumber": 25,
+      "coords": "[-50,-81]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "HAREBOURG\n\nParlez au Pilote de la compagnie Asfog et Fils pour Se rendre à la Tannerie Ecarlate.\n\nEnsuite allez en [-69,-85]\n\n4 maps en bas\n\nDescendez les escaliers\n\n1 map à gauche\n\n1 map en bas\n\n2 maps à droite\n\n2 map en bas",
+      "checklist": [
+        "4 maps en bas",
+        "Descendez les escaliers",
+        "1 map à gauche",
+        "1 map en bas",
+        "2 maps à droite",
+        "2 map en bas"
+      ]
+    },
+    {
+      "order": 26,
+      "ganymedeStepNumber": 26,
+      "coords": "[-69,-85]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "HAREBOURG\n\nParlez à Merrin Lencastré.\n\nEnsuite allez en [-72,-31]\n\nZaap de La Bourgade\n\nZaapi vers la Sortie Sud\n\n1 map à droite\n\n3 maps en bas",
+      "checklist": [
+        "Zaap de La Bourgade",
+        "Zaapi vers la Sortie Sud",
+        "1 map à droite",
+        "3 maps en bas"
+      ]
+    },
+    {
+      "order": 27,
+      "ganymedeStepNumber": 27,
+      "coords": "[-72,-31]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Bisale Vinlenta.\n\nEnsuite allez en [-77,-44]\n\nZaap de La Bourgade\n\n3 maps en haut\n\n1 map à droite",
+      "checklist": [
+        "Zaap de La Bourgade",
+        "3 maps en haut",
+        "1 map à droite"
+      ]
+    },
+    {
+      "order": 28,
+      "ganymedeStepNumber": 28,
+      "coords": "[-77,-44]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la Taverne d'Argent.\n\nParlez à Walter Aygo.\n\nDescendez à la cave.\n\nParlez à Germain Danlsak.\n\nEnsuite allez en [-75,-38]\n\n2 maps à droite\n\n6 maps en bas",
+      "checklist": [
+        "2 maps à droite",
+        "6 maps en bas"
+      ]
+    },
+    {
+      "order": 29,
+      "ganymedeStepNumber": 29,
+      "coords": "[-75,-38]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans l'Atelier des bricoleurs.\n\nParlez à Valy Domidat.\n\nEnsuite allez en [-81,-44]\n\nRessortez\n\nZaapi vers le Médecin de Frigost\n\n1 map en bas\n\n1 map à gauche",
+      "checklist": [
+        "Ressortez",
+        "Zaapi vers le Médecin de Frigost",
+        "1 map en bas",
+        "1 map à gauche"
+      ]
+    },
+    {
+      "order": 30,
+      "ganymedeStepNumber": 30,
+      "coords": "[-81,-44]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans l'Atelier des alchimistes.\n\nParlez à Eric Azaraille.\n\nEnsuite allez en [-80,-44]\n\nRessortez\n\n1 map à droite",
+      "checklist": [
+        "Ressortez",
+        "1 map à droite"
+      ]
+    },
+    {
+      "order": 31,
+      "ganymedeStepNumber": 31,
+      "coords": "[-80,-44]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Cliquez sur la cave ci-dessous :\n\nUne fois en bas, examiner la Chachatte Empaillée.\n\nParlez au Serviteur du Marquis et plusieurs choix s'offrent à vous selon vos stats :\n\nTenter de l'intimider : 500 force.\n\nTenter de le raisonner : 500 intelligence.\n\nTenter un coup de bluff : 500 chance.\n\nTenter de l'embrouiller : 500 agilité.\n\nExaminer à nouveau la Chachatte Empaillée.\n\nEnsuite allez en [-68,-85]\n\nPaire de skis rustiques jetables\n\nTransporteur frigostien vers les larmes d'Ouronigride\n\n1 map à droite\n\n2 maps en bas",
+      "checklist": [
+        "Tenter de l'intimider : 500 force.",
+        "Tenter de le raisonner : 500 intelligence.",
+        "Tenter un coup de bluff : 500 chance.",
+        "Tenter de l'embrouiller : 500 agilité.",
+        "Paire de skis rustiques jetables",
+        "Transporteur frigostien vers les larmes d'Ouronigride",
+        "1 map à droite",
+        "2 maps en bas"
+      ]
+    },
+    {
+      "order": 32,
+      "ganymedeStepNumber": 32,
+      "coords": "[-68,-85]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Judas Sticau.\n\nEnsuite allez en [-58,-72]\n\nZaap de l'Entrée du château de Harebourg\n\n6 maps à droite\n\nEntrez dans la tour\n\nDescendez 2 fois les escaliers\n\n1 map en bas à droite",
+      "checklist": [
+        "Zaap de l'Entrée du château de Harebourg",
+        "6 maps à droite",
+        "Entrez dans la tour",
+        "Descendez 2 fois les escaliers",
+        "1 map en bas à droite"
+      ]
+    },
+    {
+      "order": 33,
+      "ganymedeStepNumber": 33,
+      "coords": "[-58,-72]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "HAREBOURG\n\nParlez au Professeur Imagarihs.\n\nEnsuite allez en [-68,-78]\n\nZaap de l'Entrée du château de Harebourg\n\n1 map à gauche",
+      "checklist": [
+        "Zaap de l'Entrée du château de Harebourg",
+        "1 map à gauche"
+      ]
+    },
+    {
+      "order": 34,
+      "ganymedeStepNumber": 34,
+      "coords": "[-68,-78]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "HAREBOURG\n\nParlez au Baron d'Ouillard et Donner la Chachatte Rousse empaillée pour finir la quête \nLa fifille à son papa\n.\n\nEnsuite allez en [-69,-85]\n\n3 maps à gauche\n\n3 maps à droite\n\n1 map en bas\n\n1 map à gauche\n\n1 map en bas\n\n2 maps à droite\n\n2 maps en bas",
+      "checklist": [
+        "3 maps à gauche",
+        "3 maps à droite",
+        "1 map en bas",
+        "1 map à gauche",
+        "1 map en bas",
+        "2 maps à droite",
+        "2 maps en bas"
+      ]
+    },
+    {
+      "order": 35,
+      "ganymedeStepNumber": 35,
+      "coords": "[-69,-85]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "HAREBOURG\n\nParlez à Merrin Lencastré.\n\nPuis reparlez lui.\n\nParlez au Fantôme de Merrin.\n\nAllez au Zaap du Village Côtier et allez en [-62,-10]\n\nAstuce :\n\n- Faites le guide \n[GP24] Otomaï 2 : Etape 1 pour débloquer l'accès à 2 scaéroplanes et à la zone du donjon \nAntre du Kralamoure Géant\n.",
+      "checklist": []
+    },
+    {
+      "order": 36,
+      "ganymedeStepNumber": 36,
+      "coords": "[-62,-10]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Kasper Erra.\n\nEnsuite allez en [-69,-85]\n\nZaap de l'Entrée du château de Harebourg\n\n4 maps à gauche\n\n3 maps à droite\n\n1 map en bas\n\n1 map à gauche\n\n1 map en bas\n\n2 maps à droite\n\n2 maps en bas",
+      "checklist": [
+        "Zaap de l'Entrée du château de Harebourg",
+        "4 maps à gauche",
+        "3 maps à droite",
+        "1 map en bas",
+        "1 map à gauche",
+        "1 map en bas",
+        "2 maps à droite",
+        "2 maps en bas"
+      ]
+    },
+    {
+      "order": 37,
+      "ganymedeStepNumber": 37,
+      "coords": "[-69,-85]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "HAREBOURG\n\nParlez à Kasper Erra.\n\nReparlez lui pour lancer un combat faisable à 7 maximum.\n\nAstuces :\n\n- Les monstres sont invulnérables.\n\n- Il faut tenir 11 tour sans que \nKasper Erra\n ne meurt.\n\n- Au tour 11, il tuera tout les mobs à son tour de jeu.\n\n- Prenez une map où les mobs commencent loin de vous + stuff tank.\n\nUne fois vaincu, parlez à Kasper Erra.\n\nEnsuite allez en [-65,-76]\n\nZaap de l'Entrée du château de Harebourg\n\n1 map à droite",
+      "checklist": [
+        "Zaap de l'Entrée du château de Harebourg",
+        "1 map à droite"
+      ]
+    },
+    {
+      "order": 38,
+      "ganymedeStepNumber": 38,
+      "coords": "[-65,-76]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "HAREBOURG\n\nParlez à Darwin Chester pour finir la quête \nRappel à la vie\n.\n\nEnsuite allez en [-68,-78]\n\n2 maps à gauche",
+      "checklist": [
+        "2 maps à gauche"
+      ]
+    },
+    {
+      "order": 39,
+      "ganymedeStepNumber": 39,
+      "coords": "[-68,-78]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "HAREBOURG\n\nParlez à Mina Spirite et Annoncer la réussite de l'exorcisme pour finir la quête \nMutinerie chez les Armutins\n.\n\nReparlez lui pour Annoncer la réussite de vos missions.\n\nEnsuite allez en [-73,-84]\n\n2 maps à gauche",
+      "checklist": [
+        "2 maps à gauche"
+      ]
+    },
+    {
+      "order": 40,
+      "ganymedeStepNumber": 40,
+      "coords": "[-73,-84]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "HAREBOURG\n\nParlez au Pilote de la compagnie Asfog et Fils pour Se rendre à la Tannerie Ecarlate.\n\nAllez 3 maps à droite pour mettre à jour \nLe tour de guet\n.\n\nPuis allez 1 map en bas et 3 maps à droite pour mettre à jour \nLe tour de guet\n.\n\nEnsuite allez en [-68,-78]\n\nZaap de l'Entrée du château de Harebourg\n\n1 map à gauche",
+      "checklist": [
+        "Zaap de l'Entrée du château de Harebourg",
+        "1 map à gauche"
+      ]
+    },
+    {
+      "order": 41,
+      "ganymedeStepNumber": 41,
+      "coords": "[-68,-78]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "HAREBOURG\n\nParlez au Baron d'Ouillard pour Annoncer que vous avez terminé votre patrouille.\n\nEnsuite allez en [-67,-77]\n\n1 map à droite",
+      "checklist": [
+        "1 map à droite"
+      ]
+    },
+    {
+      "order": 42,
+      "ganymedeStepNumber": 42,
+      "coords": "[-67,-77]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "HAREBOURG\n\nParlez à Ness Gessé pour Donner la sacoche...\n\nEnsuite allez en [-68,-78]\n\n1 map à gauche",
+      "checklist": [
+        "1 map à gauche"
+      ]
+    },
+    {
+      "order": 43,
+      "ganymedeStepNumber": 43,
+      "coords": "[-68,-78]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "HAREBOURG\n\nParlez au Baron d'Ouillard pour Dire que la sacoche... pour finir la quête \nLe tour de guet\n.\n\nContinuez de lui parler pour lancer la quête \nGuerre froide\n.\n\nAllez drop les ressources de quête suivantes :\n\n3 \nCasque de Stalak\n à 12% sur les \nStalak\n.\n\n3 \nCuir Huileux de Grodruche\n à 12% sur les \nGrodruche\n.\n\n3 \nValve Étanche de Mansordide\n à 12% sur les \nMansordide\n.\n\nEnsuite allez en [-60,-80]",
+      "checklist": [
+        "3 \nCasque de Stalak\n à 12% sur les \nStalak\n.",
+        "3 \nCuir Huileux de Grodruche\n à 12% sur les \nGrodruche\n.",
+        "3 \nValve Étanche de Mansordide\n à 12% sur les \nMansordide\n."
+      ]
+    },
+    {
+      "order": 44,
+      "ganymedeStepNumber": 44,
+      "coords": "[-60,-80]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "HAREBOURG\n\nParlez à Liymenske pour Donner les objets...\n\nEnsuite allez en [-61,-81]\n\n1 map à gauche\n\n1 map en haut",
+      "checklist": [
+        "1 map à gauche",
+        "1 map en haut"
+      ]
+    },
+    {
+      "order": 45,
+      "ganymedeStepNumber": 45,
+      "coords": "[-61,-81]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "HAREBOURG\n\nCliquez sur la porte de la nacelle.\n\nPrenez la porte à droite.\n\nEquipez le \nScaphandre Magmatique\n.\n\nCliquez sur la porte à gauche.\n\nParlez à Hazieff Taroun.\n\nEnsuite allez en [-68,-78]\n\nZaap de l'Entrée du château de Harebourg\n\n1 map à gauche",
+      "checklist": [
+        "Zaap de l'Entrée du château de Harebourg",
+        "1 map à gauche"
+      ]
+    },
+    {
+      "order": 46,
+      "ganymedeStepNumber": 46,
+      "coords": "[-68,-78]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "HAREBOURG\n\nParlez à Mina Spirite pour Demander s'il existe un moyen...\n\nEnsuite allez en [-57,-82]\n\n1 map en bas\n\n5 maps à droite\n\n2 maps en haut\n\n1 map à droite",
+      "checklist": [
+        "1 map en bas",
+        "5 maps à droite",
+        "2 maps en haut",
+        "1 map à droite"
+      ]
+    },
+    {
+      "order": 47,
+      "ganymedeStepNumber": 47,
+      "coords": "[-57,-82]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "HAREBOURG\n\nCliquez sur la croix à gauche pour lancer un combat faisable à plusieurs.\n\nAstuce :\n\n- Tapez air et évitez de taper terre ou neutre.\n\nEnsuite allez en [-62,-73]\n\nZaap de l'Entrée du château de Harebourg\n\n2 maps à droite",
+      "checklist": [
+        "Zaap de l'Entrée du château de Harebourg",
+        "2 maps à droite"
+      ]
+    },
+    {
+      "order": 48,
+      "ganymedeStepNumber": 48,
+      "coords": "[-62,-73]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "HAREBOURG\n\nParlez au Glourson Frileux.\n\nEnsuite allez en [-61,-71]\n\n2 maps à droite\n\n1 map en bas par les escaliers\n\n1 map à gauche",
+      "checklist": [
+        "2 maps à droite",
+        "1 map en bas par les escaliers",
+        "1 map à gauche"
+      ]
+    },
+    {
+      "order": 49,
+      "ganymedeStepNumber": 49,
+      "coords": "[-61,-71]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "HAREBOURG\n\nCliquez sur la plante ci-dessous, pour obtenir 1 \nPousse de Plante Hygrade\n :\n\nEnsuite allez en [-59,-71]\n\n2 maps à droite\n\n1 map en bas",
+      "checklist": [
+        "2 maps à droite",
+        "1 map en bas"
+      ]
+    },
+    {
+      "order": 50,
+      "ganymedeStepNumber": 50,
+      "coords": "[-59,-71]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "HAREBOURG\n\nCliquez sur la même plante pour obtenir 1 \nPousse de Plante Hygrade\n.\n\nEnsuite allez en [-59,-70]\n\n1 map en bas",
+      "checklist": [
+        "1 map en bas"
+      ]
+    },
+    {
+      "order": 51,
+      "ganymedeStepNumber": 51,
+      "coords": "[-59,-70]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "HAREBOURG\n\nCliquez sur la même plante pour obtenir 1 \nPousse de Plante Hygrade\n.\n\nEnsuite allez en [-58,-73]\n\n2 maps en haut\n\n1 map à droite",
+      "checklist": [
+        "2 maps en haut",
+        "1 map à droite"
+      ]
+    },
+    {
+      "order": 52,
+      "ganymedeStepNumber": 52,
+      "coords": "[-58,-73]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "HAREBOURG\n\nCliquez sur la même plante pour obtenir 1 \nPousse de Plante Hygrade\n.\n\nEnsuite allez en [-57,-73]\n\n1 map à droite",
+      "checklist": [
+        "1 map à droite"
+      ]
+    },
+    {
+      "order": 53,
+      "ganymedeStepNumber": 53,
+      "coords": "[-57,-73]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "HAREBOURG\n\nCliquez sur la même plante pour obtenir 1 \nPousse de Plante Hygrade\n.\n\nEnsuite allez en [-57,-72]\n\n1 map en bas",
+      "checklist": [
+        "1 map en bas"
+      ]
+    },
+    {
+      "order": 54,
+      "ganymedeStepNumber": 54,
+      "coords": "[-57,-72]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "HAREBOURG\n\nCliquez sur la même plante pour obtenir 1 \nPousse de Plante Hygrade\n.\n\nEnsuite allez en [-62,-73]\n\nZaap de l'Entrée du château de Harebourg\n\n2 maps à droite",
+      "checklist": [
+        "Zaap de l'Entrée du château de Harebourg",
+        "2 maps à droite"
+      ]
+    },
+    {
+      "order": 55,
+      "ganymedeStepNumber": 55,
+      "coords": "[-62,-73]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "HAREBOURG\n\nParlez au Glourson Frileux.\n\nEnsuite allez en [-68,-78]\n\n3 maps à gauche",
+      "checklist": [
+        "3 maps à gauche"
+      ]
+    },
+    {
+      "order": 56,
+      "ganymedeStepNumber": 56,
+      "coords": "[-68,-78]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "HAREBOURG\n\nParlez à Mina Spirite pour Donner la cire et le suaire.\n\nEnsuite allez en [-61,-81]\n\n1 map en bas\n\n4 maps à droite\n\n1 map en haut",
+      "checklist": [
+        "1 map en bas",
+        "4 maps à droite",
+        "1 map en haut"
+      ]
+    },
+    {
+      "order": 57,
+      "ganymedeStepNumber": 57,
+      "coords": "[-61,-81]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "HAREBOURG\n\nCliquez sur la porte de la nacelle.\n\nPrenez la porte à droite.\n\nEquipez le \nScaphandre Magmatique\n.\n\nPrenez la porte à gauche.\n\nParlez à Hazieff Taroun.\n\nReparlez lui pour Demander à se rendre utile pour lancer la quête \nAu-delà du mur\n.\n\nReparlez lui pour mettre à jour la quête \nChaud et froid\n.\n\nEnsuite allez en [-68,-78]\n\nZaap de l'Entrée du château de Harebourg\n\n1 map à gauche",
+      "checklist": [
+        "Zaap de l'Entrée du château de Harebourg",
+        "1 map à gauche"
+      ]
+    },
+    {
+      "order": 58,
+      "ganymedeStepNumber": 58,
+      "coords": "[-68,-78]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "HAREBOURG\n\nParlez au Baron d'Ouillard pour Se renseigner sur la mission...\n\nParlez à Mina Spirite pour Résumer ce que vous avez appris...\n\nVérifiez que vous avez les ressources suivantes :\n\n3 \nPlume de Dodox\n\n3 \nSang de Karkanik\n\n3 \nCuir d'Empaillé\n\n3 \nLarme de Givrefoux\n\n3 \nVolve de Mérulor\n\nEnsuite allez en [-76,-80]\n\nZaap de La Bourgade\n\nPaire de skis rustiques jetables\n\nTransporteur frigostien vers la Crevasse Perge\n\n2 maps à droite\n\n2 maps en bas",
+      "checklist": [
+        "3 \nPlume de Dodox",
+        "3 \nSang de Karkanik",
+        "3 \nCuir d'Empaillé",
+        "3 \nLarme de Givrefoux",
+        "3 \nVolve de Mérulor",
+        "Zaap de La Bourgade",
+        "Paire de skis rustiques jetables",
+        "Transporteur frigostien vers la Crevasse Perge",
+        "2 maps à droite",
+        "2 maps en bas"
+      ]
+    },
+    {
+      "order": 59,
+      "ganymedeStepNumber": 59,
+      "coords": "[-76,-80]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez au Gardien du Destin pour entrer dans la caverne.\n\nParlez à Clothurde pour Savoir pourquoi...\n\nParlez à Lachandi et Répondre que vous progressez...\n\nParlez à Atroskulda.\n\nUtilisez le Métier d'Avenir dans la grotte pour fabriquer 1 \nVoile de Tristesse\n.\n\nEnsuite allez en [-68,-78]\n\nRessortez\n\nZaap de l'Entrée du château de Harebourg\n\n1 map à gauche",
+      "checklist": [
+        "Ressortez",
+        "Zaap de l'Entrée du château de Harebourg",
+        "1 map à gauche"
+      ]
+    },
+    {
+      "order": 60,
+      "ganymedeStepNumber": 60,
+      "coords": "[-68,-78]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "HAREBOURG\n\nParlez à Mina Spirite et Demander des nouvelles...\n\nDouble cliquez sur le \nMessage du Maire Cantile\n dans vos objets de quête.\n\nEnsuite allez en [-59,-74]\n\n6 maps à droite",
+      "checklist": [
+        "6 maps à droite"
+      ]
+    },
+    {
+      "order": 61,
+      "ganymedeStepNumber": 61,
+      "coords": "[-59,-74]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "HAREBOURG\n\nEffectuez le donjon \nLaboratoire de Nileza\n.\n\nAttention ! Dans la salle de Nileza, avant le boss, cliquez sur la machine à droite.\n\n(vous trouverez les astuces à l'étape suivante)\n\nAttention ne sortez pas à la fin !\n\nUne fois le boss vaincu, parlez à Nileza pour L'interroger à propos de sa potion...\n\nReparlez lui pour Poser des questions sur son jardinier.\n\nEnsuite allez en [-52,-87] au donjon \nTransporteur de Sylargh\n.\n\nRessortez\n\n3 maps à droite\n\n1 map en bas\n\n3 maps à droite\n\n2 maps en haut\n\n1 map à droite\n\n1 map en haut\n\n1 map à gauche\n\n1 map en haut à droite",
+      "checklist": [
+        "Ressortez",
+        "3 maps à droite",
+        "1 map en bas",
+        "3 maps à droite",
+        "2 maps en haut",
+        "1 map à droite",
+        "1 map en haut",
+        "1 map à gauche",
+        "1 map en haut à droite"
+      ]
+    },
+    {
+      "order": 62,
+      "ganymedeStepNumber": 62,
+      "coords": "[-61,-74]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "HAREBOURG\n\nAstuces :\n\n- Finir au CAC d'un allié, vous OS.\n\n- Taper le \nNileza\n à distance échange de place avec vous et tape à 2PO autour de la case d'arrivée.\n\n- Utilisez cette mécanique pour taper les ennemis en évitant vos alliés.\n\n- Taper le \nNileza\n en mêlée le soigne et le boost, cet effet est actif 2 tours sur 3.\n\n- Au tour 3 si vous êtes à + 11PO du \nNileza\n vous serez pacifiste 2 tours.\n\n- Au tour 5 si vous êtes à + 9PO du \nNileza\n vous serez pacifiste 2 tours.\n\n- Au tour 7 si vous êtes à + 7PO du \nNileza\n vous serez pacifiste 2 tours.\n\n- Au tour 9 si vous êtes à + 5PO du \nNileza\n vous serez pacifiste 2 tours.\n\n- Moins le \nNileza\n a de vie plus il frappe fort.\n\n- Entre 75% et 100%, a chaque attaque, les joueurs gagnent 1% dommage finaux mais perdent 2% de résistances.\n\n- Entre 40% et 74%, les joueurs gagnent 10% de soins finaux mais subissent des dégât neutre à chaque soin.\n\n- Entre 0% et 39%, a chaque coup critique, les joueurs gagnent 30% critique mais perdent 1 PM pour 2 tours et cumulable à l'infini.",
+      "checklist": []
+    },
+    {
+      "order": 63,
+      "ganymedeStepNumber": 63,
+      "coords": "[-52,-87]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "HAREBOURG\n\nParlez à Hiroze pour Demander où sont rangées les caisses...\n\nEnsuite allez en [-52,-84]\n\n2 maps à gauche\n\n1 map en bas\n\n2 maps à droite",
+      "checklist": [
+        "2 maps à gauche",
+        "1 map en bas",
+        "2 maps à droite"
+      ]
+    },
+    {
+      "order": 64,
+      "ganymedeStepNumber": 64,
+      "coords": "[-52,-84]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "HAREBOURG\n\nCliquez sur la caisse au milieu.\n\nEnsuite allez en [-63,-93] au donjon \nSalons privés de Klime\n.\n\n2 maps à gauche\n\n1 map en haut\n\n6 maps à gauche",
+      "checklist": [
+        "2 maps à gauche",
+        "1 map en haut",
+        "6 maps à gauche"
+      ]
+    },
+    {
+      "order": 65,
+      "ganymedeStepNumber": 65,
+      "coords": "[-63,-93]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "HAREBOURG\n\nParlez à Domie Natrix pour Demander si un notable...\n\nEnsuite allez en [-68,-78]\n\nZaap de l'Entrée du château de Harebourg\n\n1 map à gauche",
+      "checklist": [
+        "Zaap de l'Entrée du château de Harebourg",
+        "1 map à gauche"
+      ]
+    },
+    {
+      "order": 66,
+      "ganymedeStepNumber": 66,
+      "coords": "[-68,-78]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "HAREBOURG\n\nParlez au Baron d'Ouillard pour Faire un rapport...\n\nEnsuite allez en [-61,-81]\n\n1 map en bas\n\n4 maps à droite\n\n1 map en haut",
+      "checklist": [
+        "1 map en bas",
+        "4 maps à droite",
+        "1 map en haut"
+      ]
+    },
+    {
+      "order": 67,
+      "ganymedeStepNumber": 67,
+      "coords": "[-61,-81]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "HAREBOURG\n\nCliquez sur la porte de la nacelle.\n\nPrenez la porte à droite.\n\nEquipez le \nScaphandre Magmatique\n.\n\nPrenez la porte à gauche.\n\nParlez à Hazieff Taroun.\n\nEnsuite allez en [-73,-84]\n\nZaap de l'Entrée du château de Harebourg\n\n3 maps à gauche",
+      "checklist": [
+        "Zaap de l'Entrée du château de Harebourg",
+        "3 maps à gauche"
+      ]
+    },
+    {
+      "order": 68,
+      "ganymedeStepNumber": 68,
+      "coords": "[-73,-84]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "HAREBOURG\n\nParlez au Pilote de la compagnie Asfog et Fils pour Se rendre à la Tannerie Ecarlate.\n\nEnsuite allez en [-63,-93]\n\n3 maps à droite",
+      "checklist": [
+        "3 maps à droite"
+      ]
+    },
+    {
+      "order": 69,
+      "ganymedeStepNumber": 69,
+      "coords": "[-63,-93]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "HAREBOURG\n\nParlez à Domie Natrix pour Montrer l'invitation.\n\nUne fois téléporté, parlez à Maîtresse K pour Sortir.\n\nEnsuite allez en [-71,-88] au donjon \nForgefroide de Missiz Frizz\n.\n\n1 map à gauche\n\n1 map en haut\n\n1 map à gauche\n\n4 maps en bas\n\n1 map à gauche",
+      "checklist": [
+        "1 map à gauche",
+        "1 map en haut",
+        "1 map à gauche",
+        "4 maps en bas",
+        "1 map à gauche"
+      ]
+    },
+    {
+      "order": 70,
+      "ganymedeStepNumber": 70,
+      "coords": "[-71,-88]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "HAREBOURG\n\nParlez à Noo pour Essayer de discuter.\n\nEnsuite allez en [-71,-83]\n\n1 map à droite\n\n1 map en bas par les escaliers\n\n1 map à gauche\n\n3 maps en bas",
+      "checklist": [
+        "1 map à droite",
+        "1 map en bas par les escaliers",
+        "1 map à gauche",
+        "3 maps en bas"
+      ]
+    },
+    {
+      "order": 71,
+      "ganymedeStepNumber": 71,
+      "coords": "[-71,-83]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "HAREBOURG\n\nParlez au Stalak errant pour lancer un combat faisable à plusieurs.\n\nAstuce :\n\n- Il est conseillé de faire le combat à plusieurs.\n\nParlez à l'Esprit de Jean Neige.\n\nEnsuite allez en [-57,-81]\n\nZaap de l'Entrée du château de Harebourg\n\n1 map à gauche\n\n1 map en bas\n\n5 maps à droite\n\n1 map en haut\n\n1 map à droite",
+      "checklist": [
+        "Zaap de l'Entrée du château de Harebourg",
+        "1 map à gauche",
+        "1 map en bas",
+        "5 maps à droite",
+        "1 map en haut",
+        "1 map à droite"
+      ]
+    },
+    {
+      "order": 72,
+      "ganymedeStepNumber": 72,
+      "coords": "[-57,-81]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "HAREBOURG\n\nParlez à Jean Neige.\n\nEnsuite allez en [-61,-81]\n\n2 maps à gauche",
+      "checklist": [
+        "2 maps à gauche"
+      ]
+    },
+    {
+      "order": 73,
+      "ganymedeStepNumber": 73,
+      "coords": "[-61,-81]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "HAREBOURG\n\nCliquez sur la porte de la nacelle.\n\nPrenez la porte à droite.\n\nEquipez le \nScaphandre Magmatique\n.\n\nPrenez la porte à gauche.\n\nParlez à Hazieff Taroun pour finir la quête \nAu-delà du mur\n.\n\nEnsuite allez en [-68,-78]\n\nZaap de l'Entrée du château de Harebourg\n\n1 map à gauche",
+      "checklist": [
+        "Zaap de l'Entrée du château de Harebourg",
+        "1 map à gauche"
+      ]
+    },
+    {
+      "order": 74,
+      "ganymedeStepNumber": 74,
+      "coords": "[-68,-78]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "HAREBOURG\n\nParlez au Baron d'Ouillard pour Demander si Jean Neige... pour lancer la quête \nCrise d'ex-Emma\n.\n\nParlez à Mina Spirite pour Demander ce qu'elle attende de vous.\n\nMaintenant, tuez 5 fois les monstres ci-dessous :\n\n5 \nHarrogant\n\n5 \nGrodruche\n\n5 \nEmpaillé\n\n5 \nCuirboule\n\n5 \nVentrublion\n\n5 \nStalak\n\n5 \nKarkanik\n\n5 \nVerglasseur\n\n5 \nNessil\n\n5 \nKrakal\n\n5 \nDodox\n\n5 \nDrosérâle\n\n5 \nKanimate\n\n5 \nMansordide\n\n5 \nMécanofoux\n\n5 \nMérulor\n\nEnsuite allez en [-68,-78]\n\nZaap de l'Entrée du château de Harebourg\n\n1 map à gauche",
+      "checklist": [
+        "5 \nHarrogant",
+        "5 \nGrodruche",
+        "5 \nEmpaillé",
+        "5 \nCuirboule",
+        "5 \nVentrublion",
+        "5 \nStalak",
+        "5 \nKarkanik",
+        "5 \nVerglasseur",
+        "5 \nNessil",
+        "5 \nKrakal",
+        "5 \nDodox",
+        "5 \nDrosérâle",
+        "5 \nKanimate",
+        "5 \nMansordide",
+        "5 \nMécanofoux",
+        "5 \nMérulor",
+        "Zaap de l'Entrée du château de Harebourg",
+        "1 map à gauche"
+      ]
+    },
+    {
+      "order": 75,
+      "ganymedeStepNumber": 75,
+      "coords": "[-68,-78]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "HAREBOURG\n\nParlez au Baron d'Ouillard et Dire que vous avez terminé... pour finir la quête \nGuerre froide\n.\n\nContinuez de lui parler pour lancer la quête \nLes desseins de Sylargh\n.\n\nDouble cliquez sur le \nMessage Énigmatique\n dans vos objets de quête.\n\nEnsuite allez en [-81,-44]\n\nZaap de La Bourgade\n\nZaapi vers le Médecin de Frigost\n\n1 map en bas\n\n1 map à gauche",
+      "checklist": [
+        "Zaap de La Bourgade",
+        "Zaapi vers le Médecin de Frigost",
+        "1 map en bas",
+        "1 map à gauche"
+      ]
+    },
+    {
+      "order": 76,
+      "ganymedeStepNumber": 76,
+      "coords": "[-81,-44]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans l'Atelier des alchimistes.\n\nParlez à Eric Azaraille.\n\nPuis reparlez lui.\n\nEnsuite allez en [-53,-41]\n\nPaire de skis rustiques jetables\n\nTransporteur frigostien vers l'Ile de Sakaï\n\n2 maps à droite",
+      "checklist": [
+        "Paire de skis rustiques jetables",
+        "Transporteur frigostien vers l'Ile de Sakaï",
+        "2 maps à droite"
+      ]
+    },
+    {
+      "order": 77,
+      "ganymedeStepNumber": 77,
+      "coords": "[-53,-41]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Gobiling pour Montrer le message de Sylargh.\n\nDouble cliquez sur le \nMessage Traduit\n dans vos objets de quête.\n\nEnsuite allez en [-68,-78]\n\nZaap de l'Entrée du château de Harebourg\n\n1 map à gauche",
+      "checklist": [
+        "Zaap de l'Entrée du château de Harebourg",
+        "1 map à gauche"
+      ]
+    },
+    {
+      "order": 78,
+      "ganymedeStepNumber": 78,
+      "coords": "[-68,-78]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "HAREBOURG\n\nParlez au Baron d'Ouillard et Lui donner le message...\n\nParlez à Mina Spirite pour Rapporter les résultats...\n\nEnsuite allez en [-52,-87] au donjon \nTransporteur de Sylargh\n.",
+      "checklist": []
+    },
+    {
+      "order": 79,
+      "ganymedeStepNumber": 79,
+      "coords": "[-52,-87]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "HAREBOURG\n\nEffectuez le donjon \nTransporteur de Sylargh\n.\n\nAttention ! Dans la salle 3, cliquez sur la carte sur la caisse.\n\nAstuces :\n\n- Les ennemis mort sont ressuscité dans l'état zombie.\n\n- Un ennemis zombie fait des dégât à 5PO autour de lui à sa mort.\n\n- Ayez moins de 90% HP quand vous tuez un mob zombie.\n\n- Le \nSylargh\n doit être entre 6 et 10 PO d'un ennemis zombie à sa mort pour être délocke.\n\nAttention ne sortez pas à la fin !\n\nUne fois le boss vaincu, parlez à Sylargh et Lui mettre la carte... et Mettre fin à la conversation.\n\nEnsuite allez en [-68,-78]\n\nRessortez\n\nZaap de l'Entrée du château de Harebourg\n\n1 map à gauche",
+      "checklist": [
+        "Ressortez",
+        "Zaap de l'Entrée du château de Harebourg",
+        "1 map à gauche"
+      ]
+    },
+    {
+      "order": 80,
+      "ganymedeStepNumber": 80,
+      "coords": "[-68,-78]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "HAREBOURG\n\nParlez au Baron d'Ouillard et Révéler ce que vous avez appris... pour finir la quête \nLes desseins de Sylargh\n.\n\nContinuez de lui parler pour lancer la quête \nVous avez demandé la peau lisse ?\n.\n\nEnsuite allez en [-63,-93] au donjon \nSalons privés de Klime\n.",
+      "checklist": []
+    },
+    {
+      "order": 81,
+      "ganymedeStepNumber": 81,
+      "coords": "[-63,-93]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "HAREBOURG\n\nEffectuez le donjon \nSalons privés de Klime\n.\n\nAttention ! Dans la salle 3, cliquez sur la commode jaune.\n\nAstuces :\n\n- A partir du tour 3, il faut do pou un allié, une invocation ou un ennemi sur le \nKlime\n pour le délocke.\n\n- Finissez sur un glyphe pour ne pas être pacifiste.\n\n- Moins le \nKlime\n a d'HP et plus il tape fort.\n\nAttention ne sortez pas à la fin !\n\nUne fois le boss vaincu, parlez à Klime pour Montrez la peau magique... et Mettre fin à la conversation.\n\nEnsuite allez en [-68,-78]\n\nRessortez\n\nZaap de l'Entrée du château de Harebourg\n\n1 map à gauche",
+      "checklist": [
+        "Ressortez",
+        "Zaap de l'Entrée du château de Harebourg",
+        "1 map à gauche"
+      ]
+    },
+    {
+      "order": 82,
+      "ganymedeStepNumber": 82,
+      "coords": "[-68,-78]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "HAREBOURG\n\nParlez au Baron d'Ouillard pour Lui donner la peau... pour finir la quête \nVous avez demandé la peau lisse ?\n.\n\nContinuez de lui parler pour lancer la quête \nLa dernière carte\n.\n\nEnsuite allez en [-71,-88] au donjon \nForgefroide de Missiz Frizz\n.",
+      "checklist": []
+    },
+    {
+      "order": 83,
+      "ganymedeStepNumber": 83,
+      "coords": "[-71,-88]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "HAREBOURG\n\nEffectuez le donjon \nForgefroide de Missiz Frizz\n.\n\nAstuces monstres :\n\n- \nMissiz Frizz\n attire les joueurs en ligne et en diagonale quand vous la tapez.\n\n- Elle érode et tape selon vos HP érodés.\n\n- Le \nVerglasseur\n retire 75% des HP des joueurs à moins de 5PO de lui quand vous le tapez.\n\nAstuces combats :\n\n- Tous les mobs sont invulnérables.\n\n- Déplacer un mobs le soigne.\n\n- Chaque tour une glyphe noir apparaît autour des joueurs.\n\n- Marcher dessus vous propulse d'1 case dans sa direction ce qui vous soigne.\n\n- Les joueurs comme les mobs sont repoussé en ligne et en diagonale depuis la case d'arrivée.\n\n- Se Propulser soi ou un allié grâce à la glyphe noir délocke et soigne les mobs en ligne et en diagonale depuis la case d'arrivée.\n\n- Pousser un allié avec la propulsion le soigne s'il est en ligne ou en diagonale depuis la case d'arrivée.\n\n- NE PAS DO POU un allié contre un mur car cela l'érode et lui inflige ENORMEMENT de dégâts.\n\n- Commencez par le \nVerglasseur\n puis le \nStalak\n quand il vous rush.\n\nVous obtenez un \nPlan d'Invasion du village Enseveli\n sur \nMissiz Frizz\n.\n\nEnsuite allez en [-68,-78]\n\nRessortez\n\nZaap de l'Entrée du château de Harebourg\n\n1 map à gauche",
+      "checklist": [
+        "Ressortez",
+        "Zaap de l'Entrée du château de Harebourg",
+        "1 map à gauche"
+      ]
+    },
+    {
+      "order": 84,
+      "ganymedeStepNumber": 84,
+      "coords": "[-68,-78]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "HAREBOURG\n\nParlez au Baron d'Ouillard et Annoncer votre victoire... pour finir la quête \nLa dernière carte\n.\n\nCe qui termine aussi la quête \nLa vie de château\n.\n\nEnsuite allez en [-59,-74] au donjon \nLaboratoire de Nileza\n.\n\n6 maps à droite",
+      "checklist": [
+        "6 maps à droite"
+      ]
+    },
+    {
+      "order": 85,
+      "ganymedeStepNumber": 85,
+      "coords": "[-59,-74]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "HAREBOURG\n\nParlez à Audré Vauld pour Dire que vous travaillez...\n\nParlez à Nileza et Donner les trois ingrédients pour finir la quête \nChaud et froid\n.\n\nContinuez de lui parler pour lancer la quête \nLe givre des révélations\n.\n\nEnsuite allez en [-61,-81]\n\nRessortez\n\nZaap de l'Entrée du château de Harebourg\n\n1 map à gauche\n\n1 map en bas\n\n4 maps à droite\n\n1 map en haut",
+      "checklist": [
+        "Ressortez",
+        "Zaap de l'Entrée du Château de Harebourg",
+        "1 map à gauche",
+        "1 map en bas",
+        "4 maps à droite",
+        "1 map en haut"
+      ]
+    }
+  ]
+}
