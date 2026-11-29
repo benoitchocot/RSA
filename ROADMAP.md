@@ -304,6 +304,14 @@ Décision : approche pilote avant généralisation.
       sur des étapes de route non contiguës — **toujours vérifier qu'une
       quête "manquante" n'appartient pas à une étape de route PLUS LOIN
       avant de l'ajouter quelque part**
+- [x] **Étape 25 vérifiée, pas de contenu à produire** : "Quêtes de
+      Silvosse" (route id=25) liste exactement les 2 mêmes quêtes que les
+      étapes 11 et 29 ("L'art de la langue de bois", "Les derniers d'entre
+      nous"), toutes deux déjà entièrement couvertes. Vérifié directement
+      sur la page Dofusyelle (pas juste dans route.json) : aucun contenu
+      distinct, pas d'indice d'une 3e visite nécessaire. Probablement un
+      point de passage/rappel dans le guide source plutôt qu'une vraie
+      nouvelle action — pas de fichier pilote à créer pour cette étape
 
 Note usage : contenu Ganymede copié à usage strictement personnel/local
 (pas de republication), avec attribution conservée (auteur + lien source).
