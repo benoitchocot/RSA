@@ -297,7 +297,22 @@ Décision : approche pilote avant généralisation.
       23 = Ganymede 19-50 (quête "Chachyène de vie", donjon Grotte de
       Kanigroula inclus). Fichiers : `voyageuse-imprudente-step22.json` et
       `voyageuse-imprudente-step23.json`
-- [ ] Généraliser aux ~26 guides restants (14/40 faits) — par vagues
+- [x] **Zone Dazak généralisée** (étapes de route 32 et 36, guide
+      `[GP60] Royaume des Martegel`, https://ganymede-app.com/guides/2047,
+      auteur Ganymede, 72 étapes). Découpage retors à démêler : la note de
+      l'étape 32 ("Necessaire pour ébène, s'arrêter à 'les ennemis de mes
+      ennemis...' pour drop zone missiz") place sa fin exactement au
+      lancement de cette quête (Ganymede étape 7) — **pas** à la coupure
+      "partie 1/partie 2" annoncée par le guide lui-même à l'étape 24 (qui
+      ne s'applique qu'aux joueurs ayant déjà fait le Dofus Ébène
+      autrement). L'étape 36 continue ensuite (8-23) jusqu'à juste avant le
+      donjon Brasserie du roi Dazak (étape 24, non inclus — note "ne pas
+      commencer le donjon"). Le donjon lui-même et la suite (parties 1
+      restante + partie 2) ne sont couverts par AUCUNE étape de route
+      traitée jusqu'ici — vraisemblablement fait plus tard via le guide
+      Dofus Ébène (cf. indice de l'étape 24 : reprise possible à l'étape 89
+      de `[GP61] Dofus Ebène`). À vérifier quand cette zone sera traitée
+- [ ] Généraliser aux ~24 guides restants (16/40 faits) — par vagues
       sérialisées, sur plusieurs sessions. Rester attentif aux
       chevauchements inter-guides (Damadrya, Demeure des Esprits,
       Korriandre...) et au fait qu'une même quête/zone peut être répartie

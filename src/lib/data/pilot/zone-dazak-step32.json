@@ -1,0 +1,69 @@
+{
+  "routeStepId": 32,
+  "sourceGuides": [
+    {
+      "name": "[GP60] Royaume des Martegel",
+      "url": "https://ganymede-app.com/guides/2047",
+      "author": "Ganymede"
+    }
+  ],
+  "microSteps": [
+    {
+      "order": 1,
+      "ganymedeStepNumber": 4,
+      "coords": null,
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Deor Morfont pour lancer la quête \nFrappez, ami, et entrez\n.\n\nCliquez sur la porte à droite ci-dessous :\n\nReparlez lui.\n\nEnsuite allez en [-70,-69]\n\n1 map à gauche\n\n2 maps en bas",
+      "checklist": [
+        "1 map à gauche",
+        "2 maps en bas"
+      ]
+    },
+    {
+      "order": 2,
+      "ganymedeStepNumber": 5,
+      "coords": "[-70,-69]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez au Brise-glace nimbos et Montrer que... pour lancer un combat faisable à plusieurs.\n\nAstuces :\n\n- Vous affrontez 2 \nBrise-glace nimbos\n.\n\n- Vous trouverez la mécanique de la zone Royaume des Martegel à l'\nEtape 2.\n\nUne fois fini, reparlez lui.\n\nEntrez dans la taverne le Bateau Ivre.\n\nParlez à Lambik et choisissez les lignes de dialogues suivantes :\n\nDécider de suivre sa suggestion.\n\nDe la Morve Subite.\n\nDe la Chauffe.\n\nEnsuite allez en [-69,-71]\n\nRessortez\n\n2 maps en haut\n\n1 map à droite",
+      "checklist": [
+        "Décider de suivre sa suggestion.",
+        "De la Morve Subite.",
+        "De la Chauffe.",
+        "Ressortez",
+        "2 maps en haut",
+        "1 map à droite"
+      ]
+    },
+    {
+      "order": 3,
+      "ganymedeStepNumber": 6,
+      "coords": "[-69,-71]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Cliquez sur la porte comme à l'\nEtape 4.\n\nRevenez 1 map en arrière.\n\nParlez à Deor Morfont et Le saluer et se tourner vers Plénie pour finir la quête \nFrappez, ami, et entrez\n.\n\nParlez à Plénie Potentiel et Répondre que vous êtes prêt pour lancer la quête \nDe Brikke et de Brokke\n.\n\nEnsuite allez en [-66,-72]\n\nPorte\n\nMontez les escaliers\n\n2 maps à droite",
+      "checklist": [
+        "Porte",
+        "Montez les escaliers",
+        "2 maps à droite"
+      ]
+    },
+    {
+      "order": 4,
+      "ganymedeStepNumber": 7,
+      "coords": "[-66,-72]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Prenez la grille à droite.\n\nParlez à Brikke pour Savoir ce qui la rend si occupée.\n\nCe qui lance la quête \nLes ennemis de mes ennemis sont mes ennemis\n.\n\nEnsuite allez en [-66,-69]\n\nRessortez\n\n1 map à droite\n\nDescendez 2 fois les escaliers\n\n1 map à gauche\n\nDescendez les escaliers\n\n1 map à gauche",
+      "checklist": [
+        "Ressortez",
+        "1 map à droite",
+        "Descendez 2 fois les escaliers",
+        "1 map à gauche",
+        "Descendez les escaliers",
+        "1 map à gauche"
+      ]
+    }
+  ]
+}

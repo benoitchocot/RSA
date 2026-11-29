@@ -1,0 +1,256 @@
+{
+  "routeStepId": 36,
+  "sourceGuides": [
+    {
+      "name": "[GP60] Royaume des Martegel",
+      "url": "https://ganymede-app.com/guides/2047",
+      "author": "Ganymede"
+    }
+  ],
+  "microSteps": [
+    {
+      "order": 1,
+      "ganymedeStepNumber": 8,
+      "coords": "[-66,-69]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez au Général Boll.\n\nParlez à Edolor.\n\nReparlez au Général Boll.\n\nEnsuite allez en [-68,-78]\n\nZaap de l'Entrée du Château de Harebourg\n\n1 map à gauche",
+      "checklist": [
+        "Zaap de l'Entrée du Château de Harebourg",
+        "1 map à gauche"
+      ]
+    },
+    {
+      "order": 2,
+      "ganymedeStepNumber": 9,
+      "coords": "[-68,-78]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Mina Spirite pour Demander s’il existe un moyen pour contraindre...\n\nAllez drop 8 \nMétal maudit\n à 30% sur les monstres de la zone Bastion des froides légions.\n\nUne fois drop, retournez en [-68,-78]\n\nZaap de l'Entrée du Château de Harebourg\n\n1 map à gauche",
+      "checklist": [
+        "Zaap de l'Entrée du Château de Harebourg",
+        "1 map à gauche"
+      ]
+    },
+    {
+      "order": 3,
+      "ganymedeStepNumber": 10,
+      "coords": "[-68,-78]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Mina Spirite pour Donner le métal récupéré sur les Armutins.\n\nParlez à Ratse pour lancer un combat seul.\n\nEnsuite allez en [-66,-69]\n\nZaap du Village enseveli\n\n1 map à gauche\n\n4 maps en bas\n\n6 maps à droite\n\n2 maps en haut\n\n3 maps à droite\n\nPorte\n\n1 map à droite\n\n1 map en bas\n\n1 map à droite\n\nDescendez les escaliers\n\n1 map à gauche",
+      "checklist": [
+        "Zaap du Village enseveli",
+        "1 map à gauche",
+        "4 maps en bas",
+        "6 maps à droite",
+        "2 maps en haut",
+        "3 maps à droite",
+        "Porte",
+        "1 map à droite",
+        "1 map en bas",
+        "1 map à droite",
+        "Descendez les escaliers",
+        "1 map à gauche"
+      ]
+    },
+    {
+      "order": 4,
+      "ganymedeStepNumber": 11,
+      "coords": "[-66,-69]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Cliquez sur les rondins de bois pour lancer un combat seul.\n\nAstuces :\n\n- Vous êtes accompagné de 2 \nCombattant Martegel\n et 3 crâs.\n\n- Vous affrontez 8 monstres de la zone Bastion des froides légions.\n\n- Profitez du goulot d'étranglement au centre de la map pour bloquer les monstres.\n\n- Protégez les 2 \nCombattant Martegel\n car ils font le plus de dégâts.\n\n- Faites attention aux \nVerglasseur violent\n qui peuvent retirer 75% de vos HP s'ils reçoivent des dégâts.\n\nUne fois fini, parlez à Edolor.\n\nParlez au Général Boll pour finir la quête \nLes ennemis de mes ennemis sont mes ennemis\n.\n\nEnsuite allez en [-66,-72]\n\n1 map en haut\n\nMontez les escaliers\n\n1 map à droite\n\nMontez 2 fois les escaliers\n\n1 map à gauche",
+      "checklist": [
+        "1 map en haut",
+        "Montez les escaliers",
+        "1 map à droite",
+        "Montez 2 fois les escaliers",
+        "1 map à gauche"
+      ]
+    },
+    {
+      "order": 5,
+      "ganymedeStepNumber": 12,
+      "coords": "[-66,-72]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Prenez la grille à droite.\n\nParlez à Brikke pour Dire que le général Boll...\n\nEnsuite allez en [-63,-70]\n\nRessortez\n\n1 map à droite\n\nDescendez 2 fois les escaliers\n\n2 maps à droite",
+      "checklist": [
+        "Ressortez",
+        "1 map à droite",
+        "Descendez 2 fois les escaliers",
+        "2 maps à droite"
+      ]
+    },
+    {
+      "order": 6,
+      "ganymedeStepNumber": 13,
+      "coords": "[-63,-70]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à la Générale Antyre.\n\nCe qui lance la quête \nLes Ninsoumis\n.\n\nPrenez la grille en haut à gauche.\n\nParlez à Junlak Mechanlon.\n\nEnsuite allez en [-64,-92]\n\nZaap de l'Entrée du Château de Harebourg\n\n3 maps à gauche\n\nTransporteur frigostien vers la Tannerie Ecarlate\n\n2 maps à droite\n\nDescendez les escaliers\n\n1 map à droite\n\nDescendez les escaliers\n\n1 map à gauche",
+      "checklist": [
+        "Zaap de l'Entrée du Château de Harebourg",
+        "3 maps à gauche",
+        "Transporteur frigostien vers la Tannerie Ecarlate",
+        "2 maps à droite",
+        "Descendez les escaliers",
+        "1 map à droite",
+        "Descendez les escaliers",
+        "1 map à gauche"
+      ]
+    },
+    {
+      "order": 7,
+      "ganymedeStepNumber": 14,
+      "coords": "[-64,-92]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Prenez la porte à gauche.\n\nCliquez sur les couvertures ci-dessous :\n\nEnsuite allez en [-65,-72]\n\nZaap du Village enseveli\n\n1 map à gauche\n\n4 maps en bas\n\n6 maps à droite\n\n2 maps en haut\n\n3 maps à droite\n\nPorte\n\nMontez les escaliers\n\n3 maps à droite",
+      "checklist": [
+        "Zaap du Village enseveli",
+        "1 map à gauche",
+        "4 maps en bas",
+        "6 maps à droite",
+        "2 maps en haut",
+        "3 maps à droite",
+        "Porte",
+        "Montez les escaliers",
+        "3 maps à droite"
+      ]
+    },
+    {
+      "order": 8,
+      "ganymedeStepNumber": 15,
+      "coords": "[-65,-72]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Graillevent et Demander du pain... pour lancer un combat faisable à plusieurs.\n\nAstuces :\n\n- Vous affrontez 1 \nTrancheur de poisskaille\n et 1 \nAttendrisseur de viande\n.\n\n- Vous trouverez la mécanique de la zone Royaume des Martegel à l'\nEtape 2.\n\nAttention ! Vous n'avez que peu de temps pour faire l'étape suivante.\n\nEnsuite allez en [-63,-70]\n\nDescendez 2 fois les escaliers\n\n2 maps à droite",
+      "checklist": [
+        "Descendez 2 fois les escaliers",
+        "2 maps à droite"
+      ]
+    },
+    {
+      "order": 9,
+      "ganymedeStepNumber": 16,
+      "coords": "[-63,-70]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Prenez la grille en haut à gauche.\n\nParlez à Junlak Mechanlon.\n\nParlez au Général Dourak.\n\nReparlez à Junlak Mechanlon pour lancer un combat de 4 vagues seul.\n\nUne fois fini, reparlez lui pour finir la quête \nLes Ninsoumis\n.\n\nParlez au Général Dourak.\n\nEnsuite allez en [-69,-71]\n\nDescendez les escaliers\n\n4 maps à gauche\n\nMontez les escaliers\n\n2 maps à gauche",
+      "checklist": [
+        "Descendez les escaliers",
+        "4 maps à gauche",
+        "Montez les escaliers",
+        "2 maps à gauche"
+      ]
+    },
+    {
+      "order": 10,
+      "ganymedeStepNumber": 17,
+      "coords": "[-69,-71]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Plénie Potentiel pour Parler de ce que vous avez appris...\n\nEnsuite allez en [-23,21]\n\nZaap de la Route des Roulottes\n\n1 map à droite\n\nKart de Satanusse\n\n1 map à gauche",
+      "checklist": [
+        "Zaap de la Route des Roulottes",
+        "1 map à droite",
+        "Kart de Satanusse",
+        "1 map à gauche"
+      ]
+    },
+    {
+      "order": 11,
+      "ganymedeStepNumber": 18,
+      "coords": "[-23,21]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la mine.\n\nUtilisez l'auto pilote pour aller en [-29,25].\n\n\nParlez à Volkaragnar pour Aborder le sujet du problème de Volkaragnar avec le clan Martegel.\n\nEnsuite allez en [4,-19]\n\nZaap de la Cité d'Astrub\n\n1 map en haut\n\n1 map à gauche",
+      "checklist": [
+        "Zaap de la Cité d'Astrub",
+        "1 map en haut",
+        "1 map à gauche"
+      ]
+    },
+    {
+      "order": 12,
+      "ganymedeStepNumber": 19,
+      "coords": "[4,-19]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la Tour du Conseil.\n\nMontez les escaliers.\n\nMontez les escaliers à droite.\n\nParlez à Rathrosk.\n\nAstuce :\n\n- Il faut avoir fait la quête \nLégende d'automne\n dans le guide \n[GP1] Incarnam Astrub pour lui parler.\n\nEnsuite allez en [7,-19]\n\nRessortez\n\n1 map en haut\n\n3 maps à droite\n\n1 map en bas",
+      "checklist": [
+        "Ressortez",
+        "1 map en haut",
+        "3 maps à droite",
+        "1 map en bas"
+      ]
+    },
+    {
+      "order": 13,
+      "ganymedeStepNumber": 20,
+      "coords": "[7,-19]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la Bibliothèque.\n\nMontez les escaliers.\n\nParlez à Aisling pour Parler des Nimbos et du marteau brisé.\n\nDescendez les escaliers.\n\nCliquez sur les livres ci-dessous :\n\nRemontez les escaliers.\n\nParlez à Aisling pour Dire que Brokke n’est pas mentionnée dans les écrits...\n\nEnsuite allez en [3,-19]\n\nZaap de la Cité d'Astrub\n\n1 map en haut\n\n2 maps à gauche",
+      "checklist": [
+        "Zaap de la Cité d'Astrub",
+        "1 map en haut",
+        "2 maps à gauche"
+      ]
+    },
+    {
+      "order": 14,
+      "ganymedeStepNumber": 21,
+      "coords": "[3,-19]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à René Gossian.\n\nEnsuite allez en [-4,0]\n\nZaap du Village d'Amakna\n\n2 maps à gauche",
+      "checklist": [
+        "Zaap du Village d'Amakna",
+        "2 maps à gauche"
+      ]
+    },
+    {
+      "order": 15,
+      "ganymedeStepNumber": 22,
+      "coords": "[-4,0]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans le Temple Sram.\n\nTraversez la première pièce.\n\nPrenez le passage à droite.\n\nMontez les escaliers.\n\nParlez à la Chasseuse de reliques et Se défendre... pour lancer un combat faisable à plusieurs.\n\nAstuces :\n\n- Vous affrontez 2 \nAgent de Srambad\n, 2 \nServiteur de Sram\n et 1 \nChasseuse de reliques\n.\n\n- Tapez la \nChasseuse de reliques\n et son double en même temps pour lui faire plus de dégât.\n\nUne fois fini, double cliquez sur la \nNote confidentielle\n.\n\nEnsuite allez en [-66,-72]\n\nZaap du Village enseveli\n\n1 map à gauche\n\n4 maps en bas\n\n6 maps à droite\n\n2 maps en haut\n\n3 maps à droite\n\nPorte\n\nMontez les escaliers\n\n2 maps à droite",
+      "checklist": [
+        "Zaap du Village enseveli",
+        "1 map à gauche",
+        "4 maps en bas",
+        "6 maps à droite",
+        "2 maps en haut",
+        "3 maps à droite",
+        "Porte",
+        "Montez les escaliers",
+        "2 maps à droite"
+      ]
+    },
+    {
+      "order": 16,
+      "ganymedeStepNumber": 23,
+      "coords": "[-66,-72]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Prenez la grille à droite.\n\nParlez à Brikke pour Aller chercher l’eau de trempe.\n\nCliquez sur le seau en haut dans le coin.\n\nReparlez à Brikke pour Rester près d’elle puis Verser de l’eau de trempe et La regarder fixement...\n\nCliquez 2 fois sur le seau en haut dans le coin.\n\nReparlez lui et suivez les lignes de dialogues suivantes :\n\nVerser de l’eau de trempe\n\nAttendre\n\nVerser de l’eau de trempe\n\nÉcouter patiemment\n\nNimbosium !\n\nMartegelur !\n\nKrakazadum !\n\nEnsuite allez en [-62,-70]\n\nRessortez\n\n1 map à droite\n\nDescendez 2 fois les escaliers\n\n3 maps à droite",
+      "checklist": [
+        "Verser de l’eau de trempe",
+        "Attendre",
+        "Verser de l’eau de trempe",
+        "Écouter patiemment",
+        "Nimbosium !",
+        "Martegelur !",
+        "Krakazadum !",
+        "Ressortez",
+        "1 map à droite",
+        "Descendez 2 fois les escaliers",
+        "3 maps à droite"
+      ]
+    }
+  ]
+}
