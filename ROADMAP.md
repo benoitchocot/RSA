@@ -323,11 +323,12 @@ Décision : approche pilote avant généralisation.
       nouvel héritier"), guide `[GP61] Dofus Ébène`,
       https://ganymede-app.com/guides/705, auteur Mazette — étapes
       Ganymede 131 à 142 (fin du guide, 142 étapes au total, 12
-      micro-étapes). Chevauchement repéré : l'étape Ganymede 134 fait le
-      donjon "Tour de Solar", qui est aussi un des deux donjons listés
-      pour l'étape de route 51 ("Quêtes de Silvosse") — probablement la
-      même progression physique, à vérifier quand l'étape 51 sera traitée
-      pour ne pas la refaire deux fois
+      micro-étapes). Chevauchement repéré puis élucidé : l'étape Ganymede
+      134 fait le donjon "Tour de Solar" — **pas** un doublon avec l'étape
+      de route 51 (qui ne demande que les sigils Jiva+Sumens, voir plus
+      bas), mais bien un doublon avec l'étape de route **56** (qui doit
+      faire le Sigil de Djaul, étape 95 du guide `[GP86]`, pour finir le
+      succès complet)
 - [x] **Catalogue enrichi** : URLs de ~86 guides GP résolues d'un coup via
       les liens de `https://ganymede-app.com/tree?view=list` (voir
       `ganymede-catalog.json`) — plus besoin de chercher un guide par un
@@ -394,10 +395,18 @@ Décision : approche pilote avant généralisation.
       requise à l'étape Ganymede 84 (non trouvé dans la plage extraite) —
       probablement un prérequis déjà rempli à ce stade de la route, pas
       vérifié
-- [ ] **Piste pour l'étape 56** : le même guide `[GP86]` continue après
-      l'étape 95 (fin de liste des sigils) vers "La bête au bois dormant"
-      et mentionne "Aurore Pourpre" (étape 95) — cohérent avec les quêtes
-      attendues par la route 56. Pas encore extrait
+- [ ] **Piste précisée pour l'étape 56 (pas encore extraite)** : contrairement
+      à l'étape 51 (qui ne prenait que 2 sigils sur 11), la route 56 a
+      besoin du succès "Qui nous protège des protecteurs" COMPLET —
+      confirmé par l'étape Ganymede 95 de `[GP86]` qui referme la liste
+      des 11 sigils en faisant le donjon **Tour de Solar** (Sigil de
+      Djaul) et finit l'achievement. Volume restant à extraire : les 9
+      sigils non couverts par l'étape 51 (Silvosse, Ulgrude, Silouate,
+      Rosal, Hécate, Pouchecot, Raval, Brumaire, Djaul → étapes Ganymede
+      70 à 95, ~26 étapes), chacun avec son propre mini-farm (même
+      structure que les 5 farms de l'étape 44). Ensuite la route continue
+      probablement vers "La bête au bois dormant" dans un autre guide
+      (pas identifié) avant de rejoindre le Dom de Pin (`[GP85]`)
 - [ ] Généraliser aux ~19 guides restants (20/40 faits) — par vagues
       sérialisées, sur plusieurs sessions. Rester attentif aux
       chevauchements inter-guides (Damadrya, Demeure des Esprits,
