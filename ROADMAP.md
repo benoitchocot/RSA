@@ -264,10 +264,35 @@ Décision : approche pilote avant généralisation.
       la fois en fin de `silvosse-step11.json` et en tête de
       `silvosse-step29.json` — doublon volontaire et correct, c'est la
       même étape Ganymede qui termine une quête et en lance une autre
+- [x] **Erreur corrigée** : plus tôt cette nuit, j'avais ajouté "Une âme en
+      colère" aux `related_quests` de l'étape de route 15 en pensant
+      combler un trou — en fait cette quête appartient à l'étape de route
+      **26** ("Dofus Turquoise 3", donjon Antre du Korriandre, achievement
+      "Bleu Turquoise"), pas à la 15. Revert de cette édition. Re-découpé
+      `dofus-turquoise-step15.json` (était allé jusqu'à l'étape Ganymede 87,
+      ramené à 76 = fin exacte de "Il était une fois dans l'ouest") et créé
+      `dofus-turquoise-step26.json` (étapes Ganymede 77-87, la quête "Une
+      âme en colère") à partir des données déjà extraites, sans
+      re-scraper. **Leçon : avant d'ajouter une quête "manquante" aux
+      related_quests d'une étape, vérifier qu'elle n'appartient pas déjà à
+      une AUTRE étape de route plus loin dans les 58 — Dofusyelle répartit
+      souvent une même quête/achievement sur plusieurs étapes non
+      contiguës.**
+- [ ] **Ambiguïté non résolue** : l'étape de route 23 ("Dofus Turquoise",
+      donjon Grotte de Kanigroula, note "Taper Kanigroula en idole
+      Turquoise + Finir ... Chachyène de vie") mélange probablement du
+      contenu GP33 (taper Kanigroula "en idole", une mécanique différente
+      du donjon normal déjà exclu de step15) ET la fin de la quête
+      "Chachyène de vie" qui appartient en fait à un guide totalement
+      différent (`GP39 Cania 3`, cf. étape de route 22 "La voyageuse
+      imprudente" qui partage cette même quête). Pas encore traité — à
+      rechercher spécifiquement avant de produire `dofus-turquoise-step23.json`
+      ou un éventuel fichier séparé pour Cania 3
 - [ ] Généraliser aux ~28 guides restants (12/40 faits) — par vagues
       sérialisées, sur plusieurs sessions. Rester attentif aux
       chevauchements inter-guides (Damadrya, Demeure des Esprits,
-      Korriandre...)
+      Korriandre...) et au fait qu'une même quête/zone peut être répartie
+      sur des étapes de route non contiguës
 
 Note usage : contenu Ganymede copié à usage strictement personnel/local
 (pas de republication), avec attribution conservée (auteur + lien source).
