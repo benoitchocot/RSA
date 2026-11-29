@@ -333,25 +333,18 @@ Décision : approche pilote avant généralisation.
       les liens de `https://ganymede-app.com/tree?view=list` (voir
       `ganymede-catalog.json`) — plus besoin de chercher un guide par un
       guide à chaque nouvelle zone, gain de temps important
-- [ ] **Piste Valonia en cours, partiellement lue (pas encore écrite sur
-      disque)** : guide `[GP77] VALONIA 3`,
+- [x] **Valonia généralisée** (routes 39 et 41) : guide `[GP77] VALONIA 3`,
       https://ganymede-app.com/guides/2035, auteur Ganymede, 79 étapes au
-      total. Coupure identifiée : route 39 = Ganymede 1-69 (s'arrête au
-      donjon Belvédère d'Ilyzaelle, étape 69, cohérent avec la note
-      "S'arreter à Ilyzaelle") ; route 41 = Ganymede 70-79 (reprend au
-      Palais de Bonta). Couvre les 2 achievements attendus ("Conseiller en
-      patrimoine" + "Le bouquet final"). **Étapes 1-30 déjà lues et
-      vérifiées cette session (texte propre, bon ordre) mais pas encore
-      écrites dans un fichier pilote** — à reprendre directement à
-      l'étape 31 pour ne pas regaspiller du travail (relire le texte des
-      étapes 1-30 nécessiterait de recharger la page, les données
-      elles-même n'ont pas été sauvegardées). Repères utiles trouvés en
-      chemin : l'étape 15 utilise le donjon "Chambre des Maléfices"
-      (même donjon que l'étape de route 58, probablement une 2e visite
-      légitime, pas un doublon) ; l'étape 1 confirme des prérequis déjà
-      couverts (`dorigami-step18.json` pour "Jusqu'à leur dernier
-      soupir", quête "Deux souffles, une inspiration" dans `[GP68] Dofus
-      Tacheté` pas encore faite — guide pour la route 38/19 à vérifier)
+      total. Coupure confirmée : route 39 = Ganymede 1-69 (69 micro-étapes,
+      s'arrête au donjon Belvédère d'Ilyzaelle, "Attention ne sortez pas à
+      la fin !" — cohérent avec la note "S'arreter à Ilyzaelle") ; route 41
+      = Ganymede 70-79 (10 micro-étapes, reprend au Palais de Bonta,
+      termine les 2 succès attendus). Repères utiles : l'étape 15 utilise
+      le donjon "Chambre des Maléfices" (même donjon que l'étape de route
+      58, probablement une 2e visite légitime, pas un doublon) ; l'étape 1
+      confirme des prérequis déjà couverts (`dorigami-step18.json` pour
+      "Jusqu'à leur dernier soupir" — "Deux souffles, une inspiration" dans
+      `[GP68] Dofus Tacheté` reste à faire, guide pour la route 19/38)
 - [ ] **Piste non aboutie** : "Quêtes Necronyx" (route id=33, quête
       "L'arme fatale", achievement "L'armée des morts") — guide Ganymede
       non identifié après recherche dans GP60 (Royaume des Martegel) et
@@ -455,7 +448,7 @@ Décision : approche pilote avant généralisation.
       zones (dont "Belvédère d'Ilyzaelle", point d'arrêt de la route 39
       Valonia, et "Tour de Solar", déjà vu pour la route 56) — le joueur
       choisit un donjon par catégorie, pas de doublon forcé
-- [ ] Généraliser aux ~18 guides restants (21/40 faits) — par vagues
+- [ ] Généraliser aux ~17 guides restants (23/40 faits) — par vagues
       sérialisées, sur plusieurs sessions. Rester attentif aux
       chevauchements inter-guides (Damadrya, Demeure des Esprits,
       Korriandre, Tour de Solar...) et au fait qu'une même quête/zone peut

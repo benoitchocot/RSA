@@ -1,0 +1,141 @@
+{
+  "routeStepId": 41,
+  "sourceGuides": [
+    {
+      "name": "[GP77] VALONIA 3",
+      "url": "https://ganymede-app.com/guides/2035",
+      "author": "Ganymede"
+    }
+  ],
+  "microSteps": [
+    {
+      "order": 1,
+      "ganymedeStepNumber": 70,
+      "coords": "[-36,-60]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans le Palais de Bonta.\n\nTraversez la première salle.\n\nParlez au Roi Beldarion.\n\nParlez à Jed Reivrepel.\n\nReparlez au Roi Beldarion.\n\nEnsuite allez en [-74,-82]\n\nZaap de l'Entrée du Château de Harebourg\n\n4 maps à gauche\n\n1 map en bas",
+      "checklist": [
+        "Zaap de l'Entrée du Château de Harebourg",
+        "4 maps à gauche",
+        "1 map en bas"
+      ]
+    },
+    {
+      "order": 2,
+      "ganymedeStepNumber": 71,
+      "coords": "[-74,-82]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la caserne.\n\nPrenez le couloir du milieu au fond.\n\nCliquez sur le bouton à droite du tableau.\n\nPrenez le passage secret.\n\nAllez 1 map à gauche.\n\nParlez au Gardien du Jour sans fin.\n\nUne fois téléporté, parlez à Ilyzaelle pour Lui annoncer que...\n\nParlez au Roi Beldarion pour lancer un combat tactique seul.\n\nAstuces :\n\n- Vous avez 3 sorts.\n\n- Faites le tour de la map et cachez vous des lignes de vue.\n\nUne fois fini, reparlez à Ilyzaelle pour Laisser Ilyzaelle utiliser le pouvoir...\n\nUne fois téléporté, passez à l'étape suivante.",
+      "checklist": []
+    },
+    {
+      "order": 3,
+      "ganymedeStepNumber": 72,
+      "coords": "[33,-84]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans le Temple Forgelance.\n\nPrenez le passage à droite.\n\nPrenez la porte.\n\nDescendez les escaliers.\n\nParlez à Nascherite.\n\nParlez à la Brèche spirituelle.\n\nUne fois téléporté, parlez à l'Avatar du Reliquaire pour lancer un combat seul que vous devez perdre.\n\nUne fois fini, reparlez lui pour lancer un combat seul.\n\nPrincipes du combat :\n\n- Il faut avoir au moins 4 500 HP et 20% résistances.\n\n- Vous avez vos sorts de base + 7 nouveaux sorts.\n\n- Si vous avez l'état Requiem imminent alors utilisez le sort : Changement d'Ydra.\n\n- Ensuite utilisez le sort : Abnégation de Noa pour vous soigner.\n\n- Si vous avez l'état Retour à la poussière alors utilisez le sort : Secret de Mani.\n\n- Combinez le sort : Espoir de Muspel et le sort : Autorité de Sigel pour taper au maximum.\n\nUne fois fini, parlez à la Volonté persistante d'Heimër.\n\nParlez à la Brèche spirituelle.\n\nUne fois téléporté, parlez à Nascherite pour finir la quête \nUne dernière volonté\n.\n\nEnsuite allez en [34,-83]\n\nRessortez\n\n1 map en bas\n\n1 map à droite",
+      "checklist": [
+        "Ressortez",
+        "1 map en bas",
+        "1 map à droite"
+      ]
+    },
+    {
+      "order": 4,
+      "ganymedeStepNumber": 73,
+      "coords": "[34,-83]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Edmön Taägnard pour Payer la somme.\n\nEnsuite allez en [31,-63]\n\n1 map en bas\n\n1 map à gauche\n\nBateau vers Ereboria\n\n1 map à droite\n\n1 map en haut\n\n2 maps à gauche\n\n1 map en haut\n\nTunnel\n\nDescendez 2 fois les escaliers\n\n1 map en bas",
+      "checklist": [
+        "1 map en bas",
+        "1 map à gauche",
+        "Bateau vers Ereboria",
+        "1 map à droite",
+        "1 map en haut",
+        "2 maps à gauche",
+        "1 map en haut",
+        "Tunnel",
+        "Descendez 2 fois les escaliers",
+        "1 map en bas"
+      ]
+    },
+    {
+      "order": 5,
+      "ganymedeStepNumber": 74,
+      "coords": "[31,-63]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à l'Esprit d'un Blanchebière pour lancer la quête\nL'heure des adieux\n.\n\nEnsuite allez en [33,-84]\n\nZaap de la Futaie enneigée\n\n1 map en haut\n\n6 maps à gauche\n\n1 map en haut",
+      "checklist": [
+        "Zaap de la Futaie enneigée",
+        "1 map en haut",
+        "6 maps à gauche",
+        "1 map en haut"
+      ]
+    },
+    {
+      "order": 6,
+      "ganymedeStepNumber": 75,
+      "coords": "[33,-84]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans le Temple Forgelance.\n\nParlez à Nascherite.\n\nVous obtenez \nNascherite\n en personnage suiveur.\n\nEnsuite allez en [34,-83]\n\nRessortez\n\n1 map en bas\n\n1 map à droite",
+      "checklist": [
+        "Ressortez",
+        "1 map en bas",
+        "1 map à droite"
+      ]
+    },
+    {
+      "order": 7,
+      "ganymedeStepNumber": 76,
+      "coords": "[34,-83]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Edmön Taägnard pour Payer la somme.\n\nEnsuite allez en [31,-63]\n\n1 map en bas\n\n1 map à gauche\n\nBateau vers Ereboria\n\n1 map à droite\n\n1 map en haut\n\n2 maps à gauche\n\n1 map en haut\n\nTunnel\n\nDescendez 2 fois les escaliers\n\n1 map en bas",
+      "checklist": [
+        "1 map en bas",
+        "1 map à gauche",
+        "Bateau vers Ereboria",
+        "1 map à droite",
+        "1 map en haut",
+        "2 maps à gauche",
+        "1 map en haut",
+        "Tunnel",
+        "Descendez 2 fois les escaliers",
+        "1 map en bas"
+      ]
+    },
+    {
+      "order": 8,
+      "ganymedeStepNumber": 77,
+      "coords": "[31,-63]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Nascherite.\n\nParlez à Pashir.\n\nParlez à Karon le Trépasseur.\n\nEnsuite allez en [36,-70]\n\nEn [34,-70] et [35,-70], suivez les chemins comme aux \nEtape 38 et \nEtape 39.",
+      "checklist": []
+    },
+    {
+      "order": 9,
+      "ganymedeStepNumber": 78,
+      "coords": "[36,-70]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Vérifiez que vous avez toujours l'altération Souffle de Cendrepierre.\n\nParlez au Craqueboule de Cendrepierre pour Pénétrer dans la Caverne de Cire Momore.\n\nIl \"suffit\" de vaincre \nCire Momore\n.\n\nUne fois fini, parlez à Karon le Trépasseur.\n\nEnsuite allez en [31,-63]\n\nEn [34,-70] et [35,-70], suivez les chemins comme aux \nEtape 38 et \nEtape 39.",
+      "checklist": []
+    },
+    {
+      "order": 10,
+      "ganymedeStepNumber": 79,
+      "coords": "[31,-63]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Cliquez sur la hache à droite ci-dessous :\n\nPrenez le passage secret.\n\nPrenez la porte à droite.\n\nParlez à Nascherite.\n\nCliquez sur la tombe au centre.\n\nParlez à Karon le Trépasseur.\n\nParlez à Nascherite pour finir la quête \nL'heure des adieux\n.\n\nFélicitations ! Vous avez obtenu en tout les succès : Conseiller en patrimoine et Le bouquet final.",
+      "checklist": []
+    }
+  ]
+}

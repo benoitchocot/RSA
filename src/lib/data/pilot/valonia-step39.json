@@ -1,0 +1,938 @@
+{
+  "routeStepId": 39,
+  "sourceGuides": [
+    {
+      "name": "[GP77] VALONIA 3",
+      "url": "https://ganymede-app.com/guides/2035",
+      "author": "Ganymede"
+    }
+  ],
+  "microSteps": [
+    {
+      "order": 1,
+      "ganymedeStepNumber": 1,
+      "coords": null,
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Ce guide couvre l'obtention des succès : Conseiller en patrimoine et Le bouquet final.\n\nIl est nécessaire d'avoir fait les guides suivants :\n\n[GP49] Valonia 2 : Ereboria\n\n[GP83] DOFUS ARGENTE SCINTILLANT : uniquement si débloqué ou commencé.\n\n[GP1] Incarnam Astrub\n\nIl est nécessaire d'avoir fait les quêtes suivantes :\n\nDeux souffles, une inspiration\n dans le guide \n[GP68] DOFUS TACHETE.\n\nJusqu'à leur dernier soupir\n dans le guide \n[GP41] DORIGAMI.",
+      "checklist": [
+        "[GP49] Valonia 2 : Ereboria",
+        "[GP83] DOFUS ARGENTE SCINTILLANT : uniquement si débloqué ou commencé.",
+        "[GP1] Incarnam Astrub",
+        "Deux souffles, une inspiration\n dans le guide \n[GP68] DOFUS TACHETE.",
+        "Jusqu'à leur dernier soupir\n dans le guide \n[GP41] DORIGAMI."
+      ]
+    },
+    {
+      "order": 2,
+      "ganymedeStepNumber": 2,
+      "coords": null,
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Prévoyez les ressources suivantes :\n\nLa graine de la révolte\n :\n\n1 \nÉlixir des Trépasseurs\n\nPour que la flamme vacille\n :\n\n7 \nBelladone\n\n7 \nCendrepierre\n\n1 \nCasque de Statulipe\n\n1 \nMousse de Caméliache\n\n1 \nFleur des protecteurs\n\n1 \nPoing de Coquelicogne\n\n1 \nLiane de Soldalia\n\n1 \nÉpine d'Armuguet\n\nPar l'héritage qui vous lie\n :\n\n10 \nChanvre\n\n10 \nSauge\n\nUne dernière volonté\n :\n\n10 \nCristal liquide\n\n10 \nCristal pliable\n\nEnsuite allez en [36,-77]",
+      "checklist": [
+        "1 \nÉlixir des Trépasseurs",
+        "7 \nBelladone",
+        "7 \nCendrepierre",
+        "1 \nCasque de Statulipe",
+        "1 \nMousse de Caméliache",
+        "1 \nFleur des protecteurs",
+        "1 \nPoing de Coquelicogne",
+        "1 \nLiane de Soldalia",
+        "1 \nÉpine d'Armuguet",
+        "10 \nChanvre",
+        "10 \nSauge",
+        "10 \nCristal liquide",
+        "10 \nCristal pliable"
+      ]
+    },
+    {
+      "order": 3,
+      "ganymedeStepNumber": 3,
+      "coords": "[36,-77]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la maison à gauche.\n\nParlez à Gidrud pour lancer la quête \nLa sorcière exilée\n.\n\nEnsuite allez en [38,-76]\n\nRessortez\n\n1 map à droite\n\n1 map en bas\n\n1 map à droite",
+      "checklist": [
+        "Ressortez",
+        "1 map à droite",
+        "1 map en bas",
+        "1 map à droite"
+      ]
+    },
+    {
+      "order": 4,
+      "ganymedeStepNumber": 4,
+      "coords": "[38,-76]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Martin Soafren pour Payer le prix de la traversée sans plus attendre et embarquer.\n\nLes monstres de la zone Ephedrya entrent dans l'état \"Férocité des Protecteurs\" :\n\nSi un monstre commence son tour et qu'il a un personnage dans sa ligne de vue à plus de 4 PO de lui.\n\n- Cet état permet aux monstres de se téléporter à PO infini sur le personnage en ligne de vue le plus proche.\n\n- Le joueur reçoit des dégâts, devient pesanteur et entre dans l'état \"Détecté\".\n\n- L'état \"Détecté\" rend le joueur immunisé à l'état \"Férocité des Protecteurs\" durant 1 tour.\n\n- Le monstre gagne 3 PA, 30% de dommages finaux et l'état \"Intaclable\".\n\nSi un monstre fini son tour dans l'état \"Férocité des Protecteurs\", alors il a l'état \"Protecteur au repos\".\n\n- Il perd 20% de résistances durant 1 tour.\n\n- Il ne peut pas reprendre l'état \"Férocité des protecteurs\" durant 1 tour.\n\nUne fois téléporté, parlez au Capitaine d'escouade pour lancer la quête \nLes risques du métier\n.\n\nEnsuite allez en [24,-81]\n\n1 map en haut\n\n2 maps à droite",
+      "checklist": [
+        "Si un monstre commence son tour et qu'il a un personnage dans sa ligne de vue à plus de 4 PO de lui.",
+        "Si un monstre fini son tour dans l'état \"Férocité des Protecteurs\", alors il a l'état \"Protecteur au repos\".",
+        "1 map en haut",
+        "2 maps à droite"
+      ]
+    },
+    {
+      "order": 5,
+      "ganymedeStepNumber": 5,
+      "coords": "[24,-81]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Cliquez sur le puit.\n\nEnsuite allez en [25,-82]\n\n1 map en haut\n\n1 map à droite",
+      "checklist": [
+        "1 map en haut",
+        "1 map à droite"
+      ]
+    },
+    {
+      "order": 6,
+      "ganymedeStepNumber": 6,
+      "coords": "[25,-82]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Grenn.\n\nEnsuite allez en [22,-81]\n\n1 map en bas\n\n3 maps à gauche",
+      "checklist": [
+        "1 map en bas",
+        "3 maps à gauche"
+      ]
+    },
+    {
+      "order": 7,
+      "ganymedeStepNumber": 7,
+      "coords": "[22,-81]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Grenn pour Aider Grenn à récupérer sa lance.\n\nUne fois téléporté, parlez à la Lance de Grenn pour lancer un combat faisable à plusieurs.\n\nAstuce :\n\n- Tenez les à plus de 2 PO et le combat est faisable en solo.\n\nUne fois fini, parlez à Grenn.\n\nReparlez lui.\n\nEnsuite allez en [22,-80]\n\n1 map en bas",
+      "checklist": [
+        "1 map en bas"
+      ]
+    },
+    {
+      "order": 8,
+      "ganymedeStepNumber": 8,
+      "coords": "[22,-80]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez au Capitaine d'escouade.\n\nL'objectif est de drop 10 \nRonce ephedryenne\n à 10% sur les \nRonce ephedryenne\n.\n\nAstuces :\n\n- Les \nRonce ephedryenne\n s'obtiennent en faisant des combats et/ou en cliquant sur des ronces.\n\n- Les ronces réapparaissent toutes les 5 minutes.\n\n- Vous pouvez drop 7 \nRonce ephedryenne\n maximum par combat.\n\n- Elles sont échangeables entre les joueurs.\n\nCliquez sur les ronces sur les maps suivantes pour drop des \nRonce ephedryenne\n:\n\n2 ronces en [22,-81].\n\n1 ronce en [23,-80].\n\nAstuces :\n\n- Vous pouvez être accompagné de plusieurs joueurs dans le combat.\n\n- Evitez de taper en zone et de jouer en mêlée à cause de l'érosion.\n\n- Les poisons et DO POU n'ont pas l'effet du renvoi de dégât.\n\nEnsuite retournez en [22,-80]",
+      "checklist": [
+        "2 ronces en [22,-81].",
+        "1 ronce en [23,-80]."
+      ]
+    },
+    {
+      "order": 9,
+      "ganymedeStepNumber": 9,
+      "coords": "[22,-80]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Cliquez sur l'Atelier à droite du Capitaine d'escouade pour fabriquer une \nCorde en ronces tressées\n.\n\nAstuce :\n\n- Les \nRonce ephedryenne\n sont échangeables mais pas la \nCorde en ronces tressées\n.\n\nEnsuite allez en [24,-81]\n\n1 map en haut\n\n2 maps à droite",
+      "checklist": [
+        "1 map en haut",
+        "2 maps à droite"
+      ]
+    },
+    {
+      "order": 10,
+      "ganymedeStepNumber": 10,
+      "coords": "[24,-81]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Cliquez sur le puit.\n\nParlez au Marthos maladroit.\n\nVous obtenez le \nMarthos maladroit\n en personnage suiveur.\n\nEnsuite allez en [22,-80]\n\n2 maps à gauche\n\n1 map en bas",
+      "checklist": [
+        "2 maps à gauche",
+        "1 map en bas"
+      ]
+    },
+    {
+      "order": 11,
+      "ganymedeStepNumber": 11,
+      "coords": "[22,-80]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Il suffit de passer sur la map pour mettre à jour la quête \nLes risques du métier\n.\n\nRécupérez \nGrenn\n en [22,-81].\n\nEnsuite allez en [23,-82]\n\n1 map à droite\n\n1 map en haut",
+      "checklist": [
+        "1 map à droite",
+        "1 map en haut"
+      ]
+    },
+    {
+      "order": 12,
+      "ganymedeStepNumber": 12,
+      "coords": "[23,-82]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez au Sanglirok aux abois et Attaquer les bourdards pour lancer un combat faisable à plusieurs.\n\nAstuces :\n\n- Si vous êtes plusieurs, dites Vérifier son équipement avant d'exterminer les bourdards.\n\n- Vous affrontez 7 \nBourdard agressif\n qui tape à 1 PO autour d'eux.\n\nEnsuite allez en [26,-84]\n\n2 maps à droite\n\n2 maps en haut",
+      "checklist": [
+        "2 maps à droite",
+        "2 maps en haut"
+      ]
+    },
+    {
+      "order": 13,
+      "ganymedeStepNumber": 13,
+      "coords": "[26,-84]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Grenn et Réduire en poussière... pour lancer un combat faisable à plusieurs.\n\nAstuces :\n\n- Vous êtes accompagné de \nGrenn\n.\n\n- Vous affrontez 4 monstres de la zone Ephedrya.\n\n- Voir mécanique de la zone à l'\nEtape 4.\n\nUne fois fini, reparlez lui.\n\nEnsuite allez en [26,-86]\n\nPorte\n\nMontez les escaliers de gauche\n\nPassage en haut à droite",
+      "checklist": [
+        "Porte",
+        "Montez les escaliers de gauche",
+        "Passage en haut à droite"
+      ]
+    },
+    {
+      "order": 14,
+      "ganymedeStepNumber": 14,
+      "coords": "[26,-86]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à la Serpyn désarmée.\n\nEnsuite allez en [29,-88]\n\n2 maps à droite\n\nMontez les escaliers\n\n1 map à droite",
+      "checklist": [
+        "2 maps à droite",
+        "Montez les escaliers",
+        "1 map à droite"
+      ]
+    },
+    {
+      "order": 15,
+      "ganymedeStepNumber": 15,
+      "coords": "[29,-88]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Effectuez le donjon \nChambre des maléfices\n.\n\nAttention ne sortez pas à la fin !\n\nParlez à Belladone pour Demander si elle a bien un rapport avec l'enlèvement de Frida.\n\nEnsuite allez en [27,-86]\n\nRessortez\n\n1 map en bas\n\nDescendez les escaliers\n\n1 map à gauche",
+      "checklist": [
+        "Ressortez",
+        "1 map en bas",
+        "Descendez les escaliers",
+        "1 map à gauche"
+      ]
+    },
+    {
+      "order": 16,
+      "ganymedeStepNumber": 16,
+      "coords": "[27,-86]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Cliquez sur le livre ci-dessous :\n\nVous obtenez le livre \nLe conte de Nissun Shibo\n.\n\nEnsuite allez en [27,-87]\n\n1 map à droite\n\nMontez les escaliers\n\nArche à gauche",
+      "checklist": [
+        "1 map à droite",
+        "Montez les escaliers",
+        "Arche à gauche"
+      ]
+    },
+    {
+      "order": 17,
+      "ganymedeStepNumber": 17,
+      "coords": "[27,-87]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Cliquez sur le livre ci-dessous :\n\nVous obtenez le livre \nPromenons-nous dans les bois\n.\n\nEnsuite allez en [26,-87]\n\nPassage à gauche",
+      "checklist": [
+        "Passage à gauche"
+      ]
+    },
+    {
+      "order": 18,
+      "ganymedeStepNumber": 18,
+      "coords": "[26,-87]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Cliquez sur le livre ci-dessous :\n\nVous obtenez le livre \nLes aventures de Bobby Glourson\n.\n\nEnsuite allez en [27,-88]\n\n1 map à droite\n\nMontez les escaliers",
+      "checklist": [
+        "1 map à droite",
+        "Montez les escaliers"
+      ]
+    },
+    {
+      "order": 19,
+      "ganymedeStepNumber": 19,
+      "coords": "[27,-88]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Cliquez sur les 3 pupitres ci-dessous :\n\nParlez au livre Les aventures de Bobby Glourson.\n\nUne fois téléporté, passez à l'étape suivantes.",
+      "checklist": []
+    },
+    {
+      "order": 20,
+      "ganymedeStepNumber": 20,
+      "coords": null,
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Bobby Glourson.\n\nParlez à Koko Wapin.\n\nUne fois téléporté, parlez à Inouife pour lancer un combat faisable à plusieurs.\n\n\nAstuces :\n\n- Vous affrontez 4 \nInouife\n.\n\n- Ils mettent un poison sur les PM utilisés à 5 PO et attire de 1 case à 10 PO.\n\nUne fois fini, parlez à Koko Wapin.\n\nUne fois téléporté, parlez à Kristoff.\n\nUne fois téléporté, reparlez lui.\n\nParlez au livre Le conte de Nissun Shibo.\n\nUne fois téléporté, passez à l'étape suivante.",
+      "checklist": []
+    },
+    {
+      "order": 21,
+      "ganymedeStepNumber": 21,
+      "coords": null,
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Frida.\n\nParlez à Nissun Shibo.\n\nParlez à l'Imiyama affâmé et Détruire les créatures pour lancer un combat faisable à plusieurs.\n\nAstuces :\n\n- Vous affrontez 4 monstres de la zone Wukin et Wukang.\n\n- A 10% de leurs PV les mobs deviennent invulnérables et invoque leur homologue de la zone opposée.\n\n- A la mort de l'homologue, le mob invocateur meurt aussi.\n\nUne fois fini, parlez à Frida.\n\nParlez à Duim.\n\nUne fois téléporté, reparlez lui.\n\nParlez au livre Promenons-nous dans les bois.\n\nUne fois téléporté, passez à l'étape suivante.",
+      "checklist": []
+    },
+    {
+      "order": 22,
+      "ganymedeStepNumber": 22,
+      "coords": null,
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Mergranlou imaginaire et Sortir votre arme... pour lancer un combat faisable à plusieurs.\n\nAstuces :\n\n- Vous affrontez 2 \nMuloubard imaginaire\n, 2 \nCochoulou imaginaire\n et 2 \nMergranlou imaginaire\n.\n\n- Commencez par les \nMergranlou imaginaire\n pour éviter qu'elles boostent ses alliés.\n\nUne fois fini, parlez à Lizbeth.\n\nParlez à Frida.\n\nUne fois téléporté, parlez à Lizbeth.\n\nParlez à Grenn pour Dire que vous avez rassemblé tous les enfants.\n\nParlez à Kristoff.\n\nVérifiez que vous avez drop une \nSerpe perdue\n à 6% sur les \nArmuguet\n et \nCaméliache\n.\n\nEnsuite allez en [26,-86]\n\nDescendez les escaliers\n\n1 map à droite\n\nDescendez les escaliers\n\n2 maps à gauche",
+      "checklist": [
+        "Descendez les escaliers",
+        "1 map à droite",
+        "Descendez les escaliers",
+        "2 maps à gauche"
+      ]
+    },
+    {
+      "order": 23,
+      "ganymedeStepNumber": 23,
+      "coords": "[26,-86]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à la Serpyn désarmée.\n\nVous obtenez une \nSerpyn armée\n en personnage suiveur.\n\nEnsuite allez en [22,-80]\n\n1 map en bas\n\nDescendez les escaliers\n\n1 map en bas à gauche\n\n3 maps en bas\n\n3 maps à gauche\n\n1 map en bas",
+      "checklist": [
+        "1 map en bas",
+        "Descendez les escaliers",
+        "1 map en bas à gauche",
+        "3 maps en bas",
+        "3 maps à gauche",
+        "1 map en bas"
+      ]
+    },
+    {
+      "order": 24,
+      "ganymedeStepNumber": 24,
+      "coords": "[22,-80]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez au Capitaine d'escouade pour finir la quête \nLes risques du métier\n.\n\nEnsuite allez en [36,-77]\n\nBateau vers Albuera\n\n1 map à gauche\n\n1 map en haut\n\n1 map à gauche",
+      "checklist": [
+        "Bateau vers Albuera",
+        "1 map à gauche",
+        "1 map en haut",
+        "1 map à gauche"
+      ]
+    },
+    {
+      "order": 25,
+      "ganymedeStepNumber": 25,
+      "coords": "[36,-77]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la maison à gauche.\n\nParlez à Gidrud pour finir la quête \nLa sorcière exilée\n.\n\nEnsuite allez en [37,-77]\n\nRessortez\n\n1 map à droite",
+      "checklist": [
+        "Ressortez",
+        "1 map à droite"
+      ]
+    },
+    {
+      "order": 26,
+      "ganymedeStepNumber": 26,
+      "coords": "[37,-77]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Edmön Taägnard pour Lui demander son prix et payer la somme.\n\nUne fois téléporté, allez en [33,-84]\n\n1 map à gauche\n\n1 map en haut",
+      "checklist": [
+        "1 map à gauche",
+        "1 map en haut"
+      ]
+    },
+    {
+      "order": 27,
+      "ganymedeStepNumber": 27,
+      "coords": "[33,-84]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans le Temple Forgelance.\n\nParlez à Nascherite et Evoquer innocemment Cire Momore pour lancer la quête \nPour que la flamme vacille\n.\n\nReparlez lui pour lancer la quête \nLa graine de la révolte\n.\n\nPrenez le passage à droite.\n\nPrenez la porte.\n\nParlez à Nascherite.\n\nEnsuite allez en [34,-83]\n\nRessortez\n\n1 map en bas\n\n1 map à droite",
+      "checklist": [
+        "Ressortez",
+        "1 map en bas",
+        "1 map à droite"
+      ]
+    },
+    {
+      "order": 28,
+      "ganymedeStepNumber": 28,
+      "coords": "[34,-83]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans le Bibliothèque.\n\nParlez à Hyurianger.\n\nUne fois téléporté, reparlez lui.\n\nCliquez sur les livres ci-dessous :\n\nPrenez à l'échelle.\n\nParlez à Hyurianger.\n\nEnsuite allez en [33,-84]\n\n1 map à gauche\n\n1 map en haut",
+      "checklist": [
+        "1 map à gauche",
+        "1 map en haut"
+      ]
+    },
+    {
+      "order": 29,
+      "ganymedeStepNumber": 29,
+      "coords": "[33,-84]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans le Temple Forgelance.\n\nPrenez le passage à droite.\n\nPrenez la porte.\n\nParlez à Nascherite.\n\nEnsuite allez en [34,-83]\n\nRessortez\n\n1 map en bas\n\n1 map à droite",
+      "checklist": [
+        "Ressortez",
+        "1 map en bas",
+        "1 map à droite"
+      ]
+    },
+    {
+      "order": 30,
+      "ganymedeStepNumber": 30,
+      "coords": "[34,-83]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Edmön Taägnard pour Payer la somme.\n\nEnsuite allez en [27,-88]\n\n1 map en bas\n\n1 map à droite\n\nBateau vers Ephedrya\n\n1 map en haut\n\n3 maps à droite\n\n3 maps en haut\n\nPorte\n\nMontez les escaliers en haut\n\n1 map à droite\n\nMontez les escaliers\n\nArche à gauche\n\nMontez les escaliers",
+      "checklist": [
+        "1 map en bas",
+        "1 map à droite",
+        "Bateau vers Ephedrya",
+        "1 map en haut",
+        "3 maps à droite",
+        "3 maps en haut",
+        "Porte",
+        "Montez les escaliers en haut",
+        "1 map à droite",
+        "Montez les escaliers",
+        "Arche à gauche",
+        "Montez les escaliers"
+      ]
+    },
+    {
+      "order": 31,
+      "ganymedeStepNumber": 31,
+      "coords": "[27,-88]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Cliquez sur le pupitre ci-dessous pour lancer un combat faisable à plusieurs :\n\nAstuces :\n\n- Vous affrontez 4 monstres de la zone Ephedrya.\n\n- Voir mécanique de la zone à l'\nEtape 4.\n\nUne fois fini, recliquez sur le pupitre.\n\nParlez au livre La Légendre d'Arthodan.\n\nUne fois téléporté, passez à l'étape suivante.",
+      "checklist": []
+    },
+    {
+      "order": 32,
+      "ganymedeStepNumber": 32,
+      "coords": null,
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez aux PNJ suivants dans l'ordre :\n\nLa Main Grise\n\nArthodan\n\nLa Main Grise\n\nEnsuite allez en [4,-19]\n\nZaap de la Cité d'Astrub\n\n1 map en haut\n\n1 map à gauche",
+      "checklist": [
+        "La Main Grise",
+        "Arthodan",
+        "La Main Grise",
+        "Zaap de la Cité d'Astrub",
+        "1 map en haut",
+        "1 map à gauche"
+      ]
+    },
+    {
+      "order": 33,
+      "ganymedeStepNumber": 33,
+      "coords": "[4,-19]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans le Tour du Conseil.\n\nMontez les escaliers.\n\nMontez les escaliers à droite.\n\nParlez à Rathrosk.\n\nAstuce :\n\n- Si Rathrosk n'est pas là, finissez le guide \n[GP83] DOFUS ARGENTE SCINTILLANT.\n\nVérifiez que vous avez les ressources suivantes :\n\n7 \nBelladone\n\n7 \nCendrepierre\n\n1 \nCasque de Statulipe\n\n1 \nMousse de Caméliache\n\n1 \nFleur des protecteurs\n\n1 \nPoing de Coquelicogne\n\n1 \nLiane de Soldalia\n\n1 \nÉpine d'Armuguet\n\nEnsuite allez en [32,-69]\n\nZaap de la Futaie enneigée\n\n2 maps à gauche\n\n6 maps en bas\n\n1 map à gauche\n\nBateau vers Ereboria",
+      "checklist": [
+        "7 \nBelladone",
+        "7 \nCendrepierre",
+        "1 \nCasque de Statulipe",
+        "1 \nMousse de Caméliache",
+        "1 \nFleur des protecteurs",
+        "1 \nPoing de Coquelicogne",
+        "1 \nLiane de Soldalia",
+        "1 \nÉpine d'Armuguet",
+        "Zaap de la Futaie enneigée",
+        "2 maps à gauche",
+        "6 maps en bas",
+        "1 map à gauche",
+        "Bateau vers Ereboria"
+      ]
+    },
+    {
+      "order": 34,
+      "ganymedeStepNumber": 34,
+      "coords": "[32,-69]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Rathrosk et S'interposer sans attendre... pour lancer un combat faisable à plusieurs.\n\nAstuces :\n\n- Le \nBarbrûlé attiré\n pose un glyphe noir qui vous tape et soigne les ennemis.\n\n- Il attire de 10 cases en ligne à 10 PO.\n\n- Le \nZombrûlé attiré\n pose aussi un glyphe noir qui vous tape et soigne les ennemis.\n\n- Le \nBastonoyé attiré\n attire de 2 cases à 3 PO et se shield.\n\n- Le \nDécharnoyé attiré\n retire des PM de 2 à 10 PO en ligne et érode à 3 PO.\n\nUne fois fini, reparlez lui.\n\nEnsuite allez en [32,-64]\n\n1 map à droite\n\n1 map en haut\n\n2 maps à gauche\n\n1 map en haut\n\nTunnel à gauche\n\nDescendez 2 fois les escaliers\n\n1 map à droite\n\n1 map en haut à droite",
+      "checklist": [
+        "1 map à droite",
+        "1 map en haut",
+        "2 maps à gauche",
+        "1 map en haut",
+        "Tunnel à gauche",
+        "Descendez 2 fois les escaliers",
+        "1 map à droite",
+        "1 map en haut à droite"
+      ]
+    },
+    {
+      "order": 35,
+      "ganymedeStepNumber": 35,
+      "coords": "[32,-64]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Prenez le passage en haut à droite.\n\nParlez à Pasmühr Aye pour Demander une audience... puis Choisir le chemin dérobé...\n\nParlez à Barbéryl Clochecuivre pour Lui tendre l'amulette de Nascherite...\n\nParlez au Ningénieur en chef.\n\nEnsuite allez en [33,-64]\n\nRessortez\n\n1 map à gauche\n\n1 map à droite",
+      "checklist": [
+        "Ressortez",
+        "1 map à gauche",
+        "1 map à droite"
+      ]
+    },
+    {
+      "order": 36,
+      "ganymedeStepNumber": 36,
+      "coords": "[33,-64]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la Bibliothèque.\n\nParlez à Tom Nindex.\n\nDouble cliquez sur le \nManuel de création : Fleur de Cendrepierre\n.\n\nEnsuite allez en [33,-63]\n\nRessortez\n\n1 map en bas",
+      "checklist": [
+        "Ressortez",
+        "1 map en bas"
+      ]
+    },
+    {
+      "order": 37,
+      "ganymedeStepNumber": 37,
+      "coords": "[33,-63]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans l'Atelier des forgerons.\n\nParlez à Prisca Bosse.\n\nUtilisez l'Enclume des Marteaux-Aigris pour fabriquer une \nFleur de Cendrepierre\n.\n\nAstuce :\n\n- Vérifiez que vous avez les ressources de l'\nEtape 33.\n\n- Vous aurez besoin de la \nFleur de Cendrepierre\n à l'\nEtape 78.\n\nReparlez à Prisca Bosse.\n\nEnsuite allez en [34,-70]\n\n2 maps à gauche\n\n1 map en haut\n\nMontez 2 fois les escaliers\n\n1 map à droite\n\n1 map à droite\n\n1 map en bas\n\n1 map en bas à droite\n\n1 map à droite",
+      "checklist": [
+        "2 maps à gauche",
+        "1 map en haut",
+        "Montez 2 fois les escaliers",
+        "1 map à droite",
+        "1 map à droite",
+        "1 map en bas",
+        "1 map en bas à droite",
+        "1 map à droite"
+      ]
+    },
+    {
+      "order": 38,
+      "ganymedeStepNumber": 38,
+      "coords": "[34,-70]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Suivez le chemin ci-dessous en esquivant les flaques :\n\nEnsuite passez à l'étape suivante.",
+      "checklist": []
+    },
+    {
+      "order": 39,
+      "ganymedeStepNumber": 39,
+      "coords": "[35,-70]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Suivez le chemin ci-dessous en esquivant les flaques :\n\nEnsuite passez à l'étape suivante.",
+      "checklist": []
+    },
+    {
+      "order": 40,
+      "ganymedeStepNumber": 40,
+      "coords": "[36,-70]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Suivez le chemin ci-dessous en esquivant les flaques :\n\nParlez à Pier Osh.\n\nPlacez vous sur la case devant le Craqueboule de Cendrepierre.\n\nParlez lui et Prendre le temps de se préparer pour finir la quête \nPour que la flamme vacille\n.\n\nAchetez ou fabriquez un \nÉlixir des Trépasseurs\n avec le métier alchimiste 140.\n\nAstuce :\n\n- Si vous le fabriquez, allez voir le guide \n[GP41] DORIGAMI de l'étape 24 à l'étape 35.\n\nEnsuite allez en [37,-47]\n\nZaap du Mont des Tombeaux\n\n1 map en haut\n\n3 maps à gauche\n\n2 maps en haut",
+      "checklist": [
+        "Zaap du Mont des Tombeaux",
+        "1 map en haut",
+        "3 maps à gauche",
+        "2 maps en haut"
+      ]
+    },
+    {
+      "order": 41,
+      "ganymedeStepNumber": 41,
+      "coords": "[37,-47]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Double cliquez sur l'\nÉlixir des Trépasseurs\n.\n\nParlez à Karon le Trépasseur pour Dire que vous n'êtes pas là pour la traversée.\n\nEnsuite allez en [33,-84]\n\nZaap de la Futaie enneigée\n\n1 map en haut\n\n6 maps à gauche\n\n1 map en haut",
+      "checklist": [
+        "Zaap de la Futaie enneigée",
+        "1 map en haut",
+        "6 maps à gauche",
+        "1 map en haut"
+      ]
+    },
+    {
+      "order": 42,
+      "ganymedeStepNumber": 42,
+      "coords": "[33,-84]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans le Temple Forgelance.\n\nPrenez le passage à droite.\n\nPrenez la porte.\n\nParlez à Nascherite pour finir la quête \nLa graine de la révolte\n.\n\nDescendez les escaliers.\n\nReparlez lui pour lancer la \nPar l'héritage qui vous lie\n.\n\nEnsuite allez en [34,-83]\n\nRessortez\n\n1 map en bas\n\n1 map à droite",
+      "checklist": [
+        "Ressortez",
+        "1 map en bas",
+        "1 map à droite"
+      ]
+    },
+    {
+      "order": 43,
+      "ganymedeStepNumber": 43,
+      "coords": "[34,-83]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Edmön Taägnard pour Payer la somme.\n\nEnsuite allez en [36,-77]\n\n1 map à gauche",
+      "checklist": [
+        "1 map à gauche"
+      ]
+    },
+    {
+      "order": 44,
+      "ganymedeStepNumber": 44,
+      "coords": "[36,-77]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la maison à gauche.\n\nParlez à Gidrud.\n\nRessortez de la maison.\n\nParlez à Ofsi.\n\nEnsuite allez en [36,-80]\n\n3 maps en haut",
+      "checklist": [
+        "3 maps en haut"
+      ]
+    },
+    {
+      "order": 45,
+      "ganymedeStepNumber": 45,
+      "coords": "[36,-80]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Ofsi.\n\nEnsuite allez en [40,-84]\n\n3 maps à droite\n\n3 maps en haut\n\n1 map à droite\n\n1 map en haut",
+      "checklist": [
+        "3 maps à droite",
+        "3 maps en haut",
+        "1 map à droite",
+        "1 map en haut"
+      ]
+    },
+    {
+      "order": 46,
+      "ganymedeStepNumber": 46,
+      "coords": "[40,-84]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Ofsi.\n\nUne fois téléporté, parlez à Thorbjarn.\n\nParlez au Chancre de Corruption et Attaquer ces créatures impies pour lancer un combat seul.\n\nAstuces :\n\n- Vous pouvez mettre un compagnon.\n\n- Vous affrontez 3 monstres de la zone Royaume Corrompu.\n\nUne fois fini, reparlez lui.\n\nParlez aux PNJ suivant dans l'ordre :\n\nGidrud\n\nThorbjarn\n\nGidrud\n\nThorbjarn\n\nGidrud\n\nEnsuite allez en [36,-77]\n\nZaap de la Futaie enneigé\n\n2 maps à gauche\n\n5 maps en bas\n\n1 map à gauche",
+      "checklist": [
+        "Gidrud",
+        "Thorbjarn",
+        "Gidrud",
+        "Thorbjarn",
+        "Gidrud",
+        "Zaap de la Futaie enneigé",
+        "2 maps à gauche",
+        "5 maps en bas",
+        "1 map à gauche"
+      ]
+    },
+    {
+      "order": 47,
+      "ganymedeStepNumber": 47,
+      "coords": "[36,-77]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la maison à gauche.\n\nParlez à Gidrud.\n\nParlez à Thorbjarn.\n\nReparlez à Gidrud.\n\nEnsuite allez en [4,-19]\n\nZaap de la Cité d'Astrub\n\n1 map en haut\n\n1 map à gauche",
+      "checklist": [
+        "Zaap de la Cité d'Astrub",
+        "1 map en haut",
+        "1 map à gauche"
+      ]
+    },
+    {
+      "order": 48,
+      "ganymedeStepNumber": 48,
+      "coords": "[4,-19]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la Tour du Conseil.\n\nMontez les escaliers.\n\nMontez les escaliers à gauche.\n\nParlez à Yvain Dykt pour Demander s'il sait où trouver le Chevalier du Soleil.\n\nSortez de la pièce.\n\nMontez les escaliers à droite.\n\nParlez à Fallanster.\n\nSortez de la pièce.\n\nParlez au Chevalier d'Astrub préoccupée.\n\nParlez au Chevalier d'Astrub simplet.\n\nMontez les escaliers à gauche.\n\nParlez au Chevalier d'Astrub exemplaire.\n\nDouble cliquez sur la \nNote froissée\n.\n\nEnsuite allez en [10,-10]\n\nZaap du Château d'Amakna\n\n1 map à droite\n\n3 maps en haut\n\n1 map à gauche\n\n1 map en haut\n\n6 maps à droite",
+      "checklist": [
+        "Zaap du Château d'Amakna",
+        "1 map à droite",
+        "3 maps en haut",
+        "1 map à gauche",
+        "1 map en haut",
+        "6 maps à droite"
+      ]
+    },
+    {
+      "order": 49,
+      "ganymedeStepNumber": 49,
+      "coords": "[10,-10]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Cliquez sur la barque.\n\nParlez à Fallanster.\n\nRecliquez sur la barque.\n\nUne fois téléporté, prenez la porte.\n\nPrenez la grille à droite.\n\nParlez à Godefon de Bouilloire.\n\nEnsuite allez en [4,-19]\n\nRessortez\n\nBarque\n\nZaap de la Cité d'Astrub\n\n1 map en haut\n\n1 map à gauche",
+      "checklist": [
+        "Ressortez",
+        "Barque",
+        "Zaap de la Cité d'Astrub",
+        "1 map en haut",
+        "1 map à gauche"
+      ]
+    },
+    {
+      "order": 50,
+      "ganymedeStepNumber": 50,
+      "coords": "[4,-19]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la Tour du Conseil.\n\nMontez les escaliers.\n\nMontez les escaliers à gauche.\n\nCliquez sur le globe à gauche.\n\nSortez de la pièce.\n\nMontez les escaliers à droite.\n\nParlez à Fallanster.\n\nEnsuite allez en [10,-10]\n\nZaap du Château d'Amakna\n\n1 map à droite\n\n3 maps en haut\n\n1 map à gauche\n\n1 map en haut\n\n6 maps à droite",
+      "checklist": [
+        "Zaap du Château d'Amakna",
+        "1 map à droite",
+        "3 maps en haut",
+        "1 map à gauche",
+        "1 map en haut",
+        "6 maps à droite"
+      ]
+    },
+    {
+      "order": 51,
+      "ganymedeStepNumber": 51,
+      "coords": "[10,-10]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Cliquez sur la barque.\n\nPrenez la porte.\n\nPrenez la grille à droite.\n\nParlez à Fallanster.\n\nParlez à Emmie Nansgriz.\n\nUne fois téléporté, parlez à Godefon de Bouilloire et Se préparer à un âpre combat pour lancer un combat seul.\n\nPrincipes du combat :\n\n- Du tour 1 au tour 5, \nGodefon de Bouilloire\n gagne de + en + de vitalité et vous perdez de + en + de résistances.\n\n- Du tour 1 au tour 5, s'il vous tape au CAC alors il gagne de + en + de puissance.\n\n- Du tour 1 au tour 5, il pousse de + en + en ligne à 63 PO jusqu'à 10 cases.\n\n- \nGodefon de Bouilloire\n se téléporte à votre CAC et vous téléporte symétriquement à lui.\n\n- Vous êtes OS si vous prenez des DO POU.\n\nAstuces :\n\n- L'état indéplaçable ne fonctionne pas.\n\n- Commencez en premier pour gagner un tour (+ de 3 200 initiative)\n\n- Partez full dégâts inutile de tank, il vous OS avant de vous tuer avec ses dégâts.\n\nUne fois fini, reparlez lui.\n\nEnsuite allez en [-32,-57]\n\nBarque\n\nZaap de Bonta\n\nZaapi vers la Milice",
+      "checklist": [
+        "Barque",
+        "Zaap de Bonta",
+        "Zaapi vers la Milice"
+      ]
+    },
+    {
+      "order": 52,
+      "ganymedeStepNumber": 52,
+      "coords": "[-32,-57]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Amayiro pour Assurer que vous venez en paix...\n\nEnsuite allez en [-37,-55]\n\nZaapi vers l'Atelier des pêcheurs\n\n1 map en haut\n\n3 maps à gauche",
+      "checklist": [
+        "Zaapi vers l'Atelier des pêcheurs",
+        "1 map en haut",
+        "3 maps à gauche"
+      ]
+    },
+    {
+      "order": 53,
+      "ganymedeStepNumber": 53,
+      "coords": "[-37,-55]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à la Garde du port.\n\nUne fois téléporté, parlez au Garde du port pour Embarquer pour traverser...\n\nUne fois téléporté, montez les escaliers.\n\nParlez à Edgard Coeur de Dragon.\n\nParlez au Krâradia ritualiste et Se préparer au combat pour lancer un combat de 3 vagues seul.\n\nAstuces :\n\n- Vous êtes accompagné d'\nEdgard Cœur de Dragon\n.\n\n- Vous affrontez des monstres de la zone Atoll des Possédés.\n\n- Vous trouverez un rappel de la mécanique des monstres dans le guide \n[GP71] RAVAGES : Etape 18.\n\n- Utilisez les tentacules à votre avantages.\n\n- Commencez par la \nKrâradia ritualiste\n.\n\n- Soignez et/ou shield \nEdgard Cœur de Dragon\n.\n\nUne fois fini, reparlez à Edgard Coeur de Dragon.\n\nParlez à la Sentinelle Noire et Éradiquer la sentinelle pour lancer un combat seul.\n\nAstuces :\n\n- Vous êtes accompagné d'\nEdgard Cœur de Dragon\n.\n\n- La \nSentinelle noire affaiblie\n tape uniquement feu jusqu'à 10 PO.\n\nUne fois fini, reparlez à Edgard Coeur de Dragon.\n\nUne fois téléporté, reparlez lui.\n\nEnsuite allez en [-29,-54]\n\nZaap de Bonta\n\nZaapi vers l'Atelier des alchimistes",
+      "checklist": [
+        "Zaap de Bonta",
+        "Zaapi vers l'Atelier des alchimistes"
+      ]
+    },
+    {
+      "order": 54,
+      "ganymedeStepNumber": 54,
+      "coords": "[-29,-54]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans l'Atelier des alchimistes.\n\nParlez à Rapaselce.\n\nEnsuite allez en [34,-72]\n\nZaap de la Futaie enneigée\n\n2 maps à gauche\n\n6 maps en bas\n\n1 map à gauche\n\nBateau vers Ereboria\n\n1 map à droite\n\n1 map en haut\n\n1 map à gauche\n\n2 maps en haut\n\n1 map à droite",
+      "checklist": [
+        "Zaap de la Futaie enneigée",
+        "2 maps à gauche",
+        "6 maps en bas",
+        "1 map à gauche",
+        "Bateau vers Ereboria",
+        "1 map à droite",
+        "1 map en haut",
+        "1 map à gauche",
+        "2 maps en haut",
+        "1 map à droite"
+      ]
+    },
+    {
+      "order": 55,
+      "ganymedeStepNumber": 55,
+      "coords": "[34,-72]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Cliquez sur le seau ci-dessous pour lancer un combat faisable à plusieurs :\n\nAstuce :\n\n- Vous affrontez 5 monstres de la zone Galerie d'Ereboria.\n\nEnsuite allez en [24,-81]\n\n1 map à gauche\n\n2 maps en bas\n\n1 map en bas à droite\n\n1 map en bas\n\n1 map à gauche\n\nBateau vers Albuera\n\n2 maps à droite\n\nBateau vers Ephedrya\n\n1 map en haut\n\n2 maps à droite",
+      "checklist": [
+        "1 map à gauche",
+        "2 maps en bas",
+        "1 map en bas à droite",
+        "1 map en bas",
+        "1 map à gauche",
+        "Bateau vers Albuera",
+        "2 maps à droite",
+        "Bateau vers Ephedrya",
+        "1 map en haut",
+        "2 maps à droite"
+      ]
+    },
+    {
+      "order": 56,
+      "ganymedeStepNumber": 56,
+      "coords": "[24,-81]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Cliquez sur la \nBelladone enchantée\n ci-dessous pour lancer un combat faisable à plusieurs :\n\nAstuce :\n\n- Vous affrontez 1 \nBelladone Enchantée\n et 4 monstres de la zone Ephedrya.\n\nEnsuite allez en [24,-83]\n\n2 maps en haut",
+      "checklist": [
+        "2 maps en haut"
+      ]
+    },
+    {
+      "order": 57,
+      "ganymedeStepNumber": 57,
+      "coords": "[24,-83]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Cliquez sur la \nMandragore enchantée\n ci-dessous pour lancer un combat faisable à plusieurs :\n\nAstuce :\n\n- Vous affrontez 1 \nMandragore Enchantée\n et 4 monstres de la zone Ephedrya.\n\nVérifiez que vous avez 10 \nChanvre\n et 10 \nSauge\n.\n\nEnsuite allez en [-29,-54]\n\nZaap de Bonta\n\nZaapi vers l'Atelier des alchimistes",
+      "checklist": [
+        "Zaap de Bonta",
+        "Zaapi vers l'Atelier des alchimistes"
+      ]
+    },
+    {
+      "order": 58,
+      "ganymedeStepNumber": 58,
+      "coords": "[-29,-54]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans l'Atelier des alchimistes.\n\nParlez à Rapaselce.\n\nEnsuite allez en [-32,-57]\n\nRessortez\n\nZaapi vers la Milice",
+      "checklist": [
+        "Ressortez",
+        "Zaapi vers la Milice"
+      ]
+    },
+    {
+      "order": 59,
+      "ganymedeStepNumber": 59,
+      "coords": "[-32,-57]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Amayiro pour Résumer brièvement ce qui s'est passé avec Edgard.\n\nEnsuite allez en [-37,-55]\n\nZaapi vers l'Atelier des pêcheurs\n\n1 map en haut\n\n3 maps à gauche",
+      "checklist": [
+        "Zaapi vers l'Atelier des pêcheurs",
+        "1 map en haut",
+        "3 maps à gauche"
+      ]
+    },
+    {
+      "order": 60,
+      "ganymedeStepNumber": 60,
+      "coords": "[-37,-55]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez au Garde du port pour Dire qu'Amayiro vous a autorisé...\n\nUne fois téléporté, parlez à Edgard Coeur de Dragon.\n\nReparlez au Garde du port pour sortir.\n\nEnsuite allez en [33,-84]\n\nZaap de la Futaie enneigée\n\n1 map en haut\n\n6 maps à gauche\n\n1 map en haut",
+      "checklist": [
+        "Zaap de la Futaie enneigée",
+        "1 map en haut",
+        "6 maps à gauche",
+        "1 map en haut"
+      ]
+    },
+    {
+      "order": 61,
+      "ganymedeStepNumber": 61,
+      "coords": "[33,-84]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans le Temple Forgelance.\n\nPrenez le passage à droite.\n\nPrenez la porte.\n\nDescendez les escaliers.\n\nParlez à Nascherite pour finir la quête \nPar l'héritage qui vous lie\n.\n\nContinuez de lui parler pour lancer la quête \nUne dernière volonté\n.\n\nVérifiez que vous avez 10 \nCristal liquide\n et 10 \nCristal pliable\n.\n\nEnsuite allez en [21,-36]\n\nZaap du Village de Pandala\n\nSortez\n\n6 maps en haut\n\n1 map à droite\n\n1 map en haut",
+      "checklist": [
+        "Zaap du Village de Pandala",
+        "Sortez",
+        "6 maps en haut",
+        "1 map à droite",
+        "1 map en haut"
+      ]
+    },
+    {
+      "order": 62,
+      "ganymedeStepNumber": 62,
+      "coords": "[21,-36]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Namuna.\n\nEnsuite allez en [20,-38]\n\n2 maps en haut\n\n1 map à gauche",
+      "checklist": [
+        "2 maps en haut",
+        "1 map à gauche"
+      ]
+    },
+    {
+      "order": 63,
+      "ganymedeStepNumber": 63,
+      "coords": "[20,-38]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez au Kwak des sommets.\n\nEntrez dans le temple.\n\nAllez 1 map en bas à gauche.\n\nEnsuite allez en [-1,-1]\n\n2 maps en bas",
+      "checklist": [
+        "2 maps en bas"
+      ]
+    },
+    {
+      "order": 64,
+      "ganymedeStepNumber": 64,
+      "coords": "[-1,-1]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans le bâtiment.\n\nParlez à Namuna.\n\nEnsuite allez en [-2,-3]\n\n2 maps en haut\n\n1 map à gauche",
+      "checklist": [
+        "2 maps en haut",
+        "1 map à gauche"
+      ]
+    },
+    {
+      "order": 65,
+      "ganymedeStepNumber": 65,
+      "coords": "[-2,-3]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Cliquez sur le Puits de Feu Noir pour obtenir 1 \nExtrait du Feu Noir\n.\n\nAllez drop un \nKianzhi de la Lance du Wukang\n à 2.4% sur les monstres de la zone Royaume d'encre.\n\nEnsuite allez en [1,2]",
+      "checklist": []
+    },
+    {
+      "order": 66,
+      "ganymedeStepNumber": 66,
+      "coords": "[1,2]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Cliquez sur le Puits de Feu Blanc pour obtenir 1 \nExtrait du Feu Blanc\n.\n\nAllez drop un \nKianzhi de la Lance du Wukin\n à 2.4% sur les monstres de la zone Royaume de papier.\n\nAstuce :\n\n- Le drop fonctionne dans le donjon \nSouvenir d'Imagiro\n.\n\nEnsuite allez en [-1,-1]\n\n2 maps à gauche\n\n3 maps en haut",
+      "checklist": [
+        "2 maps à gauche",
+        "3 maps en haut"
+      ]
+    },
+    {
+      "order": 67,
+      "ganymedeStepNumber": 67,
+      "coords": "[-1,-1]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans le bâtiment.\n\nParlez à Namuna et dites les dialogues ci-dessous :\n\nRapporter les éléments pour forger la lance liée au Wukin.\n\nRapporter les éléments pour forger la lance liée au Wukang.\n\nReparlez lui.\n\nParlez à Jormun.\n\nReparlez à Namuna.\n\nEnsuite allez en [-1,-3]\n\n2 maps en haut",
+      "checklist": [
+        "Rapporter les éléments pour forger la lance liée au Wukin.",
+        "Rapporter les éléments pour forger la lance liée au Wukang.",
+        "2 maps en haut"
+      ]
+    },
+    {
+      "order": 68,
+      "ganymedeStepNumber": 68,
+      "coords": "[-1,-3]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans le temple.\n\nParlez à Daoh pour Dire que vous souhaitez retourner sur Pandala.\n\nAllez 1 map en bas à gauche.\n\nParlez au Kwak des sommets.\n\nAllez 1 map à droite.\n\nEnsuite allez en [-74,-83]\n\nZaap de l'Entrée du Château de Harebourg\n\n4 maps à gauche\n\n1 map en bas",
+      "checklist": [
+        "Zaap de l'Entrée du Château de Harebourg",
+        "4 maps à gauche",
+        "1 map en bas"
+      ]
+    },
+    {
+      "order": 69,
+      "ganymedeStepNumber": 69,
+      "coords": "[-74,-83]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la caserne.\n\nPrenez le couloir du milieu au fond.\n\nCliquez sur le bouton à droite du tableau.\n\nPrenez le passage secret.\n\nAllez 1 map à gauche.\n\nSi le Gardien du Jour sans fin vous propose de vous téléporter directement à la salle après avoir vaincu \nIlyzaelle\n alors il n'est pas nécessaire de faire le donjon. Cela peut être le cas par exemple si vous n'avez pas fini le \nDofus Ivoire\n.\n\nSinon effectuez le donjon \nBelvédère d'Ilyzaelle\n.\n\nAttention ne sortez pas à la fin !\n\nParlez à Ilyzaelle pour Lui montrer l'insigne de Nascherite.\n\nEnsuite allez en [-36,-60]\n\nRessortez\n\nZaap de Bonta\n\nZaapi vers l'Hôtel de vente des cosmétiques\n\n1 map à gauche",
+      "checklist": [
+        "Ressortez",
+        "Zaap de Bonta",
+        "Zaapi vers l'Hôtel de vente des cosmétiques",
+        "1 map à gauche"
+      ]
+    }
+  ]
+}
