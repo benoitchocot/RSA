@@ -100,6 +100,16 @@ autre), même si ça semble plus lent. Des forks qui ne touchent pas Chrome
 peuvent rester parallèles sans problème (ex: un fork qui lit/écrit juste
 des fichiers locaux).
 
+**Le champ `text` des micro-étapes doit rester la prose brute de Ganymede,
+jamais un mélange silencieux avec du commentaire éditorial.** Si tu dois
+expliquer un choix de périmètre (ex: "seuls 2 sigils sur 11 sont utiles
+pour le Rush"), mets-le entre crochets explicites `[Note RSA : ...]` (visible
+dans l'UI telle quelle, StepView ne les filtre pas) plutôt que de l'écrire
+comme si c'était la phrase de Ganymede elle-même — un lecteur doit pouvoir
+distinguer la source du commentaire d'un coup d'œil. Repéré une fois où
+une note explicative avait été insérée sans ces crochets (mention de "le
+Rush", terme qui n'existe pas chez Ganymede) ; corrigé après coup.
+
 `javascript_tool` tronque aussi silencieusement les réponses longues
 (~1000-1500 caractères, signalé seulement par `[TRUNCATED]` dans le texte
 retourné, pas une erreur) : toujours récupérer un seul élément à la fois
