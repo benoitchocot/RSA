@@ -468,7 +468,8 @@ Décision : approche pilote avant généralisation.
       "Deux souffles, une inspiration" finissent toutes les deux à
       l'étape Ganymede 59). Guide [GP68] Dofus Tacheté entièrement
       généralisé (62/62 étapes couvertes entre les 2 fichiers)
-- [ ] **Piste Eliocalypse précisée (pas encore extraite, chaîne à 3 guides)** :
+- [x] **Étape 28 "Eliocalypse" généralisée** (chaîne à 3 guides, 149
+      micro-étapes au total) :
       route id=28 "Eliocalypse : Résonance + L'avenir du futur" combine en
       réalité 3 guides, bornes toutes vérifiées textuellement :
       1. `[GP66] Eliocalypse RESONANCE`
@@ -495,11 +496,14 @@ Décision : approche pilote avant généralisation.
       probablement une vraie 2e visite légitime comme les autres cas
       rencontrés cette nuit (Rituel de Kabahal, etc.), pas un doublon à
       supprimer.
-      Volume total à extraire : 101 + 22 + 26 = 149 étapes (comparable à
-      la chaîne Frigost déjà faite) — pas extrait cette session (le temps
-      a manqué après la reconnaissance), mais le chemin est entièrement
-      balisé pour une extraction directe au prochain passage
-- [ ] Généraliser aux ~14 guides restants (27/40 faits) — par vagues
+      Volume total : 101 + 22 + 26 = 149 étapes (comparable à la chaîne
+      Frigost), extraites et écrites dans `eliocalypse-step28.json`.
+      Nouveau cas de figure géré : 3 `sourceGuides` au lieu de 2 max
+      jusqu'ici, transitions vérifiées aux bonnes frontières (101→102,
+      123→124). Pour limiter le volume de contexte, les checklists
+      n'ont pas été extraites séparément pour ce fichier (`checklist: []`
+      partout) — l'information reste complète dans `text`
+- [ ] Généraliser aux ~13 guides restants (28/40 faits) — par vagues
       sérialisées, sur plusieurs sessions. Rester attentif aux
       chevauchements inter-guides (Damadrya, Demeure des Esprits,
       Korriandre, Tour de Solar...) et au fait qu'une même quête/zone peut

@@ -1,0 +1,1363 @@
+{
+  "routeStepId": 28,
+  "sourceGuides": [
+    {
+      "name": "[GP66] Eliocalypse RESONANCE",
+      "url": "https://ganymede-app.com/guides/1714",
+      "author": "Mazette"
+    },
+    {
+      "name": "[GP78] L'AVENIR DU FUTUR",
+      "url": "https://ganymede-app.com/guides/1914",
+      "author": "Fladam"
+    },
+    {
+      "name": "[GP74] CORRUPTION",
+      "url": "https://ganymede-app.com/guides/2011",
+      "author": "Fladam"
+    }
+  ],
+  "microSteps": [
+    {
+      "order": 1,
+      "ganymedeStepNumber": 1,
+      "coords": null,
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "1\nÉtape 1\n\nNiveau recommandé : 50+ (modulable)\n\nil faut avoir le métier sculpteur 10 et alchimiste 20.\n\nQuêtes :\n\nChaque chose en son temps\n\nAux frontières du réel\n\nBarnabé dans l'espace\n (Attitude Rire, hors succès)\n\nCe sera mieux avant\n (Prérequis\nDofus Vulbis\n)\n\nCauchemars prémonitoires\n\nPartie de chasse\n\nQuatre contre un\n\nRêves translucides\n\nVeilleur sous surveillance\n\nLa source de tous les maux\n\nPrérequis :\n\nUn pendule pour guider ses pas\n pour accéder à la Forêt maléfique (présent au début de\nForêt Maléfique et ses secrets)",
+      "checklist": []
+    },
+    {
+      "order": 2,
+      "ganymedeStepNumber": 2,
+      "coords": null,
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "2\nÉtape 2\n\nListe des ressources uniquement pour le prérequis Vulbis :\n\nChaque chose en son temps\n :\n\n1x\nAnkre de Xélorium\n (optionnel)\n\n1x\nMontre en avance\n\n1x\nMontre en retard\n\nAprès le prérequis Vulbis :\n\nQuatre contre un\n :\n\n100x\nPépite\n\n20x\nBois de Noyer\n\n6x\nFil de Soie\n\n1x\nPierre de Rubis\n\n1x\nPierre d'Émeraude\n\n1x\nPierre de Saphir\n\n1x\nPierre de Cristal\n\nRêves translucides\n :\n\n4x\nEau Potable\n\n2x\nGalet Saisonnier\n\n2x\nHuile de Koode\n\n10x\nSauge\n\n8x\nCharbon\n\nAllez en [2,1] :\n\nZaap du Village d'Amakna\n\n4 maps à droite\n\n1 map en bas",
+      "checklist": []
+    },
+    {
+      "order": 3,
+      "ganymedeStepNumber": 3,
+      "coords": "[2,1]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "3\nÉtape 3 [2,1]\n\nParlez à l'Envoyée de Xélor pour L'interroger sur ce qu'est le Kontinuum puis Dire que vous êtes prêt à... et enfin Se mettre à la recherche d'une anomalie.\n\nCe qui lance la quête\nChaque chose en son temps\n.\n\nAllez drop un\nPixel perpétuel\n sur les monstres d'une zone d'anomalie en cours.\n\nPuis, retournez en [2,1] :\n\nZaap du Village d'Amakna\n\n4 maps à droite\n\n1 map en bas",
+      "checklist": []
+    },
+    {
+      "order": 4,
+      "ganymedeStepNumber": 4,
+      "coords": "[2,1]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "4\nÉtape 4 [2,1]\n\nParlez à l'Envoyée de Xélor pour Montrer le pixel perpétuel.\n\nAstuces :\n\n- Si vous avez fait une chasse du portail xélorium, allez dans la Salle du Portail dimensionnel en [-22,-24].\n\n- Sinon faites une chasse du portail xélorium, depuis la Salle de localisation en [-22,-24].\n\nEnsuite allez en [1,6] dans la dimension Xélorium.\n\nPortail vers la dimension Xélorium\n\n1 map à droite",
+      "checklist": []
+    },
+    {
+      "order": 5,
+      "ganymedeStepNumber": 5,
+      "coords": "[1,6]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "5\nÉtape 5 [1,6]\n\nXELORIUM\n\nEntrez dans l'Avant-poste des Voyageurs.\n\nPrenez le passage à gauche.\n\nParlez au Doc Emiette Borgne pour Évoquer les anomalies temporelles...\n\nAllez en [7,3] :\n\nSortez de l'Avant-poste des Voyageurs\n\n2 maps à gauche\n\nMontre en avance\n (fonctionne uniquement à certains endroits sur la carte)\n\n1 map en haut\n\n1 map à droite\n\nMontre en retard\n\n1 map à droite",
+      "checklist": []
+    },
+    {
+      "order": 6,
+      "ganymedeStepNumber": 6,
+      "coords": "[7,3]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "6\nÉtape 6 [7,3]\n\nXELORIUM\n\nParlez à Hypéria Gritch pour lancer un combat seul.\n\nUne fois le combat remporté, reparlez à Hypéria Glitch.\n\nUne fois téléporté, parlez à Fraktale et suivez les lignes de dialogues suivantes :\n\nPatienter quelques instants.\n\nMontrer le pixel perpétuel.\n\nLaisser Fraktale toucher le pixel.\n\nParlez à Entropix.\n\nParlez à Hypéria Gritch pour sortir.\n\nRetournez en [1,6] :\n\n1 map en bas\n\nMontre en avance\n depuis le bas des escaliers\n\n2 maps en bas\n\nMontre en retard\n (ne fonctionne qu'à certains endroits de la carte)\n\n2 maps à droite",
+      "checklist": []
+    },
+    {
+      "order": 7,
+      "ganymedeStepNumber": 7,
+      "coords": "[1,6]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "7\nÉtape 7 [1,6]\n\nXELORIUM\n\nEntrez dans l'Avant-poste des Voyageurs.\n\nPrenez le passage à gauche.\n\nParlez au Doc Emiette Borgne pour Présenter Entropix.\n\nPartez sur le continent en [2,1] :\n\nQuittez la dimension\n\nZaap du Village d'Amakna\n\n4 maps à droite\n\n1 map en bas",
+      "checklist": []
+    },
+    {
+      "order": 8,
+      "ganymedeStepNumber": 8,
+      "coords": "[2,1]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "8\nÉtape 8 [2,1]\n\nParlez à l'Envoyée de Xélor et Résumer ce qu'il s'est passé dans la dimension... pour finir la quête\nChaque chose en son temps\n.\n\nContinuez de lui parler pour lancer la quête\nAux frontières du réel\n.\n\nPartez en [5,-6] :\n\nZaap du Château d'Amakna\n\n2 maps à droite\n\n1 map en haut",
+      "checklist": []
+    },
+    {
+      "order": 9,
+      "ganymedeStepNumber": 9,
+      "coords": "[5,-6]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "9\nÉtape 9 [5,-6]\n\nEntrez dans la Milice.\n\nPrenez la porte à gauche.\n\nParlez à Terwal Skinair.\n\nAllez en [-24,39] :\n\nZaap de Brâkmar\n\nZaapi vers l'Atelier des pêcheurs\n\n2 maps à gauche",
+      "checklist": []
+    },
+    {
+      "order": 10,
+      "ganymedeStepNumber": 10,
+      "coords": "[-24,39]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "10\nÉtape 10 [-24,39]\n\nEntrez dans la Bibliothèque.\n\nMontez les escaliers.\n\nParlez à Jean-Sol Patre.\n\nPartez en [-22,33] :\n\nRessortez\n\n2 maps à droite\n\nZaapi vers l'Atelier des alchimistes\n\n2 maps en haut",
+      "checklist": []
+    },
+    {
+      "order": 11,
+      "ganymedeStepNumber": 11,
+      "coords": "[-22,33]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "11\nÉtape 11 [-22,33]\n\nEntrez dans la Tour des ordres.\n\nMontez 2 fois les escaliers.\n\nAllez 1 map à gauche.\n\nPrenez le passage à droite.\n\nCliquez sur le squelette assis sur un tabouret.\n\nCliquez sur le livre posé sur la table en pierre.\n\nDirigez vous en [3,1] :\n\nZaap du Village d'Amakna\n\n5 maps à droite\n\n1 map en bas",
+      "checklist": []
+    },
+    {
+      "order": 12,
+      "ganymedeStepNumber": 12,
+      "coords": "[3,1]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "12\nÉtape 12 [3,1]\n\nEntrez dans le Temple Xélor.\n\nCliquez sur le Sablier posé sur des caisses.\n\nRetournez en [-22,33] :\n\nZaap de Brâkmar\n\nZaapi vers l'Atelier des alchimistes\n\n2 maps en haut",
+      "checklist": []
+    },
+    {
+      "order": 13,
+      "ganymedeStepNumber": 13,
+      "coords": "[-22,33]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "13\nÉtape 13 [-22,33]\n\nEntrez dans la Tour des ordres.\n\nMontez 2 fois les escaliers.\n\nAllez 1 map à gauche.\n\nPrenez le passage à droite.\n\nCliquez de nouveau sur le livre pour être téléporté dans le passé.\n\nAllez 1 map à gauche.\n\nParlez au Gobelin de l'Aurore Pourpre pour lancer un combat seul.\n\nAstuce :\n\n- Vous affrontez 4\nGobelin de l'Aurore Pourpre\n qui ont - 20% de résistances eau.\n\nUne fois le combat remporté, cliquez sur le squelette au centre.\n\nDouble cliquez sur le\nRapport de l'agent Raillasse\n dans vos objets de quête.\n\nAllez 1 map à droite.\n\nParlez à la Distorsion passagère pour sortir.\n\nPartez en [10,-12] :\n\nZaap de la Cité d'Astrub\n\n6 maps en bas\n\n5 maps à droite",
+      "checklist": []
+    },
+    {
+      "order": 14,
+      "ganymedeStepNumber": 14,
+      "coords": "[10,-12]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "14\nÉtape 14 [10,-12]\n\nParlez à Maytésé Nyhil et Aider Maytésé pour lancer la quête\nBarnabé dans l'espace\n.\n\nPartez en [-22,-24] :\n\nZaap des Routes rocailleuses\n\n4 maps en haut\n\n2 maps à gauche",
+      "checklist": []
+    },
+    {
+      "order": 15,
+      "ganymedeStepNumber": 15,
+      "coords": "[-22,-24]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "15\nÉtape 15 [-22,-24]\n\nParlez au Sergent Zlatzom.\n\nEntrez dans la Tour des Voyageurs.\n\nPrenez le téléporteur vers la Salle du Générateur.\n\nParlez au Major Qiu pour Raconter ce qui est arrivé à Maytésé Nyhil.\n\nRetournez en [10,-12] :\n\nZaap de la Cité d'Astrub\n\n6 maps en bas\n\n5 maps à droite",
+      "checklist": []
+    },
+    {
+      "order": 16,
+      "ganymedeStepNumber": 16,
+      "coords": "[10,-12]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "16\nÉtape 16 [10,-12]\n\nParlez à Krashtète Deumy.\n\nUne fois téléporté, parlez au Trantroa belliqueux et Accepter le marché pour lancer un combat tactique seul.\n\nDéroulement du combat :\n\n- Le but du combat est de vaincre les monstres.\n\n- Vous êtes un épouvantail avec 3PA et êtes invulnérable.\n\n- Vous contrôlez\nBarnabé\n qui peut attirer en ligne et faire de gros dégât de DO POU.\n\n- Au tour 1, invoquez les 3 apprentis gladiateurs.\n\n- Cachez vos invocations pour les garder en vie.\n\n- L'\nApprenti gladiateur Ecaflip\n peut boost en PM ses alliés.\n\n- Il possède un sort qui vous soigne le premier tour et double vos dégât subis le tour suivant.\n\n- L'\nApprenti gladiateur Crâ\n peut pousser de 4 cases, empoisonner 2 tours et voler 2 PO.\n\n- L'\nApprenti gladiateur Feca\n peut réduire les dégâts subis en zone et retire 3 PA en croix.\n\n- Focussez le\nTrantroa belliqueux\n et tenez le à distance, plus il est bas en HP et plus il fait de dégât.\n\n- Evitez les lignes de vue avec le\nSoissanth affamé\n pour éviter les poison, laissez le en dernier.\n\n- Utilisez votre sort de soin sur les invocations et le sort de boost sur\nBarnabé\n.\n\nUne fois le combat remporté, reparlez au Trantroa Belliqueux.\n\nUne fois téléporté, parlez à Krashtète Deumy.\n\nParlez à Maytésé Nyhil pour finir la quête\nBarnabé dans l'espace\n.\n\nVous obtenez alors l'attitude Rire !\n\nPassez à l'étape suivante.",
+      "checklist": []
+    },
+    {
+      "order": 17,
+      "ganymedeStepNumber": 17,
+      "coords": "[10,-12]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "17\nÉtape 17 [10,-12]\n\nParlez à Maytésé Nyhil.\n\nRetournez en [-22,-24] :\n\nZaap des Routes rocailleuses\n\n4 maps en haut\n\n2 maps à gauche",
+      "checklist": []
+    },
+    {
+      "order": 18,
+      "ganymedeStepNumber": 18,
+      "coords": "[-22,-24]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "18\nÉtape 18 [-22,-24]\n\nEntrez dans la Tour des Voyageurs.\n\nPrenez le téléporteur vers la Salle du Générateur.\n\nParlez au Major Qiu pour Parler de l'agent du FBA.\n\nAllez en [-12,-31] :\n\nZaap du Massif de Cania\n\n1 map à droite\n\n3 maps en haut",
+      "checklist": []
+    },
+    {
+      "order": 19,
+      "ganymedeStepNumber": 19,
+      "coords": "[-12,-31]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "19\nÉtape 19 [-12,-31]\n\nParlez au Portail expérimental.\n\nParlez à la Saucisse ambulante.\n\nPrenez le téléporteur vers la Salle du Générateur.\n\nParlez au Major Qiu pour Évoquer le léger problème de Krashtète Deumy.\n\nRetournez en [-12,-31] :\n\nZaap du Massif de Cania\n\n1 map à droite\n\n3 maps en haut",
+      "checklist": []
+    },
+    {
+      "order": 20,
+      "ganymedeStepNumber": 20,
+      "coords": "[-12,-31]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "20\nÉtape 20 [-12,-31]\n\nParlez à la Saucisse ambulante.\n\nParlez à Krashtète Deumy.\n\nParlez au Portail expérimental.\n\nParlez à l'Agent Goguette pour lancer un combat seul.\n\nUne fois le combat remporté, reparlez à l'Agent Goguette.\n\nParlez à l'Énergie du portail pour sortir.\n\nRetournez en [2,1] :\n\nZaap du Village d'Amakna\n\n4 maps à droite\n\n1 map en bas",
+      "checklist": []
+    },
+    {
+      "order": 21,
+      "ganymedeStepNumber": 21,
+      "coords": "[2,1]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "21\nÉtape 21 [2,1]\n\nParlez à l'Envoyée de Xélor et Donner les résultats de l'enquête... pour finir la quête\nAux frontières du réel\n.\n\nContinuez de lui parler pour lancer la quête\nCe sera mieux avant\n.\n\nParlez à Entropix.\n\nParlez de nouveau à l'Envoyée de Xélor pour Demander s'il s'est passé...\n\nDirection [20,25] :\n\nZaap de Sufokia\n\nZaapi vers le Quai des marchands\n\n1 map en bas\n\n2 maps à droite",
+      "checklist": []
+    },
+    {
+      "order": 22,
+      "ganymedeStepNumber": 22,
+      "coords": "[20,25]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "22\nÉtape 22 [20,25]\n\nEntrez dans la Bibliothèque.\n\nParlez au Docteur Hou pour Solliciter son expertise...\n\nAllez aux positions suivantes pour lancer des combats seul contre les\nÉlémentaire du temps\n.\n\nDans le Village d'Amakna :\n\n[2,1]\n\n[3,1]\n\nDans la Cité d'Astrub :\n\n[4,-19]\n\n[4,-20]\n\n[3,-20]\n\nAllez ensuite en [7,25] :\n\nZaap de Sufokia\n\nZaapi vers le Quai de la bricole\n\n1 map à gauche",
+      "checklist": []
+    },
+    {
+      "order": 23,
+      "ganymedeStepNumber": 23,
+      "coords": "[7,25]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "23\nÉtape 23 [7,25]\n\nEntrez dans l'Atelier des bricoleurs.\n\nParlez à Roukerol de Nerouz pour Dire ce qui vous amène...\n\nRetournez en [2,1] :\n\nZaap du Village d'Amakna\n\n4 maps à droite\n\n1 map en bas",
+      "checklist": []
+    },
+    {
+      "order": 24,
+      "ganymedeStepNumber": 24,
+      "coords": "[2,1]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "24\nÉtape 24 [2,1]\n\nParlez à Entropix.\n\nAllez en [1,-32] :\n\nZaap de Tainela",
+      "checklist": []
+    },
+    {
+      "order": 25,
+      "ganymedeStepNumber": 25,
+      "coords": "[1,-32]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "25\nÉtape 25 [1,-32]\n\nÉquipez la\nBouteille de chronoxygène\n et le\nScaphandre chronomagique\n.\n\nCliquez sur le Zaap pour Suivre Entropix et entrer dans l'anomalie.\n\nParlez à Martalo pour Essayer de le tirer de sa torpeur.\n\nParlez à Ganymède pour lancer un combat seul avec un compagnon.\n\nAstuces :\n\n- Si vous perdez, retournez chercher Entropix en [2,1] puis revenez au Zaap de Tainela pour pouvoir relancer le combat.\n\n- Gardez équipé le\nBouteille de chronoxygène\n et le\nScaphandre chronomagique\n.\n\n- Vous pouvez jouer air et tacler\nGanymède\n pour l'empêcher d'utiliser son sort qu'il lance à 2 PO minimum.\n\n- Sinon vous pouvez utiliser le\nPorte-signe d'Hichète\n.\n\n- Il tape fort et peut se téléporter sur\nGanymède\n avec le sort : Barbichette.\n\n- Restez à plus de 12 PO de\nGanymède\n pour ne pas prendre de dégâts.\n\nUne fois le combat remporté, reparlez à Martalo pour Demander ce qui s'est passé.\n\nRetournez en [2,1] :\n\nZaap du Village d'Amakna\n\n4 maps à droite\n\n1 map en bas",
+      "checklist": []
+    },
+    {
+      "order": 26,
+      "ganymedeStepNumber": 26,
+      "coords": "[2,1]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "26\nÉtape 26 [2,1]\n\nParlez à l'Envoyée de Xélor et Résumer votre rencontre avec Martalo pour finir la quête\nCe sera mieux avant\n.\n\nVous débloquez alors le prérequis au lancement des quêtes du\n[GP67] Dofus Vulbis !\n\nReparlez lui et Demander si les Veilleurs... pour lancer la quête\nCauchemars prémonitoires\n\nPartez en [3,-21] :\n\nZaap de la Cité d'Astrub\n\n1 map à gauche\n\n3 maps en haut\n\n1 map à gauche",
+      "checklist": []
+    },
+    {
+      "order": 27,
+      "ganymedeStepNumber": 27,
+      "coords": "[3,-21]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "27\nÉtape 27 [3,-21]\n\nEntrez dans l'Atelier des alchimistes.\n\nParlez au Mage Ax pour fredonner... des rêves qui les hantent puis Interrompre ses vocalises...\n\nEntrez dans les Songes Infinis en appuyant sur la touche \"t\".\n\nMontez les escaliers.\n\nParlez à Draconiros pour Le saluer et aborder le sujet des cauchemars.\n\nPartez en [-21,25] :\n\nZaap de la Route des Roulottes\n\n1 map à droite\n\nKart de Satanusse\n\n1 map à droite\n\n4 maps en bas",
+      "checklist": []
+    },
+    {
+      "order": 28,
+      "ganymedeStepNumber": 28,
+      "coords": "[-21,25]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "28\nÉtape 28 [-21,25]\n\nParlez à Rodak le Pagneul.\n\nUne fois téléporté, allez en [-31,31] :\n\n3 maps à droite\n\n1 map en bas",
+      "checklist": []
+    },
+    {
+      "order": 29,
+      "ganymedeStepNumber": 29,
+      "coords": "[-31,31]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "29\nÉtape 29 [-31,31]\n\nParlez à l'Esclave Ouginak pour lancer un combat seul.\n\nReparlez lui pour obtenir l'\nEsclave Ouginak\n en personnage suiveur.\n\nPartez en [-34,30] :\n\n1 map en haut\n\n3 maps à gauche",
+      "checklist": []
+    },
+    {
+      "order": 30,
+      "ganymedeStepNumber": 30,
+      "coords": "[-34,30]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "30\nÉtape 30 [-34,30]\n\nVous perdez l'\nEsclave Ouginak\n en arrivant sur la carte.\n\nPuis, allez en [-31,32] :\n\n2 maps en bas\n\n3 maps à droite",
+      "checklist": []
+    },
+    {
+      "order": 31,
+      "ganymedeStepNumber": 31,
+      "coords": "[-31,32]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "31\nÉtape 31 [-31,32]\n\nParlez à l'Esclave Ouginak pour lancer un combat seul.\n\nReparlez lui pour obtenir l'\nEsclave Ouginak\n en personnage suiveur.\n\nPartez en [-34,30] :\n\n3 maps à gauche\n\n2 maps en haut",
+      "checklist": []
+    },
+    {
+      "order": 32,
+      "ganymedeStepNumber": 32,
+      "coords": "[-34,30]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "32\nÉtape 32 [-34,30]\n\nVous perdez l'\nEsclave Ouginak\n en arrivant sur la carte.\n\nPuis, allez en [-35,32] :\n\n2 maps en bas\n\n1 map à gauche",
+      "checklist": []
+    },
+    {
+      "order": 33,
+      "ganymedeStepNumber": 33,
+      "coords": "[-35,32]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "33\nÉtape 33 [-35,32]\n\nParlez à l'Esclave Ouginak pour lancer un combat seul.\n\nReparlez lui pour obtenir l'\nEsclave Ouginak\n en personnage suiveur.\n\nPartez en [-34,30] :\n\n1 map à droite\n\n2 maps en haut",
+      "checklist": []
+    },
+    {
+      "order": 34,
+      "ganymedeStepNumber": 34,
+      "coords": "[-34,30]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "34\nÉtape 34 [-34,30]\n\nVous perdez l'\nEsclave Ouginak\n en arrivant sur la carte.\n\nParlez à Rodak le Pagneul.\n\nUne fois téléporté, reparlez lui.\n\nPartez en [3,29] :\n\nZaap de la Plaine des scarafeuilles\n\n4 maps à droite\n\n5 maps en bas",
+      "checklist": []
+    },
+    {
+      "order": 35,
+      "ganymedeStepNumber": 35,
+      "coords": "[3,29]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "35\nÉtape 35 [3,29]\n\nEntrez dans l'Atelier des mineurs.\n\nParlez à Valdi Vivargent.\n\nUne fois téléporté, allez en [-5,9] :\n\n3 maps à gauche\n\n1 map en bas",
+      "checklist": []
+    },
+    {
+      "order": 36,
+      "ganymedeStepNumber": 36,
+      "coords": "[-5,9]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "36\nÉtape 36 [-5,9]\n\nParlez à Ralag Vivargent pour lancer un combat de 3 vagues seul.\n\nAstuce :\n\n- Vous êtes accompagné de\nRalag Vivargent\n que vous contrôlez.\n\nUne fois le combat remporté, reparlez à Ralag Vivargent pour Le féliciter pour sa bravoure...\n\nPartez en [-4,8] :\n\n1 map à droite\n\n1 map en haut",
+      "checklist": []
+    },
+    {
+      "order": 37,
+      "ganymedeStepNumber": 37,
+      "coords": "[-4,8]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "37\nÉtape 37 [-4,8]\n\nParlez à Ralag Vivargent pour Rester prudent et tenter de contourner le groupe.\n\nAstuces :\n\n- Un combat à vague seul peut se lancer.\n\n- Si tel est le cas, retrouvez Valdi Vivargent 2 maps à droite après le combat.\n\nUne fois téléporté, parlez à Valdi Vivargent.\n\nUne fois téléporté, reparlez à Valdi Vivargent.\n\nPartez en [12,-65] :\n\nZaap de la Dune des ossements\n\n1 map en bas\n\n1 map à droite\n\nChar à voile vers le Territoire Cacterre\n\n2 maps en haut",
+      "checklist": []
+    },
+    {
+      "order": 38,
+      "ganymedeStepNumber": 38,
+      "coords": "[12,-65]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "38\nÉtape 38 [12,-65]\n\nParlez à Iz-To.\n\nUne fois téléporté, allez en [13,-66] :\n\n1 map en haut\n\n2 maps à droite",
+      "checklist": []
+    },
+    {
+      "order": 39,
+      "ganymedeStepNumber": 39,
+      "coords": "[13,-66]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "39\nÉtape 39 [13,-66]\n\nCliquez sur le Puits sacré pour l'Examiner puis Se pencher pour examiner le fond du puits.\n\nParlez au Shaman troolgrodyte pour Prendre note du problème de l'eau.\n\nPartez en [11,-67] :\n\n1 map à gauche\n\n1 map en haut",
+      "checklist": []
+    },
+    {
+      "order": 40,
+      "ganymedeStepNumber": 40,
+      "coords": "[11,-67]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "40\nÉtape 40 [11,-67]\n\nEntrez dans la grotte.\n\nCliquez sur les champignons à gauche pour lancer un combat seul.\n\nAstuces :\n\n- Le combat peut être dur si vous n'avez pas de quoi vous débuff.\n\n- Le\nChampignon assoiffé\n met un poison sur les PA utilisés à 15 PO et invoque un\nFungus avide\n.\n\n- Celui-ci retire soit des PA soit des PM et met un poison sur les PA utilisés à 6 PO.\n\nUne fois le combat remporté, retournez en [13,-66] :\n\nRessortez de la grotte\n\n1 map en bas\n\n1 map à droite",
+      "checklist": []
+    },
+    {
+      "order": 41,
+      "ganymedeStepNumber": 41,
+      "coords": "[13,-66]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "41\nÉtape 41 [13,-66]\n\nParlez au Shaman troolgrodyte.\n\nAllez en [12,-65] :\n\n2 maps à gauche\n\n1 map en bas",
+      "checklist": []
+    },
+    {
+      "order": 42,
+      "ganymedeStepNumber": 42,
+      "coords": "[12,-65]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "42\nÉtape 42 [12,-65]\n\nParlez à Iz-To.\n\nUne fois téléporté, reparlez lui.\n\nPartez en [-27,-34] :\n\nZaap des Champs de Cania\n\n2 maps en bas",
+      "checklist": []
+    },
+    {
+      "order": 43,
+      "ganymedeStepNumber": 43,
+      "coords": "[-27,-34]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "43\nÉtape 43 [-27,-34]\n\nParlez à Silouate.\n\nUne fois téléporté, reparlez lui pour Demander comment guérir les familiers malades.\n\nDirigez vous en [-27,-38] :\n\n1 map en haut",
+      "checklist": []
+    },
+    {
+      "order": 44,
+      "ganymedeStepNumber": 44,
+      "coords": "[-27,-38]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "44\nÉtape 44 [-27,-38]\n\nParlez au Familier chacha et Tenter de donner une greuvette... pour lancer un combat seul.\n\nDéroulement du combat :\n\n- Tuez la\nPeste mortelle\n en 2 tours ou moins pour ne pas être OS.\n\n- Tapez les monstres pour faire des dégâts à la\nPeste mortelle\n.\n\n- Pour vaincre la\nPeste putride\n, restez à plus de 6 PO de lui durant 3 tours consécutifs.\n\n- Pour vaincre la\nPeste corruptrice\n, restez à son CAC durant 3 tours consécutifs.\n\nUne fois le combat remporté, reparlez au Familier chacha.\n\nEnsuite allez en [-28,-38] :\n\n1 map à gauche",
+      "checklist": []
+    },
+    {
+      "order": 45,
+      "ganymedeStepNumber": 45,
+      "coords": "[-28,-38]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "45\nÉtape 45 [-28,-38]\n\nParlez au Familier bwak et Tenter de donner des graines au bwak pour lancer un combat seul.\n\nDéroulement du combat :\n\n- Tuez la\nPeste mortelle\n en 2 tours ou moins pour ne pas être OS.\n\n- Tapez les monstres pour faire des dégâts à la\nPeste mortelle\n.\n\n- Pour vaincre la\nPeste nécrotique\n, il ne faut pas lui infliger de retrait PM/PO ni de déplacements durant 3 tours consécutifs.\n\n- Pour chaque DO POU, elle perd 1 PM infini.\n\n- Pour vaincre la\nPeste corruptrice\n, restez à son CAC durant 3 tours consécutifs.\n\nUne fois le combat remporté, reparlez au Familier bwak.\n\nEnsuite allez en [-29,-37] :\n\n1 map à gauche\n\n1 map en bas",
+      "checklist": []
+    },
+    {
+      "order": 46,
+      "ganymedeStepNumber": 46,
+      "coords": "[-29,-37]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "46\nÉtape 46 [-29,-37]\n\nParlez au Familier wabbit et Tenter de donner une fleur au wabbit pour lancer un combat seul.\n\nDéroulement du combat :\n\n- Tuez la\nPeste mortelle\n en 2 tours ou moins pour ne pas être OS.\n\n- Tapez les monstres pour faire des dégâts à la\nPeste mortelle\n.\n\n- Pour vaincre la\nPeste nécrotique\n, il faut faire ni retrait PM/PO ni déplacement durant 3 tours consécutifs.\n\n- Pour chaque DO POU, elle perd 1 PM infini.\n\n- Pour vaincre la\nPeste putride\n, restez à plus de 6 PO de lui durant 3 tours consécutifs.\n\nUne fois le combat remporté, reparlez au Familier wabbit.\n\nRetournez en [-27,-37] :\n\n2 maps à droite",
+      "checklist": []
+    },
+    {
+      "order": 47,
+      "ganymedeStepNumber": 47,
+      "coords": "[-27,-37]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "47\nÉtape 47 [-27,-37]\n\nParlez à Silouate pour Annoncer que les familiers ont été guéris...\n\nUne fois téléporté, reparlez lui.\n\nEntrez dans les Songes Infinis en appuyant sur la touche \"t\".",
+      "checklist": []
+    },
+    {
+      "order": 48,
+      "ganymedeStepNumber": 48,
+      "coords": "[10,-8]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "48\nÉtape 48 [10,-8]\n\nSONGES\n\nMontez les escaliers.\n\nParlez à Draconiros pour Montrer les quatre pierres de cauchemar.\n\nUne fois téléporté, cliquez sur le Creuset onirique pour l'Examiner puis épuisez toutes les lignes de dialogues.\n\nParlez au Horlemar qui vient d'apparaître pour Saluer la créature puis Interroger l'apparition sur ses motivations.\n\nParlez 2 fois à Draconiros et Ne pas se laisser impressionner... pour finir la quête\nCauchemars prémonitoires\n.\n\nContinuez de lui parler pour lancer la quête\nPartie de chasse\n.\n\nUne fois téléporté, allez en [3,-21] :\n\n2 maps à gauche\n\n3 maps en haut\n\n1 map à gauche",
+      "checklist": []
+    },
+    {
+      "order": 49,
+      "ganymedeStepNumber": 49,
+      "coords": "[3,-21]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "49\nÉtape 49 [3,-21]\n\nEntrez dans l'Atelier des alchimistes.\n\nParlez au Mage Ax pour Dire que vous cherchez à rencontrer un disciple de Krûnsh.\n\nAllez en [6,-21] :\n\nRessortez\n\n3 maps à droite",
+      "checklist": []
+    },
+    {
+      "order": 50,
+      "ganymedeStepNumber": 50,
+      "coords": "[6,-21]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "50\nÉtape 50 [6,-21]\n\nEntrez chez le fleuriste.\n\nParlez au Chasseur de cauchemars.\n\nParlez à Pleur Nycheuz.\n\nPartez en [-11,-37] :\n\nZaap de la Foire du Trool\n\n1 map en haut",
+      "checklist": []
+    },
+    {
+      "order": 51,
+      "ganymedeStepNumber": 51,
+      "coords": "[-11,-37]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "51\nÉtape 51 [-11,-37]\n\nParlez à Hinss Hairt.\n\nAttention ! Vous devrez attendre le lendemain 7H00 si vous n'arrivez pas à drop toutes les poupées.\n\nLe but est de drop à 25% 12 poupées maléfiques sur les dopeuls des temples de classes ci-dessous.\n\nAstuces :\n\n- Vous pouvez faire 1 combat par jour donc prévoyez de la prospection.\n\n- Réalisez les doubles challenges pour augmenter le taux de drop.\n\nListe des temples :\n\nTemple Sram pour la\nPoupée maléfique de Dopeul Sram\n.\n\nTemple Sacrieur pour la\nPoupée maléfique de Dopeul Sacrieur\n.\n\nTemple Enutrof pour la\nPoupée maléfique de Dopeul Enutrof\n.\n\nTemple Ecaflip pour la\nPoupée maléfique de Dopeul Ecaflip\n.\n\nTemple Pandawa pour la\nPoupée maléfique de Dopeul Pandawa\n.\n\nTemple Xélor pour la\nPoupée maléfique de Dopeul Xélor\n.\n\nTemple Eniripsa pour la\nPoupée maléfique de Dopeul Eniripsa\n.\n\nTemple Osamodas pour la\nPoupée maléfique de Dopeul Osamodas\n.\n\nTemple Féca pour la\nPoupée maléfique de Dopeul Féca\n.\n\nTemple Crâ pour la\nPoupée maléfique de Dopeul Crâ\n.\n\nTemple Iop pour la\nPoupée maléfique de Dopeul Iop\n.\n\nTemple Sadida pour la\nPoupée maléfique de Dopeul Sadida\n.\n\nUne fois les 12 poupées maléfiques obtenues, retournez en [-11,-37] :\n\nZaap de la Foire du Trool\n\n1 map en haut",
+      "checklist": []
+    },
+    {
+      "order": 52,
+      "ganymedeStepNumber": 52,
+      "coords": "[-11,-37]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "52\nÉtape 52 [-11,-37]\n\nParlez à Hinss Hair.\n\nRetournez en [6,-21] :\n\nZaap de la Cité d'Astrub\n\n1 map à gauche\n\n3 maps en haut\n\n2 maps à droite",
+      "checklist": []
+    },
+    {
+      "order": 53,
+      "ganymedeStepNumber": 53,
+      "coords": "[6,-21]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "53\nÉtape 53 [6,-21]\n\nEntrez chez le fleuriste.\n\nParlez à Pleur Nicheuz pour lancer un combat seul.\n\nUne fois le combat remporté, parlez au Chasseur de cauchemars.\n\nAstuce :\n\n- Il faut avoir fait la quête d'accès à la Forêt maléfique\nUn pendule pour guider ses pas\n afin de continuer.\n\nPartez en [-4,16] :\n\nZaap du Bord de la forêt maléfique\n\n4 maps à gauche\n\n3 maps en bas\n\n1 map à droite",
+      "checklist": []
+    },
+    {
+      "order": 54,
+      "ganymedeStepNumber": 54,
+      "coords": "[-4,16]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "54\nÉtape 54 [-4,16]\n\nParlez au Chasseur de cauchemars.\n\nUn combat peut se lancer.\n\nAstuce :\n\n- Vous n'êtes pas obligés de gagner, mais en cas de défaite il faudra récupérer le\nChasseur de cauchemars\n en [6,-21].\n\nPartez en [-12,-12] :\n\nZaap de la Montagne des craqueleurs\n\n1 map en haut\n\n1 map à gauche\n\n3 maps en haut\n\n6 maps à gauche\n\n1 map en bas",
+      "checklist": []
+    },
+    {
+      "order": 55,
+      "ganymedeStepNumber": 55,
+      "coords": "[-12,-12]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "55\nÉtape 55 [-12,-12]\n\nParlez au Chasseur de cauchemars.\n\nUn combat peut se lancer.\n\nAstuce :\n\n- Vous n'êtes pas obligés de gagner, mais en cas de défaite il faudra récupérer le\nChasseur de cauchemars\n en [6,-21].\n\nPartez en [-15,39] :\n\nZaap de Brâkmar\n\nZaapi vers l'Hôtel de vente des consommables\n\n4 maps à droite\n\n2 maps en bas\n\n3 maps à droite",
+      "checklist": []
+    },
+    {
+      "order": 56,
+      "ganymedeStepNumber": 56,
+      "coords": "[-15,39]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "56\nÉtape 56 [-15,39]\n\nParlez au Chasseur de cauchemars.\n\nUn combat peut se lancer.\n\nAstuce :\n\n- Vous n'êtes pas obligés de gagner, mais en cas de défaite il faudra récupérer le\nChasseur de cauchemars\n en [6,-21].\n\nAllez en [34,-40] :\n\nZaap du Village de Pandala\n\nSortez\n\n2 maps en bas\n\n7 maps à droite\n\nBateau vers l'Île de Grobe",
+      "checklist": []
+    },
+    {
+      "order": 57,
+      "ganymedeStepNumber": 57,
+      "coords": "[34,-40]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "57\nÉtape 57 [34,-40]\n\nParlez au Chasseur de cauchemars.\n\nUn combat peut se lancer.\n\nAstuce :\n\n- Vous n'êtes pas obligés de gagner, mais en cas de défaite il faudra récupérer le\nChasseur de cauchemars\n en [6,-21].\n\nAllez en [10,-19] :\n\nZaap de l'Arche de Vili\n\n1 map à gauche\n\n1 map en bas",
+      "checklist": []
+    },
+    {
+      "order": 58,
+      "ganymedeStepNumber": 58,
+      "coords": "[10,-19]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "58\nÉtape 58 [10,-19]\n\nParlez au Chasseur de cauchemars pour lancer un combat seul.\n\nUne fois le combat remporté, parlez au Horlemar pour Libérer la magie du sable draconique.\n\nParlez au Horlemar pernicieux pour Constater que le sable draconique a disparu... puis S'enfuir immédiatement pour avertir Draconiros.\n\nEntrez dans les Songes Infinis en appuyant sur la touche \"t\".",
+      "checklist": []
+    },
+    {
+      "order": 59,
+      "ganymedeStepNumber": 59,
+      "coords": "[10,-8]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "59\nÉtape 59 [10,-8]\n\nSONGES\n\nMontez les escaliers.\n\nParlez à Draconiros pour Rejoindre le rêve du creuset onirique.\n\nUne fois téléporté, reparlez lui et Informer Draconiros que le Horlemar... pour finir la quête\nPartie de chasse\n.\n\nContinuez de lui parler pour lancer la quête\nQuatre contre un\n.\n\nFabriquez vous même un\nAttrape-Cauchemar\n avec le métier sculpteur 10 et les ingrédients suivants :\n\n100x\nPépite\n\n20x\nBois de Noyer\n\n6x\nFil de Soie\n\n1x\nPierre de Rubis\n\n1x\nPierre d'Émeraude\n\n1x\nPierre de Saphir\n\n1x\nPierre de Cristal\n\n1x\nPouvoir de Draconiros\n (déjà en votre possession)\n\nUne fois l'item fabriqué, partez en [-1,-31] :\n\nZaap de Tainela\n\n2 maps à gauche\n\n1 map en bas",
+      "checklist": []
+    },
+    {
+      "order": 60,
+      "ganymedeStepNumber": 60,
+      "coords": "[-1,-31]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "60\nÉtape 60 [-1,-31]\n\nParlez à la Bergère des rêves.\n\nAllez en [4,-6] :\n\nZaap du Château d'Amakna\n\n1 map en haut\n\n1 map à droite",
+      "checklist": []
+    },
+    {
+      "order": 61,
+      "ganymedeStepNumber": 61,
+      "coords": "[4,-6]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "61\nÉtape 61 [4,-6]\n\nEntrez dans le Château.\n\nAllez toujours tout droit.\n\nDans la salle du trône, prenez la porte en haut à droite.\n\nCliquez sur le lit royal.\n\nPartez en [-1,9] :\n\nZaap du Bord de la Forêt maléfique\n\n4 maps en haut",
+      "checklist": []
+    },
+    {
+      "order": 62,
+      "ganymedeStepNumber": 62,
+      "coords": "[-1,9]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "62\nÉtape 62 [-1,9]\n\nEntrez dans le Temple Sadida.\n\nAvancez de 2 cartes.\n\nCliquez sur la racine à droite.\n\nPartez en [-55,15] chez Otomaï :\n\nZaap du Village de la canopée\n\nAutopilote sur la position [-55,15].",
+      "checklist": []
+    },
+    {
+      "order": 63,
+      "ganymedeStepNumber": 63,
+      "coords": "[-55,15]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "63\nÉtape 63 [-55,15]\n\nEntrez dans la maison.\n\nMontez les escaliers.\n\nCliquez sur le lit.\n\nAllez en [-77,-42] :\n\nRessortez\n\nZaap de La Bourgade\n\n1 map en haut\n\n1 map à droite",
+      "checklist": []
+    },
+    {
+      "order": 64,
+      "ganymedeStepNumber": 64,
+      "coords": "[-77,-42]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "64\nÉtape 64 [-77,-42]\n\nEntrez dans l'Hôtel de ville par la porte ci-dessous :\n\nCliquez sur le lit double.\n\nÉquipez l'\nAttrape-Cauchemar\n.\n\nParlez au Boufton onirique pour Dire au boufton que vous êtes prêt...\n\nParlez au Horlemar avare pour lancer un combat seul.\n\nDéroulement du combat :\n\n- Le\nHorlemar avare\n a 99% de résistances dans tous les éléments.\n\n- Le but est de le taper chaque tour dans un élément différent pendant 11 tours.\n\n- Il vous frappera avec l'élément que vous aurez utilisé en vous volant 400 stats dans ce dernier cumulable à l'infini.\n\n- Une fois invulnérable, utilisez le sort : attrape-cauchemar débloqué en équipant l'\nAttrape-Cauchemar\n.\n\n- Privilégiez un stuff tank et toutes vos statistiques en vitalité.\n\n- Inutile de faire des dégâts donc équipez\nDokoko\n,\nDorigami\n,\nDofus Émeraude\n etc.\n\nAllez en [4,-6] :\n\nZaap du Château d'Amakna\n\n1 map en haut\n\n1 map à droite",
+      "checklist": []
+    },
+    {
+      "order": 65,
+      "ganymedeStepNumber": 65,
+      "coords": "[4,-6]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "65\nÉtape 65 [4,-6]\n\nEntrez dans le Château.\n\nAllez toujours tout droit.\n\nDans la salle du trône, prenez la porte en haut à droite.\n\nParlez au Horlemar oppressant pour lancer un combat seul.\n\nDéroulement du combat :\n\n- Le\nHorlemar oppressant\n est invulnérable et invoque 5\nHorlemar asservi\n.\n\n- Le but du combat est de tuer 5\nHorlemar asservi\n et de finir sur leur glyphe noir.\n\n- A leur mort, ils posent un glyphe noir sur la case où ils sont mort.\n\n- Placez vous ou une invocation dessus pour empêcher qu'ils soient réinvoqué.\n\n- Une fois tous mort, utilisez le sort : attrape-cauchemar débloqué en équipant l'\nAttrape-Cauchemar\n.\n\nPartez en [-1,9] :\n\nZaap du Bord de la Forêt maléfique\n\n4 maps en haut",
+      "checklist": []
+    },
+    {
+      "order": 66,
+      "ganymedeStepNumber": 66,
+      "coords": "[-1,9]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "66\nÉtape 66 [-1,9]\n\nEntrez dans le Temple Sadida.\n\nAvancez de 2 cartes.\n\nParlez au Horlemar pernicieux pour lancer un combat seul.\n\nDéroulement du combat :\n\n- Le\nHorlemar pernicieux\n a 99% de résistances dans tous les éléments.\n\n- Il invoque 8\nHorlemar épidémique\n qui ont 99% de résistances dans tous les éléments.\n\n- Il attire en ligne et diagonale pour vous mettre dans les glyphes, ce que vous devez éviter.\n\n- Le but du combat est de réduire la taille des glyphes en tapant le\nHorlemar pernicieux\n et les\nHorlemar épidémique\n.\n\n- Quant l'état avec une tête de mort apparaît, tapez les une dernière fois pour les tuer.\n\n- Vous ne pouvez réduire la taille des glyphes de chaque monstre 2 fois par tour.\n\n- Chaque tour, le glyphe des monstres augmente de 1 case.\n\n- Une fois le\nHorlemar pernicieux\n sur aucun glyphe, utilisez le sort : attrape-cauchemar sur celui-ci.\n\n- Privilégiez un stuff tank et toutes vos statistiques en vitalité.\n\n- Inutile de faire des dégâts donc équipez\nDokoko\n,\nDorigami\n,\nDofus Forgelave\n etc.\n\n- Utilisez des sorts à faible PA qui se lancent de loin comme le sort : Flammèche.\n\nPartez en [-55,15] chez Otomaï :\n\nZaap du Village de la canopée\n\nAutopilote sur la position [-55,15].",
+      "checklist": []
+    },
+    {
+      "order": 67,
+      "ganymedeStepNumber": 67,
+      "coords": "[-55,15]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "67\nÉtape 67 [-55,15]\n\nEntrez dans la maison.\n\nMontez les escaliers.\n\nParlez au Horlemar agressif pour lancer un combat seul.\n\nDéroulement du combat :\n\n- Le but du combat est de le descendre sous 2500 PV.\n\n- Il faut lancez le sort : attrape-cauchemar le même tour que le délocke sinon vous serez OS.\n\n- Une fois invulnérable, placez vous à son CAC et utilisez le sort : attrape-cauchemar débloqué en équipant l'\nAttrape-Cauchemar\n.\n\nRessortez de la maison.\n\nEntrez dans les Songes Infinis en appuyant sur la touche \"t\".",
+      "checklist": []
+    },
+    {
+      "order": 68,
+      "ganymedeStepNumber": 68,
+      "coords": null,
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "68\nÉtape 68\n\nMontez les escaliers.\n\nParlez à Draconiros pour Rejoindre le rêve du creuset onirique.\n\nReparlez à Draconiros pour Annoncer avec fierté que vous avez réussi...\n\nUne cinématique se lance.\n\nReparlez ensuite à Draconiros et Lui demander son avis... pour finir la quête\nQuatre contre un\n.\n\nContinuez de lui parler pour lancer\nRêves translucides\n.\n\nUne fois téléporté, allez en [16,33] :\n\nZaap de Sufokia\n\n1 map à droite\n\nPortail Eliotrope\n\n1 map à droite",
+      "checklist": []
+    },
+    {
+      "order": 69,
+      "ganymedeStepNumber": 69,
+      "coords": "[16,33]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "69\nÉtape 69 [16,33]\n\nParlez à Aurelia pour Dire que vous souhaitez consulter...\n\nAllez 1 map à droite.\n\nCliquez sur les deux notes au sol.\n\nCliquez sur la note à droite.\n\nCliquez sur les notes posées sur les tables.\n\nCliquez de nouveau sur les notes au sol à gauche pour lancer un combat seul.\n\nDéroulement du combat :\n\n- Le\nTrou de mémoire\n invoque un\nOubli ténébreux\n si vous finissez votre tour à 4 PO ou moins de lui.\n\n- L'\nOubli ténébreux\n vous OS à son tour de jeu.\n\n- Le\nTrou de mémoire\n renvoi les dégâts de vos sorts 1 tour sur 2.\n\n- Il met un poison cumulable jusqu'à 8 PO, ainsi à 9 PO et plus le\nTrou de mémoire\n passe son tour.\n\nUne fois le combat remporté, cliquez une nouvelle fois sur les notes au sol à gauche.\n\nAllez 1 map à gauche et passez à l'étape suivante.",
+      "checklist": []
+    },
+    {
+      "order": 70,
+      "ganymedeStepNumber": 70,
+      "coords": "[16,33]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "70\nÉtape 70 [16,33]\n\nParlez à Aurelia pour Exposer votre problème avec le document eliotrope.\n\nRejoignez [20,25] :\n\n1 map en bas\n\nPortail Eliotrope vers Sufokia\n\n1 map à gauche\n\nZaapi vers le Quai des marchands\n\n1 map en bas\n\n2 maps à droite",
+      "checklist": []
+    },
+    {
+      "order": 71,
+      "ganymedeStepNumber": 71,
+      "coords": "[20,25]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "71\nÉtape 71 [20,25]\n\nEntrez dans la Bibliothèque.\n\nParlez au Docteur Hou pour Saluer le docteur et demander son aide.\n\nPartez en [21,-27] :\n\nZaap du Village de Pandala\n\nSortez\n\n2 maps en bas\n\n1 map à droite",
+      "checklist": []
+    },
+    {
+      "order": 72,
+      "ganymedeStepNumber": 72,
+      "coords": "[21,-27]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "72\nÉtape 72 [21,-27]\n\nParlez à l'Eliotrope agressive pour lancer un combat seul.\n\nUne fois le combat remporté, parlez au Maître Hiboukin.\n\nFabriquez vous même une\nEncre d'ancrage\n avec le métier Alchimiste 20 :\n\n10x\nSauge\n\n8x\nCharbon\n\n4x\nEau Potable\n\n2x\nGalet Saisonnier\n\n2x\nHuile de Koode\n\nPuis, partez en [-5,-8] :\n\nZaap de la Montagne des craqueleurs",
+      "checklist": []
+    },
+    {
+      "order": 73,
+      "ganymedeStepNumber": 73,
+      "coords": "[-6,-8]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "73\nÉtape 73 [-6,-8]\n\nPartez sur les trois cartes ci-dessous et parlez au Vieux craqueleur poreux pour lancer un combat seul sur chacune.\n\n[-6,-8]\n\n[-3,-6]\n\n[-2,-6]\n\nUne fois les combats remportés, retournez en [17,32] :\n\nZaap de Sufokia\n\n1 map à droite\n\nPortail Eliotrope\n\n2 maps à droite",
+      "checklist": []
+    },
+    {
+      "order": 74,
+      "ganymedeStepNumber": 74,
+      "coords": "[17,32]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "74\nÉtape 74 [17,32]\n\nParlez au Maître Hiboukin.\n\nReparlez lui et choisissez les dialogues suivantes :\n\nDérouler le parchemin de la gauche vers la droite.\n\nEtsespmilap tircsnarter.\n\nErussicrion elibélédni.\n\nEihpargillac ecirtalévér.\n\nSe tournez vers la gauche.\n\nEnrouler de la droite vers la gauche.\n\nParlez à Maisial.\n\nAllez en [15,-20] :\n\nZaap de l'Arche de Vili",
+      "checklist": []
+    },
+    {
+      "order": 75,
+      "ganymedeStepNumber": 75,
+      "coords": "[15,-20]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "75\nÉtape 75 [15,-20]\n\nParlez à Maisial.\n\nCliquez sur le Zaap et choisissez de Voyager dans le temps.\n\nAllez 1 map à droite.\n\nMontez les escaliers.\n\nParlez à Martalo.\n\nAllez 1 map à droite et passez à l'étape suivante.",
+      "checklist": []
+    },
+    {
+      "order": 76,
+      "ganymedeStepNumber": 76,
+      "coords": "[10,-19]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "76\nÉtape 76 [10,-19]\n\nCliquez sur le livre sur le piédestal.\n\nMontez les escaliers.\n\nParlez à Martalo et Dire que vous avez lu le document... pour finir la quête\nRêves translucides\n.\n\nContinuez de lui parler et Demander ce qu'il en est pour lancer la quête\nVeilleur sous surveillance\n.\n\nPartez en [4,2] dans le Désert de Misère :\n\n1 map en haut\n\nPortail vers le Désert de Misère\n\n4 maps à droite",
+      "checklist": []
+    },
+    {
+      "order": 77,
+      "ganymedeStepNumber": 77,
+      "coords": "[4,2]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "77\nÉtape 77 [4,2]\n\nMISERE\n\nParlez au Miséreux famélique pour Partir chasser dans le désert de misère.\n\nAllez réaliser des combats seul contre les\nPetit ver des sables\n sur les cartes suivantes :\n\n[2,1]\n\n[0,0]\n\n[-1,2]\n\n[0,3]\n\n[1,2]\n\nAstuces :\n\n- Le combat peut avoir 2 monstres de la zone en plus.\n\n- En cas d'échec du combat, le relancer peut changer le nombre d'ennemis.\n\nUne fois les combats remportés, retournez en [4,2].",
+      "checklist": []
+    },
+    {
+      "order": 78,
+      "ganymedeStepNumber": 78,
+      "coords": "[4,2]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "78\nÉtape 78 [4,2]\n\nMISERE\n\nParlez au Miséreux famélique.\n\nAllez en [0,2] :\n\n4 maps à gauche",
+      "checklist": []
+    },
+    {
+      "order": 79,
+      "ganymedeStepNumber": 79,
+      "coords": "[0,2]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "79\nÉtape 79 [0,2]\n\nMISERE\n\nPrenez le portail.\n\nAllez 1 map à gauche.\n\nParlez à Martalo pour Montrer l'objet que le Miséreux vous a donné.\n\nParlez au Chronoglob de Joullier.\n\nParlez à Martalo pour Avouer que vous n'êtes pas sûr d'avoir compris...\n\nPartez en [0,0] dans les Blessures de Guerre :\n\n1 map en haut\n\nPortail vers les Blessures de Guerre",
+      "checklist": []
+    },
+    {
+      "order": 80,
+      "ganymedeStepNumber": 80,
+      "coords": "[0,0]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "80\nÉtape 80 [0,0]\n\nGUERRE\n\nAllez drop une\nAiguille chronomagique\n à 12% sur les\nRecrue sanguinaire\n en lançant un combat seul :\n\nEn [2,-1]\n\nEn [3,-1]\n\nEn [4,-2]\n\nEn [4,-0]\n\nAstuce :\n\n- Le temps de réapparition est de 12 minutes.\n\nUne fois l'aiguille obtenue, retournez en [0,0].",
+      "checklist": []
+    },
+    {
+      "order": 81,
+      "ganymedeStepNumber": 81,
+      "coords": "[0,0]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "81\nÉtape 81 [0,0]\n\nGUERRE\n\nPassez le portail.\n\nAllez 1 map à gauche.\n\nParlez à Martalo pour Montrer fièrement l'aiguille chronomagique.\n\nPartez en [2,-1] dans la Galère de Servitude :\n\n1 map en haut\n\nPortail vers la Galère de Servitude\n\n1 map en haut\n\n1 map à droite",
+      "checklist": []
+    },
+    {
+      "order": 82,
+      "ganymedeStepNumber": 82,
+      "coords": "[2,-1]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "82\nÉtape 82 [2,-1]\n\nSERVITUDE\n\nDescendez les escaliers.\n\nPrenez la porte à droite.\n\nDouble cliquez sur l'\nAiguille chronomagique\n dans vos objets de quête.\n\nParlez à Joullier.\n\nRetournez en [1,0] :\n\n1 map en bas\n\nEscaliers\n\n1 map en bas\n\n1 map à gauche",
+      "checklist": []
+    },
+    {
+      "order": 83,
+      "ganymedeStepNumber": 83,
+      "coords": "[1,0]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "83\nÉtape 83 [1,0]\n\nSERVITUDE\n\nPrenez le portail.\n\nPrenez le Portail vers le Royaume Corrompu.\n\nParler aux Fleur de rouille sur les maps suivantes pour lancer des combats seul :\n\n[3,3]\n\n[4,1]\n\n[1,0]\n\nPuis allez en [2,-1] dans la Galère de Servitude :\n\nRetournez en [-1,2]\n\nPortail vers la Galère de Servitude\n\n1 map en haut\n\n1 map à droite",
+      "checklist": []
+    },
+    {
+      "order": 84,
+      "ganymedeStepNumber": 84,
+      "coords": "[2,-1]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "84\nÉtape 84 [2,-1]\n\nSERVITUDE\n\nDescendez les escaliers.\n\nPrenez la porte à droite.\n\nParlez à Joullier pour lancer un combat de 3 vagues seul.\n\nAstuces :\n\n- L'\nAsservi tyrannique\n tape à 4 PO et soigne ses alliés à 6 PO.\n\n- L'\nAsservi intransigeant\n tape à 5 PO maximum.\n\n- L'\nAsservi galérien\n tape au CAC, érode à 4 PO en ligne et renvoi une partie des dégât au CAC.\n\n- Au bout de 4 tours, il gagne 4 PA, 3 PM et 100% de dommages finaux.\n\n- Focussez les\nAsservi tyrannique\n pour éviter les soins.\n\n- Repoussez les\nAsservi galérien\n quand ils sont boost.\n\nUne fois le combat remporté, reparlez à Joullier.\n\nParlez à Servitude.\n\nParlez ensuite à Entropix.\n\nRetournez en [2,1] sur le continent :\n\nZaap du Village d'Amakna\n\n4 maps à droite\n\n1 map en bas",
+      "checklist": []
+    },
+    {
+      "order": 85,
+      "ganymedeStepNumber": 85,
+      "coords": "[2,1]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "85\nÉtape 85 [2,1]\n\nParlez à Entropix pour finir la quête\nVeilleur sous surveillance\n.\n\nContinuez de lui parler pour lancer la quête\nLa source de tous les maux\n.\n\nAllez en [15,-20] :\n\nZaap de l'Arche de Vili",
+      "checklist": []
+    },
+    {
+      "order": 86,
+      "ganymedeStepNumber": 86,
+      "coords": "[15,-20]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "86\nÉtape 86 [15,-20]\n\nDouble cliquez sur l'\nAiguille chronomagique\n dans vos objets de quête.\n\nPartez en [30,9] :\n\nZaap de l'Île de Moon\n\n4 maps à gauche\n\n2 maps en haut\n\n1 map à gauche",
+      "checklist": []
+    },
+    {
+      "order": 87,
+      "ganymedeStepNumber": 87,
+      "coords": "[30,9]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "87\nÉtape 87 [30,9]\n\nParlez à Joullier pour lancer un combat de 2 vagues seul.\n\nUne fois le combat remporté, reparlez lui.\n\nUne fois téléporté, parlez à Joullier pour obtenir\nJoullier\n en personnage suiveur.\n\nPartez en [15,-20] :\n\nZaap de l'Arche de Vili\n\nVoyager dans le temps\n\n1 map à droite\n\nMontez les escaliers",
+      "checklist": []
+    },
+    {
+      "order": 88,
+      "ganymedeStepNumber": 88,
+      "coords": "[15,-20]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "88\nÉtape 88 [15,-20]\n\nParlez à Martalo pour Le saluer et annoncer que vous avez retrouvé Joullier.\n\nParlez ensuite à Joullier.\n\nParlez de nouveau à Martalo.\n\nAllez en [-22,-24] :\n\nDescendez les escaliers\n\n1 map en bas\n\nPortail\n\nZaap des Routes rocailleuses\n\n4 maps en haut\n\n2 maps à gauche",
+      "checklist": []
+    },
+    {
+      "order": 89,
+      "ganymedeStepNumber": 89,
+      "coords": "[-22,-24]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "89\nÉtape 89 [-22,-24]\n\nEntrez dans la Tour des Voyageurs.\n\nPrenez le téléporteur vers la Salle du Générateur.\n\nParlez au Major Qiu pour Saluer le major...\n\nParlez à Joullier.\n\nPuis reparlez au Major Qiu.\n\nAllez en [-22,-23] :\n\nSortez de la Tour des Voyageurs\n\n1 map en bas",
+      "checklist": []
+    },
+    {
+      "order": 90,
+      "ganymedeStepNumber": 90,
+      "coords": "[-22,-23]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "90\nÉtape 90 [-22,-23]\n\nParlez à Joullier.\n\nAllez en [-32,-10] :\n\nZaap du Village des Dopeuls\n\n1 map à gauche\n\n2 maps en haut\n\n3 maps à droite",
+      "checklist": []
+    },
+    {
+      "order": 91,
+      "ganymedeStepNumber": 91,
+      "coords": "[-32,-10]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "91\nÉtape 91 [-32,-10]\n\nParlez au Lieutenant Rynwi.\n\nPartez en [-82,-46] :\n\nZaap de La Bourgade\n\nZaapi vers le Médecin de Frigost\n\n1 map en haut\n\n2 maps à gauche",
+      "checklist": []
+    },
+    {
+      "order": 92,
+      "ganymedeStepNumber": 92,
+      "coords": "[-82,-46]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "92\nÉtape 92 [-82,-46]\n\nEntrez chez le Fabricant de skis.\n\nParlez à Justin Dwa.\n\nAllez en [-78,-43] :\n\nZaap de La Bourgade\n\n2 maps en haut",
+      "checklist": []
+    },
+    {
+      "order": 93,
+      "ganymedeStepNumber": 93,
+      "coords": "[-78,-43]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "93\nÉtape 93 [-78,-43]\n\nEntrez dans la Tour des archives.\n\nCliquez sur l'étagère.\n\nPartez en [-77,-44] :\n\nSortez\n\n1 map à droite\n\n1 map en haut",
+      "checklist": []
+    },
+    {
+      "order": 94,
+      "ganymedeStepNumber": 94,
+      "coords": "[-77,-44]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "94\nÉtape 94 [-77,-44]\n\nEntrez dans la Taverne d'Argent.\n\nParlez à Richard Hue.\n\nAllez en [-72,-45] :\n\nSortez\n\n2 maps en haut\n\n5 maps à droite\n\n1 map en bas",
+      "checklist": []
+    },
+    {
+      "order": 95,
+      "ganymedeStepNumber": 95,
+      "coords": "[-72,-45]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "95\nÉtape 95 [-72,-45]\n\nParlez au Mékapouvantail pour lancer un combat seul.\n\nAstuces :\n\n- Dans l'état Clef gionnaire, il gagne 500 dommages par ligne de dégât au CAC.\n\n- Il attire de 2 cases en ligne à 6 PO.\n\n- Il tape selon ses PV manquants, plus il est bas et plus il fait de dégât.\n\nAllez en [-32,-10] :\n\nZaap du Village des Dopeuls\n\n1 map à gauche\n\n2 maps en haut\n\n3 maps à droite",
+      "checklist": []
+    },
+    {
+      "order": 96,
+      "ganymedeStepNumber": 96,
+      "coords": "[-32,-10]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "96\nÉtape 96 [-32,-10]\n\nParlez au Lieutenant Rynwi.\n\nVous devez maintenant :\n\nVaincre seul la\nGériatique boursouflée\n en [0,-6] en Ecaflipus.\n\nVaincre seul la\nKartouche d'élite\n en [3,3] en Srambad.\n\nVaincre seul le\nTrésantène cliquetant\n en [-2,-1] en Enutrosor.\n\nVaincre seul le\nBrikablak instable\n en [2,7] en Xélorium.\n\nUne fois les monstres vaincus, allez en [-32,-10] :\n\nZaap du Village des Dopeuls\n\n1 map à gauche\n\n2 maps en haut\n\n3 maps à droite",
+      "checklist": []
+    },
+    {
+      "order": 97,
+      "ganymedeStepNumber": 97,
+      "coords": "[-32,-10]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "97\nÉtape 97 [-32,-10]\n\nParlez au Lieutenant Rynwi.\n\nPartez en [15,-20] :\n\nZaap de l'Arche de Vili\n\nVoyager dans le temps\n\n1 map à droite\n\nMontez les escaliers",
+      "checklist": []
+    },
+    {
+      "order": 98,
+      "ganymedeStepNumber": 98,
+      "coords": "[15,-20]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "98\nÉtape 98 [15,-20]\n\nParlez à Joullier.\n\nPuis à Martalo pour Interroger Martalo...\n\nReparlez à Joullier.\n\nUne fois téléporté, reparlez lui pour lancer un combat seul.\n\nUne fois le combat remporté, reparlez à Joullier qui vous téléporte encore.\n\nPassez à l'étape suivante.",
+      "checklist": []
+    },
+    {
+      "order": 99,
+      "ganymedeStepNumber": 99,
+      "coords": null,
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "99\nÉtape 99\n\nParlez à Joullier et Pointer du doigt... pour lancer un combat seul.\n\nDéroulement du combat :\n\n- Vous êtes accompagné de\nJoullier\n qui ne doit pas mourir.\n\n- Le\nGardien corrompu\n et\nJoullier\n échange d'apparence certains tours.\n\n- Vous avez un numéro au dessus de votre personnage qui descend pour chaque sort lancé, une fois à 0 vous passez votre tour.\n\n- Pour perdre l'état pacifiste, lancez un sort sur le\nGardien corrompu\n à son CAC.\n\n- Celui-ci peut poser un glyphe qui le rend invulnérable, lui retire 100 PM et le soigne chaque tour.\n\n- Chaque ligne de dégât réduit la taille de ce glyphe puis une fois disparu il redevient vulnérable.\n\nUne fois le combat remporté, allez 1 map à droite.",
+      "checklist": []
+    },
+    {
+      "order": 100,
+      "ganymedeStepNumber": 100,
+      "coords": null,
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "100\nÉtape 100\n\nCliquez sur l'orbe.\n\nParlez aux 4 Cavaliers dans l'ordre ci-dessous :\n\nServitude\n\nGuerre\n\nMisère\n\nCorruption\n\nServitude\n\nUne fois téléporté, parlez à Martalo pour Raconter ce qu'il s'est passé...\n\nAllez en [2,1] :\n\nDescendez les escaliers\n\n1 map en bas\n\nPortail\n\nZaap du Village d'Amakna\n\n4 maps à droite\n\n1 map en bas",
+      "checklist": []
+    },
+    {
+      "order": 101,
+      "ganymedeStepNumber": 101,
+      "coords": "[2,1]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "101\nÉtape 101 [2,1]\n\nParlez à l'Envoyée de Xélor pour La saluer et lui résumer les grandes lignes de ce que vous avez appris sur l'Eliocalypse.\n\nLa source de tous les maux\n se termine alors et vous débloquez le succès Eliocalypse : Résonance !\n\nCe guide est désormais terminé, félicitations.",
+      "checklist": []
+    },
+    {
+      "order": 102,
+      "ganymedeStepNumber": 1,
+      "coords": null,
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "1\nÉtape 1\n\nCe guide couvre le succès : L'avenir du futur.\n\nVous devez avoir le métier paysan 100.\n\nIl est nécessaire d'avoir fait les guides suivants :\n\n[GP1] Incarnam Astrub\n\n[GP59] La Fratrie des Oubliés jusqu'à la quête\nLe fléau de Burin\n.\n\n[GP39] Cania 3 : La voyageuse imprudente jusqu'à la quête\nChachyène de vie\n.\n\n[GP66] Eliocalypse Résonance",
+      "checklist": []
+    },
+    {
+      "order": 103,
+      "ganymedeStepNumber": 2,
+      "coords": null,
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "2\nÉtape 2\n\nPrévoyez les ressources suivantes :\n\nLa guerre de Cania n'aura pas lieu\n :\n\n20\nSeigle\n\n15\nNoix de Kokoko\n\n10\nEau Potable\n\n1\nSucre d'Orge\n\nEnsuite allez en [15,-20] dans l'Eliocalypse.\n\nZaap de l'Arche Vili\n\nZaap pour Voyager dans le temps\n\n1 map à droite\n\nEscaliers",
+      "checklist": []
+    },
+    {
+      "order": 104,
+      "ganymedeStepNumber": 3,
+      "coords": "[15,-20]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "3\nÉtape 3 [15,-20]\n\nParlez à Maisial pour lancer la quête\nLes sentiers de la guerre\n.\n\nEnsuite allez en [-5,-54]\n\nEscaliers\n\n1 map en bas\n\nZaap du sanctuaire\n\nZaap du Village des Kanigs\n\n3 maps en bas\n\n3 maps à gauche\n\n1 map en bas\n\n1 map à gauche\n\n1 map en haut\n\n1 map à gauche\n\n1 map en haut",
+      "checklist": []
+    },
+    {
+      "order": 105,
+      "ganymedeStepNumber": 4,
+      "coords": "[-5,-54]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "4\nÉtape 4 [-5,-54]\n\nEntrez dans la maison.\n\nParlez à Kanish pour Mentir et prétendre que Kanigroula...\n\nUne fois téléporté, parlez à Kanigroula et Ignorer ses menaces hypothétiques... puis Se défendre... pour lancer un combat seul.\n\nAstuces :\n\n- L'\nOrfélin d'élite\n est la menace du combat.\n\n- Il réduit les dégâts qu'il subit, frappe en mêlée tout en érodant de 20%.\n\nUne fois fini, reparlez à Kanigroula pour Essuyer le sang de vos ennemis...\n\nEnsuite allez en [-11,-36]\n\nSortez de la maison\n\nZaap de la Foire du Trool",
+      "checklist": []
+    },
+    {
+      "order": 106,
+      "ganymedeStepNumber": 5,
+      "coords": "[-11,-36]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "5\nÉtape 5 [-11,-36]\n\nAchetez à la Vendeuse de tickets un\nTicket de la Foire du Trool\n.\n\nEnsuite allez en [-9,-40]\n\n4 maps en haut\n\n2 maps à droite",
+      "checklist": []
+    },
+    {
+      "order": 107,
+      "ganymedeStepNumber": 6,
+      "coords": "[-9,-40]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "6\nÉtape 6 [-9,-40]\n\nEntrez dans la tente.\n\nParlez à Maisial.\n\nParlez à Yova Etna pour Demander à utiliser la boule de cristal pour voir le futur et suivez les lignes de dialogues suivantes :\n\nRépondre \"l'an 1000\".\n\nRépondre \"l'Eliocalypse\".\n\nRépondre \"le Dragocampe\".\n\nRépondre « Je sais déjà ce que tu vas me demander ».\n\nReparlez lui pour Dire que c'est elle qui est plutôt prévisible.\n\nCliquez sur la boule de cristal posée sur la table.\n\nUne fois téléporté, passez à l'étape suivante.",
+      "checklist": []
+    },
+    {
+      "order": 108,
+      "ganymedeStepNumber": 7,
+      "coords": "[-14,-54]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "7\nÉtape 7 [-14,-54]\n\nParlez à Maisial pour Lui demander ce qu'elle perçoit.\n\nAllez 1 maps à droite.",
+      "checklist": []
+    },
+    {
+      "order": 109,
+      "ganymedeStepNumber": 8,
+      "coords": "[-13,-54]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "8\nÉtape 8 [-13,-54]\n\nParlez au Kanig affaibli.\n\nParlez au Kanig malade.\n\nAllez 1 map en bas.",
+      "checklist": []
+    },
+    {
+      "order": 110,
+      "ganymedeStepNumber": 9,
+      "coords": "[-13,-53]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "9\nÉtape 9 [-13,-53]\n\nCliquez sur le champignon à droite pour lancer un combat seul.\n\nAstuces :\n\n- Se soigner ou faire du vol de vie au CAC, repousse la\nCréature corrompue\n d'1 case.\n\n- En cas de mort, retournez en [-9,-40], cliquez sur la boule de cristal dans la tente puis allez 1 map à droite et 1 map en bas.\n\nUne fois fini, allez en [-14,-54]\n\n1 map en haut\n\n1 map à gauche",
+      "checklist": []
+    },
+    {
+      "order": 111,
+      "ganymedeStepNumber": 10,
+      "coords": "[-14,-54]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "10\nÉtape 10 [-14,-54]\n\nParlez à Maisial pour Montrer ce que vous avez trouvé sur la créature corrompue.\n\nUne fois téléporté, cliquez sur la boule de cristal posée sur la table.\n\nPassez à l'étape suivante.",
+      "checklist": []
+    },
+    {
+      "order": 112,
+      "ganymedeStepNumber": 11,
+      "coords": "[-29,-44]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "11\nÉtape 11 [-29,-44]\n\nParlez à Maisial pour Regarder autour de vous et reconnaître les champs de Cania.\n\nAllez 1 map à droite.",
+      "checklist": []
+    },
+    {
+      "order": 113,
+      "ganymedeStepNumber": 12,
+      "coords": "[-28,-44]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "12\nÉtape 12 [-28,-44]\n\nParlez au Kanig aux abois.\n\nParlez au Paysan en colère pour lancer un combat seul.\n\nAstuce :\n\n- Vous êtes accompagné du\nKanig aux abois\n qui peut mourir.\n\nUne fois fini, allez 1 map à gauche.",
+      "checklist": []
+    },
+    {
+      "order": 114,
+      "ganymedeStepNumber": 13,
+      "coords": "[-29,-44]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "13\nÉtape 13 [-29,-44]\n\nParlez à Maisial pour Expliquer la haine des paysans contre les Kanigs et montrer la graine.\n\nUne fois téléporté, cliquez sur la boule de cristal posée sur la table.\n\nPassez à l'étape suivante.",
+      "checklist": []
+    },
+    {
+      "order": 115,
+      "ganymedeStepNumber": 14,
+      "coords": "[-16,-43]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "14\nÉtape 14 [-16,-43]\n\nParlez à Maisial pour Sentir les fumées âcres de la guerre.\n\nAllez 1 map à droite.",
+      "checklist": []
+    },
+    {
+      "order": 116,
+      "ganymedeStepNumber": 15,
+      "coords": "[-15,-43]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "15\nÉtape 15 [-15,-43]\n\nParlez à Azogzog.\n\nEnsuite allez en [-16,-44]\n\n1 map à gauche\n\n1 map en haut",
+      "checklist": []
+    },
+    {
+      "order": 117,
+      "ganymedeStepNumber": 16,
+      "coords": "[-16,-44]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "16\nÉtape 16 [-16,-44]\n\nParlez au Chef de guerre kanig pour lancer un combat de 3 vagues seul.\n\nAstuces :\n\n- Privilégiez un stuff full dégât.\n\n- Focussez les monstres les uns après les autres.\n\n- Commencez par le\nBwork rancunier\n puis la\nMama Bwork vindicative\n.\n\n- La\nMama Bwork vindicative\n soigne et peut remettre full HP elle ou un des ses alliés.\n\n- Le\nBwork rancunier\n shield et soigne ses alliés, frappe à 6 PO tout en mettant insoignable.\n\n- Poussez l'ennemi qui est la cible du sort \"griffe enflamée\" du\nChasseur kanig\n pour qu'il passe son tour.\n\nUne fois fini, allez 1 map en bas.",
+      "checklist": []
+    },
+    {
+      "order": 118,
+      "ganymedeStepNumber": 17,
+      "coords": "[-16,-43]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "17\nÉtape 17 [-16,-43]\n\nParlez à Maisial pour Dire que les Bworks de Cania...\n\nUne fois téléporté, cliquez sur la boule de cristal posée sur la table.\n\nPassez à l'étape suivante.",
+      "checklist": []
+    },
+    {
+      "order": 119,
+      "ganymedeStepNumber": 18,
+      "coords": "[-1,-56]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "18\nÉtape 18 [-1,-56]\n\nCliquez sur le seau rempli d'outils pour obtenir une\nPioche solide\n\nAllez 1 map à gauche.",
+      "checklist": []
+    },
+    {
+      "order": 120,
+      "ganymedeStepNumber": 19,
+      "coords": "[-2,-56]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "19\nÉtape 19 [-2,-56]\n\nParlez à Kanigroula pour Demander pourquoi elle est enfermée ici.\n\nEquipez la\nPioche solide\n.\n\nCliquez 2 fois sur la chaine en haut pour lancer un combat seul.\n\nAstuces :\n\n- Vous pouvez retirer la\nPioche solide\n durant le combat.\n\n- Les\nGarde bontarien\n tapent terre au CAC.\n\nUne fois fini, recliquez sur la chaine toujours avec la\nPioche solide\n équipée.\n\nUne fois téléporté, passez à l'étape suivante.",
+      "checklist": []
+    },
+    {
+      "order": 121,
+      "ganymedeStepNumber": 20,
+      "coords": "[-9,-40]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "20\nÉtape 20 [-9,-40]\n\nParlez à Maisial.\n\nEnsuite allez en [15,-20] dans l'Eliocalypse.\n\nZaap de l'Arche Vili\n\nZaap pour Voyager dans le temps\n\n1 map à droite\n\nEscaliers",
+      "checklist": []
+    },
+    {
+      "order": 122,
+      "ganymedeStepNumber": 21,
+      "coords": "[15,-20]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "21\nÉtape 21 [15,-20]\n\nParlez à Martalo et Parler de la mission que vous a confié Maisial pour finir la quête\nLes sentiers de la guerre\n.\n\nReparlez lui et Parler de la mission que vous a confiée Maisial pour lancer la quête\nLes quatre volontés\n.\n\nAllez 1 map à droite.",
+      "checklist": []
+    },
+    {
+      "order": 123,
+      "ganymedeStepNumber": 22,
+      "coords": "[15,-20]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "22\nÉtape 22 [15,-20]\n\nCliquez sur le livre ouvert à gauche de la bibliothèque.\n\nFinissez les guides suivants :\n\n[GP73] MISERE\n\n[GP74] CORRUPTION\n\n[GP75] GUERRE\n\n[GP76] SERVITUDE\n\nUne fois fini, allez en [17,32]\n\nZaap de Sufokia\n\n1 map à droite\n\nPortail Eliotrope\n\n2 maps à droite\n\n[Note RSA : pour cette étape de route (28), seule la portion Corruption (GP74, étapes 1-26) est faite ici, conformément à la note \"Réaliser pour l'instant uniquement les quêtes de la zone Corruption du succès Je suis malade\" - Misère/Guerre/Servitude ne sont pas couvertes ici.]",
+      "checklist": []
+    },
+    {
+      "order": 124,
+      "ganymedeStepNumber": 1,
+      "coords": null,
+      "zone": null,
+      "sourceGuideIndex": 2,
+      "text": "1\nÉtape 1\n\nCe guide est lié au guide\n[GP78] L'AVENIR DU FUTUR : Etape 1.\n\nIl est nécessaire d'être à l'étape 22 de ce même guide.\n\nIl permet d'obtenir le succès : Je suis malade, complètement malade.\n\nVous avez besoin d'avoir le métier alchimiste 40.\n\nRespectez les guides prérequis du guide\n[GP78] L'AVENIR DU FUTUR : Etape 1 pour éviter tout soucis.",
+      "checklist": []
+    },
+    {
+      "order": 125,
+      "ganymedeStepNumber": 2,
+      "coords": null,
+      "zone": null,
+      "sourceGuideIndex": 2,
+      "text": "2\nÉtape 2\n\nPrévoyez les ressources suivantes :\n\nLes racines du mal\n :\n\n10\nGermes corrompus\n (peut être drop plus tard)\n\n1\nDofus Argenté\n ou\nDofus Argenté Scintillant\n\n5\nTentacule de Tentaclaque\n (peut être drop plus tard)\n\nUn pouvoir mérydique\n :\n\n20\nFleur de Kaliptus\n\n1\nÉlixir uchronique mineur\n\n10\nPoudre Temporelle\n\n1\nPotion de Foyer\n\n10\nPatte de Nheur'Gueule\n (peut être drop plus tard)\n\n10\nBois de Bambou Sacré\n\n10\nPeau pourrie de Dolid\n (peut être drop plus tard)\n\n10\nPétale de Gangredogue\n (peut être drop plus tard)\n\n10\nMycoses gelées\n (Ness Gessé en [-67,-77])\n\nMort et renouveau\n :\n\n80\nEau Potable\n\nEnsuite allez en [-1,2] dans la zone Royaume Corrompu.",
+      "checklist": []
+    },
+    {
+      "order": 126,
+      "ganymedeStepNumber": 3,
+      "coords": "[-1,2]",
+      "zone": null,
+      "sourceGuideIndex": 2,
+      "text": "3\nÉtape 3 [-1,2]\n\nCORRUPTION\n\nParlez à la Ronce étrange et Partir à la recherche des Sadidas survivants pour lancer la quête\nLes racines du mal\n.\n\nEnsuite allez en [0,0]\n\n1 map à droite\n\n2 maps en haut",
+      "checklist": []
+    },
+    {
+      "order": 127,
+      "ganymedeStepNumber": 4,
+      "coords": "[0,0]",
+      "zone": null,
+      "sourceGuideIndex": 2,
+      "text": "4\nÉtape 4 [0,0]\n\nCORRUPTION\n\nParlez au Garde Akronit pour S'exclamer devant l'état du Sadida en face de vous.\n\nEnsuite allez en [0,3]\n\n3 maps en bas",
+      "checklist": []
+    },
+    {
+      "order": 128,
+      "ganymedeStepNumber": 5,
+      "coords": "[0,3]",
+      "zone": null,
+      "sourceGuideIndex": 2,
+      "text": "5\nÉtape 5 [0,3]\n\nCORRUPTION\n\nCliquez sur le champignon luminescent ci-dessous :\n\nEnsuite allez en [0,0]\n\n3 maps en haut",
+      "checklist": []
+    },
+    {
+      "order": 129,
+      "ganymedeStepNumber": 6,
+      "coords": "[0,0]",
+      "zone": null,
+      "sourceGuideIndex": 2,
+      "text": "6\nÉtape 6 [0,0]\n\nCORRUPTION\n\nParlez au Garde Akronit pour Lui donner son champignon luminescent.\n\nPrenez la porte.\n\nParlez au Chef Orobranche pour Demander ce qui est arrivé aux Sadidas de cette dimension.\n\nEnsuite allez en [2,0]\n\n3 maps à droite",
+      "checklist": []
+    },
+    {
+      "order": 130,
+      "ganymedeStepNumber": 7,
+      "coords": "[2,0]",
+      "zone": null,
+      "sourceGuideIndex": 2,
+      "text": "7\nÉtape 7 [2,0]\n\nCORRUPTION\n\nEntrez dans le tronc.\n\nParlez à la Prêtresse Monotropa pour Lui demander plus d'informations sur le culte de Sadida.\n\nTuez les monstres de la zone Royaume Corrompu pour drop 15\nSève Putride\n à 12% de taux de drop.\n\nUne fois fini, retournez en [2,0]",
+      "checklist": []
+    },
+    {
+      "order": 131,
+      "ganymedeStepNumber": 8,
+      "coords": "[2,0]",
+      "zone": null,
+      "sourceGuideIndex": 2,
+      "text": "8\nÉtape 8 [2,0]\n\nCORRUPTION\n\nEntrez dans le tronc.\n\nParlez à la Prêtresse Monotropa pour Lui donner la sève putride.\n\nCliquez sur la statue Sadida.\n\nParlez à la Prêtresse Monotropa pour Annoncer que vous avez versé la sève.\n\nEnsuite allez en [0,0]\n\nRessortez\n\n2 maps à gauche",
+      "checklist": []
+    },
+    {
+      "order": 132,
+      "ganymedeStepNumber": 9,
+      "coords": "[-1,0]",
+      "zone": null,
+      "sourceGuideIndex": 2,
+      "text": "9\nÉtape 9 [-1,0]\n\nCORRUPTION\n\nPrenez la porte.\n\nParlez au Chef Orobranche pour Annoncer que vous avez pu discuter avec la prêtresse.\n\nVérifiez que vous avez 5\nTentacule de Tentaclaque\n.\n\nEnsuite allez en [4,2]\n\nRessortez\n\n4 maps à droite\n\n2 maps en bas",
+      "checklist": []
+    },
+    {
+      "order": 133,
+      "ganymedeStepNumber": 10,
+      "coords": "[4,2]",
+      "zone": null,
+      "sourceGuideIndex": 2,
+      "text": "10\nÉtape 10 [4,2]\n\nCORRUPTION\n\nEntrez dans le tronc.\n\nParlez à l'Ermite Dogabah pour Demander des informations sur l'arbre de mort.\n\nReparlez lui pour Tendre les tentacules durement acquises à Dogabah.\n\nEnsuite allez en [4,0]\n\nRessortez\n\n2 maps en haut",
+      "checklist": []
+    },
+    {
+      "order": 134,
+      "ganymedeStepNumber": 11,
+      "coords": "[4,0]",
+      "zone": null,
+      "sourceGuideIndex": 2,
+      "text": "11\nÉtape 11 [4,0]\n\nCORRUPTION\n\nIl suffit de passer sur la map pour mettre à jour la quête\nLes racines du mal\n.\n\nEnsuite allez en [4,2]\n\n2 maps en bas",
+      "checklist": []
+    },
+    {
+      "order": 135,
+      "ganymedeStepNumber": 12,
+      "coords": "[4,2]",
+      "zone": null,
+      "sourceGuideIndex": 2,
+      "text": "12\nÉtape 12 [4,2]\n\nCORRUPTION\n\nEntrez dans le tronc.\n\nParlez à l'Ermite Dogabah pour Lui confirmer la sensation de malaise en approchant l'arbre.\n\nTuez des\nGangredogue\n pour drop 3\nGraine de Gangredogue\n à 6% de taux de drop.\n\nEnsuite allez en [4,3]",
+      "checklist": []
+    },
+    {
+      "order": 136,
+      "ganymedeStepNumber": 13,
+      "coords": "[4,3]",
+      "zone": null,
+      "sourceGuideIndex": 2,
+      "text": "13\nÉtape 13 [4,3]\n\nCORRUPTION\n\nParlez à l'Élémentaire de l'eau corrompu et Essayer d'enfermer... pour lancer un combat seul.\n\nAstuce :\n\n- L'\nÉlémentaire de l'eau corrompu\n tape et met un poison à 8 PO cumulable.\n\nVérifiez que vous avez les ressources ci-dessous :\n\n1\nEau Corrompue\n\n3\nGraine de Gangredogue\n\n10\nGermes corrompus\n (ressources classiques)\n\nEnsuite allez en [4,2]",
+      "checklist": []
+    },
+    {
+      "order": 137,
+      "ganymedeStepNumber": 14,
+      "coords": "[4,2]",
+      "zone": null,
+      "sourceGuideIndex": 2,
+      "text": "14\nÉtape 14 [4,2]\n\nCORRUPTION\n\nEntrez dans le tronc.\n\nParlez à l'Ermite Dogabah pour Ramener les ressources demandées.\n\nVous obtenez la\nTransformation en Gangredogue\n.\n\nVérifiez que vous avez un\nDofus Argenté\n ou\nDofus Argenté Scintillant\n.\n\nEnsuite allez en [4,0]\n\nRessortez\n\n2 maps en haut",
+      "checklist": []
+    },
+    {
+      "order": 138,
+      "ganymedeStepNumber": 15,
+      "coords": "[4,0]",
+      "zone": null,
+      "sourceGuideIndex": 2,
+      "text": "15\nÉtape 15 [4,0]\n\nCORRUPTION\n\nParlez à Rafflesia la Fétide pour Aboyer pour faire comprendre que vous voulez accéder au cœur de l'arbre.\n\nParlez au Bourgeon de l'arbre de mort pour Approcher la main.\n\nParlez à Rathrosk.\n\nReparlez lui pour Montrer que vous possédez le Dofus de Rathrosk.\n\nReparlez lui pour Dire que vous êtes prêt à vous rendre dans l'Éther.\n\nUne fois téléporté, reparlez lui pour finir la quête\nLes racines du mal\n.\n\nReparlez lui pour lancer la quête\nUn pouvoir mérydique\n.\n\nVérifiez que vous avez les ressources suivantes :\n\n20\nFleur de Kaliptus\n\n1\nÉlixir uchronique mineur\n\n10\nPoudre Temporelle\n\n1\nPotion de Foyer\n\nEnsuite allez en [3,-21]\n\nZaap de la Cité d'Astrub\n\n1 map à gauche\n\n3 maps en haut\n\n1 map à gauche",
+      "checklist": []
+    },
+    {
+      "order": 139,
+      "ganymedeStepNumber": 16,
+      "coords": "[3,-21]",
+      "zone": null,
+      "sourceGuideIndex": 2,
+      "text": "16\nÉtape 16 [3,-21]\n\nCORRUPTION\n\nEntrez dans l'Atelier des alchimistes.\n\nParlez au Mage Ax pour Demander s'il connaît un moyen...\n\nFabriquez vous même une\nPotion de Bivoak\n avec le métier alchimiste 40.\n\nDouble cliquez sur la\nPotion de Bivoak\n.\n\nParlez au Bourgeon parasite.\n\nParlez à la Forme Astrale du Mage Ax pour S'étonner de le voir ici.\n\nAstuce :\n\n- Il faut avoir le métier alchimiste 40 pour parler à la Forme Astrale du Mage Ax.\n\nEnsuite allez dans le Domaine des dieux depuis la statue de votre temple de classe.",
+      "checklist": []
+    },
+    {
+      "order": 140,
+      "ganymedeStepNumber": 17,
+      "coords": null,
+      "zone": null,
+      "sourceGuideIndex": 2,
+      "text": "17\nÉtape 17\n\nDescendez les escaliers.\n\nParlez à la Prêtresse de Sadida pour Demander à voir le dieu Sadida.\n\nParlez au Dieu Sadida.\n\nEnsuite allez en [-4,-24]\n\nRessortez\n\nZaap de la Plaine des Porkass\n\n1 map en haut\n\n1 map à droite",
+      "checklist": []
+    },
+    {
+      "order": 141,
+      "ganymedeStepNumber": 18,
+      "coords": "[-4,-24]",
+      "zone": null,
+      "sourceGuideIndex": 2,
+      "text": "18\nÉtape 18 [-4,-24]\n\nEntrez dans le Sanctuaire de l'Almanax.\n\nParlez à Théodoran Ax pour Demander à Théodoran où trouver les mérydes affiliés à Sadida.\n\nVérifiez que vous avez les ressources suivantes :\n\n10\nPatte de Nheur'Gueule\n\n10\nBois de Bambou Sacré\n\n10\nPeau pourrie de Dolid\n\n10\nPétale de Gangredogue\n\n10\nMycoses gelées\n (Ness Gessé [-67,-77])\n\nEnsuite allez en [2,-14]\n\nZaap de la Cité d'Astrub\n\n4 maps en bas\n\n3 maps à gauche",
+      "checklist": []
+    },
+    {
+      "order": 142,
+      "ganymedeStepNumber": 19,
+      "coords": "[2,-14]",
+      "zone": null,
+      "sourceGuideIndex": 2,
+      "text": "19\nÉtape 19 [2,-14]\n\nParlez à Jébédaï pour Lui présenter l'offrande et demander sa bénédiction.\n\nAstuce :\n\n- Il faut lui donner 10\nBois de Bambou Sacré\n.\n\nEnsuite allez en [-9,29]\n\n2 maps à gauche\n\n4 maps en haut\n\nDiligence vers le Cimetière des Torturés\n\n1 map à gauche\n\n7 maps en haut\n\n2 maps à droite",
+      "checklist": []
+    },
+    {
+      "order": 143,
+      "ganymedeStepNumber": 20,
+      "coords": "[-9,29]",
+      "zone": null,
+      "sourceGuideIndex": 2,
+      "text": "20\nÉtape 20 [-9,29]\n\nParlez à Eidnas pour Lui présenter l'offrande et demander sa bénédiction.\n\nAstuce :\n\n- Il faut lui donner 10\nMycoses gelées\n.\n\nEnsuite allez en [-27,17]\n\nZaap de la Route des Roulottes\n\n5 maps en bas\n\n2 maps à gauche",
+      "checklist": []
+    },
+    {
+      "order": 144,
+      "ganymedeStepNumber": 21,
+      "coords": "[-27,17]",
+      "zone": null,
+      "sourceGuideIndex": 2,
+      "text": "21\nÉtape 21 [-27,17]\n\nParlez à Dek pour Lui présenter l'offrande et demander sa bénédiction.\n\nAstuce :\n\n- Il faut lui donner 10\nPatte de Nheur'Gueule\n.\n\nPrenez le Zaap du Village des Eleveurs et allez en [-7,-1].",
+      "checklist": []
+    },
+    {
+      "order": 145,
+      "ganymedeStepNumber": 22,
+      "coords": "[-7,-1]",
+      "zone": null,
+      "sourceGuideIndex": 2,
+      "text": "22\nÉtape 22 [-7,-1]\n\nParlez à Grüg pour Prendre une grande inspiration et lui donner les offrandes, avant de vomir dans la vase.\n\nAstuce :\n\n- Il faut lui donner 10\nPeau pourrie de Dolid\n.\n\nEnsuite allez en [-85,-59]\n\nZaap de La Bourgade\n\nZaapi vers l'Atelier des forgemages\n\n1 map à gauche\n\nBateau vers le Roc des Salbatroces\n\n1 map en haut\n\n2 maps à gauche",
+      "checklist": []
+    },
+    {
+      "order": 146,
+      "ganymedeStepNumber": 23,
+      "coords": "[-85,-59]",
+      "zone": null,
+      "sourceGuideIndex": 2,
+      "text": "23\nÉtape 23 [-85,-59]\n\nParlez à Inkola pour Lui présenter l'offrande et demander sa bénédiction.\n\nAstuce :\n\n- Il faut lui donner 10\nPétale de Gangredogue\n.\n\nEnsuite allez dans le Domaine des dieux depuis la statue de votre temple de classe.",
+      "checklist": []
+    },
+    {
+      "order": 147,
+      "ganymedeStepNumber": 24,
+      "coords": null,
+      "zone": null,
+      "sourceGuideIndex": 2,
+      "text": "24\nÉtape 24\n\nDescendez les escaliers.\n\nParlez au Dieu Sadida pour qu'il vous donne l'\nIdole Mérydique\n.\n\nEnsuite allez en [-54,16]\n\nRessortez\n\nZaap du Village de la Canopée\n\n2 maps à droite\n\n1 map en bas\n\nMontez les escaliers\n\n1 map à gauche\n\n2 maps en bas\n\n2 maps à gauche\n\n1 map en haut",
+      "checklist": []
+    },
+    {
+      "order": 148,
+      "ganymedeStepNumber": 25,
+      "coords": "[-54,16]",
+      "zone": null,
+      "sourceGuideIndex": 2,
+      "text": "25\nÉtape 25 [-54,16]\n\nEffectuez le donjon\nCanopée du Kimbo\n.\n\nAttention avant de lancer le boss !\n\nDans la salle du boss, double cliquez sur l'\nIdole Mérydique\n dans vos objets de quête.\n\nAstuces :\n\n- L'\nIdole Mérydique\n réduit les dommages de poison et à distance de 80%.\n\n- Les ennemis qui meurent font des dégâts à partir de 4 PO de là où ils sont mort.\n\n- A leur mort, les adversaires OS les personnages à leur CAC.\n\n- Avant de tuer un ennemi, vérifiez que les personnages soient à 2 ou 3 PO du monstre qui meurt.\n\nUne fois le\nKimbo\n vaincu, parlez au Bourgeon parasite.\n\nParlez au Kimbo.\n\nEnsuite allez en [-14,-13]\n\nZaap de la Montagne des Craqueleurs\n\n1 map en haut\n\n1 map à gauche\n\n3 maps en haut\n\n8 maps à gauche\n\n1 map en haut",
+      "checklist": []
+    },
+    {
+      "order": 149,
+      "ganymedeStepNumber": 26,
+      "coords": "[-14,-13]",
+      "zone": null,
+      "sourceGuideIndex": 2,
+      "text": "26\nÉtape 26 [-14,-13]\n\nEffectuez le donjon\nClairière du Chêne Mou\n.\n\nAttention ne sortez pas à la fin !\n\nDans la salle du boss, double cliquez sur l'\nIdole Mérydique\n.\n\nAstuces :\n\n- L'\nIdole Mérydique\n réduit les dommages de poison et à distance de 80%.\n\n- Les ennemis qui meurent font des dégâts à partir de 4 PO de là où ils sont mort.\n\n- A leur mort, les adversaires OS les personnages à leur CAC.\n\n- Avant de tuer un ennemi, vérifiez que les personnages soient à 2 ou 3 PO du monstre qui meurt.\n\nUne fois le\nChêne Mou\n vaincu, parlez au Bourgeon parasite.\n\nParlez au Chêne mou.\n\nEnsuite allez en [-9,29]\n\nZaap de la Cité d'Astrub\n\n5 maps à gauche\n\nDiligence vers le Cimetière des Torturés\n\n1 map à gauche\n\n5 maps en haut\n\n2 maps à droite\n\n1 map en bas\n\n1 map à gauche\n\n2 maps en haut\n\n[Note RSA : on s'arrête ici, juste après le donjon Clairière du Chêne Mou (déjà fait pour une autre raison dans dofus-turquoise-step15.json), conformément à la note de route \"S'ARRÊTER DEVANT L'OUGAH\" - l'étape suivante du guide (27) ferait entrer dans le donjon Temple du Grand Ougah.]",
+      "checklist": []
+    }
+  ]
+}
