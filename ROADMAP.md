@@ -371,7 +371,15 @@ Décision : approche pilote avant généralisation.
       Volume estimé : ~54 étapes (GP43 47-100) pour route 27 + ~85 étapes
       (GP50 1-85) pour route 34 — comparable en taille à Alignement Bonta,
       à traiter dans une session dédiée plutôt qu'au fil de l'eau
-- [ ] Généraliser aux ~21 guides restants (18/40 faits) — par vagues
+- [x] **Étape 44 généralisée** : "Gobstination d'un Grobelin" (route id=44,
+      2 quêtes), suite de `silvosse-step9/29.json` dans le même guide
+      `[GP86]` — étapes Ganymede 49 à 64 (16 micro-étapes). Piste pour
+      l'étape 51 : l'étape Ganymede 64 lance "Qui nous protège du
+      Protecteur ?", nom très proche de la quête attendue par la route 51
+      ("Qui nous protège des protecteurs") — probablement la suite directe
+      dans ce même guide GP86, à vérifier en premier quand l'étape 51 sera
+      traitée (pas encore confirmé)
+- [ ] Généraliser aux ~20 guides restants (19/40 faits) — par vagues
       sérialisées, sur plusieurs sessions. Rester attentif aux
       chevauchements inter-guides (Damadrya, Demeure des Esprits,
       Korriandre, Tour de Solar...) et au fait qu'une même quête/zone peut
