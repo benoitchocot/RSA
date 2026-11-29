@@ -348,6 +348,13 @@ Décision : approche pilote avant généralisation.
       GP59 (Fratrie des Oubliés), aucun des deux ne contient ces termes.
       À rechercher autrement (peut-être un guide communautaire non-GP, ou
       un nom d'achievement différent de celui affiché par Dofusyelle)
+- [x] **Étape 45 généralisée** : "Quêtes Ravageurs" (route id=45, 3
+      quêtes), guide `[GP71] Ravagés`,
+      https://ganymede-app.com/guides/2022, auteur Ganymede — 25
+      micro-étapes (étapes Ganymede 2, puis 9 à 32 ; les étapes 3-8 sont
+      une branche alternative réservée aux joueurs ayant déjà fait "Six
+      sur Six", non pertinente ici). Couvre le donjon "Rituel de Kabahal"
+      attendu par la note de route
 - [ ] Généraliser aux ~21 guides restants (18/40 faits) — par vagues
       sérialisées, sur plusieurs sessions. Rester attentif aux
       chevauchements inter-guides (Damadrya, Demeure des Esprits,
