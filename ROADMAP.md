@@ -449,6 +449,17 @@ Décision : approche pilote avant généralisation.
       zones (dont "Belvédère d'Ilyzaelle", point d'arrêt de la route 39
       Valonia, et "Tour de Solar", déjà vu pour la route 56) — le joueur
       choisit un donjon par catégorie, pas de doublon forcé
+- [x] **Étape 19 généralisée** : "Dofus Tacheté + L'épopée du moine
+      pélerin" (route id=19), guide `[GP68] Dofus Tacheté`,
+      https://ganymede-app.com/guides/1867, auteur Ganymede — étapes
+      Ganymede 1 à 33 (33 micro-étapes, avant le premier donjon mentionné
+      à l'étape 34, cohérent avec la note "S'arrêter avant les donjons").
+      Les 3 quêtes de cette étape ("Main dans la main", "Deux souffles,
+      une inspiration", "L'épopée du moine pèlerin") sont ici seulement
+      LANCÉES, pas terminées (elles finissent respectivement aux étapes
+      Ganymede 59, 59 et 38 — bien après, dans la portion couverte par
+      l'étape de route 38). Vérifié via recherche textuelle "finir la
+      quête" sur les 62 étapes du guide avant de couper
 - [ ] Généraliser aux ~15 guides restants (25/40 faits) — par vagues
       sérialisées, sur plusieurs sessions. Rester attentif aux
       chevauchements inter-guides (Damadrya, Demeure des Esprits,
