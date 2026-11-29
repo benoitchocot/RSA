@@ -503,7 +503,22 @@ Décision : approche pilote avant généralisation.
       123→124). Pour limiter le volume de contexte, les checklists
       n'ont pas été extraites séparément pour ce fichier (`checklist: []`
       partout) — l'information reste complète dans `text`
-- [ ] Généraliser aux ~13 guides restants (28/40 faits) — par vagues
+- [x] **Étape 37 "Valonia 1/2" généralisée** (62 micro-étapes, 2
+      `sourceGuides`) : `[GP11] Valonia 1 : Albuera` entier (30 étapes,
+      auteur Pynx, achievement "L'enfant regardait tomber la neige") puis
+      `[GP49] Valonia 2 : Ereboria` entier (32 étapes, auteur Mazette,
+      achievement "Un clan hétéroclite") — confirmé par le texte final de
+      GP49 qui débloque explicitement "les quêtes de Valonia 3 présentes
+      dans le guide [GP77] VALONIA 3" (= `valonia-step39.json`, déjà fait).
+      **Écart non résolu** : 4 des 14 `related_quests` de route.json id=37
+      ("Les risques du métier", "La sorcière exilée", "La graine de la
+      révolte", "Par l'héritage qui vous lie") ne sont couvertes ni par
+      GP11 ni par GP49 ni par le début de GP77 déjà extrait — la note de
+      route "Les risques du métier à lancer avant Belladonne" suggère un
+      guide ou une portion non identifiée, à rechercher dans une session
+      future (peut-être une portion de GP77 au-delà de ce qui est déjà
+      extrait, ou un guide séparé)
+- [ ] Généraliser aux ~12 guides restants (29/40 faits) — par vagues
       sérialisées, sur plusieurs sessions. Rester attentif aux
       chevauchements inter-guides (Damadrya, Demeure des Esprits,
       Korriandre, Tour de Solar...) et au fait qu'une même quête/zone peut

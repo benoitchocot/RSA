@@ -1,0 +1,575 @@
+{
+  "routeStepId": 37,
+  "sourceGuides": [
+    {
+      "name": "[GP11] Valonia 1 : Albuera",
+      "url": "https://ganymede-app.com/guides/25",
+      "author": "Pynx"
+    },
+    {
+      "name": "[GP49] Valonia 2 : Ereboria",
+      "url": "https://ganymede-app.com/guides/1140",
+      "author": "Mazette"
+    }
+  ],
+  "microSteps": [
+    {
+      "order": 1,
+      "ganymedeStepNumber": 1,
+      "coords": "[-2,0]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "1\nÉtape 1 [-2,0]\n\nCe guide permet l'obtention du succès : L'enfant regardait tomber la neige.\n\nIl est conseillé d'être niveau 60.\n\nIl n'y a aucune ressource à prévoir ni prérequis.\n\nVous pouvez capturer le\nRakoopeur\n avec une\nPetite pierre d'âme\n pour le\nDofus Ocre\n.\n\nEnsuite allez en [10,-3]\n\nZaap du Port de Madrestam\n\n1 map en bas\n\n3 map à droite",
+      "checklist": []
+    },
+    {
+      "order": 2,
+      "ganymedeStepNumber": 2,
+      "coords": "[10,-3]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "2\nÉtape 2 [10,-3]\n\nParlez à la Capitaine Isabello Tissier et Payez 100 kamas et embarquer.\n\nEnsuite allez en [38,-77]\n\n1 map en haut\n\n1 map à droite",
+      "checklist": []
+    },
+    {
+      "order": 3,
+      "ganymedeStepNumber": 3,
+      "coords": "[38,-77]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "3\nÉtape 3 [38,-77]\n\nParlez à Hönger Lébaï et Tiquer avant d'acquiescer pour lancer la quête\nDis, scierie ?\n.\n\nEnsuite allez en [39,-80]\n\n3 maps en haut\n\n1 map à droite",
+      "checklist": []
+    },
+    {
+      "order": 4,
+      "ganymedeStepNumber": 4,
+      "coords": "[39,-80]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "4\nÉtape 4 [39,-80]\n\nParlez à Judeau Keuter.\n\nEntrez dans l'Atelier des bûcherons.\n\nParlez à Bryra Borouié pour Se mettre au travail sans tarder.\n\nCliquez sur le balai entouré en bleu ci-dessous :\n\nEquipez le\nBalai rudimentaire\n.\n\nCliquez sur les 3 tas de sciures entouré en rouge sur le screen.\n\nLe tas de sciure en haut lance un combat faisable à plusieurs.\n\nAstuces :\n\n- Mettez les\nTas de sciure\n à 1 HP puis finissez les avec l'arme\nBalai rudimentaire\n.\n\n- Si vous êtes plusieurs dans le combat, chaque personnage doit avoir au moins finit un\nTas de sciure\n pour valider la quête.\n\nUne fois fini, parlez à Bryra Borouié pour Partir livrer les planches...\n\nCliquez sur les planches à gauche (flèche verte sur le screen).\n\nEnsuite allez en [36,-77]\n\nSortez\n\n3 maps à gauche\n\n3 maps en bas",
+      "checklist": []
+    },
+    {
+      "order": 5,
+      "ganymedeStepNumber": 5,
+      "coords": "[36,-77]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "5\nÉtape 5 [36,-77]\n\nParlez à Ragnar Tisan.\n\nEnsuite allez en [38,-77]\n\n2 maps à droite",
+      "checklist": []
+    },
+    {
+      "order": 6,
+      "ganymedeStepNumber": 6,
+      "coords": "[38,-77]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "6\nÉtape 6 [38,-77]\n\nParlez à Hönger Lébaï et Saluer le colosse en vous... pour finir la quête\nDis, scierie ?\n.\n\nParlez à Thorbjarn pour lancer la quête\nColonie de vaillance\n.\n\nEnsuite allez en [34,-81]\n\n3 maps en haut\n\n4 maps à gauche\n\n1 map en haut",
+      "checklist": []
+    },
+    {
+      "order": 7,
+      "ganymedeStepNumber": 7,
+      "coords": "[34,-81]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "7\nÉtape 7 [34,-81]\n\nParlez à Leichäf Odäg pour Annoncer être envoyé par Thorbjarn...\n\nEnsuite allez en [36,-81]\n\n2 maps à droite",
+      "checklist": []
+    },
+    {
+      "order": 8,
+      "ganymedeStepNumber": 8,
+      "coords": "[36,-81]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "8\nÉtape 8 [36,-81]\n\nParlez au Thomondor Pâle et Effrayer les thomondors... pour lancer un combat faisable à plusieurs.\n\nUne fois fini, allez en [36,-82]\n\n1 map en haut",
+      "checklist": []
+    },
+    {
+      "order": 9,
+      "ganymedeStepNumber": 9,
+      "coords": "[36,-82]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "9\nÉtape 9 [36,-82]\n\nParlez au Thomondor blafard et Engager le combat contrer les thomondors pour lancer un combat faisable à plusieurs.\n\nUne fois fini, allez en [34,-81]\n\n1 map en bas\n\n2 maps à gauche",
+      "checklist": []
+    },
+    {
+      "order": 10,
+      "ganymedeStepNumber": 10,
+      "coords": "[34,-81]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "10\nÉtape 10 [34,-81]\n\nParlez à Leichäf Odäg.\n\nEnsuite allez en [36,-77]\n\n1 map en bas\n\n2 maps à droite\n\n3 maps en bas",
+      "checklist": []
+    },
+    {
+      "order": 11,
+      "ganymedeStepNumber": 11,
+      "coords": "[36,-77]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "11\nÉtape 11 [36,-77]\n\nParlez à Thorbjarn pour Répondre que vous acceptez avec plaisir.\n\nEnsuite allez en [37,-78]\n\n1 map à droite\n\n1 map en haut",
+      "checklist": []
+    },
+    {
+      "order": 12,
+      "ganymedeStepNumber": 12,
+      "coords": "[37,-78]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "12\nÉtape 12 [37,-78]\n\nParlez à Beauraim D'Or-Ange et suivez les lignes de dialogues suivantes :\n\nLancer un kama aux pieds du ménestrel.\n\nLui demander où est-ce qu'il a appris cette chanson.\n\nLui demander s'il est disposé à chanter de nouveau.\n\nRépondre qu'après réflexion, vous n'avez pas compris grand-chose.\n\nEnsuite allez en [38,-78]\n\n1 map à droite",
+      "checklist": []
+    },
+    {
+      "order": 13,
+      "ganymedeStepNumber": 13,
+      "coords": "[38,-78]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "13\nÉtape 13 [38,-78]\n\nEntrez dans l'Hydromiellerie.\n\nParlez à Arvid Tachöp pour Commander deux pintes en attendant Thorbjarn.\n\nParlez à Thorbjarn et Vous retenir de toutes vos forces... pour finir la quête\nColonie de vaillance\n.\n\nEnsuite allez en [38,-77]\n\nSortez\n\n1 map en bas",
+      "checklist": []
+    },
+    {
+      "order": 14,
+      "ganymedeStepNumber": 14,
+      "coords": "[38,-77]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "14\nÉtape 14 [38,-77]\n\nParlez à Hönger Lébaï pour lancer la quête\nDans la gueule du trankilou\n.\n\nEnsuite allez en [37,-79]\n\n2 maps en haut\n\n1 map à gauche",
+      "checklist": []
+    },
+    {
+      "order": 15,
+      "ganymedeStepNumber": 15,
+      "coords": "[37,-79]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "15\nÉtape 15 [37,-79]\n\nCliquez sur le piège à loup ci-dessous :\n\nEnsuite allez en [39,-81]\n\n2 maps en haut\n\n2 maps à droite",
+      "checklist": []
+    },
+    {
+      "order": 16,
+      "ganymedeStepNumber": 16,
+      "coords": "[39,-81]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "16\nÉtape 16 [39,-81]\n\nCliquez sur le piège à loup ci-dessous :\n\nEnsuite allez en [37,-82]\n\n1 map en haut\n\n2 map à gauche",
+      "checklist": []
+    },
+    {
+      "order": 17,
+      "ganymedeStepNumber": 17,
+      "coords": "[37,-82]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "17\nÉtape 17 [37,-82]\n\nCliquez sur les traces de griffes sur l'arbre ci-dessous :\n\nEnsuite allez en [38,-83]\n\n1 map en haut\n\n1 map à droite",
+      "checklist": []
+    },
+    {
+      "order": 18,
+      "ganymedeStepNumber": 18,
+      "coords": "[38,-83]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "18\nÉtape 18 [38,-83]\n\nCliquez sur la trappe cachée ci-dessous :\n\nParlez à Rakoopeur pour Dire que vous comprenez son ressentiment...\n\nParlez au Trankilou furieux et Vous défendre face à la menace animale pour lancer un combat faisable à plusieurs.\n\nUne fois fini, cliquez sur le parchemin dans la tente ci-dessous :\n\nAstuce :\n\n- Pour prendre le chemin en bas, montez à l'échelle puis redescendez par la trappe.\n\nEnsuite allez en [36,-77]\n\n2 maps en bas\n\nSortez du souterrain\n\n2 maps à gauche",
+      "checklist": []
+    },
+    {
+      "order": 19,
+      "ganymedeStepNumber": 19,
+      "coords": "[36,-77]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "19\nÉtape 19 [36,-77]\n\nParlez aux PNJ suivant dans l'ordre :\n\nHönger Lébaï pour Faire votre rapport...\n\nThorbjarn pour Lui montrer les plans...\n\nAster Bou pour Le rassurer...\n\nThorbjarn pour Vous tourner vers...\n\nParlez à Aster Bou pour finir la quête\nDans la gueule du trankilou\n.\n\nParlez à Thorbjarn pour lancer la quête\nAssociation de fureteurs\n.\n\nEnsuite allez en [36,-78]\n\n1 map en haut",
+      "checklist": []
+    },
+    {
+      "order": 20,
+      "ganymedeStepNumber": 20,
+      "coords": "[36,-78]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "20\nÉtape 20 [36,-78]\n\nParlez à Judeau Keuter.\n\nEnsuite allez en [37,-77]\n\n1 map à droite\n\n1 map en bas",
+      "checklist": []
+    },
+    {
+      "order": 21,
+      "ganymedeStepNumber": 21,
+      "coords": "[37,-77]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "21\nÉtape 21 [37,-77]\n\nParlez à Edmön Taägnard pour Lui demander son prix puis Payer la somme.\n\nAstuce :\n\n- Contre 50 kamas, il vous permet de vous téléporter en haut de l'île.\n\nUne fois téléporté, allez 1 map à droite.",
+      "checklist": []
+    },
+    {
+      "order": 22,
+      "ganymedeStepNumber": 22,
+      "coords": "[35,-83]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "22\nÉtape 22 [35,-83]\n\nParlez à Judeau Keuter.\n\nParlez à Bjarni Amblok.\n\nParlez à Arfinn Hékipe.\n\nCliquez sur les rondins de bois du barrage ci-dessous :\n\nParlez à Bjarni Amblok.\n\nEnsuite allez en [34,-81]\n\n2 maps en bas\n\n1 map à gauche",
+      "checklist": []
+    },
+    {
+      "order": 23,
+      "ganymedeStepNumber": 23,
+      "coords": "[34,-81]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "23\nÉtape 23 [34,-81]\n\nParlez à Leichäf Odäg.\n\nEnsuite allez en [35,-83]\n\n2 maps en haut\n\n1 map à droite",
+      "checklist": []
+    },
+    {
+      "order": 24,
+      "ganymedeStepNumber": 24,
+      "coords": "[35,-83]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "24\nÉtape 24 [35,-83]\n\nCliquez sur les rondins de bois du barrage comme à l'\nEtape 22.\n\nParlez à Judeau Keuter.\n\nEnsuite allez en [34,-83]\n\n1 map à gauche",
+      "checklist": []
+    },
+    {
+      "order": 25,
+      "ganymedeStepNumber": 25,
+      "coords": "[34,-83]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "25\nÉtape 25 [34,-83]\n\nParlez à Edmön Taägnard pour Lui demander son prix puis Payer la somme.\n\nAstuce :\n\n- Contre 50 kamas, il vous permet aussi de vous téléporter en bas de l'île.\n\nUne fois téléporté, allez 1 map à gauche.",
+      "checklist": []
+    },
+    {
+      "order": 26,
+      "ganymedeStepNumber": 26,
+      "coords": "[36,-77]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "26\nÉtape 26 [36,-77]\n\nParlez à Thorbjarn.\n\nEnsuite allez en [40,-84]\n\nZaap de la Futaie enneigée\n\n1 map en haut\n\n1 map à droite\n\n1 map en haut",
+      "checklist": []
+    },
+    {
+      "order": 27,
+      "ganymedeStepNumber": 27,
+      "coords": "[40,-84]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "27\nÉtape 27 [40,-84]\n\nEffectuez le donjon\nRefuge sylvestre\n.\n\nAttention ne sortez pas à la fin !\n\nParlez à Rakoopeur.\n\nParlez à Bentlaitue.\n\nReparlez à Rakoopeur.\n\nReparlez à Bentlaitue.\n\nEnfin parlez à Rakoopeur pour finir la quête\nAssociation de fureteurs\n.\n\nContinuez de lui parler pour lancer la quête\nLa complote des P.O.M.S\n.\n\nEnsuite allez en [37,-84]\n\n1 map en bas\n\n4 maps à gauche\n\n1 map en haut\n\n1 map à droite",
+      "checklist": []
+    },
+    {
+      "order": 28,
+      "ganymedeStepNumber": 28,
+      "coords": "[37,-84]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "28\nÉtape 28 [37,-84]\n\nCliquez sur le sandwich à gauche ci-dessous :\n\nPlacez vous derrière le rocher ci-dessous :\n\nParlez à Bjarni Amblok qui vient d'apparaître.\n\nCliquez sur l'énorme rocher à gauche.",
+      "checklist": []
+    },
+    {
+      "order": 29,
+      "ganymedeStepNumber": 29,
+      "coords": "[37,-84]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "29\nÉtape 29 [37,-84]\n\nParlez à Aster Bou pour lancer un combat faisable à plusieurs.\n\nUne fois fini, reparlez lui pour Rétorquer que vous avez maté...\n\nParlez à Bentlaitue.\n\nReparlez à Aster Bou.\n\nEnsuite allez en [36,-77]\n\nZaap de la Futaie enneigée\n\n1 map à gauche\n\n1 map en haut\n\nDescendez par la trappe\n\n2 maps en bas\n\nMontez par l'échelle\n\n2 maps à gauche",
+      "checklist": []
+    },
+    {
+      "order": 30,
+      "ganymedeStepNumber": 30,
+      "coords": "[36,-77]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "30\nÉtape 30 [36,-77]\n\nParlez aux PNJ suivant dans l'ordre :\n\nThorbjarn\n\nAster Bou\n\nThorbjarn\n\nBentlaitue\n\nThorbjarn\n\nBentlaitue\n\nEnfin parlez à Thorbjarn pour finir la quête\nLa complote des P.O.M.S\n.\n\nFélicitations ! Vous obtenez le succès L'enfant regardait tomber la neige.",
+      "checklist": []
+    },
+    {
+      "order": 31,
+      "ganymedeStepNumber": 1,
+      "coords": null,
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "1\nÉtape 1\n\nCe guide vise à vous faire accomplir le succès Un clan hétéroclite.\n\nLe succès comprend 4 quêtes et 1 donjon :\n\nUn événement inattendu\n\nL'île maudite\n (\nBastion des Marteaux-Aigris\n)\n\nChercher un Marteau-Aigri dans une galerie d'Ereboria\n\nLa fin des maningances\n\nPrérequis :\n\nAvoir terminé\nValonia 1 : Albuera\n\nConnaître le sort Flamiche.",
+      "checklist": []
+    },
+    {
+      "order": 32,
+      "ganymedeStepNumber": 2,
+      "coords": null,
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "2\nÉtape 2\n\nVoici la liste des ressources à prévoir :\n\nUn événement inattendu\n :\n\n1x\nArdonite\n\nAllez en [36,-77]\n\nZaap de la Futaie enneigée\n\n2 maps à gauche\n\n5 maps en bas\n\n1 map à gauche",
+      "checklist": []
+    },
+    {
+      "order": 33,
+      "ganymedeStepNumber": 3,
+      "coords": "[36,-77]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "3\nÉtape 3 [36,-77]\n\nParlez à Thorbjarn pour lancer la quête\nUn événement inattendu\n.\n\nEntrez dans la maison à gauche.\n\nParlez à Gidrud pour Répondre par l'affirmative.\n\nAllez en [37,-77] :\n\nSortez de la maison\n\n1 map à droite",
+      "checklist": []
+    },
+    {
+      "order": 34,
+      "ganymedeStepNumber": 4,
+      "coords": "[37,-77]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "4\nÉtape 4 [37,-77]\n\nEntrez dans la maison centrale.\n\nParlez à Viggö.\n\nPuis parlez à Erika.\n\nPour continuer, vous devez connaître le sort Flamiche et ne pas avoir activé sa variante, Flamèche.\n\nCliquez sur le poêle à gauche pour lancer un combat seul.\n\nAstuce :\n\n- Vous n'êtes pas obligé de gagner.\n\nUne fois le combat terminé, parlez à Viggö et Attendre en l'observant puis Reculer et tenter de le raisonner.\n\nRetournez en [36,-77] :\n\nSortez de la maison\n\n1 map à gauche",
+      "checklist": []
+    },
+    {
+      "order": 35,
+      "ganymedeStepNumber": 5,
+      "coords": "[36,-77]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "5\nÉtape 5 [36,-77]\n\nEntrez dans la maison à gauche.\n\nParlez à Gidrud.\n\nAllez en [33,-84] :\n\nSortez de la maison\n\n1 map à droite\n\nParlez à Edmön Taägnard pour Lui demander son prix et Payer la somme.\n\n1 map à gauche\n\n1 map en haut",
+      "checklist": []
+    },
+    {
+      "order": 36,
+      "ganymedeStepNumber": 6,
+      "coords": "[33,-84]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "6\nÉtape 6 [33,-84]\n\nEntrez dans le Temple Forgelance.\n\nParlez à Nascherite et attendez 2 minutes.\n\nUne fois les deux minutes écoulées, reparlez à Nascherite.\n\nUne fois téléporté, parlez à Nascherite pour lancer un combat seul.\n\nDéroulement du combat :\n\n- Vous devez mettre\nNascherite\n à 1 PV.\n\n- Une fois la Mani de Nasherite invoquée, provoquer votre mort en la boostant en continuant de la frapper.\n\nUne fois le combat terminé, reparlez à Nascherite pour Lui demander ce qu'elle a pensé de l'affrontement.\n\nPartez en [38,-77] :\n\nSortez du temple\n\n1 map en bas\n\n1 map à droite\n\nParlez à Edmön Taägnard pour Lui demander son prix et Payer la somme.\n\n1 map à droite",
+      "checklist": []
+    },
+    {
+      "order": 37,
+      "ganymedeStepNumber": 7,
+      "coords": "[38,-77]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "7\nÉtape 7 [38,-77]\n\nParlez à Hönger Lébaï.\n\nRetournez en [33,-84] :\n\n1 map à gauche\n\nParlez à Edmön Taägnard pour Lui demander son prix et Payer la somme.\n\n1 map à gauche\n\n1 map en haut",
+      "checklist": []
+    },
+    {
+      "order": 38,
+      "ganymedeStepNumber": 8,
+      "coords": "[33,-84]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "8\nÉtape 8 [33,-84]\n\nEntrez dans le Temple Forgelance.\n\nParlez à Nascherite pour lui donner l'\nArdonite\n achetée à l'\nEtape 2.\n\nUne fois téléporté, reparlez lui pour Attendre ses instructions.\n\nCliquez ensuite sur le marteau, l'écriteau et le récipient.\n\nParlez à Nascherite pour Lui demander si tout va bien.\n\nPartez en [36,-76] :\n\nSortez du temple\n\n1 map en bas\n\n1 map à droite\n\nParlez à Edmön Taägnard pour Lui demander son prix et Payer la somme.\n\n1 map en bas\n\n1 map à gauche",
+      "checklist": []
+    },
+    {
+      "order": 39,
+      "ganymedeStepNumber": 9,
+      "coords": "[36,-76]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "9\nÉtape 9 [36,-76]\n\nParlez à Selma Reen et Embarquer pour l'île d'Ereboria pour finir la quête\nUn événement inattendu\n.\n\nCe qui lance la quête\nL'île maudite\n.\n\nAllez en [33,-70] :\n\n1 map à droite\n\n1 map en haut",
+      "checklist": []
+    },
+    {
+      "order": 40,
+      "ganymedeStepNumber": 10,
+      "coords": "[33,-70]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "10\nÉtape 10 [33,-70]\n\nAllez 1 map à gauche.\n\nParlez à Vitkour Pied-Vif pour lancer un combat réalisable à plusieurs.\n\nAstuces :\n\n- Il est conseillé de faire le combat à plusieurs.\n\n- Vous affrontez 8 monstres de la zone Galeries d'Ereboria.\n\nUne fois téléporté, passez à l'étape suivante.",
+      "checklist": []
+    },
+    {
+      "order": 41,
+      "ganymedeStepNumber": 11,
+      "coords": "[35,-69]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "11\nÉtape 11 [35,-69]\n\nAttention ! Les combats de cette étape se font contre des monstres qui ont 100% de résistance feu.\n\nAllez 1 map en haut.\n\nUn combat faisable à plusieurs se lance.\n\nAllez 1 map à gauche en évitant les flaques.\n\nUn second combat faisable à plusieurs se lance.\n\nAllez 1 map à gauche en évitant les flaques.\n\nUne fois fini, passez à l'étape suivante.",
+      "checklist": []
+    },
+    {
+      "order": 42,
+      "ganymedeStepNumber": 12,
+      "coords": "[33,-70]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "12\nÉtape 12 [33,-70]\n\nEREBORIA\n\nEntrez dans les Galeries d'Ereboria.\n\nAllez 1 map à gauche.\n\nDouble cliquez sur l'\nAmulette de Nascherite\n dans vos objets de quête.\n\nAllez drop un déguisement à 100% sur les monstres de la zone Galeries d'Ereboria.\n\nAstuce :\n\n- Le déguisement est une altération.\n\nUne fois transformé, allez en [31,-68].",
+      "checklist": []
+    },
+    {
+      "order": 43,
+      "ganymedeStepNumber": 13,
+      "coords": "[31,-68]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "13\nÉtape 13 [31,-68]\n\nEREBORIA\n\nLa quête\nL'île maudite\n se met à jour en entrant sur la carte.\n\nAllez en [31,-64] :\n\nDescendez les escaliers",
+      "checklist": []
+    },
+    {
+      "order": 44,
+      "ganymedeStepNumber": 14,
+      "coords": "[31,-64]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "14\nÉtape 14 [31,-64]\n\nEREBORIA\n\nLa quête\nL'île maudite\n se met à jour en entrant sur la carte.\n\nPartez en [32,-64] :\n\n1 map à droite",
+      "checklist": []
+    },
+    {
+      "order": 45,
+      "ganymedeStepNumber": 15,
+      "coords": "[32,-64]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "15\nÉtape 15 [32,-64]\n\nEREBORIA\n\nPrenez le passage en haut à droite.\n\nRéalisez le donjon\nBastion des Marteaux-Aigris\n.\n\nAttention ne sortez pas à la fin !\n\nParlez à Barbéryl Clochecuivre et Dévoiler les raisons de votre venue... puis Prendre congé et partir à la recherche de Vitkour... pour finir la quête\nL'île maudite\n.\n\nCe qui lance aussi la quête\nChercher un Marteau-Aigri dans une galerie d'Ereboria\n.\n\nAllez en [34,-63] :\n\nRessortez\n\n1 map à gauche\n\n1 map en bas\n\n2 maps à droite",
+      "checklist": []
+    },
+    {
+      "order": 46,
+      "ganymedeStepNumber": 16,
+      "coords": "[34,-63]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "16\nÉtape 16 [34,-63]\n\nEREBORIA\n\nEntrez dans la Taverne Aigrisante.\n\nAchetez à Kirke Pintenlèr 10\nBière aigrisante\n.\n\nPartez ensuite en [32,-65] :\n\nRessortez\n\n2 maps à gauche\n\n2 maps en haut",
+      "checklist": []
+    },
+    {
+      "order": 47,
+      "ganymedeStepNumber": 17,
+      "coords": "[32,-65]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "17\nÉtape 17 [32,-65]\n\nEREBORIA\n\nParlez au Surveillant Marteau-Aigri pour Lui demander si quelque chose pourrait le faire changer d'avis.\n\nReparlez lui pour lui offrir les 10\nBière aigrisante\n.\n\nUne fois téléporté, parlez à Malva Bonnepanse.\n\nRetournez en [34,-63] :\n\nRessortez\n\n2 maps en bas\n\n2 maps à droite",
+      "checklist": []
+    },
+    {
+      "order": 48,
+      "ganymedeStepNumber": 18,
+      "coords": "[34,-63]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "18\nÉtape 18 [34,-63]\n\nEREBORIA\n\nEntrez dans la Taverne Aigrisante.\n\nParlez à Kirke Pintenlèr.\n\nPuis parlez à Malva Bonnepanse.\n\nParlez ensuite au Client aigrisé pour lancer un combat seul avec compagnon.\n\nUne fois le combat remporté, parlez à la Cliente aigrisée pour lancer un combat seul avec compagnon.\n\nUne fois le second combat remporté, reparlez à Kirke Pintenlèr.\n\nEnfin parlez à Malva Bonnepanse.\n\nRendez-vous en [31,-62] :\n\nRessortez\n\n3 maps à gauche\n\n1 map en bas",
+      "checklist": []
+    },
+    {
+      "order": 49,
+      "ganymedeStepNumber": 19,
+      "coords": "[31,-62]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "19\nÉtape 19 [31,-62]\n\nEREBORIA\n\nParlez à Girol pour lancer un combat réalisable en groupe.\n\nAstuce :\n\n- Il est conseillé de faire le combat à plusieurs.\n\nUne fois le combat remporté, reparlez à Girol.\n\nPuis parlez à Malva Bonnepanse.\n\nAllez en [32,-62] :\n\n1 map à droite",
+      "checklist": []
+    },
+    {
+      "order": 50,
+      "ganymedeStepNumber": 20,
+      "coords": "[32,-62]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "20\nÉtape 20 [32,-62]\n\nEREBORIA\n\nParlez à Malva Bonnepanse.\n\nCliquez sur la pierre en bas du pilier central.\n\nPuis cliquez sur la gauche de la cascade pour lancer un combat seul avec compagnon.\n\nUne fois le combat remporté, parlez à Malva Bonnepanse pour lancer un combat de 4 vagues réalisable en groupe.\n\nAstuces :\n\n- Il est conseillé de faire le combat à plusieurs.\n\n- Vous affrontez 4 vagues de 4 monstres de la zone Galeries d'Ereboria.\n\nUne fois le combat à vagues remporté, la quête\nChercher un Marteau-Aigri dans une galerie d'Ereboria\n se termine.\n\nPassez à l'étape suivante.",
+      "checklist": []
+    },
+    {
+      "order": 51,
+      "ganymedeStepNumber": 21,
+      "coords": "[32,-62]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "21\nÉtape 21 [32,-62]\n\nEREBORIA\n\nParlez à Vitkour Pied-Vif pour lancer la quête\nLa fin des maningances\n.\n\nCliquez alors sur la porte grillagée.\n\nPuis reparlez lui.\n\nPartez en [32,-65] :\n\nRessortez\n\nPrenez la porte\n\n2 maps en haut",
+      "checklist": []
+    },
+    {
+      "order": 52,
+      "ganymedeStepNumber": 22,
+      "coords": "[32,-65]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "22\nÉtape 22 [32,-65]\n\nEREBORIA\n\nCliquez sur la pioche.\n\nRetournez en [32,-62] :\n\n3 maps en bas",
+      "checklist": []
+    },
+    {
+      "order": 53,
+      "ganymedeStepNumber": 23,
+      "coords": "[32,-62]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "23\nÉtape 23 [32,-62]\n\nEREBORIA\n\nPrenez le passage à gauche de la cascade.\n\nParlez à Vitkour Pied-Vif.\n\nRendez-vous en [32,-64] :\n\nRessortez\n\nPrenez la porte\n\n1 map en haut",
+      "checklist": []
+    },
+    {
+      "order": 54,
+      "ganymedeStepNumber": 24,
+      "coords": "[32,-64]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "24\nÉtape 24 [32,-64]\n\nEREBORIA\n\nPrenez le passage en haut à droite.\n\nParlez à Pasmürh Aye pour Désigner Viktour et dire que Barbéryl vous attend.\n\nUne fois téléporté, parlez à Malva Bonnepanse.\n\nPuis parlez à Vitkour Pied-Vif pour lancer un combat réalisable en groupe.\n\nAstuces :\n\n- Le combat se fait à 5 maximum.\n\n- Vous êtes accompagné de\nVitkour Pied-Vif\n, d'un\nSerpyn alliée\n et d'un\nSanglirok allié\n.\n\n- Vous affrontez 8 monstres de la zone Galeries d'Ereboria.\n\nUne fois le combat remporté, parlez à Barbéryl Clochecuivre pour S'assurer que Malva est fermement retenue.\n\nPartez en [33,-65] :\n\nRessortez\n\n1 map en haut\n\n1 map à droite",
+      "checklist": []
+    },
+    {
+      "order": 55,
+      "ganymedeStepNumber": 25,
+      "coords": "[33,-65]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "25\nÉtape 25 [33,-65]\n\nEREBORIA\n\nCliquez sur la caisse.\n\nAllez en [34,-62] :\n\n3 maps en bas\n\n1 map à droite",
+      "checklist": []
+    },
+    {
+      "order": 56,
+      "ganymedeStepNumber": 26,
+      "coords": "[34,-62]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "26\nÉtape 26 [34,-62]\n\nEREBORIA\n\nCliquez sur la sacoche à gauche.\n\nAllez en [35,-67] :\n\nMontez les escaliers\n\n1 map en haut\n\n1 map à droite",
+      "checklist": []
+    },
+    {
+      "order": 57,
+      "ganymedeStepNumber": 27,
+      "coords": "[35,-67]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "27\nÉtape 27 [35,-67]\n\nEREBORIA\n\nParlez à Armin.\n\nAllez en [35,-68] :\n\n1 map en haut",
+      "checklist": []
+    },
+    {
+      "order": 58,
+      "ganymedeStepNumber": 28,
+      "coords": "[35,-68]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "28\nÉtape 28 [35,-68]\n\nEREBORIA\n\nCliquez sur la grosse caisse à droite.\n\nPartez en [33,-68] :\n\n2 maps à gauche",
+      "checklist": []
+    },
+    {
+      "order": 59,
+      "ganymedeStepNumber": 29,
+      "coords": "[33,-68]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "29\nÉtape 29 [33,-68]\n\nEREBORIA\n\nCliquez sur les trois flèches.\n\nVérifiez que vous avez 20\nCaisse de pierres précieuses\n dans vos objets de quête.\n\nPartez maintenant en [38,-77]\n\nZaap de la Futaie enneigée\n\n1 map à gauche\n\n5 maps en bas",
+      "checklist": []
+    },
+    {
+      "order": 60,
+      "ganymedeStepNumber": 30,
+      "coords": "[38,-77]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "30\nÉtape 30 [38,-77]\n\nParlez à Hönger Lébaï.\n\nAllez en [36,-77] :\n\n2 maps à gauche",
+      "checklist": []
+    },
+    {
+      "order": 61,
+      "ganymedeStepNumber": 31,
+      "coords": "[36,-77]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "31\nÉtape 31 [36,-77]\n\nEntrez dans la maison à gauche.\n\nParlez à Gidrud.\n\nAllez en [33,-84] :\n\nRessortez\n\n1 map à droite\n\nParlez à Edmön Taägnard pour Lui demander son prix et Payer la somme\n\n1 map à gauche\n\n1 map en haut",
+      "checklist": []
+    },
+    {
+      "order": 62,
+      "ganymedeStepNumber": 32,
+      "coords": "[33,-84]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "32\nÉtape 32 [33,-84]\n\nEntrez dans le Temple Forgelance.\n\nParlez à Nascherite pour finir la quête\nLa fin des maningances\n.\n\nFélicitations ! Vous obtenez le succès Un clan hétéroclite.\n\nVous débloquez les quêtes de Valonia 3 présentes dans le guide\n[GP77] VALONIA 3.\n",
+      "checklist": []
+    }
+  ]
+}
