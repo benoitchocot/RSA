@@ -572,15 +572,26 @@ Décision : approche pilote avant généralisation.
         laissées à `[]`). Couvre maintenant 24 des 36 quêtes (jusqu'à
         "Ambition ambigüe" finie à l'étape 304, juste avant "Trâknar").
         Note : l'étape 302 confirme "Ali 57 = Need 4 perso Bucheron 150 +
-        Alchi 150 + Sadi 56 + Fleur" de route.json. **Point de reprise
-        exact** : continuer à l'étape Ganymede 305 (lance "Trâknar").
-        Restent à couvrir : Trâknar, La Grafioze, Attaque à retardement,
-        Une rumeur intéressante, Investigations à Moon, Manière douce,
-        Histoires de tortues, Bandanarthrie, + 3 quêtes Apprentissage
-        (12 quêtes au total, voir question ouverte ci-dessus pour 2 d'entre
-        elles)
-- [ ] Généraliser aux ~12 guides restants (31/40 faits, dont Bonta id=12
-      partiel — reste surtout la fin de Bonta id=12 + id=21/24/35/47,
+        Alchi 150 + Sadi 56 + Fleur" de route.json.
+  - [x] **Route 12 TERMINÉE : 190 micro-étapes, 36/36 quêtes couvertes.**
+        Ajout de Ganymede 305-324 (Trâknar, La Grafioze, Attaque à
+        retardement) puis 331-338 (branche Œil Attentif du 3e palier
+        d'ordre à alignement 60 → "Apprentissage : Chasseur de Renégats"
+        — les branches Cœur Vaillant/Esprit Salvateur de ce palier
+        sautées, non nécessaires) puis 348-368 (Une rumeur intéressante,
+        Investigations à Moon, Manière douce, Histoires de tortues,
+        Bandanarthrie). **Question "Disciple de Silvosse" résolue** :
+        vient du 1er palier d'ordre (alignement 20, branche Œil Attentif,
+        étapes Ganymede 79-83) — situé dans la plage de la route 7, qui
+        avait sauté les 3 branches de ce palier par erreur (aucune ne
+        semblait utile à l'époque). Corrigé : `alignement-bonta-step7.json`
+        complété avec ces 5 micro-étapes (commit dédié expliquant
+        l'erreur). Les 3 quêtes "Apprentissage" suivent donc toutes la
+        même branche Œil Attentif à chaque palier (20/40/60) — logique à
+        retenir si Bonta Brakmar ou d'autres paliers d'ordre réapparaissent
+        ailleurs dans la route
+- [ ] Généraliser aux ~11 guides restants (32/40 faits, Bonta id=3/7/12
+      terminés — reste id=21/24/35/47,
       Frigost id=4, Necronyx id=33, Pandala 3, Ivoire, et la fin de route
       57/58) — par vagues sérialisées, sur plusieurs sessions. Rester
       attentif aux chevauchements inter-guides (Damadrya, Demeure des
