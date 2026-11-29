@@ -1,0 +1,170 @@
+{
+  "routeStepId": 29,
+  "sourceGuides": [
+    {
+      "name": "[GP86] L'arbre qui cache la forêt",
+      "url": "https://ganymede-app.com/guides/2042",
+      "author": "Ganymede"
+    }
+  ],
+  "microSteps": [
+    {
+      "order": 1,
+      "ganymedeStepNumber": 36,
+      "coords": "[-11,-13]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Silvosse pour finir la quête \nL'art de la langue de bois\n.\n\nLa prochaine quête nécessite d'être niveau 160 pour être lancée.\n\nLes combats sont trop difficile pour un personnage de niveau 160, il est conseillé d'avoir au moins un stuff 180.\n\nParlez à Kroa et Décider de suivre le corbac pour lancer la quête \nLes derniers d'entre nous\n.\n\nEnsuite allez en [-4,-12]\n\nZaap de la Montagne des Craqueleurs\n\n1 map à droite\n\n4 maps en haut",
+      "checklist": [
+        "Zaap de la Montagne des Craqueleurs",
+        "1 map à droite",
+        "4 maps en haut"
+      ]
+    },
+    {
+      "order": 2,
+      "ganymedeStepNumber": 37,
+      "coords": "[-4,-12]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la mine.\n\nMontez à l'échelle.\n\nTombez dans le trou ci-dessous :",
+      "checklist": []
+    },
+    {
+      "order": 3,
+      "ganymedeStepNumber": 38,
+      "coords": "[-4,-12]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Montez à l'échelle.\n\nTombez dans le trou ci-dessous :",
+      "checklist": []
+    },
+    {
+      "order": 4,
+      "ganymedeStepNumber": 39,
+      "coords": "[-4,-12]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Montez à l'échelle.\n\nTombez dans le trou ci-dessous :",
+      "checklist": []
+    },
+    {
+      "order": 5,
+      "ganymedeStepNumber": 40,
+      "coords": "[-4,-12]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Montez à l'échelle.\n\nTombez dans le trou ci-dessous :",
+      "checklist": []
+    },
+    {
+      "order": 6,
+      "ganymedeStepNumber": 41,
+      "coords": "[-4,-12]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Cornelia Granpa pour lancer un combat faisable à plusieurs.\n\nAstuces :\n\n- Seul les joueurs étant à cette étape de la quête peuvent vous aider.\n\n- Vous affrontez 3 \nGeôlier Sylvestre\n et 1 \nPoupée malveillante\n.\n\n- Les \nGeôlier Sylvestre\n invoque des \nRonce carcérale\n qui retire 100 PM.\n\n- La \nPoupée malveillante\n soigne ses alliés.\n\nUne fois fini, reparlez lui.\n\nUne fois téléporté, reparlez lui.\n\nEnsuite allez en [-81,-37]\n\nZaap de La Bourgade\n\n3 maps en bas\n\n3 maps à gauche",
+      "checklist": [
+        "Zaap de La Bourgade",
+        "3 maps en bas",
+        "3 maps à gauche"
+      ]
+    },
+    {
+      "order": 7,
+      "ganymedeStepNumber": 42,
+      "coords": "[-81,-37]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Cornelia Granpa.\n\nEnsuite allez en [-57,-62]\n\n1 map à droite\n\nPaire de skis sombres jetables\n\n7 maps en haut\n\n7 maps à droite",
+      "checklist": [
+        "1 map à droite",
+        "Paire de skis sombres jetables",
+        "7 maps en haut",
+        "7 maps à droite"
+      ]
+    },
+    {
+      "order": 8,
+      "ganymedeStepNumber": 43,
+      "coords": "[-57,-62]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Cornelia Granpa.\n\nParlez à l'Humus gelé pour lancer un combat faisable à plusieurs.\n\nAstuces :\n\n- Vous êtes accompagné de \nCornelia Granpa\n que vous contrôlez.\n\n- Vous affrontez 1 \nHumus gelé\n et 5 monstres de la zone Forêt des pins perdus.\n\nUne fois fini, reparlez à Cornelia Granpa.\n\nEnsuite allez en [-58,-69]\n\n7 maps en haut\n\n1 map à gauche",
+      "checklist": [
+        "7 maps en haut",
+        "1 map à gauche"
+      ]
+    },
+    {
+      "order": 9,
+      "ganymedeStepNumber": 44,
+      "coords": "[-58,-69]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à l'Agent de la compagnie Asfog et Fils.\n\nEnsuite allez en [-56,-74]\n\nPaire de skis rustiques jetables\n\nTransporteur frigostien vers le Berceau d'Alma",
+      "checklist": [
+        "Paire de skis rustiques jetables",
+        "Transporteur frigostien vers le Berceau d'Alma"
+      ]
+    },
+    {
+      "order": 10,
+      "ganymedeStepNumber": 45,
+      "coords": "[-56,-74]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à l'Agent de la compagnie Asfog et Fils pour Le questionner à propos ... puis Embarquer pour cette destination.\n\nUne fois téléporté, parlez à Cornelia Granpa.\n\nCliquez sur le caillou ci-dessous :\n\nReparlez lui.\n\nEnsuite allez en [-82,-73]\n\n3 maps en haut\n\n5 maps à gauche\n\n1 map en haut\n\n1 map à gauche\n\n3 maps en haut",
+      "checklist": [
+        "3 maps en haut",
+        "5 maps à gauche",
+        "1 map en haut",
+        "1 map à gauche",
+        "3 maps en haut"
+      ]
+    },
+    {
+      "order": 11,
+      "ganymedeStepNumber": 46,
+      "coords": "[-82,-73]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans les ruines à droite.\n\nTraversez la première salle.\n\nParlez à Cornelia Granpa.\n\nParlez 2 fois au Sombre thaumaturge.\n\nParlez à la Disciple de la Fonge Noire pour lancer un combat de 3 vagues seul.\n\nAstuces :\n\n- Vous êtes accompagné de \nCornelia Granpa\n que vous contrôlez.\n\n- Vous pouvez mettre un compagnon.\n\n- Les \nÉlu infecté\n ont un seuil d'HP à 15% qui les rends invulnérables mais les tue le tour d'après.\n\n- La tête de mort indique qu'ils peuvent utiliser le sort : Crie du Clacœur qui tape 30% de vos HP au CAC.\n\n- Utilisez le sort de \nCornelia Granpa\n : Volée de Plumes pour les repousser.\n\n- Ce sort fonctionne uniquement si l'\nÉlu infecté\n a une tête de mort.\n\n- Les \nÉlu infecté\n posent un glyphe noir durant 2 tours qui les soigne.\n\n- Les taper dans ce glyphe renvoie 100% des dégâts subis.\n\n- Pour chaque ligne de dégât feu, les\nÉlu infecté\n reçoivent des dégâts le tour d'après et tapent à 1 PO autour d'eux.\n\n- Le \nColosse infecté\n se shield tous les tours si vous le tapez pas feu.\n\n- De plus il perd l'état indéplaçable, subis 20% de dégâts mais gagne 4 PM.\n\n- Le \nColosse infecté\n invoque 2 \nSac mykotoxyk\n chaque tour.\n\n- Ils mettent un glyphe violet qui retire des PM.\n\n- Tapez les feu pour les OS.\n\nUne fois fini, parlez à Cornelia Granpa.\n\nUne fois téléporté, reparlez lui.\n\nEnsuite allez en [-73,-69]\n\nZaap du Village enseveli\n\n1 map à gauche\n\n4 maps en bas\n\n5 maps à droite",
+      "checklist": [
+        "Zaap du Village enseveli",
+        "1 map à gauche",
+        "4 maps en bas",
+        "5 maps à droite"
+      ]
+    },
+    {
+      "order": 12,
+      "ganymedeStepNumber": 47,
+      "coords": "[-73,-69]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Sylvie Barbe pour Décrire brièvement la fugitive...\n\nAchetez ou fabriquez une \nEssence de Sylvesprit\n avec le métier alchimiste 180.\n\nPrévoyez les ressources suivantes pour l'\nEssence de Sylvesprit\n :\n\n4 \nVolve de Fistulor\n\n4 \nLamelle de Dramanite\n\n4 \nLamelle de Mérulette\n\n4 \nVolve de Fongeur\n\n20 \nEau calme\n\n4 \nÉcorce d'Abrazif\n\nAstuces :\n\n- Il faut parlez à Sylvie Barbe avant si vous fabriquez vous même l'\nEssence de Sylvesprit\n.\n\n- Sinon il faut que l'artisan ait fini la quête \nLes derniers d'entre nous\n.\n\nUne fois obtenue, retournez en [-73,-69] et passez à l'étape suivante.",
+      "checklist": [
+        "4 \nVolve de Fistulor",
+        "4 \nLamelle de Dramanite",
+        "4 \nLamelle de Mérulette",
+        "4 \nVolve de Fongeur",
+        "20 \nEau calme",
+        "4 \nÉcorce d'Abrazif"
+      ]
+    },
+    {
+      "order": 13,
+      "ganymedeStepNumber": 48,
+      "coords": "[-73,-69]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Effectuez le donjon \nAntre du Korriandre\n.\n\nAttention ne sortez pas à la fin !\n\nParlez à Kroa pour Suivre Kroa dans les profondeurs du temple mystifié.\n\nUne fois téléporté, parlez à la Disciple de la Fonge Noire.\n\nExaminez le champignon blanc ci-dessous :\n\nRecliquez dessus pour verser l'\nEssence de Sylvesprit\n.\n\nParlez à Korria.\n\nParlez à Cornelia Granpa pour finir la quête \nLes derniers d'entre nous\n.\n\nLa prochaine quête nécessite d'être niveau 180 pour être lancée.\n\nEnsuite allez en [4,-6]\n\nZaap du Château d'Amakna\n\n1 map en haut\n\n1 map à droite",
+      "checklist": [
+        "Zaap du Château d'Amakna",
+        "1 map en haut",
+        "1 map à droite"
+      ]
+    }
+  ]
+}

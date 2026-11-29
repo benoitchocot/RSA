@@ -248,9 +248,24 @@ Décision : approche pilote avant généralisation.
       Dorigami (voir entrée juste au-dessus) — à réconcilier quand on
       affichera les deux étapes de route côte à côte (éviter de refaire le
       donjon deux fois en vrai si c'est bien la même progression)
-- [ ] Généraliser aux ~29 guides restants (11/40 faits) — par vagues
+- [x] **Étape 29 complétée** : "Silvosse" (route id=29, quête "Les
+      derniers d'entre nous"), suite de `silvosse-step9/11.json` dans le
+      même guide `[GP86]` — étapes Ganymede 36 à 48 (13 micro-étapes).
+      Nouveau chevauchement repéré : l'étape 48 fait le donjon "Antre du
+      Korriandre", pourtant exclu ailleurs (note "Tout faire sauf
+      Kanigroula et Korriandre" de l'étape de route 15, zone Dofus
+      Turquoise) — contexte de quête différent, donc probablement pas un
+      vrai conflit, mais à vérifier
+- [ ] **Anomalie trouvée à corriger** : `silvosse-step11.json` (route
+      id=11) s'arrête à l'étape Ganymede 32, mais sa propre quête "L'art de
+      la langue de bois" ne se termine réellement qu'à l'étape 36 (donjon
+      Clairière du Chêne Mou inclus, étapes 33-36 manquantes). Le fichier
+      est donc incomplet de 4 micro-étapes — à corriger dans une tâche
+      dédiée avant de faire confiance à 100% à son contenu
+- [ ] Généraliser aux ~28 guides restants (12/40 faits) — par vagues
       sérialisées, sur plusieurs sessions. Rester attentif aux
-      chevauchements inter-guides (Damadrya, Demeure des Esprits...)
+      chevauchements inter-guides (Damadrya, Demeure des Esprits,
+      Korriandre...)
 
 Note usage : contenu Ganymede copié à usage strictement personnel/local
 (pas de republication), avec attribution conservée (auteur + lien source).
