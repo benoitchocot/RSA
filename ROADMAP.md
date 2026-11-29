@@ -460,7 +460,15 @@ Décision : approche pilote avant généralisation.
       Ganymede 59, 59 et 38 — bien après, dans la portion couverte par
       l'étape de route 38). Vérifié via recherche textuelle "finir la
       quête" sur les 62 étapes du guide avant de couper
-- [ ] Généraliser aux ~15 guides restants (25/40 faits) — par vagues
+- [x] **Étape 38 généralisée** : "Dofus Tacheté" (route id=38), suite
+      directe de `dofus-tachete-step19.json` dans le même guide `[GP68]`
+      — étapes Ganymede 34 à 62 (29 micro-étapes, fin du guide). Couvre
+      les 2 donjons attendus (Mémoire d'Orukam, Souvenir d'Imagiro) et
+      termine les 3 quêtes lancées à l'étape 19 ("Main dans la main" et
+      "Deux souffles, une inspiration" finissent toutes les deux à
+      l'étape Ganymede 59). Guide [GP68] Dofus Tacheté entièrement
+      généralisé (62/62 étapes couvertes entre les 2 fichiers)
+- [ ] Généraliser aux ~14 guides restants (27/40 faits) — par vagues
       sérialisées, sur plusieurs sessions. Rester attentif aux
       chevauchements inter-guides (Damadrya, Demeure des Esprits,
       Korriandre, Tour de Solar...) et au fait qu'une même quête/zone peut
