@@ -284,15 +284,26 @@ Décision : approche pilote avant généralisation.
       contenu GP33 (taper Kanigroula "en idole", une mécanique différente
       du donjon normal déjà exclu de step15) ET la fin de la quête
       "Chachyène de vie" qui appartient en fait à un guide totalement
-      différent (`GP39 Cania 3`, cf. étape de route 22 "La voyageuse
-      imprudente" qui partage cette même quête). Pas encore traité — à
-      rechercher spécifiquement avant de produire `dofus-turquoise-step23.json`
-      ou un éventuel fichier séparé pour Cania 3
-- [ ] Généraliser aux ~28 guides restants (12/40 faits) — par vagues
+      différent (`GP39 Cania 3`). **Résolu** : l'étape 23 n'a en fait AUCUN
+      contenu propre côté `[GP33]` Dofus Turquoise — "Il était une fois
+      dans l'ouest"/"La bénédiction de Foluk" dans ses `related_quests`
+      sont juste des rappels de prérequis déjà couverts par
+      `dofus-turquoise-step15.json`, et "Taper Kanigroula en idole
+      Turquoise" est une astuce tactique, pas du contenu séparé. Les
+      étapes 22 ET 23 viennent entièrement de **`[GP39] Cania 3 : La
+      voyageuse imprudente`** (https://ganymede-app.com/guides/736, auteur
+      Ganymede, 79 étapes) : étape 22 = Ganymede 1-18 (quêtes "L'accusé de
+      la réception" + "Les monstres aboient, la diligence casse"), étape
+      23 = Ganymede 19-50 (quête "Chachyène de vie", donjon Grotte de
+      Kanigroula inclus). Fichiers : `voyageuse-imprudente-step22.json` et
+      `voyageuse-imprudente-step23.json`
+- [ ] Généraliser aux ~26 guides restants (14/40 faits) — par vagues
       sérialisées, sur plusieurs sessions. Rester attentif aux
       chevauchements inter-guides (Damadrya, Demeure des Esprits,
       Korriandre...) et au fait qu'une même quête/zone peut être répartie
-      sur des étapes de route non contiguës
+      sur des étapes de route non contiguës — **toujours vérifier qu'une
+      quête "manquante" n'appartient pas à une étape de route PLUS LOIN
+      avant de l'ajouter quelque part**
 
 Note usage : contenu Ganymede copié à usage strictement personnel/local
 (pas de republication), avec attribution conservée (auteur + lien source).

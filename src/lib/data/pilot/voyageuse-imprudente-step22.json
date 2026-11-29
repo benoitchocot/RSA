@@ -1,0 +1,257 @@
+{
+  "routeStepId": 22,
+  "sourceGuides": [
+    {
+      "name": "[GP39] Cania 3 : La voyageuse imprudente",
+      "url": "https://ganymede-app.com/guides/736",
+      "author": "Ganymede"
+    }
+  ],
+  "microSteps": [
+    {
+      "order": 1,
+      "ganymedeStepNumber": 1,
+      "coords": null,
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "1\nÉtape 1\n\nNiveau minimum conseillé : 150+\n\nCe guide vise à vous faire réaliser le succès La voyageuse imprudente.\n\nVous y obtiendrez également le précieux compagnon \nSigne du Krosmoglob\n !\n\nIl consiste en 9 quêtes et 1 donjon :\n\nL'accusé de la réception\n\nLes monstres aboient, la diligence casse\n\nChachyène de vie\n (\nGrotte de Kanigroula\n)\n\nOù que les bêtes aillent\n\nNiera bien qui niera le dernier\n\nRemède miracle\n\nL'art triste\n\nUn mâle et fils\n\nBoulétisation",
+      "checklist": [
+        "L'accusé de la réception",
+        "Les monstres aboient, la diligence casse",
+        "Chachyène de vie (Grotte de Kanigroula)",
+        "Où que les bêtes aillent",
+        "Niera bien qui niera le dernier",
+        "Remède miracle",
+        "L'art triste",
+        "Un mâle et fils",
+        "Boulétisation"
+      ]
+    },
+    {
+      "order": 2,
+      "ganymedeStepNumber": 2,
+      "coords": "[4,-6]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "2\nÉtape 2\n\nVoici la liste des ressources nécessaires à la réalisation de ce guide :\n\nL'accusé de la réception\n :\n\n10x \nOreille percée du Fricochère\n\n4x \nBave du Kaskargo\n\n4x \nFeuille de Blop Multicolore Royal\n\nChachyène de vie\n :\n\n1x \nPain d'Incarnam\n\nUn mâle et fils\n :\n\n1x \nMijoté Récréatif\n\n1x \nEau Potable\n\n1x \nCouteau de Chasse\n\n1x \nLivre du Bwork Mage\n\nBoulétisation\n :\n\n10x \nOr\n\n10x \nArgent\n\n10x \nBauxite\n\nEnsuite allez en [4,-6]\n\nZaap du Château d'Amakna\n\n1 map à droite\n\n1 map en haut",
+      "checklist": [
+        "10x Oreille percée du Fricochère",
+        "4x Bave du Kaskargo",
+        "4x Feuille de Blop Multicolore Royal",
+        "1x Pain d'Incarnam",
+        "1x Mijoté Récréatif",
+        "1x Eau Potable",
+        "1x Couteau de Chasse",
+        "1x Livre du Bwork Mage",
+        "10x Or",
+        "10x Argent",
+        "10x Bauxite",
+        "Zaap du Château d'Amakna",
+        "1 map à droite",
+        "1 map en haut"
+      ]
+    },
+    {
+      "order": 3,
+      "ganymedeStepNumber": 3,
+      "coords": "[4,-6]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans le Château.\n\nPrenez 2 fois la porte en haut à gauche.\n\nParlez à la Sénéchale Dejah Kob et Remarquer qu'elle semble soucieuse pour lancer la quête \nL'accusé de la réception\n.\n\nEnsuite allez en [33,12]\n\nZaap de la Plage de la Tortue\n\n2 maps à gauche",
+      "checklist": [
+        "Zaap de la Plage de la Tortue",
+        "2 maps à gauche"
+      ]
+    },
+    {
+      "order": 4,
+      "ganymedeStepNumber": 4,
+      "coords": "[33,12]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez au Grokoko Colérique pour lancer un combat réalisable en groupe.\n\nEnsuite allez en [32,11]\n\n1 map en haut\n\n1 map à gauche",
+      "checklist": [
+        "1 map en haut",
+        "1 map à gauche"
+      ]
+    },
+    {
+      "order": 5,
+      "ganymedeStepNumber": 5,
+      "coords": "[32,11]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez au Grokoko Fuyard pour lancer un combat réalisable en groupe.\n\nEnsuite allez en [32,9]\n\n2 maps en haut",
+      "checklist": [
+        "2 maps en haut"
+      ]
+    },
+    {
+      "order": 6,
+      "ganymedeStepNumber": 6,
+      "coords": "[32,9]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez au Grokoko Peureux pour lancer un combat réalisable en groupe.\n\nVérifiez que vous avez les ressources suivantes :\n\n4 \nBave du Kaskargo\n\n4 \nFeuille de Blop Multicolore Royal\n\n10 \nOreille percée du Fricochère\n\nEnsuite allez en [4,-6]\n\nZaap du Château d'Amakna\n\n1 map à droite\n\n1 map en haut",
+      "checklist": [
+        "4 Bave du Kaskargo",
+        "4 Feuille de Blop Multicolore Royal",
+        "10 Oreille percée du Fricochère",
+        "Zaap du Château d'Amakna",
+        "1 map à droite",
+        "1 map en haut"
+      ]
+    },
+    {
+      "order": 7,
+      "ganymedeStepNumber": 7,
+      "coords": "[4,-6]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans le Château.\n\nPrenez 2 fois la porte en haut à gauche.\n\nPrenez l'étoile à gauche.\n\nParlez à Gusta Lavôtre pour Décliner et lui remettre les ingrédients.\n\nSortez de la pièce.\n\nParlez à la Sénéchale Dehah Kob pour Annoncer que vous avez livré les ingrédients à la cuisinière.\n\nPrenez la porte à droite.\n\nParlez au Roi Allister.\n\nPuis parlez à l'Ambassadeur Markofiel.\n\nEnfin parlez à la Sénéchale Dejah Kob.\n\nUne fois téléporté, parlez à Lokuste et Se montrer méfiant et refuser pour lancer un combat seul.\n\nUne fois le combat remporté, allez en [4,-6]\n\nSortez de la prison\n\n2 maps à gauche\n\n1 map en haut",
+      "checklist": [
+        "Sortez de la prison",
+        "2 maps à gauche",
+        "1 map en haut"
+      ]
+    },
+    {
+      "order": 8,
+      "ganymedeStepNumber": 8,
+      "coords": "[4,-6]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans le Château.\n\nPrenez 2 fois la porte en haut à gauche.\n\nParlez à la Sénéchale Dehah Kob pour Dire que vous avez été attaqué par Lokuste.\n\nEnsuite allez en [8,-2]\n\nZaap du Port de Madrestam\n\n2 maps en bas\n\n1 map à droite",
+      "checklist": [
+        "Zaap du Port de Madrestam",
+        "2 maps en bas",
+        "1 map à droite"
+      ]
+    },
+    {
+      "order": 9,
+      "ganymedeStepNumber": 9,
+      "coords": "[8,-2]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Tibière pour lancer un combat réalisable en groupe.\n\nUne fois fini, reparlez lui pour Lui ordonner de vous accompagner au château afin qu'il rende des comptes.\n\nEnsuite allez en [4,-6]\n\nZaap du Château d'Amakna\n\n1 map à droite\n\n1 map en haut",
+      "checklist": [
+        "Zaap du Château d'Amakna",
+        "1 map à droite",
+        "1 map en haut"
+      ]
+    },
+    {
+      "order": 10,
+      "ganymedeStepNumber": 10,
+      "coords": "[4,-6]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans le Château.\n\nPrenez 2 fois la porte en haut à gauche.\n\nParlez à la Sénéchale Dehah Kob et Annoncer que le responsable... pour finir la quête \nL'accusé de la réception\n.\n\nContinuez de lui parler et Aller voir Gusta pour lancer la quête \nLes monstres aboient, la diligence casse\n.\n\nPrenez l'étoile à gauche.\n\nParlez à Gusta Lavôtre pour L'interroger à propos de son cousin.\n\nEnsuite allez en [-31,-52]\n\nZaap de Bonta\n\nZaapi vers l'Atelier des paysans",
+      "checklist": [
+        "Zaap de Bonta",
+        "Zaapi vers l'Atelier des paysans"
+      ]
+    },
+    {
+      "order": 11,
+      "ganymedeStepNumber": 11,
+      "coords": "[-31,-52]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans l'Atelier des paysans.\n\nParlez à Angelo Bolle.\n\nEnsuite allez en [-21,-58]\n\nSortez\n\nZaapi vers l'Atelier des bûcherons\n\nPéniche vers le cimetière\n\n3 maps à droite\n\n1 map en haut",
+      "checklist": [
+        "Sortez",
+        "Zaapi vers l'Atelier des bûcherons",
+        "Péniche vers le cimetière",
+        "3 maps à droite",
+        "1 map en haut"
+      ]
+    },
+    {
+      "order": 12,
+      "ganymedeStepNumber": 12,
+      "coords": "[-21,-58]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Sellia Renuf.\n\nAstuce :\n\n- Si vous avez fait la quête de la diligence (\nShushu et Lulu\n), parlez au Cocher astrubien pour Voyager en direction de la ville d'Astrub cela vous évite de faire le chemin plus bas.\n\nEnsuite allez en [0,-18]\n\nZaap de la Cité d'Astrub\n\n5 maps à gauche",
+      "checklist": [
+        "Zaap de la Cité d'Astrub",
+        "5 maps à gauche"
+      ]
+    },
+    {
+      "order": 13,
+      "ganymedeStepNumber": 13,
+      "coords": "[0,-18]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Hassen Cehef pour Lui dire que vous êtes à la recherche d'un passager venant de Bonta.\n\nEnsuite allez en [-15,-44]\n\nZaap des Plaines Rocheuses\n\n3 maps en bas\n\n2 maps à droite",
+      "checklist": [
+        "Zaap des Plaines Rocheuses",
+        "3 maps en bas",
+        "2 maps à droite"
+      ]
+    },
+    {
+      "order": 14,
+      "ganymedeStepNumber": 14,
+      "coords": "[-15,-44]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Cliquez sur la Diligence détruite.\n\nEnsuite allez en [-15,-42]\n\n2 maps en bas",
+      "checklist": [
+        "2 maps en bas"
+      ]
+    },
+    {
+      "order": 15,
+      "ganymedeStepNumber": 15,
+      "coords": "[-15,-42]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez au Blop Esseulé pour lancer un combat réalisable en groupe.\n\nPuis parlez à la Bontarienne en détresse pour Accepter de l'escorter jusqu'à la cité blanche.\n\nEnsuite allez en [-29,-53]\n\nZaap de Bonta\n\nZaapi vers l'Atelier des alchimistes\n\n1 map en bas",
+      "checklist": [
+        "Zaap de Bonta",
+        "Zaapi vers l'Atelier des alchimistes",
+        "1 map en bas"
+      ]
+    },
+    {
+      "order": 16,
+      "ganymedeStepNumber": 16,
+      "coords": "[-29,-53]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "La quête \nLes monstres aboient, la diligence casse\n se met à jour en entrant sur la carte.\n\nEnsuite allez en [-20,-20]\n\nZaap des Routes Rocailleuses",
+      "checklist": [
+        "Zaap des Routes Rocailleuses"
+      ]
+    },
+    {
+      "order": 17,
+      "ganymedeStepNumber": 17,
+      "coords": "[-20,-20]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Allez drop 1 \nKanigrou Peureux\n à 100% sur les \nKanigrou\n dans la zone Routes Rocailleuses.\n\nEnsuite allez en [-9,-49]\n\nZaap des Plaines Rocheuses\n\n8 maps à droite\n\n2 maps en haut",
+      "checklist": [
+        "Zaap des Plaines Rocheuses",
+        "8 maps à droite",
+        "2 maps en haut"
+      ]
+    },
+    {
+      "order": 18,
+      "ganymedeStepNumber": 18,
+      "coords": "[-9,-49]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez au Chef Krokouto pour lancer un combat réalisable en groupe.\n\nUne fois le combat remporté, reparlez lui pour finir la quête \nLes monstres aboient, la diligence casse\n.\n\nContinuez de lui parler pour lancer la quête \nChachyène de vie\n.\n\nEnsuite allez en [-6,-53]\n\n3 maps à droite\n\n4 maps en haut",
+      "checklist": [
+        "3 maps à droite",
+        "4 maps en haut"
+      ]
+    }
+  ]
+}

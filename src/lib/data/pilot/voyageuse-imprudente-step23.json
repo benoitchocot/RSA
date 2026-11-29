@@ -1,0 +1,394 @@
+{
+  "routeStepId": 23,
+  "sourceGuides": [
+    {
+      "name": "[GP39] Cania 3 : La voyageuse imprudente",
+      "url": "https://ganymede-app.com/guides/736",
+      "author": "Ganymede"
+    }
+  ],
+  "microSteps": [
+    {
+      "order": 1,
+      "ganymedeStepNumber": 19,
+      "coords": "[-6,-53]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Lalat pour lancer la quête \nOù que les bêtes aillent\n.\n\nEnsuite allez en [-3,-52]\n\n2 maps à droite\n\n1 map en bas\n\n1 map à droite",
+      "checklist": [
+        "2 maps à droite",
+        "1 map en bas",
+        "1 map à droite"
+      ]
+    },
+    {
+      "order": 2,
+      "ganymedeStepNumber": 20,
+      "coords": "[-3,-52]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la maison.\n\nParlez à Edgar Naque pour lancer la quête \nRemède miracle\n.\n\nEnsuite allez en [-3,-53]\n\nSortez\n\n1 map en haut",
+      "checklist": [
+        "Sortez",
+        "1 map en haut"
+      ]
+    },
+    {
+      "order": 3,
+      "ganymedeStepNumber": 21,
+      "coords": "[-3,-53]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à l'Esclave Réactionnaire pour Compatir à sa douleur tout en récupérant son mucus nasal.\n\nEnsuite allez en [-3,-52]\n\n1 map en bas",
+      "checklist": [
+        "1 map en bas"
+      ]
+    },
+    {
+      "order": 4,
+      "ganymedeStepNumber": 22,
+      "coords": "[-3,-52]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à l'Esclave Épuisé, un combat réalisable en groupe peut se lancer.\n\nSi vous avez eu un combat, reparlez lui.\n\nEnsuite allez en [-4,-52]\n\n1 map à gauche",
+      "checklist": [
+        "1 map à gauche"
+      ]
+    },
+    {
+      "order": 5,
+      "ganymedeStepNumber": 23,
+      "coords": "[-4,-52]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à l'Esclave Grincheux, un combat réalisable en groupe peut se lancer.\n\nSi vous avez eu un combat, reparlez lui.\n\nEnsuite allez en [-4,-53]\n\n1 map en haut",
+      "checklist": [
+        "1 map en haut"
+      ]
+    },
+    {
+      "order": 6,
+      "ganymedeStepNumber": 24,
+      "coords": "[-4,-53]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à l'Esclave Revancharde, un combat réalisable en groupe peut se lancer.\n\nSi vous avez eu un combat, reparlez lui.\n\nEnsuite allez en [-5,-53]\n\n1 map à gauche",
+      "checklist": [
+        "1 map à gauche"
+      ]
+    },
+    {
+      "order": 7,
+      "ganymedeStepNumber": 25,
+      "coords": "[-5,-53]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à l'Esclave Affamée pour donner le \nPain d'Incarnam\n, un combat réalisable en groupe peut se lancer.\n\nSi vous avez eu un combat, reparlez lui.\n\nEnsuite allez en [-3,-53]\n\n1 map à droite\n\n1 map en bas\n\n1 map à droite\n\n1 map en haut",
+      "checklist": [
+        "1 map à droite",
+        "1 map en bas",
+        "1 map à droite",
+        "1 map en haut"
+      ]
+    },
+    {
+      "order": 8,
+      "ganymedeStepNumber": 26,
+      "coords": "[-3,-53]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Protel.\n\nEnsuite allez en [-15,-53]\n\nZaap des Plaines rocheuses\n\n2 maps à droite\n\n6 maps en haut",
+      "checklist": [
+        "Zaap des Plaines rocheuses",
+        "2 maps à droite",
+        "6 maps en haut"
+      ]
+    },
+    {
+      "order": 9,
+      "ganymedeStepNumber": 27,
+      "coords": "[-15,-53]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "La quête \nOù que les bêtes aillent\n se met à jour en entrant sur la carte.\n\nEnsuite allez en [-12,-53]\n\n3 maps à droite",
+      "checklist": [
+        "3 maps à droite"
+      ]
+    },
+    {
+      "order": 10,
+      "ganymedeStepNumber": 28,
+      "coords": "[-12,-53]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "La quête \nOù que les bêtes aillent\n se met à jour en entrant sur la carte.\n\nEnsuite allez en [-12,-55]\n\n2 maps en haut",
+      "checklist": [
+        "2 maps en haut"
+      ]
+    },
+    {
+      "order": 11,
+      "ganymedeStepNumber": 29,
+      "coords": "[-12,-55]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "La quête \nOù que les bêtes aillent\n se met à jour en entrant sur la carte.\n\nEnsuite allez en [-9,-55]\n\n3 maps à droite",
+      "checklist": [
+        "3 maps à droite"
+      ]
+    },
+    {
+      "order": 12,
+      "ganymedeStepNumber": 30,
+      "coords": "[-9,-55]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "La quête \nOù que les bêtes aillent\n se met à jour en entrant sur la carte.\n\nEnsuite allez en [-9,-56]\n\n1 map en haut",
+      "checklist": [
+        "1 map en haut"
+      ]
+    },
+    {
+      "order": 13,
+      "ganymedeStepNumber": 31,
+      "coords": "[-9,-56]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "La quête \nOù que les bêtes aillent\n se met à jour en entrant sur la carte.\n\nEnsuite allez en [-7,-56]\n\n2 maps à droite",
+      "checklist": [
+        "2 maps à droite"
+      ]
+    },
+    {
+      "order": 14,
+      "ganymedeStepNumber": 32,
+      "coords": "[-7,-56]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "La quête \nOù que les bêtes aillent\n se met à jour en entrant sur la carte.\n\nEnsuite allez en [-7,-59]\n\n3 maps en haut",
+      "checklist": [
+        "3 maps en haut"
+      ]
+    },
+    {
+      "order": 15,
+      "ganymedeStepNumber": 33,
+      "coords": "[-7,-59]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Cliquez sur les rondins de bois en haut à droite.\n\nCliquez ensuite sur le chariot à la bâche rouge.\n\nParlez au Panthègros surpris pour lancer un combat réalisable en groupe.\n\nEnsuite allez en [-6,-59]\n\nSortez\n\n1 map à droite",
+      "checklist": [
+        "Sortez",
+        "1 map à droite"
+      ]
+    },
+    {
+      "order": 16,
+      "ganymedeStepNumber": 34,
+      "coords": "[-6,-59]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "La quête \nOù que les bêtes aillent\n se met à jour en entrant sur la carte.\n\nEnsuite allez en [-6,-60]\n\n1 map en haut",
+      "checklist": [
+        "1 map en haut"
+      ]
+    },
+    {
+      "order": 17,
+      "ganymedeStepNumber": 35,
+      "coords": "[-6,-60]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Félybrêle pour lancer un combat réalisable en groupe.\n\nAstuce :\n\n- Vous affrontez 4 monstres de la zone Dents de Pierre.\n\nUne fois le combat remporté, reparlez à Félybrêle pour finir la quête \nOù que les bêtes aillent\n.\n\nContinez de lui parler pour lancer la quête \nNiera bien qui niera le dernier\n.\n\nEnsuite allez en [-2,-57]\n\n3 maps en bas\n\n4 maps à droite",
+      "checklist": [
+        "3 maps en bas",
+        "4 maps à droite"
+      ]
+    },
+    {
+      "order": 18,
+      "ganymedeStepNumber": 36,
+      "coords": "[-2,-57]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la maison.\n\nParlez à Ripley Scott et répondez :\n\nSi votre personnage est un homme : Mortsono.\n\nSi votre personnage est une femme : Mortosno.\n\nDouble cliquez sur l'\nÉchantillon de concoction\n dans vos objets de quête pour lancer un combat réalisable en groupe.\n\nUne fois le combat remporté, reparlez à Ripley Scott.\n\nDouble cliquez sur l'\nÉchantillon test de concoction\n dans vos objets de quête.\n\nReparlez à Ripley Scott.\n\nEnsuite allez en [-4,-56]\n\nSortez\n\n1 map en bas\n\n2 maps à gauche",
+      "checklist": [
+        "Si votre personnage est un homme : Mortsono.",
+        "Si votre personnage est une femme : Mortosno.",
+        "Sortez",
+        "1 map en bas",
+        "2 maps à gauche"
+      ]
+    },
+    {
+      "order": 19,
+      "ganymedeStepNumber": 37,
+      "coords": "[-4,-56]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à la Larve de Miteterre.\n\nAstuce :\n\n- En parlant à la Larve de Miteterre vous pouvez subir un malus dans vos altérations.\n\nEnsuite allez en [-3,-56]\n\n1 map à droite",
+      "checklist": [
+        "1 map à droite"
+      ]
+    },
+    {
+      "order": 20,
+      "ganymedeStepNumber": 38,
+      "coords": "[-3,-56]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à la Larve de Miteterre.\n\nEnsuite allez en [-3,-55]\n\n1 map en bas",
+      "checklist": [
+        "1 map en bas"
+      ]
+    },
+    {
+      "order": 21,
+      "ganymedeStepNumber": 39,
+      "coords": "[-3,-55]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à la Larve de Miteterre.\n\nEnsuite allez en [-6,-53]\n\n3 maps à gauche\n\n2 maps en bas",
+      "checklist": [
+        "3 maps à gauche",
+        "2 maps en bas"
+      ]
+    },
+    {
+      "order": 22,
+      "ganymedeStepNumber": 40,
+      "coords": "[-6,-53]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Linter Prette.\n\nPuis parlez à Lalat.\n\nEnfin reparlez à Linter Prette pour obtenir \nLinter Prette\n en personnage suiveur.\n\nEnsuite allez en [-3,-52]\n\n2 maps à droite\n\n1 map en bas\n\n1 map à droite",
+      "checklist": [
+        "2 maps à droite",
+        "1 map en bas",
+        "1 map à droite"
+      ]
+    },
+    {
+      "order": 23,
+      "ganymedeStepNumber": 41,
+      "coords": "[-3,-52]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la maison.\n\nParlez à Edgar Naque pour finir la quête \nRemède miracle\n.\n\nReparlez lui et Demander des nouvelles d'Émidaphat Soum pour lancer la quête \nL'art triste\n.\n\nEnsuite allez en [-1,-51]\n\nSortez\n\n1 map en bas\n\n2 maps à droite",
+      "checklist": [
+        "Sortez",
+        "1 map en bas",
+        "2 maps à droite"
+      ]
+    },
+    {
+      "order": 24,
+      "ganymedeStepNumber": 42,
+      "coords": "[-1,-51]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à la Larve de Miteterre.\n\nEnsuite allez en [0,-51]\n\n1 map à droite",
+      "checklist": [
+        "1 map à droite"
+      ]
+    },
+    {
+      "order": 25,
+      "ganymedeStepNumber": 43,
+      "coords": "[0,-51]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à la Larve de Miteterre.\n\nEnsuite allez en [0,-50]\n\n1 map en bas",
+      "checklist": [
+        "1 map en bas"
+      ]
+    },
+    {
+      "order": 26,
+      "ganymedeStepNumber": 44,
+      "coords": "[0,-50]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à la Larve de Miteterre.\n\nEnsuite allez en [4,-53]\n\n2 maps en haut\n\n3 maps à droite\n\n1 map en haut\n\n1 map à droite",
+      "checklist": [
+        "2 maps en haut",
+        "3 maps à droite",
+        "1 map en haut",
+        "1 map à droite"
+      ]
+    },
+    {
+      "order": 27,
+      "ganymedeStepNumber": 45,
+      "coords": "[4,-53]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Cliquez sur le bout de bois sur la plage.\n\nEnsuite allez en [3,-55]\n\n1 map à gauche\n\n2 maps en haut",
+      "checklist": [
+        "1 map à gauche",
+        "2 maps en haut"
+      ]
+    },
+    {
+      "order": 28,
+      "ganymedeStepNumber": 46,
+      "coords": "[3,-55]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Cliquez sur la toile derrière la maison.\n\nEnsuite allez en [-3,-53]\n\nZaap du Village des Kanigs\n\n3 maps en bas\n\n3 maps à gauche",
+      "checklist": [
+        "Zaap du Village des Kanigs",
+        "3 maps en bas",
+        "3 maps à gauche"
+      ]
+    },
+    {
+      "order": 29,
+      "ganymedeStepNumber": 47,
+      "coords": "[-3,-53]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Protel.\n\nEnsuite allez en [-3,-52]\n\n1 map en bas",
+      "checklist": [
+        "1 map en bas"
+      ]
+    },
+    {
+      "order": 30,
+      "ganymedeStepNumber": 48,
+      "coords": "[-3,-52]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Cliquez sur la pelle plantée entre deux rochers à droite du gobelin.\n\nEnsuite allez en [-4,-52]\n\n1 map à gauche",
+      "checklist": [
+        "1 map à gauche"
+      ]
+    },
+    {
+      "order": 31,
+      "ganymedeStepNumber": 49,
+      "coords": "[-4,-52]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Cliquez sur le panneau.\n\nPuis cliquez sur le kanig à sa droite.\n\nEnsuite allez en [-5,-54]\n\n1 map en haut\n\n1 map à gauche\n\n1 map en haut",
+      "checklist": [
+        "1 map en haut",
+        "1 map à gauche",
+        "1 map en haut"
+      ]
+    },
+    {
+      "order": 32,
+      "ganymedeStepNumber": 50,
+      "coords": "[-5,-54]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la maison.\n\nCliquez sur le squelette accroché à la toile de cordes.\n\nEffectuez le donjon \nGrotte de Kanigroula\n.\n\nAttention ne sortez pas à la fin !\n\nParlez à Kanigroula pour Répondre que ses insultes n'effaceront pas sa défaite.\n\nSortez de la maison.\n\nParlez à Hulos Spek pour finir la quête \nChachyène de vie\n.\n\nSi \nLinter Prette\n ne vous suit plus, reprenez la en [-6,-53].\n\nEnsuite allez en [-2,-57]\n\n1 map en bas\n\n1 map à gauche\n\n4 maps en haut\n\n4 maps à droite",
+      "checklist": [
+        "1 map en bas",
+        "1 map à gauche",
+        "4 maps en haut",
+        "4 maps à droite"
+      ]
+    }
+  ]
+}
