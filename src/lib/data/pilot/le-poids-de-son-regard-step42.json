@@ -1,0 +1,69 @@
+{
+  "routeStepId": 42,
+  "sourceGuides": [
+    {
+      "name": "[GP79] Aurore Pourpre",
+      "url": "https://ganymede-app.com/guides/2026",
+      "author": "Ganymede"
+    }
+  ],
+  "microSteps": [
+    {
+      "order": 1,
+      "ganymedeStepNumber": 1,
+      "coords": null,
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Ce guide couvre l'obtention du succès : Démons et merveilles qui correspond au 100% de la zone Cauchemar des Ravageurs.\n\nIl est nécessaire d'avoir fait la quête \nLa loi du plus faible\n dans le guide \n[GP72] ATOLL DES POSSEDES.\n\nSi vous avez fait le guide \n[GP80] DOFUS DU CAUCHEMAR, allez en [-36,-60] puis à l'\nEtape 5.\n\nSinon continuez à l'étape suivante.\n\nEnsuite allez en [41,-56] dans la zone Atoll des Possédés.",
+      "checklist": []
+    },
+    {
+      "order": 2,
+      "ganymedeStepNumber": 2,
+      "coords": "[41,-56]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez au Gardien du Pandamonium et suivez les lignes de dialogues suivantes :\n\nÉvoquer le cauchemar qui attise l’éternel conflit entre Bonta et Brâkmar.\n\nOpiner du chef sans révéler que vous avez trouvé les six Dofus.\n\nRassembler votre courage et partir en quête d'un rêve d'harmonie.\n\nCe qui lance la quête \nLe poids de son regard\n.\n\nAllez drop un \nRêve d'harmonie\n à 100% dans les Songes Infinis dès la difficulté Rêve III.\n\nEnsuite passez à l'étape suivante.",
+      "checklist": [
+        "Évoquer le cauchemar qui attise l'éternel conflit entre Bonta et Brâkmar.",
+        "Opiner du chef sans révéler que vous avez trouvé les six Dofus.",
+        "Rassembler votre courage et partir en quête d'un rêve d'harmonie."
+      ]
+    },
+    {
+      "order": 3,
+      "ganymedeStepNumber": 3,
+      "coords": null,
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Il faut placer les 12 classes principales sur les 12 cercles du pentacle en [43,-59]\n\nIl existe 2 possibilités :\n\n1/ Il faut rassembler 12 joueurs avec 12 classes précises en [43,-59].\n\nLes classes sont : Pandawa, Crâ, Enutrof, Xélor, Osamodas, Eniripsa, Sacrieur, Iop, Sram, Féca, Sadida et Ecaflip.\n\nPlacez les sur les 12 cercles du pentacle.\n\nAstuce :\n\n- Le cercle où la classe doit se placer est le seul auquel elle aura accès.\n\n2/ Payez 10 000 kamas à 12 PNJ pour qu'ils se placent sur ce même pentacle.\n\nAstuces :\n\n- Vous pouvez faire un mix entre joueur et PNJ pour éviter de payer 120 000 kamas.\n\n- Choisissez la ligne de dialogue S'acquitter de la somme... pour payer les 10 000 kamas.\n\nVous trouverez la position des PNJ ci-dessous :\n\n[40,-56] : Aventurière Pandawa.\n\n[39,-55] : Aventurière Crâ.\n\n[42,-57] : Aventurière Enutrof.\n\n[43,-56] : Aventurière Xélor.\n\n[43,-55] : Aventurier Osamodas.\n\n[42,-54] : Aventurière Eniripsa.\n\n[43,-54] : Aventurier Sacrieur.\n\n[42,-53] : Aventurier Iop.\n\n[41,-53] : Aventurier Sram.\n\n[40,-53] : Aventurière Féca.\n\n[41,-59] : Aventurier Sadida.\n\n[42,-58] : Aventurier Ecaflip.\n\nEnsuite allez en [43,-59] et passez à l'étape suivante.",
+      "checklist": [
+        "[40,-56] : Aventurière Pandawa.",
+        "[39,-55] : Aventurière Crâ.",
+        "[42,-57] : Aventurière Enutrof.",
+        "[43,-56] : Aventurière Xélor.",
+        "[43,-55] : Aventurier Osamodas.",
+        "[42,-54] : Aventurière Eniripsa.",
+        "[43,-54] : Aventurier Sacrieur.",
+        "[42,-53] : Aventurier Iop.",
+        "[41,-53] : Aventurier Sram.",
+        "[40,-53] : Aventurière Féca.",
+        "[41,-59] : Aventurier Sadida.",
+        "[42,-58] : Aventurier Ecaflip."
+      ]
+    },
+    {
+      "order": 4,
+      "ganymedeStepNumber": 4,
+      "coords": "[43,-59]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Vérifiez que vous avez le \nRêve d'harmonie\n.\n\nCliquez sur le profond puit à droite.\n\nUne fois les 12 classes sur le pentacle, cliquez 2 fois sur la Statue du Ch'Tyx pour Croiser le regard du Ch'Tyx.\n\nUne fois téléporté, la quête \nLe poids de son regard\n se termine.\n\nAstuce :\n\n- Dorénavant cliquez sur la Statue du Ch'Tyx pour accéder à la zone Cauchemar des Ravageurs.\n\nEnsuite allez en [-36,-60]\n\nZaap de Bonta\n\nZaapi vers l'Hôtel de vente des cosmétiques\n\n1 map à gauche",
+      "checklist": [
+        "Zaap de Bonta",
+        "Zaapi vers l'Hôtel de vente des cosmétiques",
+        "1 map à gauche"
+      ]
+    }
+  ]
+}

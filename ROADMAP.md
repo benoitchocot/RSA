@@ -312,7 +312,14 @@ Décision : approche pilote avant généralisation.
       traitée jusqu'ici — vraisemblablement fait plus tard via le guide
       Dofus Ébène (cf. indice de l'étape 24 : reprise possible à l'étape 89
       de `[GP61] Dofus Ebène`). À vérifier quand cette zone sera traitée
-- [ ] Généraliser aux ~24 guides restants (16/40 faits) — par vagues
+- [x] **Étape 42 généralisée** : "Le poids de son regard" (route id=42,
+      guide `[GP79] Aurore Pourpre`, https://ganymede-app.com/guides/2026,
+      auteur Ganymede, 4 micro-étapes = Ganymede 1-4). La quête "Prise de
+      conscience" mentionnée dans la note de route n'est PAS couverte ici
+      (lance une quête différente "Ancré dans nos âmes" dès l'étape 5) —
+      elle appartient probablement à l'étape de route 44 qui la liste
+      explicitement comme à finir
+- [ ] Généraliser aux ~23 guides restants (17/40 faits) — par vagues
       sérialisées, sur plusieurs sessions. Rester attentif aux
       chevauchements inter-guides (Damadrya, Demeure des Esprits,
       Korriandre...) et au fait qu'une même quête/zone peut être répartie
