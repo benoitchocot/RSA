@@ -607,8 +607,24 @@ Décision : approche pilote avant généralisation.
       corne") — il faudra probablement y retourner une 2e fois pour cette
       quête Bonta, dans une étape de route ultérieure pas encore
       généralisée (route 24 vraisemblablement)
-- [ ] Généraliser aux ~10 guides restants (33/40 faits, Bonta id=3/7/12/21
-      terminés — reste id=24/35/47,
+- [x] **Étape 24 généralisée** : Alignement Bonta (route id=24, 17 quêtes).
+      199 micro-étapes, guide `[GP9]` étapes 387 à 604 (avec 3 embranchements
+      d'ordre : choix "Œil Attentif" suivi en cohérence avec les routes 7/12
+      — étapes 508-513 "Cœur Vaillant" et 525-533 "Esprit Salvateur" sautées
+      ; et 4 choix narratifs "empoisonné Rimaraf" suivis en cohérence avec
+      le choix déjà fait à l'étape 114 de la route 7 — étapes alternatives
+      554, 559, 571, 576 sautées). **Checklist laissée à `[]`** (texte
+      complet capturé et vérifié, mais pas la checklist détaillée, pour
+      sécuriser le fichier plus vite après une coupure de quota).
+      Chevauchement Korriandre élucidé : la note "s'arrêter devant le
+      Korriandre" (routes 15/21) concernait le donjon Antre du Korriandre
+      en tant que donjon COMPLET (boss final) ; la route 24 n'en fait
+      qu'une visite légère de l'entrée (1 combat solo, récupération d'un
+      objet, sans aller jusqu'au bout) pour la quête "Gelé à pierre fendre"
+      — ce n'est donc pas une contradiction, juste un niveau de profondeur
+      différent dans le même donjon
+- [ ] Généraliser aux ~9 guides restants (34/40 faits, Bonta id=3/7/12/24
+      terminés — reste id=35/47,
       Frigost id=4, Necronyx id=33, Pandala 3, Ivoire, et la fin de route
       57/58) — par vagues sérialisées, sur plusieurs sessions. Rester
       attentif aux chevauchements inter-guides (Damadrya, Demeure des
