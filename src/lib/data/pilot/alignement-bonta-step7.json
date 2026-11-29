@@ -1,0 +1,1128 @@
+{
+  "routeStepId": 7,
+  "sourceGuides": [
+    {
+      "name": "[GP9] Alignement Bontarien",
+      "url": "https://ganymede-app.com/guides/516",
+      "author": "Ganymede"
+    }
+  ],
+  "microSteps": [
+    {
+      "order": 1,
+      "ganymedeStepNumber": 5,
+      "coords": "[-29,-59]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "5\nÉtape 5 [-29,-59]\n\nEntrez dans la Taverne de la Bagrutte.\n\nParlez à Dame Cloude.\n\nEnsuite allez en [-32,-57]\n\nRessortez\n\n1 map à gauche\n\nZaapi vers la Milice",
+      "checklist": []
+    },
+    {
+      "order": 2,
+      "ganymedeStepNumber": 6,
+      "coords": "[-32,-57]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "6\nÉtape 6 [-32,-57]\n\nParlez à Amayiro pour finir la quête\nLa serveuse Dame Cloude\n.\n\nContinuez de lui parler pour lancer la quête\nDu pain pour les braves\n.\n\nReparlez lui pour donner 20\nFougasse\n et finir la quête\nDu pain pour les braves\n.\n\nReparlez lui pour lancer la quête\nNed le dentiste\n.\n\nEnsuite allez en [-23,-57]\n\nZaapi vers l'Atelier des bûcherons\n\nPéniche vers le Cimetière\n\n1 map à droite",
+      "checklist": []
+    },
+    {
+      "order": 3,
+      "ganymedeStepNumber": 7,
+      "coords": "[-23,-57]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "7\nÉtape 7 [-23,-57]\n\nAllez drop 32\nDent de Chafer\n à 100% sur les chafers de la zone Cimetière des Héros.\n\nAttention ! Il faut en drop exactement 32, pas une de plus.\n\nAstuce :\n\n- Vous pouvez aussi en drop dans le donjon\nDonjon des Squelettes\n.\n\nEnsuite allez en [-30,-52]\n\nZaap de Bonta\n\nZaapi vers l'Atelier des chasseurs",
+      "checklist": []
+    },
+    {
+      "order": 4,
+      "ganymedeStepNumber": 8,
+      "coords": "[-30,-52]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "8\nÉtape 8 [-30,-52]\n\nParlez à Ned Etsith pour finir la quête\nNed le dentiste\n.\n\nEnsuite allez en [-32,-57]\n\nZaapi vers la Milice",
+      "checklist": []
+    },
+    {
+      "order": 5,
+      "ganymedeStepNumber": 9,
+      "coords": "[-32,-57]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "9\nÉtape 9 [-32,-57]\n\nParlez à Amayiro pour lancer la quête\nEntraînement avec Torche\n.\n\nEnsuite allez en [-29,-59]\n\nZaapi vers l'Hôtel de vente des créatures\n\n1 map à droite",
+      "checklist": []
+    },
+    {
+      "order": 6,
+      "ganymedeStepNumber": 10,
+      "coords": "[-29,-59]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "10\nÉtape 10 [-29,-59]\n\nEntrez dans la Taverne de la Bagrutte.\n\nParlez à Torche pour lancer un combat seul.\n\nEnsuite allez en [-32,-57]\n\nRessortez\n\n1 map à gauche\n\nZaapi vers la Milice",
+      "checklist": []
+    },
+    {
+      "order": 7,
+      "ganymedeStepNumber": 11,
+      "coords": "[-32,-57]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "11\nÉtape 11 [-32,-57]\n\nParlez à Amayiro pour finir la quête\nEntraînement avec Torche\n.\n\nReparlez lui pour lancer la quête\nCartes spéciales d'Amayiro\n.\n\nEnsuite allez en [-35,-56]\n\nZaapi vers l'Atelier des pêcheurs\n\n2 maps en haut\n\n1 map à gauche",
+      "checklist": []
+    },
+    {
+      "order": 8,
+      "ganymedeStepNumber": 12,
+      "coords": "[-35,-56]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "12\nÉtape 12 [-35,-56]\n\nEntrez dans la Taverne du Feubuk.\n\nParlez à Nek Feubuk pour obtenir une\nCarte spéciale\n.\n\nAchetez lui 1\nBière du Feubuk\n.\n\nEnsuite allez en [-32,-57]\n\nRessortez\n\n1 map à droite\n\n2 maps en bas\n\nZaapi vers la Milice",
+      "checklist": []
+    },
+    {
+      "order": 9,
+      "ganymedeStepNumber": 13,
+      "coords": "[-32,-57]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "13\nÉtape 13 [-32,-57]\n\nParlez à Amayiro pour finir la quête\nCartes spéciales d'Amayiro\n.\n\nReparlez lui pour lancer la quête\nÀ vol d'oiseau\n.\n\nEnsuite allez en [-36,-60]\n\nZaapi vers l'Hôtel de vente des cosmétiques\n\n1 map à gauche",
+      "checklist": []
+    },
+    {
+      "order": 10,
+      "ganymedeStepNumber": 14,
+      "coords": "[-36,-60]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "14\nÉtape 14 [-36,-60]\n\nParlez au Corbac égaré pour lancer un combat faisable à plusieurs.\n\nEnsuite allez en [-32,-57]\n\n1 map à droite\n\nZaapi vers la Milice",
+      "checklist": []
+    },
+    {
+      "order": 11,
+      "ganymedeStepNumber": 15,
+      "coords": "[-32,-57]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "15\nÉtape 15 [-32,-57]\n\nParlez à Amayiro.\n\nEnsuite allez en [-33,-55]\n\nZaapi vers l'Atelier des bijoutiers",
+      "checklist": []
+    },
+    {
+      "order": 12,
+      "ganymedeStepNumber": 16,
+      "coords": "[-33,-55]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "16\nÉtape 16 [-33,-55]\n\nEntrez dans l'Atelier des bijoutiers.\n\nParlez à Marge Gondersun.\n\nEnsuite allez en [-32,-57]\n\nRessortez\n\nZaapi vers la Milice",
+      "checklist": []
+    },
+    {
+      "order": 13,
+      "ganymedeStepNumber": 17,
+      "coords": "[-32,-57]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "17\nÉtape 17 [-32,-57]\n\nParlez à Amayiro pour finir la quête\nÀ vol d'oiseau\n.\n\nReparlez lui pour lancer la quête\nPas de fainéants dans les rangs !\n.\n\nEnsuite allez en [-35,-55]\n\nZaapi vers l'Atelier des pêcheurs\n\n1 map en haut\n\n1 map à gauche",
+      "checklist": []
+    },
+    {
+      "order": 14,
+      "ganymedeStepNumber": 18,
+      "coords": "[-35,-55]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "18\nÉtape 18 [-35,-55]\n\nEntrez dans la Taverne de la Tabasse.\n\nParlez à Allen Tokar.\n\nEnsuite allez en [-35,-56]\n\nRessortez\n\n1 map à droite\n\n1 map en haut\n\n1 map à gauche",
+      "checklist": []
+    },
+    {
+      "order": 15,
+      "ganymedeStepNumber": 19,
+      "coords": "[-35,-56]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "19\nÉtape 19 [-35,-56]\n\nEntrez dans la Taverne du Feubuk.\n\nParlez à Bill Iédebar.\n\nEnsuite allez en [-36,-58]\n\nRessortez\n\n2 maps en haut\n\n1 map à gauche",
+      "checklist": []
+    },
+    {
+      "order": 16,
+      "ganymedeStepNumber": 20,
+      "coords": "[-36,-58]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "20\nÉtape 20 [-36,-58]\n\nEntrez dans la Taverne Alakarte.\n\nParlez à Tek Apout.\n\nEnsuite allez en [-32,-57]\n\nZaap de Bonta\n\nZaapi vers la Milice",
+      "checklist": []
+    },
+    {
+      "order": 17,
+      "ganymedeStepNumber": 21,
+      "coords": "[-32,-57]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "21\nÉtape 21 [-32,-57]\n\nParlez à Amayiro pour finir la quête\nPas de fainéants dans les rangs !\n.\n\nReparlez lui pour lancer la quête\nPremière visite à Brâkmar\n.\n\nEnsuite allez en [-26,31]\n\nZaap de Brâkmar\n\nZaapi vers l'Hôtel de vente des ressources\n\n2 maps en haut",
+      "checklist": []
+    },
+    {
+      "order": 18,
+      "ganymedeStepNumber": 22,
+      "coords": "[-26,31]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "22\nÉtape 22 [-26,31]\n\nParlez au Guerrier Brank Thoof.\n\nEnsuite allez en [-26,32]\n\n1 map en bas",
+      "checklist": []
+    },
+    {
+      "order": 19,
+      "ganymedeStepNumber": 23,
+      "coords": "[-26,32]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "23\nÉtape 23 [-26,32]\n\nParlez à Fulsura.\n\nParlez au Guerrier Brank Thool.\n\nAstuce :\n\n- Il peut être nécessaire de changer de map et de revenir pour le faire apparaître.\n\nEnsuite allez en [-26,31]\n\n1 map en haut",
+      "checklist": []
+    },
+    {
+      "order": 20,
+      "ganymedeStepNumber": 24,
+      "coords": "[-26,31]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "24\nÉtape 24 [-26,31]\n\nCliquez sur le levier près de la porte.\n\nEnsuite allez en [-32,-57]\n\nZaap de Bonta\n\nZaapi vers la Milice",
+      "checklist": []
+    },
+    {
+      "order": 21,
+      "ganymedeStepNumber": 25,
+      "coords": "[-32,-57]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "25\nÉtape 25 [-32,-57]\n\nParlez à Amayiro pour finir la quête\nPremière visite à Brâkmar\n.\n\nReparlez lui pour lancer la quête\nUn sanglier un peu trop agressif...\n\nEnsuite allez en [-27,-36]\n\nZaap des Champs de Cania",
+      "checklist": []
+    },
+    {
+      "order": 22,
+      "ganymedeStepNumber": 26,
+      "coords": "[-27,-36]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "26\nÉtape 26 [-27,-36]\n\nFouillez la zone des Champs de Cania pour combattre le\nSanglier agressif\n.\n\nUne fois vaincu, vous obtenez une\nDéfense de sanglier agressif\n.\n\nEnsuite allez en [-32,-57]\n\nZaap de Bonta\n\nZaapi vers la Milice",
+      "checklist": []
+    },
+    {
+      "order": 23,
+      "ganymedeStepNumber": 27,
+      "coords": "[-32,-57]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "27\nÉtape 27 [-32,-57]\n\nParlez à Amayiro pour finir la quête\nUn sanglier un peu trop agressif...\n.\n\nReparlez lui pour lancer la quête\nDu repos mais pas trop...\n.\n\nReparlez lui pour donner les 10\nBâton de Boisaille\n.\n\nEnsuite allez en [-36,-58]\n\nZaapi vers l'Hôtel de vente des cosmétiques\n\n2 maps en bas\n\n1 map à gauche",
+      "checklist": []
+    },
+    {
+      "order": 24,
+      "ganymedeStepNumber": 28,
+      "coords": "[-36,-58]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "28\nÉtape 28 [-36,-58]\n\nEntrez dans la Taverne Alakarte.\n\nParlez à Plumalia.\n\nVérifiez que vous avez une\nBakélélite\n.\n\nEnsuite allez en [-28,-55]\n\nRessortez\n\n1 map à droite\n\n2 maps en haut\n\nZaapi vers l'Atelier des mineurs",
+      "checklist": []
+    },
+    {
+      "order": 25,
+      "ganymedeStepNumber": 29,
+      "coords": "[-28,-55]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "29\nÉtape 29 [-28,-55]\n\nEntrez dans l'Atelier des mineurs.\n\nParlez à Yennefer Ayeur.\n\nMontez à l'étage.\n\nCliquez sur l'Atelier à côté du livre de la Liste des artisans.\n\nFabriquez une\nFerraille de Bakélélite\n.\n\nEnsuite allez en [-5,10]\n\nZaap du Bord de la forêt maléfique\n\n5 maps en haut\n\nPortail des Bworks\n\n2 maps à gauche\n\n2 maps en bas\n\n1 map à gauche",
+      "checklist": []
+    },
+    {
+      "order": 26,
+      "ganymedeStepNumber": 30,
+      "coords": "[-5,10]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "30\nÉtape 30 [-5,10]\n\nEffectuez le donjon\nDonjon des Bworks\n.\n\nAttention ne sortez pas à la fin !\n\nParlez à Magobwork.\n\nEnsuite allez en [-28,-55]\n\nRessortez\n\nZaap de Bonta\n\nZaapi vers l'Atelier des mineurs",
+      "checklist": []
+    },
+    {
+      "order": 27,
+      "ganymedeStepNumber": 31,
+      "coords": "[-28,-55]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "31\nÉtape 31 [-28,-55]\n\nEntrez dans l'Atelier des mineurs.\n\nParlez à Yennefer Ayeur.\n\nEnsuite allez en [-36,-58]\n\nRessortez\n\nZaapi vers l'Hôtel de vente des cosmétiques\n\n2 maps en bas\n\n1 map à gauche",
+      "checklist": []
+    },
+    {
+      "order": 28,
+      "ganymedeStepNumber": 32,
+      "coords": "[-36,-58]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "32\nÉtape 32 [-36,-58]\n\nEntrez dans la Taverne Alakarte.\n\nParlez à Plumalia.\n\nEnsuite allez en [-32,-57]\n\nZaap de Bonta\n\nZaapi vers la Milice",
+      "checklist": []
+    },
+    {
+      "order": 29,
+      "ganymedeStepNumber": 33,
+      "coords": "[-32,-57]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "33\nÉtape 33 [-32,-57]\n\nParlez à Amayiro pour finir la quête\nDu repos mais pas trop...\n\nReparlez lui pour lancer la quête\nRecouvrement de dette à la Tabasse\n.\n\nEnsuite allez en [-35,-55]\n\nZaapi vers l'Atelier des pêcheurs\n\n1 map en haut\n\n1 map à gauche",
+      "checklist": []
+    },
+    {
+      "order": 30,
+      "ganymedeStepNumber": 34,
+      "coords": "[-35,-55]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "34\nÉtape 34 [-35,-55]\n\nEntrez dans la Taverne de la Tabasse.\n\nParlez à Garret Abass puis Attaquer le tavernier pour lancer un combat faisable à plusieurs.\n\nAstuce :\n\n- Tout le monde obtient le\nChèque de 100000 kamas\n.\n\nEnsuite allez en [-32,-57]\n\nZaap de Bonta\n\nZaapi vers la Milice",
+      "checklist": []
+    },
+    {
+      "order": 31,
+      "ganymedeStepNumber": 35,
+      "coords": "[-32,-57]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "35\nÉtape 35 [-32,-57]\n\nParlez à Amayiro.\n\nEnsuite allez en [-30,-56]\n\nZaapi vers l'Atelier des forgerons",
+      "checklist": []
+    },
+    {
+      "order": 32,
+      "ganymedeStepNumber": 36,
+      "coords": "[-30,-56]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "36\nÉtape 36 [-30,-56]\n\nEntrez dans l'Atelier des forgerons.\n\nParlez à Kosuke Ichazum.\n\nEnsuite allez en [13,21]\n\nZaap du Rivage sufokien\n\n1 map en haut\n\n3 maps à droite",
+      "checklist": []
+    },
+    {
+      "order": 33,
+      "ganymedeStepNumber": 37,
+      "coords": "[13,21]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "37\nÉtape 37 [13,21]\n\nEffectuez le donjon\nDonjon des Forgerons\n.\n\nAttention ne sortez pas à la fin !\n\nCliquez sur la marmite au centre de la map afin de récupérer 1\nLiquide des Forgerons\n.\n\nEnsuite allez en [-30,-56]\n\nRessortez\n\nZaap de Bonta\n\n1 map à droite",
+      "checklist": []
+    },
+    {
+      "order": 34,
+      "ganymedeStepNumber": 38,
+      "coords": "[-30,-56]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "38\nÉtape 38 [-30,-56]\n\nEntrez dans l'Atelier des forgerons.\n\nParlez à Kosuke Ichazum.\n\nEnsuite allez en [-32,-57]\n\nRessortez\n\nZaapi vers la Milice",
+      "checklist": []
+    },
+    {
+      "order": 35,
+      "ganymedeStepNumber": 39,
+      "coords": "[-32,-57]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "39\nÉtape 39 [-32,-57]\n\nParlez à Amayiro pour finir la quête\nRecouvrement de dette à la Tabasse\n.\n\nReparlez lui pour lancer la quête\nPot l'agent double\n.\n\nEnsuite allez en [-28,32]\n\nZaap de Brâkmar\n\nZaapi vers l'Atelier des bûcherons",
+      "checklist": []
+    },
+    {
+      "order": 36,
+      "ganymedeStepNumber": 40,
+      "coords": "[-28,32]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "40\nÉtape 40 [-28,32]\n\nParlez au Guerrier Bishom Pot.\n\nEnsuite allez en [-20,40]\n\nZaapi vers l'Atelier des pêcheurs\n\n2 maps à droite\n\n1 map en bas",
+      "checklist": []
+    },
+    {
+      "order": 37,
+      "ganymedeStepNumber": 41,
+      "coords": "[-20,40]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "41\nÉtape 41 [-20,40]\n\nParlez à Amédé Chargeur et Demander innocemment si...\n\nEnsuite allez en [-22,34]\n\n1 map en haut\n\n2 maps à gauche\n\nZaapi vers l'Atelier des alchimistes\n\n1 map en haut",
+      "checklist": []
+    },
+    {
+      "order": 38,
+      "ganymedeStepNumber": 42,
+      "coords": "[-22,34]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "42\nÉtape 42 [-22,34]\n\nParlez à Seci Ves.\n\nEnsuite allez en [-32,-57]\n\nZaap de Bonta\n\nZaapi vers la Milice",
+      "checklist": []
+    },
+    {
+      "order": 39,
+      "ganymedeStepNumber": 43,
+      "coords": "[-32,-57]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "43\nÉtape 43 [-32,-57]\n\nParlez à Amayiro pour finir la quête\nPot l'agent double\n.\n\nReparlez lui pour lancer la quête\nDe la poudre aux yeux de Brâkmar\n.\n\nEnsuite allez en [-32,-55]\n\nRessortez\n\n2 maps en bas",
+      "checklist": []
+    },
+    {
+      "order": 40,
+      "ganymedeStepNumber": 44,
+      "coords": "[-32,-55]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "44\nÉtape 44 [-32,-55]\n\nParlez à Moub Reicifitra pour Se renseigner sur le prix de la poudre à canon.\n\nEnsuite allez en [-29,-54]\n\n1 map en bas\n\nZaapi vers l'Atelier des alchimistes",
+      "checklist": []
+    },
+    {
+      "order": 41,
+      "ganymedeStepNumber": 45,
+      "coords": "[-29,-54]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "45\nÉtape 45 [-29,-54]\n\nEntrez dans l'Atelier des alchimistes.\n\nParlez à Merlan l'Enchaîneur.\n\nEnsuite allez en [-32,-55]\n\nRessortez\n\nZaapi vers l'Atelier des bricoleurs\n\n1 map en haut",
+      "checklist": []
+    },
+    {
+      "order": 42,
+      "ganymedeStepNumber": 46,
+      "coords": "[-32,-55]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "46\nÉtape 46 [-32,-55]\n\nParlez à Moub Reicifitra.\n\nEnsuite allez en [-32,-57]\n\n2 maps en haut",
+      "checklist": []
+    },
+    {
+      "order": 43,
+      "ganymedeStepNumber": 47,
+      "coords": "[-32,-57]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "47\nÉtape 47 [-32,-57]\n\nEntrez dans la Milice.\n\nParlez à Amayiro pour finir la quête\nDe la poudre aux yeux de Brâkmar\n.\n\nReparlez lui pour lancer la quête\nUne brèche à Bonta\n.\n\nEnsuite allez en [-29,-53]\n\nZaapi vers l'Atelier des alchimistes\n\n1 map en bas",
+      "checklist": []
+    },
+    {
+      "order": 44,
+      "ganymedeStepNumber": 48,
+      "coords": "[-29,-53]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "48\nÉtape 48 [-29,-53]\n\nParlez à Shere Hacanon.\n\nEnsuite allez en [-28,-55]\n\n1 map en haut\n\n1 map à droite\n\n1 map en haut",
+      "checklist": []
+    },
+    {
+      "order": 45,
+      "ganymedeStepNumber": 49,
+      "coords": "[-28,-55]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "49\nÉtape 49 [-28,-55]\n\nEntrez dans l'Atelier des mineurs.\n\nCliquez sur la pioche près du feu.\n\nEquipez la\nPioche Réquisitionnée\n.\n\nEnsuite allez en [-17,-47]\n\nZaap des Plaines Rocheuses",
+      "checklist": []
+    },
+    {
+      "order": 46,
+      "ganymedeStepNumber": 50,
+      "coords": "[-17,-47]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "50\nÉtape 50 [-17,-47]\n\nAllez aux positions suivantes pour récupérer 5\nBloc de pierre\n :\n\n[-17,-43]\n\n[-14,-43]\n\n[-19,-41]\n\n[-20,-40]\n\n[-16,-40]\n\n[-16,-39]\n\n[-15,-38]\n\n[-14,-38]\n\n[-14,-37]\n\n[-17,-37]\n\n[-20,-37]\n\n[-18,-36]\n\n[-16,-36]\n\nVous pouvez rééquiper votre arme une fois la récolte terminée.\n\nEnsuite allez en [-29,-53]\n\nZaap de Bonta\n\nZaapi vers l'Atelier des alchimistes\n\n1 map en bas",
+      "checklist": []
+    },
+    {
+      "order": 47,
+      "ganymedeStepNumber": 51,
+      "coords": "[-29,-53]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "51\nÉtape 51 [-29,-53]\n\nParlez à Shere Hacanon.\n\nEnsuite allez en [-32,-57]\n\n1 map en haut\n\nZaapi vers la Milice",
+      "checklist": []
+    },
+    {
+      "order": 48,
+      "ganymedeStepNumber": 52,
+      "coords": "[-32,-57]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "52\nÉtape 52 [-32,-57]\n\nParlez à Amayiro pour finir la quête\nUne brèche à Bonta\n.\n\nReparlez lui pour lancer la quête\nD'égouts temps\n.\n\nEnsuite allez en [24,-3]\n\nZaap de l'Île de la Cawotte\n\n1 map à gauche\n\n1 map en bas",
+      "checklist": []
+    },
+    {
+      "order": 49,
+      "ganymedeStepNumber": 53,
+      "coords": "[24,-3]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "53\nÉtape 53 [24,-3]\n\nParlez à Lilou la Lenalde et Demander une dose de vaccin...\n\nEnsuite allez en [26,-8]\n\n2 maps en haut\n\n2 maps à droite\n\n3 maps en haut",
+      "checklist": []
+    },
+    {
+      "order": 50,
+      "ganymedeStepNumber": 54,
+      "coords": "[26,-8]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "54\nÉtape 54 [26,-8]\n\nEntrez dans la maison.\n\nCliquez sur le pot orange.\n\nEnsuite allez en [24,-3]\n\nZaap de l'Île de la Cawotte\n\n1 map à gauche\n\n1 map en bas",
+      "checklist": []
+    },
+    {
+      "order": 51,
+      "ganymedeStepNumber": 55,
+      "coords": "[24,-3]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "55\nÉtape 55 [24,-3]\n\nParlez à Lilou la Lenalde et Donner l'alcool...\n\nEnsuite allez en [-32,-57]\n\nZaap de Bonta\n\nZaapi vers la Milice",
+      "checklist": []
+    },
+    {
+      "order": 52,
+      "ganymedeStepNumber": 56,
+      "coords": "[-32,-57]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "56\nÉtape 56 [-32,-57]\n\nParlez à Amayiro.\n\nEnsuite allez en [-32,-58]\n\nRessortez\n\n1 map en haut",
+      "checklist": []
+    },
+    {
+      "order": 53,
+      "ganymedeStepNumber": 57,
+      "coords": "[-32,-58]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "57\nÉtape 57 [-32,-58]\n\nPrenez l'Entrée des égouts.\n\nDescendez les escaliers.\n\nAllez 1 map à gauche.\n\nCliquez sur la machine.\n\nMaintenant, tuez 1\nRat contaminé\n dans les égouts de Bonta ou Brâkmar.\n\nEnsuite allez en [-32,-57]\n\nZaap de Bonta\n\nZaapi vers la Milice",
+      "checklist": []
+    },
+    {
+      "order": 54,
+      "ganymedeStepNumber": 58,
+      "coords": "[-32,-57]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "58\nÉtape 58 [-32,-57]\n\nParlez à Amayiro pour finir la quête\nD'égouts temps\n.\n\nReparlez lui pour lancer la quête\nL'élite squelettique\n.\n\nEnsuite allez en [-23,-57]\n\nZaapi vers l'Atelier des bûcherons\n\nPéniche vers le Cimetière\n\n1 map à droite",
+      "checklist": []
+    },
+    {
+      "order": 55,
+      "ganymedeStepNumber": 59,
+      "coords": "[-23,-57]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "59\nÉtape 59 [-23,-57]\n\nAllez drop 15\nCasque de Chafer d'Élite\n sur les\nChafer d'Élite\n.\n\nEnsuite allez en [-32,-57]\n\nZaap de Bonta\n\nZaapi vers la Milice",
+      "checklist": []
+    },
+    {
+      "order": 56,
+      "ganymedeStepNumber": 60,
+      "coords": "[-32,-57]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "60\nÉtape 60 [-32,-57]\n\nParlez à Amayiro pour finir la quête\nL'élite squelettique\n.\n\nReparlez lui pour lancer la quête\nLa foire du Trool suspectée\n.\n\nMontez les escaliers.\n\nPrenez la porte à droite.\n\nParlez à Ture Inge.\n\nEnsuite allez en [-11,-36]\n\nZaap de la Foire du Trool",
+      "checklist": []
+    },
+    {
+      "order": 57,
+      "ganymedeStepNumber": 61,
+      "coords": "[-11,-36]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "61\nÉtape 61 [-11,-36]\n\nAchetez à la Vendeuse de tickets un\nTicket de la Foire du Trool\n.\n\nAllez 1 map en haut.\n\nParlez à Leonzi Trool pour Lui faire remplir le formulaire.\n\nEnsuite allez en [-32,-57]\n\nZaap de Bonta\n\nZaapi vers la Milice",
+      "checklist": []
+    },
+    {
+      "order": 58,
+      "ganymedeStepNumber": 62,
+      "coords": "[-32,-57]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "62\nÉtape 62 [-32,-57]\n\nParlez à Amayiro.\n\nEnsuite allez en [-11,-37]\n\nZaap de la Foire du Trool\n\n1 map en haut",
+      "checklist": []
+    },
+    {
+      "order": 59,
+      "ganymedeStepNumber": 63,
+      "coords": "[-11,-37]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "63\nÉtape 63 [-11,-37]\n\nParlez à Leonzi Trool pour Demander conseil pour...\n\nVérifiez que vous avez un\nTicket de la Foire du Trool\n.\n\nEnsuite allez en [-9,-40]\n\n3 maps en haut\n\n2 maps à droite",
+      "checklist": []
+    },
+    {
+      "order": 60,
+      "ganymedeStepNumber": 64,
+      "coords": "[-9,-40]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "64\nÉtape 64 [-9,-40]\n\nEntrez dans la tente.\n\nParlez à Yova Etna et suivez les lignes de dialogues suivantes :\n\nPoser des questions diverses.\n\nDemander quel souvenir plairait au neveu d'Amayiro.\n\nS'en aller.\n\nEnsuite allez en [-10,-38]\n\nRessortez\n\n1 maps à gauche\n\n2 maps en bas",
+      "checklist": []
+    },
+    {
+      "order": 61,
+      "ganymedeStepNumber": 65,
+      "coords": "[-10,-38]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "65\nÉtape 65 [-10,-38]\n\nAchetez à Maxims 1\nBurger de Trool\n.\n\nEnsuite allez en [-32,-57]\n\nZaap de Bonta\n\nZaapi vers la Milice",
+      "checklist": []
+    },
+    {
+      "order": 62,
+      "ganymedeStepNumber": 66,
+      "coords": "[-32,-57]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "66\nÉtape 66 [-32,-57]\n\nParlez à Amayiro pour finir la quête\nLa foire du Trool suspectée\n.\n\nReparlez lui pour lancer la quête\nLe Tabi d'Amayiro\n.\n\nEnsuite allez en [-7,-43]\n\nZaap du Lac de Cania\n\n4 maps à gauche\n\n1 map en haut",
+      "checklist": []
+    },
+    {
+      "order": 63,
+      "ganymedeStepNumber": 67,
+      "coords": "[-7,-43]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "67\nÉtape 67 [-7,-43]\n\nEffectuez le donjon\nClos des Blops\n.\n\nAffrontez n'importe quel Blop Royal pour drop 1\nHuile de Blop Royal\n.\n\nVérifiez que vous avez les ressources suivantes :\n\n1\nBout de Blop Griotte\n\n1\nBout de Blop Reinette\n\n1\nBout de Blop Indigo\n\n1\nBout de Blop Coco\n\nEnsuite allez en [-29,-57]\n\nRessortez\n\nZaap de Bonta\n\nZaapi vers l'Hotel de vente des runes",
+      "checklist": []
+    },
+    {
+      "order": 64,
+      "ganymedeStepNumber": 68,
+      "coords": "[-29,-57]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "68\nÉtape 68 [-29,-57]\n\nEntrez dans l'Atelier des forgemages.\n\nUtilisez le Concasseur pour fabriquer une\nBouillie de Fleurs de Blop\n.\n\nEnsuite allez en [-32,-57]\n\nRessortez\n\nZaapi vers la Milice",
+      "checklist": []
+    },
+    {
+      "order": 65,
+      "ganymedeStepNumber": 69,
+      "coords": "[-32,-57]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "69\nÉtape 69 [-32,-57]\n\nParlez à Amayiro pour finir la quête\nLe Tabi d'Amayiro\n.\n\nReparlez lui pour lancer la quête\nLe fantôme de Tsog\n.\n\nEnsuite allez en [-31,-56]\n\nZaap de Bonta",
+      "checklist": []
+    },
+    {
+      "order": 66,
+      "ganymedeStepNumber": 70,
+      "coords": "[-31,-56]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "70\nÉtape 70 [-31,-56]\n\nParlez au Capitaine Alrok.\n\nEnsuite allez en [-21,-61]\n\nZaapi vers l'Atelier des bûcherons\n\nPéniche vers le Cimetière\n\n3 maps à droite\n\n4 maps en haut",
+      "checklist": []
+    },
+    {
+      "order": 67,
+      "ganymedeStepNumber": 71,
+      "coords": "[-21,-61]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "71\nÉtape 71 [-21,-61]\n\nCliquez sur le caveau ouvert ci-dessous :\n\nUne fois dans la tombe, placez-vous comme ci dessous :\n\nParlez à Tsog.\n\nVérifiez que vous avez une\nPelle de Boisaille\n.\n\nEnsuite allez en [22,22]\n\nRessortez\n\nZaap de Sufokia\n\nZaapi vers le Quai de la voie du temple\n\n1 map en haut",
+      "checklist": []
+    },
+    {
+      "order": 68,
+      "ganymedeStepNumber": 72,
+      "coords": "[22,22]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "72\nÉtape 72 [22,22]\n\nEquipez une\nPelle de Boisaille\n.\n\nEntrez par la grande porte.\n\nPrenez la porte de gauche.\n\nCliquez sur l'urne pour récupérer le\nCoffre caché de Tsog\n.\n\nAstuce :\n\n- Après avoir cliqué sur l'urne, vous pouvez rééquiper votre arme.\n\nEnsuite allez en [-32,-57]\n\nZaap de Bonta\n\nZaapi vers la Milice",
+      "checklist": []
+    },
+    {
+      "order": 69,
+      "ganymedeStepNumber": 73,
+      "coords": "[-32,-57]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "73\nÉtape 73 [-32,-57]\n\nParlez à Amayiro pour finir la quête\nLe fantôme de Tsog\n.\n\nEn passant alignement 20, vous débloquez la première quête d'ordre.\n\nVous pouvez choisir de suivre un seul ordre uniquement, vous trouverez la liste ci-dessous :\n\nOrdre du Cœur Vaillant :\nEtape 74 à\nEtape 78.\n\nOrdre de l'Œil Attentif :\nEtape 79 à\nEtape 83.\n\nOrdre de l'Esprit Salvateur :\nEtape 84 à\nEtape 88.\n\n[Note RSA : les étapes 74 à 88 présentent les 3 choix d'ordre possibles (un seul à suivre). Aucun n'est nécessaire pour cette étape de route : l'ordre choisi par la route Rush Sylvestre (Œil Attentif) n'est lancé que plus tard, à l'étape de route 12. On passe donc directement à la suite de la progression d'alignement.]\n\nEnsuite allez en [-34,-58]\n\nZaapi vers l'Hôtel de vente des cosmétiques\n\n2 maps en bas\n\n1 map à droite",
+      "checklist": []
+    },
+    {
+      "order": 70,
+      "ganymedeStepNumber": 89,
+      "coords": "[-31,-56]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "89\nÉtape 89 [-31,-56]\n\nCette partie couvre les quêtes d'alignement 21 à 40 ainsi que la seconde quête d'ordre.\n\nPrévoyez les ressources suivantes :\n\nDes anneaux sur le bout des doigts\n :\n\n20\nAnneau d'Agilité\n\nDes capes Bontariennes\n :\n\n10\nCape Bontarienne\n\nCorvée de patate\n :\n\n25\nPommes de Terre épluchées\n : peut être récupérer plus tard.\n\n4\nAile de Dragodinde\n\n4\nAile de Dragodinde Rousse Sauvage\n\nAu service de Danathor\n :\n\n5\nBout de Blop Reinette\n\n1\nBol\n (Huta Wouite en [-33,-57])\n\n3\nCerise\n\nTabi t'a fleuri ?\n :\n\n1\nGland\n\nEnsuite allez en [-32,-57]\n\nZaap de Bonta\n\nZaapi vers la Milice",
+      "checklist": []
+    },
+    {
+      "order": 71,
+      "ganymedeStepNumber": 90,
+      "coords": "[-32,-57]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "90\nÉtape 90 [-32,-57]\n\nParlez à Amayiro pour lancer la quête\nDes anneaux sur le bout des doigts\n.\n\nReparlez lui pour donner les 20\nAnneau d'Agilité\n.\n\nEnsuite allez en [-30,-58]\n\nZaapi vers l'Atelier des éleveurs",
+      "checklist": []
+    },
+    {
+      "order": 72,
+      "ganymedeStepNumber": 91,
+      "coords": "[-30,-58]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "91\nÉtape 91 [-30,-58]\n\nParlez à Hogias.\n\nEnsuite allez en [5,6]\n\nZaap du Coin des bouftous\n\n1 map en haut",
+      "checklist": []
+    },
+    {
+      "order": 73,
+      "ganymedeStepNumber": 92,
+      "coords": "[5,6]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "92\nÉtape 92 [5,6]\n\nSi vous avez environ 250 d'agilité, parlez à Farle Ingalsse pour Expliquer le problème d’Hogias.\n\nSi vous avez environ 250 d'intelligence, parlez à Shika Ingalsse pour Expliquer le problème d’Hogias.\n\nAllez aux positions suivantes et cliquez sur la paille pour lancer un combat faisable à plusieurs.\n\n[8,5]\n\n[10,8]\n\n[7,9]\n\nUne fois fini, revenez en [5,6]\n\nParlez à Farle ou Shika Ingalsse pour Annoncer le succès du nettoyage sans pesticide.\n\nEnsuite allez en [-30,-58]\n\nZaap de Bonta\n\nZaapi vers l'Atelier des éleveurs",
+      "checklist": []
+    },
+    {
+      "order": 74,
+      "ganymedeStepNumber": 93,
+      "coords": "[-30,-58]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "93\nÉtape 93 [-30,-58]\n\nParlez à Hogias.\n\nEnsuite allez en [-32,-57]\n\nZaapi vers la Milice",
+      "checklist": []
+    },
+    {
+      "order": 75,
+      "ganymedeStepNumber": 94,
+      "coords": "[-32,-57]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "94\nÉtape 94 [-32,-57]\n\nParlez à Amayiro pour finir la quête\nDes anneaux sur le bout des doigts\n.\n\nReparlez lui pour lancer la quête\nLa fureur du Holbaïd\n.\n\nEnsuite allez en [8,2]\n\nZaap du Port de Madrestam\n\n6 maps en bas\n\n1 map à droite",
+      "checklist": []
+    },
+    {
+      "order": 76,
+      "ganymedeStepNumber": 95,
+      "coords": "[8,2]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "95\nÉtape 95 [8,2]\n\nEntrez dans le Temple Osamodas.\n\nParlez à Zeurg pour Demander des informations...\n\nEnsuite allez en [1,3]\n\nRessortez\n\n7 maps à gauche\n\n1 map en bas",
+      "checklist": []
+    },
+    {
+      "order": 77,
+      "ganymedeStepNumber": 96,
+      "coords": "[1,3]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "96\nÉtape 96 [1,3]\n\nEntrez dans le Temple Iop.\n\nParlez à Rish Claymore pour Expliquer le problème...\n\nEnsuite allez en [-3,-7]\n\nZaap de la Montagne des Craqueleurs\n\n1 map en haut\n\n1 maps à gauche\n\n2 maps en bas\n\n3 maps à droite",
+      "checklist": []
+    },
+    {
+      "order": 78,
+      "ganymedeStepNumber": 97,
+      "coords": "[-3,-7]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "97\nÉtape 97 [-3,-7]\n\nEffectuez le donjon\nPitons Rocheux des Craqueleurs\n.\n\nAttention ne sortez pas à la fin !\n\nCliquez sur le rocher au pied de l'Orme ci-dessous :\n\nEnsuite allez en [1,3]\n\nRessortez\n\nZaap du Village d'Amakna\n\n3 maps à droite\n\n3 maps en bas",
+      "checklist": []
+    },
+    {
+      "order": 79,
+      "ganymedeStepNumber": 98,
+      "coords": "[1,3]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "98\nÉtape 98 [1,3]\n\nEntrez dans le Temple Iop.\n\nParlez à Rish Claymore pour Donner le coticule.\n\nEnsuite allez en [8,2]\n\nRessortez\n\n7 maps à droite\n\n1 map en haut",
+      "checklist": []
+    },
+    {
+      "order": 80,
+      "ganymedeStepNumber": 99,
+      "coords": "[8,2]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "99\nÉtape 99 [8,2]\n\nEntrez dans le Temple Osamodas.\n\nParlez à Zeurg pour Donner le fragment de lame.\n\nEnsuite allez en [-32,-57]\n\nZaap de Bonta\n\nZaapi vers la Milice",
+      "checklist": []
+    },
+    {
+      "order": 81,
+      "ganymedeStepNumber": 100,
+      "coords": "[-32,-57]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "100\nÉtape 100 [-32,-57]\n\nParlez à Amayiro pour finir la quête\nLa fureur du Holbaïd\n.\n\nReparlez lui pour lancer la quête\nDes capes Bontariennes\n.\n\nMontez les escaliers.\n\nParlez au Capitaine Koda pour donner 10\nCape Bontarienne\n.\n\nAstuces :\n\n- Fabriquez 10\nTeinture Magique Bleutée\n avec le métier alchimiste 55.\n\n- Fabriquez ensuite 10\nCape Bontarienne\n avec le métier tailleur 1.\n\nEnsuite allez en [-6,-37]\n\nZaap de la Foire du Trool\n\n5 maps à droite\n\n1 map en haut",
+      "checklist": []
+    },
+    {
+      "order": 82,
+      "ganymedeStepNumber": 101,
+      "coords": "[-6,-37]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "101\nÉtape 101 [-6,-37]\n\nEntrez dans la tour.\n\nParlez au Maître des clefs pour Demander l'article...\n\nEnsuite allez en [-12,-39]\n\nZaap de la Foire du Trool\n\n3 maps en haut\n\n1 map à gauche",
+      "checklist": []
+    },
+    {
+      "order": 83,
+      "ganymedeStepNumber": 102,
+      "coords": "[-12,-39]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "102\nÉtape 102 [-12,-39]\n\nEntrez dans la tente.\n\nAchetez à Jean Balle un\nEmballage de félicitations\n.\n\nEnsuite allez en [-32,-57]\n\nZaap de Bonta\n\nZaapi vers la Milice",
+      "checklist": []
+    },
+    {
+      "order": 84,
+      "ganymedeStepNumber": 103,
+      "coords": "[-32,-57]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "103\nÉtape 103 [-32,-57]\n\nParlez à Amayiro pour finir la quête\nDes capes Bontariennes\n.\n\nReparlez lui pour lancer la quête\nCorvée de patate\n.\n\nSuivez le chemin ci-dessous :",
+      "checklist": []
+    },
+    {
+      "order": 85,
+      "ganymedeStepNumber": 104,
+      "coords": "[-32,-57]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "104\nÉtape 104 [-32,-57]\n\nParlez à Rei Nisuc.\n\nRamassez 25\nPomme de Terre\n dans la cuisine ou dans la prison.\n\nUtilisez l'atelier dans la cuisine pour obtenir 25\nPommes de Terre épluchées\n.\n\nAstuce :\n\n- Les\nPomme de Terre\n sont achetables à l'HDV des ressources.\n\nReparlez à Rei Nisuc pour donner les ressource suivantes :\n\n25\nPommes de Terre épluchées\n\n4\nAile de Dragodinde Rousse Sauvage\n\n4\nAile de Dragodinde\n\nCe qui termine la quête\nCorvée de patate\n.\n\nRetournez 2 maps en arrière.",
+      "checklist": []
+    },
+    {
+      "order": 86,
+      "ganymedeStepNumber": 105,
+      "coords": "[-32,-57]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "105\nÉtape 105 [-32,-57]\n\nParlez à Amayiro pour lancer la quête\nLyeno, Abraknyde malgré lui\n.\n\nEnsuite allez en [-4,-12]\n\nZaap de la Montagne des Craqueleurs\n\n1 map à droite\n\n4 maps en haut",
+      "checklist": []
+    },
+    {
+      "order": 87,
+      "ganymedeStepNumber": 106,
+      "coords": "[-4,-12]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "106\nÉtape 106 [-4,-12]\n\nEntrez dans la mine.\n\nMontez à l'échelle.\n\nTombez dans le trou ci-dessous :",
+      "checklist": []
+    },
+    {
+      "order": 88,
+      "ganymedeStepNumber": 107,
+      "coords": "[-4,-12]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "107\nÉtape 107 [-4,-12]\n\nMontez à l'échelle.\n\nTombez dans le trou ci-dessous :",
+      "checklist": []
+    },
+    {
+      "order": 89,
+      "ganymedeStepNumber": 108,
+      "coords": "[-4,-12]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "108\nÉtape 108 [-4,-12]\n\nMontez à l'échelle.\n\nTombez dans le trou ci-dessous :",
+      "checklist": []
+    },
+    {
+      "order": 90,
+      "ganymedeStepNumber": 109,
+      "coords": "[-4,-12]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "109\nÉtape 109 [-4,-12]\n\nMontez à l'échelle.\n\nTombez dans le trou ci-dessous :",
+      "checklist": []
+    },
+    {
+      "order": 91,
+      "ganymedeStepNumber": 110,
+      "coords": "[-4,-12]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "110\nÉtape 110 [-4,-12]\n\nMontez à l'échelle.\n\nTombez dans le trou ci-dessous :\n\nMontez à l'échelle.\n\nAllez 1 map à droite.",
+      "checklist": []
+    },
+    {
+      "order": 92,
+      "ganymedeStepNumber": 111,
+      "coords": "[-4,-12]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "111\nÉtape 111 [-4,-12]\n\nParlez au Colonel Lyeno.\n\nParlez au Gobelin à gauche pour lancer un combat seul.\n\nAstuce :\n\n- Vous êtes accompagné du\nColonel Lyeno\n que vous contrôlez.\n\nReparlez lui.\n\nEnsuite allez en [-34,-58]\n\nZaap de Bonta\n\nZaapi vers l'Hôtel de vente des cosmétiques\n\n2 maps en bas\n\n1 map à droite",
+      "checklist": []
+    },
+    {
+      "order": 93,
+      "ganymedeStepNumber": 112,
+      "coords": "[-34,-58]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "112\nÉtape 112 [-34,-58]\n\nParlez à Larry Poller.\n\nEnsuite allez en [-32,-57]\n\n2 maps en haut\n\n1 map à gauche\n\nZaapi vers la Milice",
+      "checklist": []
+    },
+    {
+      "order": 94,
+      "ganymedeStepNumber": 113,
+      "coords": "[-32,-57]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "113\nÉtape 113 [-32,-57]\n\nParlez à Amayiro pour finir la quête\nLyeno, Abraknyde malgré lui\n.\n\nReparlez lui pour lancer la quête\nAu service de Danathor\n.\n\nEnsuite allez en [-36,-60]\n\nZaapi vers l'Hôtel de vente des cosmétiques\n\n1 map à gauche",
+      "checklist": []
+    },
+    {
+      "order": 95,
+      "ganymedeStepNumber": 114,
+      "coords": "[-36,-60]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "114\nÉtape 114 [-36,-60]\n\nEntrez dans le Palais de Bonta.\n\nTraversez la première salle.\n\nPuis allez 1 map à droite.\n\nParlez à Danathor.\n\nReparlez lui pour donner les ressources suivantes :\n\n1\nBol\n (Huta Wouite en [-33,-57])\n\n5\nBout de Blop Reinette\n\n3\nCerise\n\nVous avez 2 choix :\n\nAccepter de l'aider : vous gagnerez 10 000 kamas et passez à l'étape suivante.\n\nRefuser : vous gagnerez 5 000 kamas et allez à l'\nEtape 118.\n\n[Note RSA : choix \"Accepter\" suivi ici (cohérent avec les quêtes attendues par la route, notamment \"Poison de scorbute pour la prison\"). Les étapes 118-120 (branche \"Refuser\") ne sont pas incluses.]",
+      "checklist": []
+    },
+    {
+      "order": 96,
+      "ganymedeStepNumber": 115,
+      "coords": "[-36,-60]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "115\nÉtape 115 [-36,-60]\n\nPrévoyez en plus 10\nGraine de Scorbute\n.\n\nEnsuite allez en [-31,-52]\n\nZaapi vers l'Atelier des paysans",
+      "checklist": []
+    },
+    {
+      "order": 97,
+      "ganymedeStepNumber": 116,
+      "coords": "[-31,-52]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "116\nÉtape 116 [-31,-52]\n\nEntrez dans l'Atelier des Paysans.\n\nUtilisez un Four pour fabriquer un\nBlopisier empoisonné\n avec le métier paysan 30.\n\nEnsuite allez en [-30,-52]\n\nRessortez\n\n1 map à droite",
+      "checklist": []
+    },
+    {
+      "order": 98,
+      "ganymedeStepNumber": 117,
+      "coords": "[-30,-52]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "117\nÉtape 117 [-30,-52]\n\nEntrez dans la maison en haut.\n\nCliquez sur l'armoire ci-dessous pour finir la quête\nAu service de Danathor\n.\n\nEnsuite allez en [-32,-57] et passez à l'\nEtape 121.\n\nRessortez\n\nZaapi vers la Milice",
+      "checklist": []
+    },
+    {
+      "order": 99,
+      "ganymedeStepNumber": 121,
+      "coords": "[-32,-57]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "121\nÉtape 121 [-32,-57]\n\nParlez à Amayiro pour lancer la quête\nAmayiro à l'ombre du Champo\n.\n\nEnsuite allez en [-20,-20]\n\nZaap des Routes Rocailleuses",
+      "checklist": []
+    },
+    {
+      "order": 100,
+      "ganymedeStepNumber": 122,
+      "coords": "[-20,-20]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "122\nÉtape 122 [-20,-20]\n\nAllez drop 1\nChampo Banal\n à 6% sur les\nMaître Bolet\n dans la zone Routes Rocailleuses.\n\nEnsuite allez en [-32,-57]\n\nZaap de Bonta\n\nZaapi vers la Milice",
+      "checklist": []
+    },
+    {
+      "order": 101,
+      "ganymedeStepNumber": 123,
+      "coords": "[-32,-57]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "123\nÉtape 123 [-32,-57]\n\nParlez à Amayiro.\n\nEnsuite allez en [-33,-54]\n\nZaapi vers l'Atelier des taillleurs",
+      "checklist": []
+    },
+    {
+      "order": 102,
+      "ganymedeStepNumber": 124,
+      "coords": "[-33,-54]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "124\nÉtape 124 [-33,-54]\n\nEntrez dans l'Atelier des tailleurs.\n\nParlez à Paro Cabanne pour Donner le champo...\n\nEnsuite allez en [-28,-63]\n\nRessortez\n\nZaapi vers l'Hôtel de vente des créatures\n\n1 map en haut\n\n1 map à droite\n\n2 maps en haut\n\n1 map à droite",
+      "checklist": []
+    },
+    {
+      "order": 103,
+      "ganymedeStepNumber": 125,
+      "coords": "[-28,-63]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "125\nÉtape 125 [-28,-63]\n\nCliquez sur le crottin de dragodinde ci-dessous :\n\nEnsuite allez en [-33,-54]\n\nZaap de Bonta\n\nZaapi vers l'Atelier des tailleurs",
+      "checklist": []
+    },
+    {
+      "order": 104,
+      "ganymedeStepNumber": 126,
+      "coords": "[-33,-54]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "126\nÉtape 126 [-33,-54]\n\nEntrez dans l'Atelier des tailleurs.\n\nParlez à Paro Cabanne pour Donner le crottin...\n\nEnsuite allez en [-32,-57]\n\nRessortez\n\nZaapi vers la Milice",
+      "checklist": []
+    },
+    {
+      "order": 105,
+      "ganymedeStepNumber": 127,
+      "coords": "[-32,-57]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "127\nÉtape 127 [-32,-57]\n\nParlez à Amayiro pour finir la quête\nAmayiro à l'ombre du Champo\n.\n\nReparlez lui pour lancer la quête\nLe décès de Rimaraf\n.\n\n1/ Si vous avez refusé à l'\nEtape 114, cette quête est différente même si elle a le même nom.\n\nVous trouverez un format compressé ci-dessous :\n\nAllez voir Ture Inge en [-32,-57] en montant les escaliers puis en prenant la porte à droite.\n\nAllez voir le Colonel Lyeno en [-35,-56].\n\nAllez voir Allen Tokar en [-35,-55].\n\nAllez voir le Capitaine Alrok en [-31,-56].\n\nAllez voir Amayiro en [-32,-57].\n\nEnsuite allez à l'\nEtape 132.\n\n2/ Sinon si vous avez accepté à l'\nEtape 114, alors continuez le guide à l'étape suivante.\n\nEnsuite allez en [-36,-60]\n\nZaapi vers l'Hôtel de vente des cosmétiques\n\n1 map à gauche",
+      "checklist": []
+    },
+    {
+      "order": 106,
+      "ganymedeStepNumber": 128,
+      "coords": "[-36,-60]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "128\nÉtape 128 [-36,-60]\n\nEntrez dans le Palais de Bonta.\n\nTraversez la première salle.\n\nPuis allez 1 map à droite.\n\nParlez à Danathor.\n\nEnsuite allez en [-32,-54]\n\nRessortez\n\n1 map à droite\n\nZaapi vers l'Atelier des bricoleurs",
+      "checklist": []
+    },
+    {
+      "order": 107,
+      "ganymedeStepNumber": 129,
+      "coords": "[-32,-54]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "129\nÉtape 129 [-32,-54]\n\nParlez à Anik Mech.\n\nEnsuite allez en [-36,-60]\n\nZaapi vers l'Hôtel de vente des cosmétiques\n\n1 map à gauche",
+      "checklist": []
+    },
+    {
+      "order": 108,
+      "ganymedeStepNumber": 130,
+      "coords": "[-36,-60]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "130\nÉtape 130 [-36,-60]\n\nEntrez dans le Palais de Bonta.\n\nTraversez la première salle.\n\nPuis allez 1 map à droite.\n\nParlez à Danathor.\n\nEnsuite allez en [-32,-57]\n\nRessortez\n\n1 map à droite\n\nZaapi vers la Milice",
+      "checklist": []
+    },
+    {
+      "order": 109,
+      "ganymedeStepNumber": 131,
+      "coords": "[-32,-57]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "131\nÉtape 131 [-32,-57]\n\nMontez les escaliers.\n\nEntrez dans la pièce de droite.\n\nParlez à Ture Inge.\n\nDouble cliquez sur le\nFormulaire d'enquête n°33\n dans vos objets utilisables.\n\nSortez de la pièce.\n\nDescendez les escaliers.",
+      "checklist": []
+    },
+    {
+      "order": 110,
+      "ganymedeStepNumber": 132,
+      "coords": "[-32,-57]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "132\nÉtape 132 [-32,-57]\n\nParlez à Amayiro pour finir la quête\nLe décès de Rimaraf\n.\n\nReparlez lui pour lancer la quête\nPoison de scorbute pour la prison\n.\n\nDescendez les escaliers.\n\nParlez au Capitaine Essacarf.\n\nEnsuite allez en [-27,17]\n\nMontez les escaliers\n\nZaap de la Route des Roulottes\n\n5 maps en bas\n\n2 maps à gauche",
+      "checklist": []
+    },
+    {
+      "order": 111,
+      "ganymedeStepNumber": 133,
+      "coords": "[-27,17]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "133\nÉtape 133 [-27,17]\n\nEntrez dans la taverne.\n\nEffectuez le donjon\nLaboratoire de Brumen Tinctorias\n.\n\nAttention ne sortez pas à la fin !\n\nCliquez sur le tube phosphorescent ci-dessous :\n\nEnsuite allez en [-32,-57]\n\nZaap de Bonta\n\nZaapi vers la Milice",
+      "checklist": []
+    },
+    {
+      "order": 112,
+      "ganymedeStepNumber": 134,
+      "coords": "[-32,-57]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "134\nÉtape 134 [-32,-57]\n\nDescendez les escaliers.\n\nParlez au Capitaine Essacarf pour finir la quête\nPoison de scorbute pour la prison\n.\n\nRemontez les escaliers.\n\nParlez à Amayiro pour lancer la quête\nDike Tarak, la menace\n.\n\nEnsuite allez en [-35,-56]\n\nRessortez\n\n1 map en bas\n\n3 maps à gauche",
+      "checklist": []
+    },
+    {
+      "order": 113,
+      "ganymedeStepNumber": 135,
+      "coords": "[-35,-56]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "135\nÉtape 135 [-35,-56]\n\nParlez à Dike Tarak.\n\nUne fois téléporté, reparlez lui pour lancer un combat seul.\n\nAttention abandonnez tout de suite le combat !\n\nReparlez lui pour finir la quête\nDike Tarak, la menace\n.\n\nEnsuite allez en [-32,-57]\n\n3 maps à droite\n\n1 map en haut",
+      "checklist": []
+    },
+    {
+      "order": 114,
+      "ganymedeStepNumber": 136,
+      "coords": "[-32,-57]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "136\nÉtape 136 [-32,-57]\n\nEntrez dans la Milice.\n\nTraversez la première pièce.\n\nParlez à Amayiro pour lancer la quête\nDes combats pas très légaux...\n\nEnsuite allez en [-35,-55]\n\nZaapi vers l'Atelier des pêcheurs\n\n1 maps en haut\n\n1 map à gauche",
+      "checklist": []
+    },
+    {
+      "order": 115,
+      "ganymedeStepNumber": 137,
+      "coords": "[-35,-55]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "137\nÉtape 137 [-35,-55]\n\nEntrez dans la Taverne de la Tabasse.\n\nParlez à Garret Abass pour Le menacer.\n\nEnsuite allez en [-34,-55]\n\nRessortez\n\n1 map à droite",
+      "checklist": []
+    },
+    {
+      "order": 116,
+      "ganymedeStepNumber": 138,
+      "coords": "[-34,-55]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "138\nÉtape 138 [-34,-55]\n\nEntrez dans la maison la plus à droite.\n\nParlez à Heticili Ufot pour Demander l'arrêt... et Confirmer la demande.\n\nEnsuite allez en [-32,-57]\n\nRessortez\n\n1 map à droite\n\nZaapi vers la Milice",
+      "checklist": []
+    },
+    {
+      "order": 117,
+      "ganymedeStepNumber": 139,
+      "coords": "[-32,-57]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "139\nÉtape 139 [-32,-57]\n\nEntrez dans la Milice.\n\nTraversez la première pièce.\n\nParlez à Amayiro pour finir la quête\nDes combats pas très légaux...\n\nReparlez lui pour lancer la quête\nMission de reconnaissance au cimetière\n.\n\nEnsuite allez en [-32,-54]\n\nZaapi vers l'Atelier des bricoleurs",
+      "checklist": []
+    },
+    {
+      "order": 118,
+      "ganymedeStepNumber": 140,
+      "coords": "[-32,-54]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "140\nÉtape 140 [-32,-54]\n\nParlez à Anik Mech.\n\nEnsuite allez en [-19,35]\n\nZaap de Brâkmar\n\nZaapi vers l'Atelier des alchimistes\n\n1 map en bas\n\n2 maps à droite\n\n2 maps en haut",
+      "checklist": []
+    },
+    {
+      "order": 119,
+      "ganymedeStepNumber": 141,
+      "coords": "[-19,35]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "141\nÉtape 141 [-19,35]\n\nEquipez l'\nArc de Mech Riorraw\n dans vos équipements.\n\nLaissez les\nChafer Archer de Brâkmar\n vous aggrésser pour lancer le combat faisable à plusieurs.\n\nAstuces :\n\n- Vous ne pouvez que tapez air avec l'arc.\n\n- Utilisez des boost PO si vous le pouvez pour utiliser vos sorts.\n\n- Si vous avez le\nSigne d'Hichète\n, utilisez son sort Barbichette sur votre personnage pour qu'Hichète soit téléporté au CAC des monstres.\n\n- En cas de défaite, il faut racheter l'\nArc de Mech Riorraw\n contre 1000 kamas auprès d'Anik Meh en [-32,-54].\n\nEnsuite allez en [-32,-57]\n\nZaap de Bonta\n\nZaapi vers la Milice",
+      "checklist": []
+    },
+    {
+      "order": 120,
+      "ganymedeStepNumber": 142,
+      "coords": "[-32,-57]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "142\nÉtape 142 [-32,-57]\n\nParlez à Amayiro pour finir la quête\nMission de reconnaissance au cimetière\n.\n\nReparlez lui pour lancer la quête\nVengeance par procuration\n.\n\nEnsuite allez en [-35,-56]\n\nRessortez\n\n1 map en bas\n\n3 maps à gauche",
+      "checklist": []
+    },
+    {
+      "order": 121,
+      "ganymedeStepNumber": 143,
+      "coords": "[-35,-56]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "143\nÉtape 143 [-35,-56]\n\nEntrez dans la Taverne du Feubuk.\n\nParlez au Colonel Lyeno.\n\nEnsuite allez en [-9,-14]\n\nZaap de la Montagne des Craqueleurs\n\n1 map en haut\n\n1 map à gauche\n\n3 maps en haut\n\n4 maps à gauche\n\n2 maps en haut\n\n1 map à droite",
+      "checklist": []
+    },
+    {
+      "order": 122,
+      "ganymedeStepNumber": 144,
+      "coords": "[-9,-14]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "144\nÉtape 144 [-9,-14]\n\nEffectuez le donjon du\nDomaine Ancestral\n.\n\nUne fois le boss vaincu, vous obtenez un\nAbragland Ancestral\n.\n\nEnsuite allez en [-35,-56]\n\nZaap de Bonta\n\n4 maps à gauche",
+      "checklist": []
+    },
+    {
+      "order": 123,
+      "ganymedeStepNumber": 145,
+      "coords": "[-35,-56]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "145\nÉtape 145 [-35,-56]\n\nEntrez dans la Taverne du Feubuk.\n\nParlez au Colonel Lyeno.\n\nEnsuite allez en [-32,-57]\n\nRessortez\n\n3 maps à droite\n\n1 map en haut",
+      "checklist": []
+    },
+    {
+      "order": 124,
+      "ganymedeStepNumber": 146,
+      "coords": "[-32,-57]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "146\nÉtape 146 [-32,-57]\n\nParlez à Amayiro pour finir la quête\nVengeance par procuration\n.\n\n[Note RSA : le guide enchaîne ici sur \"Reparlez lui pour lancer la quête La lettre anonyme\", qui appartient à l'étape de route suivante (id=12) — non inclus ici.]",
+      "checklist": []
+    }
+  ]
+}

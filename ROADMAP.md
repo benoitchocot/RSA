@@ -537,11 +537,28 @@ Décision : approche pilote avant généralisation.
       quêtes avec le rythme ~4 étapes Ganymede/quête observé donnerait un
       ordre de grandeur de 100-150 étapes à couvrir — gros morceau,
       prévoir une session dédiée)
-- [ ] Généraliser aux ~12 guides restants (30/40 faits, Alignement Bonta
-      en cours) — par vagues sérialisées, sur plusieurs sessions. Rester
-      attentif aux chevauchements inter-guides (Damadrya, Demeure des
-      Esprits, Korriandre, Tour de Solar...) et au fait qu'une même
-      quête/zone peut être répartie sur des étapes de route non contiguës
+- [x] **Alignement Bonta — route id=7 généralisée** (124 micro-étapes,
+      Ganymede 5-73 puis 89-117 puis 121-146, même guide `[GP9]`). Deux
+      branches de choix repérées et tranchées (pas de contenu silencieux) :
+      à l'étape 73, 3 chemins d'ordre possibles (Cœur Vaillant/Œil
+      Attentif/Esprit Salvateur) sont tous SAUTÉS ici — aucun n'est requis
+      pour cette étape de route, l'ordre (Œil Attentif) n'est lancé que
+      plus tard à l'étape de route 12 ; à l'étape 114, choix
+      "Accepter"/"Refuser" avec Danathor — "Accepter" suivi (cohérent avec
+      la quête "Poison de scorbute pour la prison" attendue). Fin exacte à
+      l'étape 146 (quête "Vengeance par procuration" terminée), juste
+      avant que le guide n'enchaîne sur "La lettre anonyme" (étape de
+      route 12). Petit chevauchement de nom repéré : donjon "Domaine
+      Ancestral" (étape 144) porte le même nom que celui déjà utilisé pour
+      `silvosse-step11.json` — probablement 2 donjons distincts du même
+      nom générique (pas vérifié), à garder en tête
+- [ ] Généraliser aux ~12 guides restants (31/40 faits — reste surtout
+      Alignement Bonta id=12/21/24/35/47, Frigost id=4, Necronyx id=33,
+      Pandala 3, Ivoire, et la fin de route 57/58) — par vagues
+      sérialisées, sur plusieurs sessions. Rester attentif aux
+      chevauchements inter-guides (Damadrya, Demeure des Esprits,
+      Korriandre, Tour de Solar, Domaine Ancestral...) et au fait qu'une
+      même quête/zone peut être répartie sur des étapes de route non contiguës
       — **toujours vérifier qu'une quête "manquante" n'appartient pas à
       une étape de route PLUS LOIN avant de l'ajouter quelque part**
 - [x] **Étape 25 vérifiée, pas de contenu à produire** : "Quêtes de
