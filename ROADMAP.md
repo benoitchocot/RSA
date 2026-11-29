@@ -358,22 +358,21 @@ Décision : approche pilote avant généralisation.
       une branche alternative réservée aux joueurs ayant déjà fait "Six
       sur Six", non pertinente ici). Couvre le donjon "Rituel de Kabahal"
       attendu par la note de route
-- [ ] **Piste Frigost précisée (pas encore extraite, chaîne longue)** :
-      routes id=27 ("Finir Farm Blérice de Mission solution") et id=34
-      ("Continuer l'Âme de Glace jusqu'au Nileza") forment ensemble la fin
-      de la chaîne Frigost commencée à la route id=4 (39 quêtes, pas
-      encore traitée non plus). Chaîne précise identifiée :
-      `[GP43] DDG-FRIGOST 2` (https://ganymede-app.com/guides/112, 101
-      étapes) donjon "Cavernes du Kolosso" farm des reliques (dont
-      "Relique de Blérice") étapes ~47-99, puis étape 100 qui finit
-      "Mission Solution" ET lance "Chaud et froid" → c'est la frontière
-      entre route 27 et route 34. Route 34 continue ensuite entièrement
-      dans `[GP50] DDG-FRIGOST 3` (https://ganymede-app.com/guides/113,
-      121 étapes), qui finit "Chaud et froid" à son étape 85 (lieu-dit
-      Harebourg, PNJ Nileza — cohérent avec la note "jusqu'au Nileza").
-      Volume estimé : ~54 étapes (GP43 47-100) pour route 27 + ~85 étapes
-      (GP50 1-85) pour route 34 — comparable en taille à Alignement Bonta,
-      à traiter dans une session dédiée plutôt qu'au fil de l'eau
+- [x] **Étape 27 généralisée** : "Frigost" (route id=27, "Finir Farm
+      Blérice de Mission solution"), guide `[GP43] DDG-FRIGOST 2`,
+      https://ganymede-app.com/guides/112, auteur Ganymede — étapes
+      Ganymede 47 à 100 (54 micro-étapes : donjon "Cavernes du Kolosso",
+      farm des reliques dont "Relique de Blérice"). Confirmé : l'étape 100
+      finit "Mission Solution" ET lance "Chaud et froid" dans la même
+      réplique — c'est la frontière exacte avec la route 34, qui elle
+      continue dans un guide différent (`[GP50] DDG-FRIGOST 3`)
+- [ ] **Piste Frigost route 34 (pas encore extraite)** : `[GP50]
+      DDG-FRIGOST 3`, https://ganymede-app.com/guides/113, 121 étapes.
+      D'après une reconnaissance précédente, finit "Chaud et froid" à son
+      étape 85 (lieu-dit Harebourg, PNJ Nileza — cohérent avec la note
+      "jusqu'au Nileza"), à vérifier en premier avant d'extraire. Route
+      id=4 (39 quêtes, début de la chaîne Frigost) reste aussi à traiter,
+      hors scope de cette session
 - [x] **Étape 44 généralisée** : "Gobstination d'un Grobelin" (route id=44,
       2 quêtes), suite de `silvosse-step9/29.json` dans le même guide
       `[GP86]` — étapes Ganymede 49 à 64 (16 micro-étapes). Piste pour
@@ -448,7 +447,7 @@ Décision : approche pilote avant généralisation.
       zones (dont "Belvédère d'Ilyzaelle", point d'arrêt de la route 39
       Valonia, et "Tour de Solar", déjà vu pour la route 56) — le joueur
       choisit un donjon par catégorie, pas de doublon forcé
-- [ ] Généraliser aux ~17 guides restants (23/40 faits) — par vagues
+- [ ] Généraliser aux ~16 guides restants (24/40 faits) — par vagues
       sérialisées, sur plusieurs sessions. Rester attentif aux
       chevauchements inter-guides (Damadrya, Demeure des Esprits,
       Korriandre, Tour de Solar...) et au fait qu'une même quête/zone peut

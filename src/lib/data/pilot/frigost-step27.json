@@ -1,0 +1,713 @@
+{
+  "routeStepId": 27,
+  "sourceGuides": [
+    {
+      "name": "[GP43] DDG-FRIGOST 2",
+      "url": "https://ganymede-app.com/guides/112",
+      "author": "Ganymede"
+    }
+  ],
+  "microSteps": [
+    {
+      "order": 1,
+      "ganymedeStepNumber": 47,
+      "coords": "[-61,-69]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans le donjon \nCavernes du Kolosso\n.\n\nEntrez dans chacune des portes à gauche.\n\nEffectuez le combat pour drop les reliques suivantes :\n\nRelique de Blérice\n\nRelique de Blérom\n\nRelique de Blérauve\n\nRelique de Fleuro\n\nParlez au Professeur Xa et Donner les reliques pour ouvrir la porte.\n\nAttention ! Arrêtez vous à la salle 4 ci dessous :",
+      "checklist": [
+        "Relique de Blérice",
+        "Relique de Blérom",
+        "Relique de Blérauve",
+        "Relique de Fleuro"
+      ]
+    },
+    {
+      "order": 2,
+      "ganymedeStepNumber": 48,
+      "coords": "[-61,-70]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Francis.\n\nEnsuite allez en [-75,-75]\n\nRessortez\n\nZaap du Village enseveli\n\n2 maps en haut\n\n2 maps à droite",
+      "checklist": [
+        "Ressortez",
+        "Zaap du Village enseveli",
+        "2 maps en haut",
+        "2 maps à droite"
+      ]
+    },
+    {
+      "order": 3,
+      "ganymedeStepNumber": 49,
+      "coords": "[-75,-75]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Aimé Ryckeno.\n\nEnsuite allez en [-80,-73]\n\n2 maps en bas\n\n5 maps à gauche",
+      "checklist": [
+        "2 maps en bas",
+        "5 maps à gauche"
+      ]
+    },
+    {
+      "order": 4,
+      "ganymedeStepNumber": 50,
+      "coords": "[-80,-73]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Albert Lioz.\n\nEnsuite allez en [-76,-71]\n\n2 maps en bas\n\n4 maps à droite",
+      "checklist": [
+        "2 maps en bas",
+        "4 maps à droite"
+      ]
+    },
+    {
+      "order": 5,
+      "ganymedeStepNumber": 51,
+      "coords": "[-76,-71]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Asselo pour Expliquer la situation de Francis.\n\n(si vous n'avez pas de trousseau pour la \nCavernes du Kolosso\n, achetez une\nClef des cavernes du Kolosso\n)\n\nEnsuite allez en [-66,-65]\n\n2 maps à gauche\n\n7 maps en bas\n\n2 maps à droite\n\nTransporteur frigostien vers les Crocs de verre",
+      "checklist": [
+        "2 maps à gauche",
+        "7 maps en bas",
+        "2 maps à droite",
+        "Transporteur frigostien vers les Crocs de verre"
+      ]
+    },
+    {
+      "order": 6,
+      "ganymedeStepNumber": 52,
+      "coords": "[-66,-65]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Cliquez sur le champ pour récupérer une \nGraine de Destinée\n.\n\nAstuces :\n\n- Il est possible qu'elle ne soit pas là car elle a un temps de réapparition de 5 minutes.\n\n- Vous retrouverez une liste des 9 positions à l'\nEtape 55.\n\n- En suivant le chemin ci-dessous, vous passerez devant 4 \nGraine de Destinée\n.\n\nEnsuite allez en [-61,-69]\n\n2 maps à droite\n\n2 maps en haut\n\n2 maps à droite\n\n2 maps en haut\n\n1 map à droite",
+      "checklist": [
+        "2 maps à droite",
+        "2 maps en haut",
+        "2 maps à droite",
+        "2 maps en haut",
+        "1 map à droite"
+      ]
+    },
+    {
+      "order": 7,
+      "ganymedeStepNumber": 53,
+      "coords": "[-61,-69]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Vous devez maintenant drop les ressources suivantes :\n\n10 \nCuir de Wolvero\n\n10 \nSang de Wolvero\n\n10 \nPoil de Blérom\n\n10 \nCervelle de Fleuro\n\n10 \nCorne de Blérice\n\n10 \nMuseau de Blérauve\n\n10 \nMuseau de Croleur\n\n10 \nCœur de Blérice\n\nAstuces :\n\n- Faites un maximum de challenges sur les \nBlérice\n pour drop les 10 \nCœur de Blérice\n.\n\n- Les \nBlérom\n sont présent uniquement dans le donjon \nCavernes du Kolosso\n.\n\nEnsuite allez en [-76,-71]\n\nRessortez\n\nZaap du Village enseveli\n\n1 map à droite\n\n2 maps en bas",
+      "checklist": [
+        "10 \nCuir de Wolvero",
+        "10 \nSang de Wolvero",
+        "10 \nPoil de Blérom",
+        "10 \nCervelle de Fleuro",
+        "10 \nCorne de Blérice",
+        "10 \nMuseau de Blérauve",
+        "10 \nMuseau de Croleur",
+        "10 \nCœur de Blérice",
+        "Ressortez",
+        "Zaap du Village enseveli",
+        "1 map à droite",
+        "2 maps en bas"
+      ]
+    },
+    {
+      "order": 8,
+      "ganymedeStepNumber": 54,
+      "coords": "[-76,-71]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Asselo pour Donner les ingrédients.\n\nVérifiez que vous avez 35 \nBois de Tremble\n.\n\nEnsuite allez en [-75,-75]\n\n4 maps en haut\n\n1 map à droite",
+      "checklist": [
+        "4 maps en haut",
+        "1 map à droite"
+      ]
+    },
+    {
+      "order": 9,
+      "ganymedeStepNumber": 55,
+      "coords": "[-75,-75]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Aimé Ryckeno.\n\nAstuce :\n\n- Il faut 35 \nBois de Tremble\n pour lui parler.\n\nVérifiez que vous avez les ressources de quête suivantes :\n\n5 \nGraine de Destinée\n\n40 \nGraine de Comique\n\nAstuce :\n\n- Pos des \nGraine de Destinée\n : [-66,-65], [-69,-65], [-68,-70], [-67,-67], [-64,-67], [-64,-66], [-62,-66], [-62,-68], [-62,-69].\n\nEnsuite allez en [-61,-69] au donjon \nCavernes du Kolosso\n.",
+      "checklist": [
+        "5 \nGraine de Destinée",
+        "40 \nGraine de Comique"
+      ]
+    },
+    {
+      "order": 10,
+      "ganymedeStepNumber": 56,
+      "coords": "[-61,-69]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans le donjon \nCavernes du Kolosso\n.\n\nParlez au Professeur Xa et Donner les reliques pour ouvrir la porte.\n\nAttention ! Arrêtez-vous à la salle 4 comme à l'\nEtape 47.",
+      "checklist": []
+    },
+    {
+      "order": 11,
+      "ganymedeStepNumber": 57,
+      "coords": "[-61,-70]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Francis.\n\nAllez dans la dernière salle du donjon où se trouve le \nKolosso\n.\n\nFinissez le donjon \nCavernes du Kolosso\n si vous n'avez pas accès à la zone Mont Torrideau.\n\nAstuces :\n\n- Une invocation doit taper le \nKolosso\n pour le délocke 1 tour.\n\n- Le \nProfesseur Xa\n réinvoque les morts.\n\n- Tuez le \nProfesseur Xa\n en dernier pour éviter le boost de 500 dommages à sa mort.\n\nEnsuite allez en [-80,-71]\n\nRessortez\n\nZaap du Village enseveli\n\n2 maps en bas\n\n3 maps à gauche",
+      "checklist": [
+        "Ressortez",
+        "Zaap du Village enseveli",
+        "2 maps en bas",
+        "3 maps à gauche"
+      ]
+    },
+    {
+      "order": 12,
+      "ganymedeStepNumber": 58,
+      "coords": "[-80,-71]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Moira.\n\nEnsuite allez en [-77,-72]\n\nZaap du Village enseveli\n\n1 map en bas",
+      "checklist": [
+        "Zaap du Village enseveli",
+        "1 map en bas"
+      ]
+    },
+    {
+      "order": 13,
+      "ganymedeStepNumber": 59,
+      "coords": "[-77,-72]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Grobidet et Parler de Baka Laïve pour finir la quête \nUn ami qui ne vous veut pas que du bien\n.\n\nEnsuite allez en [-80,-73]\n\n1 map en haut\n\n3 maps à gauche",
+      "checklist": [
+        "1 map en haut",
+        "3 maps à gauche"
+      ]
+    },
+    {
+      "order": 14,
+      "ganymedeStepNumber": 60,
+      "coords": "[-80,-73]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Albert Lioz pour lancer la quête \nMaya la belle\n.\n\nEnsuite allez en [-71,-43]\n\nZaap de La Bourgade\n\nZaapi vers la Sortie Est\n\n1 map à droite\n\n3 maps en haut",
+      "checklist": [
+        "Zaap de La Bourgade",
+        "Zaapi vers la Sortie Est",
+        "1 map à droite",
+        "3 maps en haut"
+      ]
+    },
+    {
+      "order": 15,
+      "ganymedeStepNumber": 61,
+      "coords": "[-71,-43]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Circé Réal pour finir la quête \nLe champ des héros\n.\n\nReparlez lui pour lancer la quête \nChamp borde le château\n.\n\nEnsuite allez en [-63,-72]\n\nPaire de skis rustiques jetables\n\nTransporteur frigostien vers le Mont Torrideau",
+      "checklist": [
+        "Paire de skis rustiques jetables",
+        "Transporteur frigostien vers le Mont Torrideau"
+      ]
+    },
+    {
+      "order": 16,
+      "ganymedeStepNumber": 62,
+      "coords": "[-63,-72]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Cliquez sur le champ derrière la montgolfière pour récupérer une \nGraine de Lupin\n.\n\nAstuces :\n\n- Il est possible qu'elle ne soit pas là car elle a un temps de réapparition de 5 minutes.\n\n- Vous retrouverez une liste des 9 positions à l'\nEtape 78.\n\n- En suivant le chemin ci-dessous, vous passerez devant 3 \nGraine de Lupin\n.\n\nEnsuite allez en [-63,-75]\n\n1 map à gauche\n\n1 map en haut\n\n2 maps à gauche\n\n1 map en haut\n\n3 maps à droite\n\n1 map en haut",
+      "checklist": [
+        "1 map à gauche",
+        "1 map en haut",
+        "2 maps à gauche",
+        "1 map en haut",
+        "3 maps à droite",
+        "1 map en haut"
+      ]
+    },
+    {
+      "order": 17,
+      "ganymedeStepNumber": 63,
+      "coords": "[-63,-75]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la ruche.\n\nDescendez par l'échelle.\n\nParlez à Willy La Bille pour Demander si Maya est dans les parages.\n\nParlez à Maya.\n\nEchelle à droite\n\n1 map à gauche",
+      "checklist": [
+        "Echelle à droite",
+        "1 map à gauche"
+      ]
+    },
+    {
+      "order": 18,
+      "ganymedeStepNumber": 64,
+      "coords": "[-63,-75]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Cliquez sur le tuyau :\n\n3 maps à droite\n\n1 map en haut\n\n1 map à gauche",
+      "checklist": [
+        "3 maps à droite",
+        "1 map en haut",
+        "1 map à gauche"
+      ]
+    },
+    {
+      "order": 19,
+      "ganymedeStepNumber": 65,
+      "coords": "[-63,-75]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Cliquez sur le tuyau :\n\n1 map à gauche",
+      "checklist": [
+        "1 map à gauche"
+      ]
+    },
+    {
+      "order": 20,
+      "ganymedeStepNumber": 66,
+      "coords": "[-63,-75]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Cliquez sur le tuyau :\n\n1 map à gauche\n\néchelle\n\n1 map en haut",
+      "checklist": [
+        "1 map à gauche",
+        "échelle",
+        "1 map en haut"
+      ]
+    },
+    {
+      "order": 21,
+      "ganymedeStepNumber": 67,
+      "coords": "[-63,-75]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Cliquez sur le tuyau :\n\n1 map à droite",
+      "checklist": [
+        "1 map à droite"
+      ]
+    },
+    {
+      "order": 22,
+      "ganymedeStepNumber": 68,
+      "coords": "[-63,-75]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Cliquez sur le tuyau :\n\n2 maps en haut",
+      "checklist": [
+        "2 maps en haut"
+      ]
+    },
+    {
+      "order": 23,
+      "ganymedeStepNumber": 69,
+      "coords": "[-63,-75]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Cliquez sur le tuyau :\n\n3 maps à gauche",
+      "checklist": [
+        "3 maps à gauche"
+      ]
+    },
+    {
+      "order": 24,
+      "ganymedeStepNumber": 70,
+      "coords": "[-63,-75]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Cliquez sur le tuyau :\n\nDescendez par l'échelle.\n\nParlez à Maya.\n\nPuis suivez le chemin ci-dessous :\n\nEchelle à gauche\n\n1 map à droite\n\n1 map en haut",
+      "checklist": [
+        "Echelle à gauche",
+        "1 map à droite",
+        "1 map en haut"
+      ]
+    },
+    {
+      "order": 25,
+      "ganymedeStepNumber": 71,
+      "coords": "[-63,-75]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Cliquez sur le levier ci-dessous :\n\nEnsuite allez en [-64,-74] dans la zone Mont Torrideau.\n\n3 maps à gauche\n\n1 map en bas\n\n1 map à gauche",
+      "checklist": [
+        "3 maps à gauche",
+        "1 map en bas",
+        "1 map à gauche"
+      ]
+    },
+    {
+      "order": 26,
+      "ganymedeStepNumber": 72,
+      "coords": "[-64,-74]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Cliquez sur le champ pour récupérer une \nGraine de Lupin\n.\n\nAstuces :\n\n- Il est possible qu'elle ne soit pas là car elle a un temps de réapparition de 5 minutes.\n\n- Vous retrouverez une liste des 9 positions à l'\nEtape 78.\n\nEnsuite allez en [-65,-74]\n\n1 map à gauche",
+      "checklist": [
+        "1 map à gauche"
+      ]
+    },
+    {
+      "order": 27,
+      "ganymedeStepNumber": 73,
+      "coords": "[-65,-74]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Il suffit de passer sur la map pour mettre à jour la quête \nMaya la belle\n.\n\nEnsuite allez en [-80,-73]\n\nZaap du Village enseveli\n\n3 maps à gauche",
+      "checklist": [
+        "Zaap du Village enseveli",
+        "3 maps à gauche"
+      ]
+    },
+    {
+      "order": 28,
+      "ganymedeStepNumber": 74,
+      "coords": "[-80,-73]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Albert Lioz.\n\nEnsuite allez en [-63,-72]\n\nZaap de La Bourgade\n\nPaire de skis rustiques jetables\n\nTransporteur frigostien vers le Mont Torrideau",
+      "checklist": [
+        "Zaap de La Bourgade",
+        "Paire de skis rustiques jetables",
+        "Transporteur frigostien vers le Mont Torrideau"
+      ]
+    },
+    {
+      "order": 29,
+      "ganymedeStepNumber": 75,
+      "coords": "[-63,-72]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Cliquez sur le champ derrière la montgolfière pour récupérer une \nGraine de Lupin\n.\n\nAstuces :\n\n- Il est possible qu'elle ne soit pas là car elle a un temps de réapparition de 5 minutes.\n\n- Vous retrouverez une liste des 9 positions à l'\nEtape 78.\n\n- En suivant le chemin ci-dessous, vous passerez devant 3 \nGraine de Lupin\n.\n\nEnsuite allez en [-63,-75]\n\n1 map à gauche\n\n1 map en haut\n\n2 maps à gauche\n\n1 map en haut\n\n3 maps à droite\n\n1 map en haut",
+      "checklist": [
+        "1 map à gauche",
+        "1 map en haut",
+        "2 maps à gauche",
+        "1 map en haut",
+        "3 maps à droite",
+        "1 map en haut"
+      ]
+    },
+    {
+      "order": 30,
+      "ganymedeStepNumber": 76,
+      "coords": "[-63,-75]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la ruche.\n\nDescendez par l'échelle.\n\nParlez à Willy La Bille pour Demander où est passée Maya.\n\nEntrez dans le donjon \nAntichambre des Gloursons\n.\n\nAttention ! Arrêtez vous à la salle 3 !\n\nCliquez sur le miel pour obtenir du \nMiel Liquide Mordoré\n.\n\nFinissez le donjon \nAntichambre des Gloursons\n si vous n'avez pas accès à la zone Entrée du château de Harebourg.\n\nVous trouverez des astuces pour le donjon à l'étape suivante.\n\nSinon allez directement au chemin de l'étape suivante.",
+      "checklist": []
+    },
+    {
+      "order": 31,
+      "ganymedeStepNumber": 77,
+      "coords": "[-63,-75]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Astuces :\n\n- Ne faites pas de ret PA/PM/PO sur le \nGlourséleste\n.\n\n- Il ne faut ni pousser ni attirer le \nGlourséleste\n sinon il ressuscite ses alliés.\n\n- Si vous subissez des DO POU alors vous êtes OS.\n\n- Pour délocke le \nGlourséleste\n il faut le taper au CAC mais ce qui repousse tout le monde en ligne de 4 cases s'ils sont à moins de 4 cases en ligne du \nGlourséleste\n.\n\n-Le \nMeliglours\n sacrifie ses alliés.\n\nSuivez le chemin ci-dessous :\n\nEchelle à gauche\n\n1 map à droite\n\n1 map en haut\n\n2 maps à droite\n\n1 map en haut",
+      "checklist": [
+        "Echelle à gauche",
+        "1 map à droite",
+        "1 map en haut",
+        "2 maps à droite",
+        "1 map en haut"
+      ]
+    },
+    {
+      "order": 32,
+      "ganymedeStepNumber": 78,
+      "coords": "[-63,-75]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Maya pour lancer un combat seul ou avec un compagnon.\n\nUne fois vaincu, reparlez lui pour finir la quête \nMaya la belle\n.\n\nRessortez de la ruche.\n\nVérifiez que vous avez les ressources de quête suivantes :\n\n40 \nGraine Pops\n sur les monstres de la zone Mont Torrideau.\n\n5 \nGraine de Lupin\n\nAstuce :\n\n- Pos des \nGraine de Lupin\n : [-63,-72], [-65,-73], [-66,-74], [-64,-74], [-67,-74], [-68,-74], [-69,-74], [-70,-74], [-68,-75].\n\nAllez en [-70,-75] pour mettre à jour la quête \nFrigost, une île pas comme les autres\n.\n\nS'il est entre 20h00 et 8h00, allez à l'\nEtape 99 sinon allez à l'étape suivante.\n\nEnsuite allez en [-71,-43]\n\nZaap de La Bourgade\n\nZaapi vers la Sortie Est\n\n1 map à droite\n\n3 maps en haut",
+      "checklist": [
+        "40 \nGraine Pops\n sur les monstres de la zone Mont Torrideau.",
+        "5 \nGraine de Lupin",
+        "Zaap de La Bourgade",
+        "Zaapi vers la Sortie Est",
+        "1 map à droite",
+        "3 maps en haut"
+      ]
+    },
+    {
+      "order": 33,
+      "ganymedeStepNumber": 79,
+      "coords": "[-71,-43]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Circé Réal pour finir la quête \nChamp borde le château\n.\n\nEnsuite allez en [-61,-58]\n\nPaire de skis sombres jetables\n\n3 maps en haut\n\n3 maps à droite",
+      "checklist": [
+        "Paire de skis sombres jetables",
+        "3 maps en haut",
+        "3 maps à droite"
+      ]
+    },
+    {
+      "order": 34,
+      "ganymedeStepNumber": 80,
+      "coords": "[-61,-58]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Aurore Boréal et En savoir plus sur l'hôtel pour lancer la quête \nHôtel de glace\n.\n\nAstuces :\n\n- Les objets ci-dessous peuvent être achetés.\n\n- Comparez le prix HDV des ressources et le coût de craft des objets.\n\n- Sinon vérifiez que vous avez les ressources de l'\nEtape 3 à l'\nEtape 4.\n\nFabriquez les objets suivants :\n\n5\nScie à glace\n : forgeron 100.\n\n5\nPlaque d'acier\n : mineur 100.\n\n5\nMasque de protection\n : tailleur 100.\n\n5\nGants de protection\n : bijoutier 100.\n\nEnsuite allez en [-61,-58]\n\nZaap de La bourgade\n\nPaire de skis sombres jetables\n\n3 maps à droite\n\n3 maps en haut",
+      "checklist": [
+        "5\nScie à glace\n : forgeron 100.",
+        "5\nPlaque d'acier\n : mineur 100.",
+        "5\nMasque de protection\n : tailleur 100.",
+        "5\nGants de protection\n : bijoutier 100.",
+        "Zaap de La bourgade",
+        "Paire de skis sombres jetables",
+        "3 maps à droite",
+        "3 maps en haut"
+      ]
+    },
+    {
+      "order": 35,
+      "ganymedeStepNumber": 81,
+      "coords": "[-61,-58]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Aurore Boréale et Donner les outils... pour finir la quête \nHôtel de glace\n.\n\nEnsuite allez en [-60,-57]\n\n1 map en bas\n\n1 map à droite",
+      "checklist": [
+        "1 map en bas",
+        "1 map à droite"
+      ]
+    },
+    {
+      "order": 36,
+      "ganymedeStepNumber": 82,
+      "coords": "[-60,-57]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Mac Givré pour lancer la quête \nLa fonte des glaces\n.\n\nEnsuite allez en [-77,-42]\n\nZaap de La Bourgade\n\n1 map en haut\n\n1 map à droite",
+      "checklist": [
+        "Zaap de La Bourgade",
+        "1 map en haut",
+        "1 map à droite"
+      ]
+    },
+    {
+      "order": 37,
+      "ganymedeStepNumber": 83,
+      "coords": "[-77,-42]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans l'Hôtel de ville.\n\nParlez à Lucette Brifian puis Expliquer votre implication... pour finir la quête \nDéveloppement durable\n.\n\nAstuces :\n\n- Cette quête demande de finir les quêtes de farm de monstres dans toutes les sous zones de Frigost.\n\n- Si vous ne pouvez pas la rendre, finissez la quête \nChamp borde le château\n.\n\nReparlez lui pour Prouver votre valeur pour finir la quête \nDonjons et trouffions\n.\n\nReparlez lui et Demander un nouveau... pour finir la quête \nFrigost, une île pas comme les autres\n.\n\nAstuce :\n\n- Si vous ne pouvez pas la rendre, finissez d'explorer les zones qu'ils vous manquent.\n\nReparlez lui et Demander s'il existe... puis Accepter pour lancer la quête \nAu fion du trou\n.\n\nMontez les escaliers.",
+      "checklist": []
+    },
+    {
+      "order": 38,
+      "ganymedeStepNumber": 84,
+      "coords": "[-77,-42]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à la Maire Cantile.\n\nEnsuite allez en [-82,-42]\n\nRessortez\n\n5 maps à gauche",
+      "checklist": [
+        "Ressortez",
+        "5 maps à gauche"
+      ]
+    },
+    {
+      "order": 39,
+      "ganymedeStepNumber": 85,
+      "coords": "[-82,-42]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans l'Atelier des pêcheurs.\n\nParlez à Clarisse Tosha pour Lui suggérer de parler du village...\n\nEnsuite allez en [-84,-40]\n\nRessortez\n\n2 maps à gauche\n\n2 maps en bas",
+      "checklist": [
+        "Ressortez",
+        "2 maps à gauche",
+        "2 maps en bas"
+      ]
+    },
+    {
+      "order": 40,
+      "ganymedeStepNumber": 86,
+      "coords": "[-84,-40]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Zobie la mousse pour obtenir \nZobie la mousse\n en personnage suiveur.\n\nEnsuite allez en [-76,-33]\n\n1 map à droite\n\nZaapi vers la Sortie Sud\n\n3 maps à gauche\n\n1 map en bas",
+      "checklist": [
+        "1 map à droite",
+        "Zaapi vers la Sortie Sud",
+        "3 maps à gauche",
+        "1 map en bas"
+      ]
+    },
+    {
+      "order": 41,
+      "ganymedeStepNumber": 87,
+      "coords": "[-76,-33]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez au Chef Rhonté.\n\nVérifiez que vous avez les ressources de l'\nEtape 5.\n\nEnsuite allez en [-75,-38]\n\n1 map en haut\n\n3 maps à droite\n\nZaapi vers l'Atelier des bricoleurs",
+      "checklist": [
+        "1 map en haut",
+        "3 maps à droite",
+        "Zaapi vers l'Atelier des bricoleurs"
+      ]
+    },
+    {
+      "order": 42,
+      "ganymedeStepNumber": 88,
+      "coords": "[-75,-38]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans l'Atelier des bricoleurs.\n\nParlez à Valy Domidat.\n\nFabriquez les prototypes suivants avec le métier bricoleur 100.\n\nPrototype d'Abreuvoir frigostien en Bambou\n\nPrototype de Mangeoire frigostienne en Bambou\n\nPrototype de Foudroyeur frigostien en Bambou\n\nPrototype de Baffeur frigostien en Bambou\n\nUne fois ceci fait, parlez à Valy Domidat pour Donner les prototypes...\n\nEnsuite allez en [-60,-57]\n\nPaire de skis sombres jetables\n\n2 maps en haut\n\n4 maps à droite",
+      "checklist": [
+        "Prototype d'Abreuvoir frigostien en Bambou",
+        "Prototype de Mangeoire frigostienne en Bambou",
+        "Prototype de Foudroyeur frigostien en Bambou",
+        "Prototype de Baffeur frigostien en Bambou",
+        "Paire de skis sombres jetables",
+        "2 maps en haut",
+        "4 maps à droite"
+      ]
+    },
+    {
+      "order": 43,
+      "ganymedeStepNumber": 89,
+      "coords": "[-60,-57]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Mac Givré.\n\nEnsuite allez en [-80,-45]\n\nPaire de skis souples jetables\n\nZaapi vers le Médecin de Frigost",
+      "checklist": [
+        "Paire de skis souples jetables",
+        "Zaapi vers le Médecin de Frigost"
+      ]
+    },
+    {
+      "order": 44,
+      "ganymedeStepNumber": 90,
+      "coords": "[-80,-45]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez chez le Médecin de Frigost.\n\nParlez à Albert Paisse pour Demander trente doses de vaccin contre le rube.\n\nVérifiez que vous avez les ressources suivantes :\n\n3 \nOreille de Kaniglou\n\n3 \nPoil de barbe du Shamansot\n\nEnsuite allez en [-60,-57]\n\nPaire de skis sombres jetables\n\n2 maps en haut\n\n4 maps à droite",
+      "checklist": [
+        "3 \nOreille de Kaniglou",
+        "3 \nPoil de barbe du Shamansot",
+        "Paire de skis sombres jetables",
+        "2 maps en haut",
+        "4 maps à droite"
+      ]
+    },
+    {
+      "order": 45,
+      "ganymedeStepNumber": 91,
+      "coords": "[-60,-57]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Mac Givré pour finir la quête \nLa fonte des glaces\n.\n\nReparlez lui et Accepter pour lancer la quête \nL'ombre et la glace\n.\n\nAllez drop les ressources de quête suivantes :\n\n4 \nLailait de Mamansot\n à 100% sur les \nMamansot\n.\n\n4 \nGraisse de Mansobèse\n à 100% sur les \nMansobèse\n.\n\nEnsuite allez en [-58,-62]",
+      "checklist": [
+        "4 \nLailait de Mamansot\n à 100% sur les \nMamansot\n.",
+        "4 \nGraisse de Mansobèse\n à 100% sur les \nMansobèse\n."
+      ]
+    },
+    {
+      "order": 46,
+      "ganymedeStepNumber": 92,
+      "coords": "[-58,-62]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Cliquez sur le bloc de glace transparent.\n\nVérifiez que vous avez les ressources suivantes :\n\n3 \nOreille de Kaniglou\n\n3 \nPoil de barbe du Shamansot\n\nFabriquez une \nGlace Translucide pure\n.\n\nAllez drop les ressources de quêtes suivantes :\n\n4 \nGraisse de Fricochère\n à 100% sur les \nFricochère\n.\n\n4 \nPoils de Sanglacier\n à 100% sur les \nSanglacier\n.\n\n4 \nGriffes de Smilomouth\n à 100% sur les \nSmilomouth\n.\n\nEnsuite allez en [-65,-59]\n\nPaire de skis sombres jetables\n\n1 map à gauche\n\n4 maps en haut",
+      "checklist": [
+        "3 \nOreille de Kaniglou",
+        "3 \nPoil de barbe du Shamansot",
+        "4 \nGraisse de Fricochère\n à 100% sur les \nFricochère\n.",
+        "4 \nPoils de Sanglacier\n à 100% sur les \nSanglacier\n.",
+        "4 \nGriffes de Smilomouth\n à 100% sur les \nSmilomouth\n.",
+        "Paire de skis sombres jetables",
+        "1 map à gauche",
+        "4 maps en haut"
+      ]
+    },
+    {
+      "order": 47,
+      "ganymedeStepNumber": 93,
+      "coords": "[-65,-59]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Cliquez sur le tas de peau ci-dessous :\n\nEnsuite allez en [-60,-57]\n\n5 maps à droite\n\n2 maps en bas",
+      "checklist": [
+        "5 maps à droite",
+        "2 maps en bas"
+      ]
+    },
+    {
+      "order": 48,
+      "ganymedeStepNumber": 94,
+      "coords": "[-60,-57]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Mac Givré.\n\nEnsuite allez en [-64,-55]\n\nPaire de skis sombres jetables",
+      "checklist": [
+        "Paire de skis sombres jetables"
+      ]
+    },
+    {
+      "order": 49,
+      "ganymedeStepNumber": 95,
+      "coords": "[-64,-55]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Mel.\n\nParlez à Waldos FieldChester Potcobble et Demander un rapport... pour finir la quête \nL'ombre et la glace\n.\n\nContinuez de lui parler et Hocher la tête pour lancer la quête \nLumière sur l'ombre\n.\n\nUne fois téléporté, lancez le combat contre le \nCraqueleur de Glace\n.\n\nAstuces :\n\n- Le combat est faisable à plusieurs.\n\n- vous obtenez un nouveau sort : Craquelure qui permet de délocke le \nCraqueleur de Glace\n.\n\nUne fois vaincu, remontez.",
+      "checklist": []
+    },
+    {
+      "order": 50,
+      "ganymedeStepNumber": 96,
+      "coords": "[-64,-55]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Waldos FieldChester Potcobble et Demander ce que des pêcheurs...\n\nEnsuite allez en [-77,-42]\n\nZaap de La Bourgade\n\n1 map en haut\n\n1 map à droite",
+      "checklist": [
+        "Zaap de La Bourgade",
+        "1 map en haut",
+        "1 map à droite"
+      ]
+    },
+    {
+      "order": 51,
+      "ganymedeStepNumber": 97,
+      "coords": "[-77,-42]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans l'Hôtel de ville.\n\nMontez à l'étage.\n\nParlez à la Maire Cantile pour finir la quête \nLumière sur l'ombre\n.\n\nEnsuite allez en [-68,-85]\n\nPaire de skis rustiques jetables\n\nTransporteur frigostien vers les larmes d'Ouronigride\n\n1 map à droite\n\n2 maps en bas",
+      "checklist": [
+        "Paire de skis rustiques jetables",
+        "Transporteur frigostien vers les larmes d'Ouronigride",
+        "1 map à droite",
+        "2 maps en bas"
+      ]
+    },
+    {
+      "order": 52,
+      "ganymedeStepNumber": 98,
+      "coords": "[-68,-85]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Placez vous comme ceci :\n\nParlez à Judas Sticau.\n\nAllez au donjon \nHypogée de l'Obsidiantre\n puis depuis la salle 1, allez 1 map à gauche.",
+      "checklist": []
+    },
+    {
+      "order": 53,
+      "ganymedeStepNumber": 99,
+      "coords": "[-71,-83]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Astuce :\n\n- Les pnj sont disponible entre 20h00 et 8h00.\n\nEquipez votre \nSlip Iholo\n.\n\nParlez à Surlah Taite pour Donner les cœurs...\n\nPuis parlez au S.L.O.P. pour lancer un combat faisable à plusieurs.\n\nUne fois vaincu, reparlez à Surlah Taite.\n\nVous n'aurez dorénavant plus besoin de votre \nSlip Iholo\n que vous pouvez revendre.\n\nAstuce :\n\n- Si vous venez de l'\nEtape 78, retournez y pour continuer le guide sinon poursuivez normalement.\n\nEnsuite allez en [-77,-42]\n\nRessortez\n\nZaap de La Bourgade\n\n1 map à droite\n\n1 map en haut",
+      "checklist": [
+        "Ressortez",
+        "Zaap de La Bourgade",
+        "1 map à droite",
+        "1 map en haut"
+      ]
+    },
+    {
+      "order": 54,
+      "ganymedeStepNumber": 100,
+      "coords": "[-77,-42]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans l'Hôtel de ville.\n\nMontez à l'étage.\n\nParlez à la Maire Cantile pour finir la quête \nMission Solution\n.\n\nAstuce :\n\n- Si vous avez choisi de skip de l'\nEtape 78 à l'\nEtape 99, je vous invite à aller les faire pour finir cette quête.\n\nContinuez de lui parler pour lancer la quête \nChaud et froid\n.\n\nEnsuite allez en [-77,-72]\n\nZaap du Village enseveli\n\n1 map en bas",
+      "checklist": [
+        "Zaap du Village enseveli",
+        "1 map en bas"
+      ]
+    }
+  ]
+}
