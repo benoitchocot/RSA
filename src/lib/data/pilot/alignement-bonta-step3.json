@@ -1,0 +1,44 @@
+{
+  "routeStepId": 3,
+  "sourceGuides": [
+    { "name": "[GP9] Alignement Bontarien", "url": "https://ganymede-app.com/guides/516", "author": "Ganymede" }
+  ],
+  "microSteps": [
+    {
+      "order": 1,
+      "ganymedeStepNumber": 1,
+      "coords": "[-31,-56]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Ce guide couvre les quêtes d'alignement pour Bonta ainsi que les quêtes des 3 ordres.\n\nCe guide peut être commencé à partir du niveau 40, mais si une quête ne se lance pas, c'est que vous n'avez pas encore le niveau.\n\nLes 100 quêtes d'alignements et les 5 quêtes d'ordres seront divisées en 5 parties.\n\nUtilisez le sommaire en haut à droite sur l'application pour vous aider à reprendre le guide si besoin.",
+      "checklist": []
+    },
+    {
+      "order": 2,
+      "ganymedeStepNumber": 2,
+      "coords": "[-31,-56]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Cette partie couvre les 20 premières quêtes d'alignement ainsi que la première quête d'ordre.\n\nPrévoyez les ressources suivantes :\n\nEntraînement avec Tarche :\n\n10 Épée de Boisaille\n\nDu pain pour les braves :\n\n20 Fougasse\n\nDu repos mais pas trop... :\n\n10 Bâton de Boisaille\n\n1 Bakélélite\n\nLe Tabi d'Amayiro :\n\n1 Bout de Blop Griotte\n\n1 Bout de Blop Reinette\n\n1 Bout de Blop Indigo\n\n1 Bout de Blop Coco\n\nLe fantôme de Tsog :\n\n1 Pelle de Boisaille\n\nEnsuite allez en [-32,-57]\n\nZaap de Bonta\n\nZaapi vers la Milice",
+      "checklist": ["10 \nÉpée de Boisaille", "20 \nFougasse", "10 \nBâton de Boisaille", "1 \nBakélélite", "1 \nBout de Blop Griotte", "1 \nBout de Blop Reinette", "1 \nBout de Blop Indigo", "1 \nBout de Blop Coco", "1 \nPelle de Boisaille", "Zaap de Bonta", "Zaapi vers la Milice"]
+    },
+    {
+      "order": 3,
+      "ganymedeStepNumber": 3,
+      "coords": "[-32,-57]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Amayiro pour donner 10 Épée de Boisaille.\n\nReparlez lui pour lancer la quête Entraînement avec Tarche.\n\nSuivez le chemin ci-dessous :",
+      "checklist": []
+    },
+    {
+      "order": 4,
+      "ganymedeStepNumber": 4,
+      "coords": "[-32,-57]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Tarche pour lancer un combat seul.\n\nUne fois vaincu, revenez 1 map en arrière.\n\nParlez à Amayiro pour finir la quête Entraînement avec Tarche.\n\n[Note RSA : le guide enchaîne ici sur la quête \"La serveuse Dame Cloude\" et une navigation vers [-29,-59], qui appartiennent à l'étape de route suivante (id=7) — non inclus ici.]",
+      "checklist": []
+    }
+  ]
+}

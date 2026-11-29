@@ -518,13 +518,32 @@ Décision : approche pilote avant généralisation.
       guide ou une portion non identifiée, à rechercher dans une session
       future (peut-être une portion de GP77 au-delà de ce qui est déjà
       extrait, ou un guide séparé)
-- [ ] Généraliser aux ~12 guides restants (29/40 faits) — par vagues
-      sérialisées, sur plusieurs sessions. Rester attentif aux
-      chevauchements inter-guides (Damadrya, Demeure des Esprits,
-      Korriandre, Tour de Solar...) et au fait qu'une même quête/zone peut
-      être répartie sur des étapes de route non contiguës — **toujours
-      vérifier qu'une quête "manquante" n'appartient pas à une étape de
-      route PLUS LOIN avant de l'ajouter quelque part**
+- [x] **Alignement Bonta — démarré** : guide confirmé `[GP9] Alignement
+      Bontarien`, https://ganymede-app.com/guides/516, auteur Ganymede, 774
+      étapes (déjà dans `ganymede-catalog.json`). Confirmé : les notes de
+      route "Ali N" correspondent aux quêtes d'alignement numérotées dans
+      ce guide (100 quêtes d'alignement + 5 quêtes d'ordre au total,
+      divisées en 5 parties selon l'étape 1 du guide). **Route id=3
+      entièrement généralisée** : `alignement-bonta-step3.json` (4
+      micro-étapes, Ganymede 1-4), s'arrête juste après avoir fini
+      "Entraînement avec Tarche" — l'étape Ganymede 4 enchaîne ensuite sur
+      "La serveuse Dame Cloude" (navigation vers [-29,-59] incluse), qui
+      appartient à la route id=7, PAS encore extraite. **Pour reprendre
+      route id=7** ("Quêtes 1 à 33, s'arrêter devant l'Abraknyde
+      Ancestral") : continuer à partir de l'étape Ganymede 4 (reprendre
+      "Reparlez lui pour lancer la quête La serveuse Dame Cloude..."),
+      chercher le donjon "Abraknyde Ancestral" comme point d'arrêt (pas
+      encore localisé, probablement très loin dans le guide vu que 33
+      quêtes avec le rythme ~4 étapes Ganymede/quête observé donnerait un
+      ordre de grandeur de 100-150 étapes à couvrir — gros morceau,
+      prévoir une session dédiée)
+- [ ] Généraliser aux ~12 guides restants (30/40 faits, Alignement Bonta
+      en cours) — par vagues sérialisées, sur plusieurs sessions. Rester
+      attentif aux chevauchements inter-guides (Damadrya, Demeure des
+      Esprits, Korriandre, Tour de Solar...) et au fait qu'une même
+      quête/zone peut être répartie sur des étapes de route non contiguës
+      — **toujours vérifier qu'une quête "manquante" n'appartient pas à
+      une étape de route PLUS LOIN avant de l'ajouter quelque part**
 - [x] **Étape 25 vérifiée, pas de contenu à produire** : "Quêtes de
       Silvosse" (route id=25) liste exactement les 2 mêmes quêtes que les
       étapes 11 et 29 ("L'art de la langue de bois", "Les derniers d'entre
