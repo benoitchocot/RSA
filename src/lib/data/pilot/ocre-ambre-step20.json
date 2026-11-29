@@ -1,0 +1,53 @@
+{
+  "routeStepId": 20,
+  "sourceGuides": [
+    { "name": "[GP7] Ocre d'Ambre", "url": "https://ganymede-app.com/guides/104", "author": "Supa" }
+  ],
+  "microSteps": [
+    {
+      "order": 1,
+      "ganymedeStepNumber": 26,
+      "coords": "[39,-44]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Effectuez le donjon \nDemeure des Esprits\n.\n\nAttention ne sortez pas à la fin !\n\nParlez à Koumiho pour Comprendre que la Kitsoune... puis Accepter.\n\nSortez du donjon.\n\nParlez à Jibakurei pour Remettre les délices...\n\nVous obtenez la \nVolonté d'Inali\n en personnage suiveur.\n\nEnsuite allez en [-6,18]\n\nZaap du Bord de la forêt maléfique\n\n4 maps à gauche\n\n5 maps en bas\n\n1 maps à gauche",
+      "checklist": ["Zaap du Bord de la forêt maléfique", "4 maps à gauche", "5 maps en bas", "1 maps à gauche"]
+    },
+    {
+      "order": 2,
+      "ganymedeStepNumber": 27,
+      "coords": "[-6,18]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Vérifiez que vous avez la \nVolonté d'Inali\n en personnage suiveur, sinon allez la reprendre en [39,-44].\n\nEntrez dans la maison.\n\nDescendez les escaliers.\n\nCliquez sur la flamme froide.\n\nParlez à l'Esprit boutefeu et Le sommer une dernière fois... pour lancer un combat seul.\n\nAstuce :\n\n- Tapez 2 fois dans le même élément pour lui retirer 25% de résistance cumulabre 3 fois.\n\nVérifiez que vous avez encore l'effet \"Au delà des apparences\" de l'\nEnchanterelle\n.\n\nSinon allez en drop une \nEnchanterelle\n à 5% sur les PNJ Malters dans la zone Orée enchantée.\n\nCliquez sur la caisse pour sortir.\n\nEnsuite allez en [-3,19]\n\nRessortez\n\n1 map en bas\n\n3 maps à droite",
+      "checklist": ["Ressortez", "1 map en bas", "3 maps à droite"]
+    },
+    {
+      "order": 3,
+      "ganymedeStepNumber": 28,
+      "coords": "[-3,19]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Montez les escaliers.\n\nParlez à Hell Mina pour Prétendre que vous venez de croiser Karnhell en bas du tumulus.\n\nEquipez votre \nAnneau Ocre\n.\n\nParlez au Sceau de Terrakourial pour finir la quête \nQuand les esprits s'échauffent\n.\n\nContinuez de lui parler pour lancer la quête \nLe serment de l'ambre\n.\n\nAstuce :\n\n- Il faut être niveau 160 pour lancer la quête.\n\nUne fois téléporté, passez à l'étape suivante.",
+      "checklist": []
+    },
+    {
+      "order": 4,
+      "ganymedeStepNumber": 29,
+      "coords": "[-3,19]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à la Reine cornue.\n\nReparlez lui pour lancer un combat tactique seul.\n\nAstuces :\n\n- Le combat est un jeu de memory.\n\n- Le but est de trouver dans le même tour 2 malters identiques.\n\n- Vous êtes OS au tour 31.\n\n- Cachez vous de la ligne de vue du \nMalter démoniaque\n.\n\n- Nous avons développé un outil pour faciliter le combat : https://ganymede-app.com/ocredambre.\n\nUne fois fini, parlez à la Reine cornue.\n\nEquipez l'\nAnneau Ocre\n.\n\nCliquez sur le morceau d'ambre pour sortir.\n\nParlez au Sceau de Terrakourial.\n\nAstuce :\n\n- Il faut avoir l'altération de l'\nEnchanterelle\n pour lui parler.\n\nEnsuite allez en [-55,15]\n\nRessortez\n\nZaap du Village de la Canopée\n\nFaites un Double Clic en [-55,15] pour rejoindre la Maison d'Otomaï en autopilote.",
+      "checklist": ["Ressortez", "Zaap du Village de la Canopée", "Faites un Double Clic en [-55,15] pour rejoindre la Maison d'Otomaï en autopilote."]
+    },
+    {
+      "order": 5,
+      "ganymedeStepNumber": 30,
+      "coords": "[-55,15]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la maison.\n\nParlez à Otomaï pour finir la quête \nLe serment de l'ambre\n.\n\nFélicitations ! vous avez débloqué le succès : Ocre d'Ambre.",
+      "checklist": []
+    }
+  ]
+}

@@ -239,7 +239,16 @@ Décision : approche pilote avant généralisation.
       des Esprits" (étape Ganymede 17) est celui devant lequel
       `ocre-ambre-step16.json` s'arrête explicitement (NE PAS RENTRER) —
       c'est ici, dans Dorigami, qu'il est réellement fait
-- [ ] Généraliser aux ~30 guides restants (10/40 faits) — par vagues
+- [x] **Étape 20 complétée** : "Ocre d'Ambre" (route id=20), suite directe
+      de `ocre-ambre-step10/16.json` — étapes Ganymede 26 à 30 de `[GP7]`
+      (fin du guide), couvrant les 2 dernières quêtes du succès Ocre
+      d'Ambre ("Quand les esprits s'échauffent", "Le serment de l'ambre").
+      Référence croisée à vérifier plus tard : l'étape Ganymede 26
+      effectue à nouveau le donjon "Demeure des Esprits" déjà fait dans
+      Dorigami (voir entrée juste au-dessus) — à réconcilier quand on
+      affichera les deux étapes de route côte à côte (éviter de refaire le
+      donjon deux fois en vrai si c'est bien la même progression)
+- [ ] Généraliser aux ~29 guides restants (11/40 faits) — par vagues
       sérialisées, sur plusieurs sessions. Rester attentif aux
       chevauchements inter-guides (Damadrya, Demeure des Esprits...)
 
