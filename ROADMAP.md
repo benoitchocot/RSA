@@ -355,6 +355,22 @@ Décision : approche pilote avant généralisation.
       une branche alternative réservée aux joueurs ayant déjà fait "Six
       sur Six", non pertinente ici). Couvre le donjon "Rituel de Kabahal"
       attendu par la note de route
+- [ ] **Piste Frigost précisée (pas encore extraite, chaîne longue)** :
+      routes id=27 ("Finir Farm Blérice de Mission solution") et id=34
+      ("Continuer l'Âme de Glace jusqu'au Nileza") forment ensemble la fin
+      de la chaîne Frigost commencée à la route id=4 (39 quêtes, pas
+      encore traitée non plus). Chaîne précise identifiée :
+      `[GP43] DDG-FRIGOST 2` (https://ganymede-app.com/guides/112, 101
+      étapes) donjon "Cavernes du Kolosso" farm des reliques (dont
+      "Relique de Blérice") étapes ~47-99, puis étape 100 qui finit
+      "Mission Solution" ET lance "Chaud et froid" → c'est la frontière
+      entre route 27 et route 34. Route 34 continue ensuite entièrement
+      dans `[GP50] DDG-FRIGOST 3` (https://ganymede-app.com/guides/113,
+      121 étapes), qui finit "Chaud et froid" à son étape 85 (lieu-dit
+      Harebourg, PNJ Nileza — cohérent avec la note "jusqu'au Nileza").
+      Volume estimé : ~54 étapes (GP43 47-100) pour route 27 + ~85 étapes
+      (GP50 1-85) pour route 34 — comparable en taille à Alignement Bonta,
+      à traiter dans une session dédiée plutôt qu'au fil de l'eau
 - [ ] Généraliser aux ~21 guides restants (18/40 faits) — par vagues
       sérialisées, sur plusieurs sessions. Rester attentif aux
       chevauchements inter-guides (Damadrya, Demeure des Esprits,
