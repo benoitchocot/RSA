@@ -333,16 +333,25 @@ Décision : approche pilote avant généralisation.
       les liens de `https://ganymede-app.com/tree?view=list` (voir
       `ganymede-catalog.json`) — plus besoin de chercher un guide par un
       guide à chaque nouvelle zone, gain de temps important
-- [ ] **Piste non terminée (abandonnée faute de temps cette session)** :
-      "Valonia" (routes id=39 et 41) → guide `[GP77] VALONIA 3`,
-      https://ganymede-app.com/guides/2035, 79 étapes au total. Coupure
-      identifiée : route 39 = Ganymede 1-69 (s'arrête au donjon Belvédère
-      d'Ilyzaelle, étape 69, cohérent avec la note "S'arreter à
-      Ilyzaelle") ; route 41 = Ganymede 70-79 (reprend au Palais de Bonta).
-      Ce guide couvre bien les 2 achievements attendus ("Conseiller en
-      patrimoine" + "Le bouquet final"). Pas encore extrait (69+10 étapes,
-      gros guide) — la coupure est déjà déterminée, il ne reste qu'à
-      extraire le texte
+- [ ] **Piste Valonia en cours, partiellement lue (pas encore écrite sur
+      disque)** : guide `[GP77] VALONIA 3`,
+      https://ganymede-app.com/guides/2035, auteur Ganymede, 79 étapes au
+      total. Coupure identifiée : route 39 = Ganymede 1-69 (s'arrête au
+      donjon Belvédère d'Ilyzaelle, étape 69, cohérent avec la note
+      "S'arreter à Ilyzaelle") ; route 41 = Ganymede 70-79 (reprend au
+      Palais de Bonta). Couvre les 2 achievements attendus ("Conseiller en
+      patrimoine" + "Le bouquet final"). **Étapes 1-30 déjà lues et
+      vérifiées cette session (texte propre, bon ordre) mais pas encore
+      écrites dans un fichier pilote** — à reprendre directement à
+      l'étape 31 pour ne pas regaspiller du travail (relire le texte des
+      étapes 1-30 nécessiterait de recharger la page, les données
+      elles-même n'ont pas été sauvegardées). Repères utiles trouvés en
+      chemin : l'étape 15 utilise le donjon "Chambre des Maléfices"
+      (même donjon que l'étape de route 58, probablement une 2e visite
+      légitime, pas un doublon) ; l'étape 1 confirme des prérequis déjà
+      couverts (`dorigami-step18.json` pour "Jusqu'à leur dernier
+      soupir", quête "Deux souffles, une inspiration" dans `[GP68] Dofus
+      Tacheté` pas encore faite — guide pour la route 38/19 à vérifier)
 - [ ] **Piste non aboutie** : "Quêtes Necronyx" (route id=33, quête
       "L'arme fatale", achievement "L'armée des morts") — guide Ganymede
       non identifié après recherche dans GP60 (Royaume des Martegel) et
