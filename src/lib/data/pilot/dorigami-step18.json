@@ -1,0 +1,845 @@
+{
+  "routeStepId": 18,
+  "sourceGuides": [
+    {
+      "name": "[GP41] Dorigami",
+      "url": "https://ganymede-app.com/guides/189",
+      "author": "Fladam"
+    }
+  ],
+  "microSteps": [
+    {
+      "order": 1,
+      "ganymedeStepNumber": 1,
+      "coords": "[20,-29]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Ce guide permet l'obtention du \nDorigami\n.\n\nIl est conseillé d'être environ au niveau 170.\n\nIl faut avoir fait les guides suivants :\n\n[GP34] DOMAKURO\n\n[GP4] Mais où sont les dofus ?\n\nIl faut avoir fait la quête \nLe voleur d'âmes\n dans le guide \n[GP19] DOFUS EMERAUDE jusqu'à l'étape 23.\n\nSi vous reprenez depuis le guide \n[GP34] DOMAKURO, prenez les ressources à l'\nEtape 2 puis allez à l'\nEtape 5.",
+      "checklist": [
+        "[GP34] DOMAKURO",
+        "[GP4] Mais où sont les dofus ?"
+      ]
+    },
+    {
+      "order": 2,
+      "ganymedeStepNumber": 2,
+      "coords": "[21,-28]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Prévoyez les ressources suivantes :\n\nMaudite disparition\n :\n\n1 \nPandaclier\n\n4 \nÉtoffe de Samouraï fantôme\n (si vous n'avez pas le sort Lanterne des Spiritueurs).\n\nJusqu'à leur dernier soupir\n :\n\n12 \nGinseng\n\n8 \nBananagrume\n\n4 \nÉtoffe de Samouraï fantôme\n\n3 \nFraise\n\n3 \nViscères de Scarafeuille\n\n2 \nMalt\n\nAstuce :\n\n- Pour la quête ci-dessous, si vous avez une team prévoyez que pour un seul personnage.\n\nRequiem pour un Yokai\n :\n\n3 \nPlanche de Gravure\n\n1 \nDiamant\n\n5 \nBauxite",
+      "checklist": [
+        "1 \nPandaclier",
+        "4 \nÉtoffe de Samouraï fantôme\n (si vous n'avez pas le sort Lanterne des Spiritueurs).",
+        "12 \nGinseng",
+        "8 \nBananagrume",
+        "4 \nÉtoffe de Samouraï fantôme",
+        "3 \nFraise",
+        "3 \nViscères de Scarafeuille",
+        "2 \nMalt",
+        "3 \nPlanche de Gravure",
+        "1 \nDiamant",
+        "5 \nBauxite"
+      ]
+    },
+    {
+      "order": 3,
+      "ganymedeStepNumber": 3,
+      "coords": "[20,-29]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Depuis le Zaap du Village de Pandala, achetez une \nPandaporo\n à Hintikou.\n\nEnsuite allez en [22,-29]\n\nSortez\n\n2 maps à droite",
+      "checklist": [
+        "Sortez",
+        "2 maps à droite"
+      ]
+    },
+    {
+      "order": 4,
+      "ganymedeStepNumber": 4,
+      "coords": "[22,-29]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans le Palais de bambou.\n\nParlez au Samouraï Holi.\n\nUne fois téléporté, équipez votre \nPandaclier\n.\n\nAllez 1 map à gauche.\n\nPlacez vous sur le tapis comme ci-dessous :\n\nParlez au Grandapan pour Boire une chope de Pandaporo.\n\nUne fois téléporté, passez à l'étape suivante.",
+      "checklist": []
+    },
+    {
+      "order": 5,
+      "ganymedeStepNumber": 5,
+      "coords": "[21,-33]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Orukam pour lancer la quête \nMaudite disparition\n.\n\nPrenez 2 fois le passage ci-dessous pour sortir :",
+      "checklist": []
+    },
+    {
+      "order": 6,
+      "ganymedeStepNumber": 6,
+      "coords": "[21,-33]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Imagiro.\n\nEnsuite allez en [22,-28]\n\nRessortez\n\nZaap du Village de Pandala\n\nSortez\n\n1 map en bas\n\n2 maps à droite",
+      "checklist": [
+        "Ressortez",
+        "Zaap du Village de Pandala",
+        "Sortez",
+        "1 map en bas",
+        "2 maps à droite"
+      ]
+    },
+    {
+      "order": 7,
+      "ganymedeStepNumber": 7,
+      "coords": "[22,-28]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la maison.\n\nMontez les escaliers.\n\nParlez à Ronald le sage lenald.\n\nSi vous possédez le sort Lanterne des Spiritueurs, allez en [35,-45] et passez à l'\nEtape 9.\n\nSinon vérifiez que vous avez 4 \nÉtoffe de Samouraï fantôme\n.\n\nEnsuite allez en [36,-40]\n\nRessortez\n\n1 map en bas\n\n5 maps à droite\n\nBateau vers l'Île de Grobe\n\n2 maps à droite",
+      "checklist": [
+        "Ressortez",
+        "1 map en bas",
+        "5 maps à droite",
+        "Bateau vers l'Île de Grobe",
+        "2 maps à droite"
+      ]
+    },
+    {
+      "order": 8,
+      "ganymedeStepNumber": 8,
+      "coords": "[36,-40]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la tente.\n\nParlez à Danaba Retzu pour Parler de la crypte... et enfin Accepter...\n\nAstuces :\n\n- Le sort Lanterne des Spiritueurs sert à désactiver plusieurs mécaniques des monstres de l'Île de Grobe.\n\n- Il peut être posé sur le terrain ce qui devient une invocation ou lancé sur vous même.\n\n- Si vous n'avez pas le Zaap du Mont des Tombeaux, prenez le avant la suite.\n\nEnsuite allez en [35,-45]\n\n1 map à gauche\n\n5 maps en haut",
+      "checklist": [
+        "1 map à gauche",
+        "5 maps en haut"
+      ]
+    },
+    {
+      "order": 9,
+      "ganymedeStepNumber": 9,
+      "coords": "[35,-45]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la crypte à gauche.\n\nSuivez le chemin ci-dessous en cliquant sur les pierres :\n\n(n'hésitez pas à cliquer sur l'image pour l'agrandir)\n\nEn arrivant sur la map, un combat seul se lance.",
+      "checklist": []
+    },
+    {
+      "order": 10,
+      "ganymedeStepNumber": 10,
+      "coords": "[35,-45]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "En arrivant sur la map, un combat seul se lance.\n\nUne fois terminé, parlez au Fantôme vaillant de guerrier lenald.\n\nCliquez sur les éléments ci-dessous :\n\nEnsuite allez en [36,-40]\n\nRessortez\n\n5 maps en bas\n\n1 map à droite",
+      "checklist": [
+        "Ressortez",
+        "5 maps en bas",
+        "1 map à droite"
+      ]
+    },
+    {
+      "order": 11,
+      "ganymedeStepNumber": 11,
+      "coords": "[36,-40]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la tente.\n\nParlez à Danaba Retzu pour Lui montrer...\n\nMaintenant, allez drop les ressources de quête suivantes :\n\n1 \nEctoplasme de Tsukinochi\n : drop à 6% sur les \nTsukinochi\n.\n\n1 \nEctoplasme de Tambouraï\n : drop à 6% sur les \nTambouraï\n.\n\n1 \nEctoplasme de Onabu-Geisha\n : drop à 6% sur les \nOnabu-Geisha\n.\n\n1 \nEctoplasme de Jiangshi-Nobi\n : drop à 6% sur les \nJiangshi-Nobi\n.\n\nAstuce :\n\n- Ne faîtes pas les salles du donjon \nTombe du Shogun Tofugawa\n.\n\nEnsuite retournez en [36,-40]",
+      "checklist": [
+        "1 \nEctoplasme de Tsukinochi\n : drop à 6% sur les \nTsukinochi\n.",
+        "1 \nEctoplasme de Tambouraï\n : drop à 6% sur les \nTambouraï\n.",
+        "1 \nEctoplasme de Onabu-Geisha\n : drop à 6% sur les \nOnabu-Geisha\n.",
+        "1 \nEctoplasme de Jiangshi-Nobi\n : drop à 6% sur les \nJiangshi-Nobi\n."
+      ]
+    },
+    {
+      "order": 12,
+      "ganymedeStepNumber": 12,
+      "coords": "[36,-40]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la tente.\n\nParlez à Danaba Retzu pour Donner les ectoplasmes...\n\nEnsuite allez en [36,-44]\n\nRessortez\n\n1 map à gauche\n\n4 maps en haut\n\n1 map à droite",
+      "checklist": [
+        "Ressortez",
+        "1 map à gauche",
+        "4 maps en haut",
+        "1 map à droite"
+      ]
+    },
+    {
+      "order": 13,
+      "ganymedeStepNumber": 13,
+      "coords": "[36,-44]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Effectuez le donjon \nTombe du Shogun Tofugawa\n.\n\nAstuce :\n\n- La sauvegarde ne marche pas pour la quête, commencez depuis la salle 1.\n\nAttention ne sortez pas à la fin !\n\nParlez au Shogun Tofugawa pour Parler de la crypte...\n\nEnsuite allez en [38,-41]\n\nRessortez\n\n3 maps en bas\n\n2 maps à droite",
+      "checklist": [
+        "Ressortez",
+        "3 maps en bas",
+        "2 maps à droite"
+      ]
+    },
+    {
+      "order": 14,
+      "ganymedeStepNumber": 14,
+      "coords": "[38,-41]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez au Spectre Pandissidore et Ne pas reculer... pour lancer un combat faisable à plusieurs.\n\nAstuces :\n\n- Il s'agit d'un combat de 3 vagues.\n\n- Il est conseillé de le faire à plusieurs car il peut être assez compliqué.\n\n- Ne jouez surtout pas en mêlée.\n\n- Le \nSpectre Pandissidore\n est invulnérable jusqu'à son tour de jeu au tour 11.\n\nUne fois terminé, reparlez lui.\n\nEnsuite allez en [36,-44]\n\n2 maps à gauche\n\n3 maps en haut",
+      "checklist": [
+        "2 maps à gauche",
+        "3 maps en haut"
+      ]
+    },
+    {
+      "order": 15,
+      "ganymedeStepNumber": 15,
+      "coords": "[36,-44]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Yinchika pour Dire que les spectres...\n\nParlez au Shogun Tofugawa pour Dénoncer sa traîtrise... pour finir la quête \nMaudite disparition\n.\n\nContinuez de lui parler pour lancer la quête \nRequiem pour un Yokai\n.\n\nEnsuite allez en [22,-28]\n\nRessortez\n\nZaap du Village de Pandala\n\n1 map en bas\n\n2 maps à droite",
+      "checklist": [
+        "Ressortez",
+        "Zaap du Village de Pandala",
+        "1 map en bas",
+        "2 maps à droite"
+      ]
+    },
+    {
+      "order": 16,
+      "ganymedeStepNumber": 16,
+      "coords": "[22,-28]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la maison.\n\nMontez les escaliers.\n\nParlez à Ronald le sage lenald.\n\nEnsuite allez en [39,-44]\n\nZaap du Mont des Tombeaux\n\n1 map à gauche",
+      "checklist": [
+        "Zaap du Mont des Tombeaux",
+        "1 map à gauche"
+      ]
+    },
+    {
+      "order": 17,
+      "ganymedeStepNumber": 17,
+      "coords": "[39,-44]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Effectuez le donjon \nDemeure des Esprits\n.\n\nAstuce :\n\n- La sauvegarde ne marche pas pour la quête, commencez depuis la salle 1.\n\nAttention ne sortez pas à la fin !\n\nParlez à Koumiho pour En savoir d'avantage... puis Montrer la broche... et enfin Proposer votre aide...\n\nCe qui lance la quête \nJusqu'à leur dernier soupir\n.\n\nEnsuite allez en [21,-27]\n\nRessortez\n\nZaap du Village de Pandala\n\n2 maps en bas\n\n1 map à droite",
+      "checklist": [
+        "Ressortez",
+        "Zaap du Village de Pandala",
+        "2 maps en bas",
+        "1 map à droite"
+      ]
+    },
+    {
+      "order": 18,
+      "ganymedeStepNumber": 18,
+      "coords": "[21,-27]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la Bibliothèque.\n\nMontez les escaliers.\n\nCliquez sur la pile de livre rouge sur la table.\n\nEnsuite allez en [22,-29]\n\nRessortez\n\n2 maps en haut\n\n1 map à droite",
+      "checklist": [
+        "Ressortez",
+        "2 maps en haut",
+        "1 map à droite"
+      ]
+    },
+    {
+      "order": 19,
+      "ganymedeStepNumber": 19,
+      "coords": "[22,-29]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans le Palais de bambou.\n\nParlez au Samouraï Holi.\n\nParlez au Samouraï Khou.\n\nVérifiez que vous avez les ressources suivantes :\n\n3 \nViscères de Scarafeuille\n\n3 \nFraise\n\n8 \nBananagrume\n\nEnsuite allez en [20,-26]\n\nRessortez\n\n2 maps à gauche\n\n3 maps en bas",
+      "checklist": [
+        "3 \nViscères de Scarafeuille",
+        "3 \nFraise",
+        "8 \nBananagrume",
+        "Ressortez",
+        "2 maps à gauche",
+        "3 maps en bas"
+      ]
+    },
+    {
+      "order": 20,
+      "ganymedeStepNumber": 20,
+      "coords": "[20,-26]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans l'Atelier des paysans.\n\nUtilisez l'Atelier pour moudre et fabriquez une \nOffrande à l'esprit du Vent\n.\n\nEnsuite allez en [23,-36]\n\nRessortez\n\n9 maps en haut\n\n1 map à droite\n\n1 map en haut\n\n2 maps à droite",
+      "checklist": [
+        "Ressortez",
+        "9 maps en haut",
+        "1 map à droite",
+        "1 map en haut",
+        "2 maps à droite"
+      ]
+    },
+    {
+      "order": 21,
+      "ganymedeStepNumber": 21,
+      "coords": "[23,-36]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Cliquez sur le panier de bananes.\n\nEntrez dans le temple.\n\nParlez au Vieux Kozaru.\n\nEnsuite allez en [22,-35]\n\nRessortez\n\n2 maps à gauche\n\n1 map en bas\n\n1 map à droite",
+      "checklist": [
+        "Ressortez",
+        "2 maps à gauche",
+        "1 map en bas",
+        "1 map à droite"
+      ]
+    },
+    {
+      "order": 22,
+      "ganymedeStepNumber": 22,
+      "coords": "[22,-35]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à la Montagnarde d'Aerdala puis S'interposer... pour lancer un combat faisable à plusieurs.\n\nUne fois fini, reparlez lui.\n\nEnsuite allez en [34,-40]\n\nZaap du Mont des Tombeaux\n\n1 map à gauche\n\n4 maps en bas\n\n5 maps à gauche",
+      "checklist": [
+        "Zaap du Mont des Tombeaux",
+        "1 map à gauche",
+        "4 maps en bas",
+        "5 maps à gauche"
+      ]
+    },
+    {
+      "order": 23,
+      "ganymedeStepNumber": 23,
+      "coords": "[34,-40]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez au Nocher de Grobe et Demander comment suivre...\n\nIl faudra maintenant soit acheter soit fabriquer 1 \nÉlixir des Trépasseurs\n.\n\nSi vous l'achetez, allez à l'\nEtape 36.\n\nSinon allez en [36,-43]\n\n3 maps en haut\n\n2 maps à droite",
+      "checklist": [
+        "3 maps en haut",
+        "2 maps à droite"
+      ]
+    },
+    {
+      "order": 24,
+      "ganymedeStepNumber": 24,
+      "coords": "[36,-43]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la Taverne du cimetière.\n\nAchetez à Namabiru 1 \nDernière pour la route\n.\n\nEnsuite allez en [20,-20]\n\nZaap du Village de Pandala\n\nSortez\n\n2 maps en bas\n\n1 map à gauche\n\nBarque vers Akwadala\n\n1 map en haut\n\n1 map à gauche",
+      "checklist": [
+        "Zaap du Village de Pandala",
+        "Sortez",
+        "2 maps en bas",
+        "1 map à gauche",
+        "Barque vers Akwadala",
+        "1 map en haut",
+        "1 map à gauche"
+      ]
+    },
+    {
+      "order": 25,
+      "ganymedeStepNumber": 25,
+      "coords": "[20,-20]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la Taverne d'Osakwa.\n\nParlez à l'Akwalique anonyme.\n\nEnsuite allez en [22,-19]\n\nRessortez\n\n1 map à droite\n\n1 map en bas\n\n1 map à droite",
+      "checklist": [
+        "Ressortez",
+        "1 map à droite",
+        "1 map en bas",
+        "1 map à droite"
+      ]
+    },
+    {
+      "order": 26,
+      "ganymedeStepNumber": 26,
+      "coords": "[22,-19]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à la Jarre de pluie pour obtenir 1 \nPluie de Pandala\n.\n\nEnsuite allez en [20,-21]\n\n1 map à gauche\n\n2 maps en haut\n\n1 map à gauche",
+      "checklist": [
+        "1 map à gauche",
+        "2 maps en haut",
+        "1 map à gauche"
+      ]
+    },
+    {
+      "order": 27,
+      "ganymedeStepNumber": 27,
+      "coords": "[20,-21]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à la Jarre de pluie pour obtenir 1 \nPluie de Pandala\n.\n\nEnsuite allez en [18,-23]\n\n2 maps en haut\n\n2 maps à gauche",
+      "checklist": [
+        "2 maps en haut",
+        "2 maps à gauche"
+      ]
+    },
+    {
+      "order": 28,
+      "ganymedeStepNumber": 28,
+      "coords": "[18,-23]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à la Jarre de pluie pour obtenir 1 \nPluie de Pandala\n.\n\nEnsuite allez en [19,-26]\n\n1 map en haut\n\n1 map à droite\n\n2 maps en haut",
+      "checklist": [
+        "1 map en haut",
+        "1 map à droite",
+        "2 maps en haut"
+      ]
+    },
+    {
+      "order": 29,
+      "ganymedeStepNumber": 29,
+      "coords": "[19,-26]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à la Jarre de pluie pour obtenir 1 \nPluie de Pandala\n.\n\nEnsuite allez en [21,-24]\n\n2 maps à droite\n\n2 maps en bas",
+      "checklist": [
+        "2 maps à droite",
+        "2 maps en bas"
+      ]
+    },
+    {
+      "order": 30,
+      "ganymedeStepNumber": 30,
+      "coords": "[21,-24]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à la Jarre de pluie pour obtenir 1 \nPluie de Pandala\n.\n\nEnsuite allez en [25,-23]\n\n1 map en bas\n\n4 maps à droite",
+      "checklist": [
+        "1 map en bas",
+        "4 maps à droite"
+      ]
+    },
+    {
+      "order": 31,
+      "ganymedeStepNumber": 31,
+      "coords": "[25,-23]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Cliquez sur la corde.\n\nCliquez sur le geyser au centre pour obtenir la bénédiction du \nSouffle d'airgile\n.\n\nMaintenant il faudra drop 4 \nPierre de Sélénite\n grâce à la bénédiction sur des combats précis.\n\nAstuces :\n\n-Le taux de drop n'est pas de 100%.\n\n-Il faut attendre 1 heure avant de pouvoir reprendre la bénédiction.\n\n-Les \nPierre de Sélénite\n peuvent être achetées en HDV.\n\nEnsuite allez en [25,-22]\n\nRemontez\n\n1 map en bas",
+      "checklist": [
+        "Remontez",
+        "1 map en bas"
+      ]
+    },
+    {
+      "order": 32,
+      "ganymedeStepNumber": 32,
+      "coords": "[25,-22]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la mine.\n\nParlez au Tanuki mort de fatigue puis S'approcher pour lancer un combat seul.\n\nToujours dans la mine, suivez le chemin ci-dessous :\n\n1 map à droite\n\n1 map en haut",
+      "checklist": [
+        "1 map à droite",
+        "1 map en haut"
+      ]
+    },
+    {
+      "order": 33,
+      "ganymedeStepNumber": 33,
+      "coords": "[25,-22]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez au Tanuki mort de fatigue puis S'approcher pour lancer un combat seul.\n\nEnsuite allez en [24,-25]\n\nRessortez\n\n3 maps en haut\n\n1 map à gauche",
+      "checklist": [
+        "Ressortez",
+        "3 maps en haut",
+        "1 map à gauche"
+      ]
+    },
+    {
+      "order": 34,
+      "ganymedeStepNumber": 34,
+      "coords": "[24,-25]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez au Tanuki mort de fatigue puis S'approcher pour lancer un combat seul.\n\nEnsuite allez en [26,-26]\n\n2 maps à droite\n\n1 map en haut",
+      "checklist": [
+        "2 maps à droite",
+        "1 map en haut"
+      ]
+    },
+    {
+      "order": 35,
+      "ganymedeStepNumber": 35,
+      "coords": "[26,-26]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez au Tanuki mort de fatigue puis S'approcher pour lancer un combat seul.\n\nVérifiez que vous avez 4 \nÉtoffe de Samouraï fantôme\n, 2 \nMalt\n et 12 \nGinseng\n.\n\nMaintenant fabriquez 1 \nÉlixir des Trépasseurs\n avec le métier d'alchimiste 140.\n\nEnsuite allez en [34,-40]\n\nZaap du Village de Pandala\n\nSortez\n\n7 maps à droite\n\n2 maps en bas\n\nBateau vers l'Ile de Grobe",
+      "checklist": [
+        "Zaap du Village de Pandala",
+        "Sortez",
+        "7 maps à droite",
+        "2 maps en bas",
+        "Bateau vers l'Ile de Grobe"
+      ]
+    },
+    {
+      "order": 36,
+      "ganymedeStepNumber": 36,
+      "coords": "[34,-40]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Double cliquez sur votre \nÉlixir des Trépasseurs\n.\n\nEnsuite allez en [35,-40]\n\n1 map à droite",
+      "checklist": [
+        "1 map à droite"
+      ]
+    },
+    {
+      "order": 37,
+      "ganymedeStepNumber": 37,
+      "coords": "[35,-40]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à la Lanterne d'Externam.\n\nEnsuite allez en [36,-43]\n\n3 maps en haut\n\n1 map à droite",
+      "checklist": [
+        "3 maps en haut",
+        "1 map à droite"
+      ]
+    },
+    {
+      "order": 38,
+      "ganymedeStepNumber": 38,
+      "coords": "[36,-43]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "La quête \nJusqu'à leur dernier soupir\n se met à jours.\n\nAttention ! En arrivant sur la map de l'étape suivante, un combat se lancera automatiquement.\n\nEnsuite allez en [37,-44]\n\n1 map à droite\n\n1 map en haut",
+      "checklist": [
+        "1 map à droite",
+        "1 map en haut"
+      ]
+    },
+    {
+      "order": 39,
+      "ganymedeStepNumber": 39,
+      "coords": "[37,-44]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "En arrivant, un combat faisable à plusieurs se lance.\n\nEnsuite allez en [37,-46]\n\nMontez les escaliers\n\n1 map en haut",
+      "checklist": [
+        "Montez les escaliers",
+        "1 map en haut"
+      ]
+    },
+    {
+      "order": 40,
+      "ganymedeStepNumber": 40,
+      "coords": "[37,-46]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à la Route des morts et Suivre la suggestion... pour lancer la quête \nSécurité routière\n.\n\nAstuces :\n\n- Cette quête fait partie du guide \nPandala 2 : Grobe + 100%.\n\n- Même si inutile pour le \nDorigami\n cela vous évite de refaire une potion pour la lancer.\n\nEnsuite allez en [37,-47]\n\n1 map en haut",
+      "checklist": [
+        "1 map en haut"
+      ]
+    },
+    {
+      "order": 41,
+      "ganymedeStepNumber": 41,
+      "coords": "[37,-47]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Karon le Trépasseur puis Payer la somme...\n\nReparlez lui pour Continuer la traversée.\n\nReparlez lui et Affronter les Lémures pour lancer un combat faisable à plusieurs.\n\nUne fois terminé, reparlez à Karon le Trépasseur pour Naviguer en aval.\n\nEnsuite passez à l'étape suivante.",
+      "checklist": []
+    },
+    {
+      "order": 42,
+      "ganymedeStepNumber": 42,
+      "coords": "[37,-47]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Karon le Trépasseur pour Continuer la traversée.\n\nParlez au Visiteur de passage.\n\nParlez à Karon le Trépasseur pour Poursuivre le voyage.\n\nParlez au Guide errant pour lancer un combat faisable à plusieurs.\n\nUne fois terminé, reparlez lui.\n\nParlez à Karon le Trépasseur pour Retourner sur Grobe.\n\nEnsuite allez en [23,-36]\n\nZaap du Village de Pandala\n\nSortez\n\n6 maps en haut\n\n1 map à droite\n\n1 map en haut\n\n2 maps à droite",
+      "checklist": [
+        "Zaap du Village de Pandala",
+        "Sortez",
+        "6 maps en haut",
+        "1 map à droite",
+        "1 map en haut",
+        "2 maps à droite"
+      ]
+    },
+    {
+      "order": 43,
+      "ganymedeStepNumber": 43,
+      "coords": "[23,-36]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans le temple.\n\nParlez au Vieux Kozaru pour Patienter.\n\nEnsuite allez en [21,-38]\n\n2 maps à gauche\n\n2 maps en haut",
+      "checklist": [
+        "2 maps à gauche",
+        "2 maps en haut"
+      ]
+    },
+    {
+      "order": 44,
+      "ganymedeStepNumber": 44,
+      "coords": "[21,-38]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez au Kitsou de nuée pour lancer un combat faisable à plusieurs.\n\nAstuce :\n\n- Les \nKitsou de nuée\n ont 50% résistance air.\n\nEnsuite allez en [19,-35]\n\n3 maps en bas\n\n2 maps à gauche",
+      "checklist": [
+        "3 maps en bas",
+        "2 maps à gauche"
+      ]
+    },
+    {
+      "order": 45,
+      "ganymedeStepNumber": 45,
+      "coords": "[19,-35]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez au Kitsou de foudre pour lancer un combat faisable à plusieurs.\n\nAstuce :\n\n- Les \nKitsou de foudre\n ont 50% résistance feu.\n\nEnsuite allez en [21,-33]\n\n2 maps à droite\n\n2 maps en bas",
+      "checklist": [
+        "2 maps à droite",
+        "2 maps en bas"
+      ]
+    },
+    {
+      "order": 46,
+      "ganymedeStepNumber": 46,
+      "coords": "[21,-33]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez au Kitsou de pluie pour lancer un combat faisable à plusieurs.\n\nAstuce :\n\n- Les \nKitsou de pluie\n ont 50% résistance eau.\n\nEnsuite allez en [23,-33]\n\n1 map en haut\n\n2 maps à droite\n\n1 map en bas",
+      "checklist": [
+        "1 map en haut",
+        "2 maps à droite",
+        "1 map en bas"
+      ]
+    },
+    {
+      "order": 47,
+      "ganymedeStepNumber": 47,
+      "coords": "[23,-33]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez au Kitsou de sable pour lancer un combat faisable à plusieurs.\n\nAstuce :\n\n- Les \nKitsou de sable\n ont 50% résistance terre.\n\nEnsuite allez en [23,-36]\n\n1 map en haut\n\n2 maps à gauche\n\n2 maps en haut\n\n2 maps à droite",
+      "checklist": [
+        "1 map en haut",
+        "2 maps à gauche",
+        "2 maps en haut",
+        "2 maps à droite"
+      ]
+    },
+    {
+      "order": 48,
+      "ganymedeStepNumber": 48,
+      "coords": "[23,-36]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans le temple.\n\nParlez au Vieux Kozaru.\n\nEnsuite allez en [39,-44]\n\nRessortez\n\nZaap du Mont des Tombeaux\n\n1 map à gauche",
+      "checklist": [
+        "Ressortez",
+        "Zaap du Mont des Tombeaux",
+        "1 map à gauche"
+      ]
+    },
+    {
+      "order": 49,
+      "ganymedeStepNumber": 49,
+      "coords": "[39,-44]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Jibakurei pour Dire que vous avez...\n\nParlez à Koumiho pour Lui remettre son Hoshinotama.\n\nReparlez lui puis La remercier et s'approcher du Kitsounebi pour finir la quête \nJusqu'à leur dernier soupir\n.\n\nAttention ne sortez pas du donjon !\n\nParlez au Kitsounebi de Koumiho.\n\nEnsuite allez en [36,-44]\n\nRessortez\n\n1 map en haut\n\n2 maps à gauche\n\n1 map en bas\n\n1 map à gauche",
+      "checklist": [
+        "Ressortez",
+        "1 map en haut",
+        "2 maps à gauche",
+        "1 map en bas",
+        "1 map à gauche"
+      ]
+    },
+    {
+      "order": 50,
+      "ganymedeStepNumber": 50,
+      "coords": "[36,-44]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Yinchika pour Dire que les spectres...\n\nParlez au Shogun Tofugawa pour Dévoiler la flamme...\n\nEnsuite allez en [39,-45]\n\n1 map à droite\n\nMontez les escaliers\n\n2 maps à droite",
+      "checklist": [
+        "1 map à droite",
+        "Montez les escaliers",
+        "2 maps à droite"
+      ]
+    },
+    {
+      "order": 51,
+      "ganymedeStepNumber": 51,
+      "coords": "[39,-45]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Cliquez sur les escaliers sans parvenir à monter.\n\nEnsuite allez en [36,-40]\n\n5 maps en bas\n\n3 maps à gauche",
+      "checklist": [
+        "5 maps en bas",
+        "3 maps à gauche"
+      ]
+    },
+    {
+      "order": 52,
+      "ganymedeStepNumber": 52,
+      "coords": "[36,-40]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la tente.\n\nParlez à Danaba Retzu pour Lui demander si elle...\n\nEnsuite allez en [37,-42]\n\nRessortez\n\n1 map à droite\n\n2 maps en haut",
+      "checklist": [
+        "Ressortez",
+        "1 map à droite",
+        "2 maps en haut"
+      ]
+    },
+    {
+      "order": 53,
+      "ganymedeStepNumber": 53,
+      "coords": "[37,-42]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la cabane.\n\nParlez à Hakamori pour Annoncer être...\n\nEnsuite allez en [36,-46]\n\n2 maps à gauche\n\n4 maps en haut\n\n1 map à droite",
+      "checklist": [
+        "2 maps à gauche",
+        "4 maps en haut",
+        "1 map à droite"
+      ]
+    },
+    {
+      "order": 54,
+      "ganymedeStepNumber": 54,
+      "coords": "[36,-46]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la maison.\n\nParlez à Melazutam.\n\nEnsuite allez en [38,-46]\n\nRessortez\n\n2 maps à droite",
+      "checklist": [
+        "Ressortez",
+        "2 maps à droite"
+      ]
+    },
+    {
+      "order": 55,
+      "ganymedeStepNumber": 55,
+      "coords": "[38,-46]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Cliquez sur la tombe au centre pour lancer un combat faisable à plusieurs.\n\nEnsuite allez en [40,-43]\n\n1 map en bas\n\n2 maps à droite\n\n2 maps en bas",
+      "checklist": [
+        "1 map en bas",
+        "2 maps à droite",
+        "2 maps en bas"
+      ]
+    },
+    {
+      "order": 56,
+      "ganymedeStepNumber": 56,
+      "coords": "[40,-43]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Cliquez sur la tombe à gauche pour lancer un combat faisable à plusieurs.\n\nEnsuite allez en [39,-41]\n\n1 map en bas\n\n1 map à gauche\n\n1 map en bas",
+      "checklist": [
+        "1 map en bas",
+        "1 map à gauche",
+        "1 map en bas"
+      ]
+    },
+    {
+      "order": 57,
+      "ganymedeStepNumber": 57,
+      "coords": "[39,-41]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Cliquez sur la tombe à gauche.\n\nParlez à l'Esprit torturé de Tonam Etamwa.\n\nEnsuite allez en [36,-46]\n\n4 maps en haut\n\n3 maps à gauche\n\n1 map en haut",
+      "checklist": [
+        "4 maps en haut",
+        "3 maps à gauche",
+        "1 map en haut"
+      ]
+    },
+    {
+      "order": 58,
+      "ganymedeStepNumber": 58,
+      "coords": "[36,-46]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la maison.\n\nParlez à Melazutam.\n\nMaintenant fabriquez un \nOutil de gravure\n avec le métier forgeron 140.\n\nRessources pour craft :\n\n3 \nPlanche de Gravure\n\n1 \nDiamant\n\n5 \nBauxite\n\nAstuce :\n\n- Si vous jouez en multicompte, un \nOutil de gravure\n suffit.\n\nEnsuite retournez en [36,-46]\n\nZaap du Mont des Tombeaux\n\n1 map en haut\n\n4 maps à gauche\n\n1 map en haut",
+      "checklist": [
+        "3 \nPlanche de Gravure",
+        "1 \nDiamant",
+        "5 \nBauxite",
+        "Zaap du Mont des Tombeaux",
+        "1 map en haut",
+        "4 maps à gauche",
+        "1 map en haut"
+      ]
+    },
+    {
+      "order": 59,
+      "ganymedeStepNumber": 59,
+      "coords": "[36,-46]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la maison.\n\nParlez à Melazutam.\n\nEnsuite allez en [34,-43]\n\n1 map à gauche\n\n3 maps en bas\n\n1 map à gauche",
+      "checklist": [
+        "1 map à gauche",
+        "3 maps en bas",
+        "1 map à gauche"
+      ]
+    },
+    {
+      "order": 60,
+      "ganymedeStepNumber": 60,
+      "coords": "[34,-43]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Vérifiez que vous avez l'\nOutil de gravure\n.\n\nParlez à la Tombe vierge et suivez les lignes de dialogues suivantes :\n\nTO\n\nNAM\n\nETA\n\nMWA\n\nParlez à l'Esprit apaisé de Tonam Etamwa.\n\nEnsuite allez en [21,-27]\n\nZaap du Village de Pandala\n\nSortez\n\n2 maps en bas\n\n1 map à droite",
+      "checklist": [
+        "TO",
+        "NAM",
+        "ETA",
+        "MWA",
+        "Zaap du Village de Pandala",
+        "Sortez",
+        "2 maps en bas",
+        "1 map à droite"
+      ]
+    },
+    {
+      "order": 61,
+      "ganymedeStepNumber": 61,
+      "coords": "[21,-27]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la Bibliothèque.\n\nMontez les escaliers.\n\nCliquez sur le livre au sol.\n\nEnsuite allez en [37,-42]\n\nZaap du Mont des Tombeaux\n\n2 maps à gauche\n\n3 maps en bas\n\n1 map à gauche\n\n1 map en haut",
+      "checklist": [
+        "Zaap du Mont des Tombeaux",
+        "2 maps à gauche",
+        "3 maps en bas",
+        "1 map à gauche",
+        "1 map en haut"
+      ]
+    },
+    {
+      "order": 62,
+      "ganymedeStepNumber": 62,
+      "coords": "[37,-42]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la cabane.\n\nParlez à Hakamori.\n\nEnsuite allez en [39,-45]\n\n1 map à gauche\n\n1 map en haut\n\n1 map à droite\n\n2 maps en haut\n\n2 maps à droite",
+      "checklist": [
+        "1 map à gauche",
+        "1 map en haut",
+        "1 map à droite",
+        "2 maps en haut",
+        "2 maps à droite"
+      ]
+    },
+    {
+      "order": 63,
+      "ganymedeStepNumber": 63,
+      "coords": "[39,-45]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Montez les escaliers.\n\nEntrez dans le crâne.\n\nParlez au Péki Garou pour lancer un combat seul.\n\nAstuces :\n\n- Vous avez accès à cette zone durant 30 minutes.\n\n- Pour pouvoir y retourner une fois le temps écoulé, parlez à Hakamori en [37,-42].\n\n- Vous avez un nouveau sort : Flamme du Kitsounebi qui sert à délocke le \nPéki Garou\n.\n\n- Commencez à 10 PO du \nPéki Garou\n pour qu'il passe invisible.\n\n- Comptez 10 cases depuis sa case de départ jusqu'à vous et utilisez le nouveau sort à 2PO max du \nPéki Garou\n.\n\n- Une fois transformé, utilisez le sort : Flamme du Kitsounebi dès que possible.\n\n- Cela va téléporter le \nPéki Garou\n sur la \nFlamme du Kitsounebi\n et le faire passe tour.\n\nUne fois terminé, ressortez.\n\nParlez au Shogun Tofugawa.\n\nParlez à Ronald le sage lenald.\n\nUne fois téléporté, passez à l'étape suivante.",
+      "checklist": []
+    },
+    {
+      "order": 64,
+      "ganymedeStepNumber": 64,
+      "coords": "[37,-47]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Imagiro.\n\nPuis parlez au Shogun Tofugawa.\n\nReparlez à Imagiro.\n\nEnsuite reparlez au Shogun Tofugawa.\n\nParlez à Ronald le sage lenald.\n\nEnfin parlez à Imagiro pour finir la quête \nRequiem pour un Yokai\n.\n\nFélicitations ! Vous obtenez le \nDorigami\n.",
+      "checklist": []
+    }
+  ]
+}

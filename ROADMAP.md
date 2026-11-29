@@ -232,9 +232,16 @@ Décision : approche pilote avant généralisation.
       avec un arrêt juste avant Damadrya pour ne pas dupliquer le contenu
       déjà couvert ailleurs. Première démonstration que des étapes de
       route distantes peuvent partager un même point de contenu Ganymede
-- [ ] Généraliser aux ~31 guides restants (9/40 faits) — par vagues
-      sérialisées, sur plusieurs sessions. Rester attentif aux chevauchements
-      inter-guides (comme Damadrya) en continuant
+- [x] **10e zone généralisée** : "Dorigami" (étape de route 18, guide
+      `[GP41]`, auteur Fladam, 64 micro-étapes, guide entier sans
+      découpage — les 3 quêtes attendues couvrent la totalité du guide).
+      Confirme un autre lien entre étapes distantes : le donjon "Demeure
+      des Esprits" (étape Ganymede 17) est celui devant lequel
+      `ocre-ambre-step16.json` s'arrête explicitement (NE PAS RENTRER) —
+      c'est ici, dans Dorigami, qu'il est réellement fait
+- [ ] Généraliser aux ~30 guides restants (10/40 faits) — par vagues
+      sérialisées, sur plusieurs sessions. Rester attentif aux
+      chevauchements inter-guides (Damadrya, Demeure des Esprits...)
 
 Note usage : contenu Ganymede copié à usage strictement personnel/local
 (pas de republication), avec attribution conservée (auteur + lien source).
