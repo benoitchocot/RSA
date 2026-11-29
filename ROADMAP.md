@@ -407,6 +407,16 @@ Décision : approche pilote avant généralisation.
       structure que les 5 farms de l'étape 44). Ensuite la route continue
       probablement vers "La bête au bois dormant" dans un autre guide
       (pas identifié) avant de rejoindre le Dom de Pin (`[GP85]`)
+- [ ] **Piste précisée pour l'étape 50 (pas encore extraite)** : "Dofus
+      Cauchemar" → guide `[GP80] Dofus du Cauchemar`,
+      https://ganymede-app.com/guides/2023, 55 étapes. Le donjon "Bataille
+      de l'Aurore Pourpre" est à l'étape 22 (prérequis : quête "Au bout du
+      rouleau" dans `[GP79] Aurore Pourpre`, déjà partiellement couvert
+      par `le-poids-de-son-regard-step42.json`). La quête "Les totems de
+      maimane" est aux étapes 37-39. Note de route "Finir le Dofus" =
+      a priori la totalité du guide (achievement "Réminiscence" = nom du
+      guide lui-même). Volume : ~55 étapes, pas encore extrait faute de
+      temps cette session
 - [ ] Généraliser aux ~19 guides restants (20/40 faits) — par vagues
       sérialisées, sur plusieurs sessions. Rester attentif aux
       chevauchements inter-guides (Damadrya, Demeure des Esprits,
