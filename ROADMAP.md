@@ -561,6 +561,17 @@ Décision : approche pilote avant généralisation.
       même quête/zone peut être répartie sur des étapes de route non contiguës
       — **toujours vérifier qu'une quête "manquante" n'appartient pas à
       une étape de route PLUS LOIN avant de l'ajouter quelque part**
+- [x] **Élucidé : "Domaine Ancestral" n'est pas un homonyme, c'est le même
+      donjon** (coordonnées identiques `[-9,-14]` dans `silvosse-step11.json`
+      et `alignement-bonta-step7.json`) utilisé pour DEUX quêtes
+      différentes en une seule visite possible : Bonta demande de battre
+      le boss (puis sortir), Silvosse demande en plus de rester dedans
+      pour parler à l'Abraknyde Ancestral. **Opportunité d'optimisation
+      réelle pour le joueur** : en faisant ce donjon une fois, battre le
+      boss (Bonta) PUIS parler au PNJ sans sortir (Silvosse) couvre les
+      deux étapes de route en un seul passage — actuellement affiché comme
+      deux visites séparées dans l'app (amélioration UI possible plus
+      tard : afficher ce genre de lien entre étapes de route)
 - [x] **Étape 25 vérifiée, pas de contenu à produire** : "Quêtes de
       Silvosse" (route id=25) liste exactement les 2 mêmes quêtes que les
       étapes 11 et 29 ("L'art de la langue de bois", "Les derniers d'entre
