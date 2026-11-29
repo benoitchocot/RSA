@@ -590,8 +590,25 @@ Décision : approche pilote avant généralisation.
         même branche Œil Attentif à chaque palier (20/40/60) — logique à
         retenir si Bonta Brakmar ou d'autres paliers d'ordre réapparaissent
         ailleurs dans la route
-- [ ] Généraliser aux ~11 guides restants (32/40 faits, Bonta id=3/7/12
-      terminés — reste id=21/24/35/47,
+- [x] **Alignement Bonta route id=21 généralisée** (6 quêtes : Course-
+      poursuite, À la poursuite d'Octolliard rouge, Une Corne Edfrit sans
+      sel, Un sombre pouvoir, Le subterfuge de la corne — + Bandanarthrie
+      qui était déjà entièrement couverte dans
+      `alignement-bonta-step12.json`, pas dupliquée ici). 17 micro-étapes,
+      guide `[GP9]` étapes 369-386 (détour optionnel de l'étape 371 sauté,
+      ne rapporte que des kamas). **Checklist laissée à `[]` pour ce
+      fichier** (texte complet capturé, mais pas la checklist détaillée,
+      pour gagner du temps).
+      S'arrête exactement à l'étape 386, juste avant d'entrer dans le
+      donjon Grotte de Kanigroula, conformément à la note de route
+      "S'arreter devant Kanigroula" — **chevauchement noté** : ce donjon
+      est déjà fait dans `voyageuse-imprudente-step23.json` mais pour une
+      quête différente ("Chachyène de vie", pas "Le subterfuge de la
+      corne") — il faudra probablement y retourner une 2e fois pour cette
+      quête Bonta, dans une étape de route ultérieure pas encore
+      généralisée (route 24 vraisemblablement)
+- [ ] Généraliser aux ~10 guides restants (33/40 faits, Bonta id=3/7/12/21
+      terminés — reste id=24/35/47,
       Frigost id=4, Necronyx id=33, Pandala 3, Ivoire, et la fin de route
       57/58) — par vagues sérialisées, sur plusieurs sessions. Rester
       attentif aux chevauchements inter-guides (Damadrya, Demeure des

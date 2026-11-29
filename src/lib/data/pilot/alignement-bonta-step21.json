@@ -1,0 +1,165 @@
+{
+  "routeStepId": 21,
+  "sourceGuides": [
+    {
+      "name": "[GP9] Alignement Bontarien",
+      "url": "https://ganymede-app.com/guides/516",
+      "author": "Ganymede"
+    }
+  ],
+  "microSteps": [
+    {
+      "order": 1,
+      "ganymedeStepNumber": 369,
+      "coords": "[-32,-57]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Amayiro pour lancer la quête \nCourse-poursuite\n.\n\nEnsuite allez en [-27,-31]\n\nZaap des Champs de Cania\n\n5 maps en bas",
+      "checklist": []
+    },
+    {
+      "order": 2,
+      "ganymedeStepNumber": 370,
+      "coords": "[-27,-31]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à l'Agent de Brâkmar pour lancer un combat faisable à plusieurs.\n\nVous avez 2 choix :\n\nSoit vous allez directement voir Amayiro en [-32,-57] et passez à l'Etape 372.\n\nSoit vous continuez en faisant un détour en [-36,-60] à l'étape suivante pour obtenir 5000 kamas.\n\n[Note RSA : détour optionnel (étape 371) sauté pour aller droit au but, il ne rapporte que 5000 kamas sans intérêt pour la quête.]\n\nEnsuite allez en [-32,-57]\n\nZaap de Bonta",
+      "checklist": []
+    },
+    {
+      "order": 3,
+      "ganymedeStepNumber": 372,
+      "coords": "[-32,-57]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Amayiro pour finir la quête \nCourse-poursuite\n.\n\nReparlez lui pour lancer la quête \nÀ la poursuite d'Octolliard rouge\n.\n\nEnsuite allez en [-25,13]\n\nZaap de la Route des Roulottes\n\n1 map en bas",
+      "checklist": []
+    },
+    {
+      "order": 4,
+      "ganymedeStepNumber": 373,
+      "coords": "[-25,13]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à l'Espion en fuite pour lancer un combat faisable à plusieurs.\n\nUne fois le combat fini, reparlez lui.\n\nEnsuite allez en [-22,34]\n\nZaap de Brâkmar\n\nZaapi vers l'Atelier des alchimistes\n\n1 map en haut",
+      "checklist": []
+    },
+    {
+      "order": 5,
+      "ganymedeStepNumber": 374,
+      "coords": "[-22,34]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Seci Ves.\n\nEnsuite allez en [-32,-57]\n\nZaap de Bonta\n\nZaapi vers la Milice",
+      "checklist": []
+    },
+    {
+      "order": 6,
+      "ganymedeStepNumber": 375,
+      "coords": "[-32,-57]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Amayiro pour finir la quête \nÀ la poursuite d'Octolliard rouge\n.\n\nReparlez lui pour lancer la quête \nUne Corne Edfrit sans sel\n.\n\nVérifiez que vous avez une \nFourbacoiffe\n et une \nBouteille de Gloutoburg\n.\n\nEnsuite allez en [31,8]\n\nZaap de la Plage de la Tortue\n\n4 maps à gauche\n\n4 maps en haut",
+      "checklist": []
+    },
+    {
+      "order": 7,
+      "ganymedeStepNumber": 376,
+      "coords": "[31,8]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Equipez la \nFourbacoiffe\n dans vos équipements\n\nUtilisez la \nBouteille de Gloutoburg\n dans vos consommables.\n\nPrenez le passage ci-dessous :\n\nParlez à Turorte pour Proposer son bandana en échange de la Corne Edfrit.\n\nEnsuite allez en [32,4]\n\n1 map à gauche\n\n4 maps en haut\n\n1 map à droite",
+      "checklist": []
+    },
+    {
+      "order": 8,
+      "ganymedeStepNumber": 377,
+      "coords": "[32,4]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Prenez le passage suivant :\n\nUne fois dans le tunnel, utilisez l'autopilote pour aller en [27,8]\n\nSinon suivez le chemin ci-dessous :\n\nRessortez du tunnel\n\n2 maps en bas\n\n2 maps à droite\n\n1 map en bas\n\n1 map à gauche",
+      "checklist": []
+    },
+    {
+      "order": 9,
+      "ganymedeStepNumber": 378,
+      "coords": "[27,8]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez au Iop en cape brâkmarienne pour lancer un combat seul.\n\nUne fois vaincu, cliquez sur les objets au milieu.\n\nEnsuite allez en [-32,-57]\n\nZaap de Bonta\n\nZaapi vers la Milice",
+      "checklist": []
+    },
+    {
+      "order": 10,
+      "ganymedeStepNumber": 379,
+      "coords": "[-32,-57]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Amayiro pour finir la quête \nUne Corne Edfrit sans sel\n.\n\nAstuce :\n\n- Vous n'avez plus besoin de la \nFourbacoiffe\n.\n\nReparlez lui pour lancer la quête \nUn sombre pouvoir\n.\n\nVérifiez que vous avez les ressources suivantes :\n\n5 \nPotion de Crachin\n\n4 \nPotion de Courant d'Air\n\n10 \nEau Potable\n\n10 \nGraine de Pandouille\n\n4 \nPoudre de Perlinpainpain\n\n2 \nBois de Charme\n\nEnsuite allez en [3,-21]\n\nZaap de la Cité d'Astrub\n\n1 map à gauche\n\n3 maps en haut\n\n1 map à gauche",
+      "checklist": []
+    },
+    {
+      "order": 11,
+      "ganymedeStepNumber": 380,
+      "coords": "[3,-21]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans l'Atelier des alchimistes.\n\nParlez au Mage Ax et fredonner… comme des casseroles… \n\nPrévoyez l'aide de 2 autres personnages.\n\nDescendez les escaliers.\n\nPlacez vous comme ci-dessous :\n\nCliquez sur la porte puis passez à l'étape suivante.",
+      "checklist": []
+    },
+    {
+      "order": 12,
+      "ganymedeStepNumber": 381,
+      "coords": "[3,-21]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez au Mage Ax pour L'interroger sur le rituel de Révélation.\n\nAstuces :\n\n- Vérifiez que vous n'avez pas de \nBlague de Soufre\n dans votre inventaire.\n\n- Vérifiez que vous avez toujours les ressources de l'Etape 379.\n\nPlacez vous sur le cercle rouge ci-dessous.\n\nTandis que les 2 autres personnages se placent sur les cercles violets.\n\nParlez au Mage Ax pour L'interroger sur le rituel de Révélation.\n\nRessortez de la cave pour lancer un combat seul.\n\nEnsuite allez en [-32,-57]\n\nZaap de Bonta\n\nZaapi vers la Milice",
+      "checklist": []
+    },
+    {
+      "order": 13,
+      "ganymedeStepNumber": 382,
+      "coords": "[-32,-57]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Amayiro pour terminer la quête \nUn sombre pouvoir\n.\n\nReparlez lui pour lancer la quête \nLe subterfuge de la corne\n.\n\nMontez les escaliers.\n\nParlez au Capitaine Koda.\n\nPrenez la porte de droite.\n\nParlez à Ture Inge.\n\nEnsuite allez en [-29,-53]\n\nSortez de la pièce\n\nDescendez les escaliers\n\nZaapi vers l'Atelier des alchimistes\n\n1 map en bas",
+      "checklist": []
+    },
+    {
+      "order": 14,
+      "ganymedeStepNumber": 383,
+      "coords": "[-29,-53]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Niamuh Boulkier.\n\nEnsuite allez en [-33,-55]\n\n1 map en haut\n\nZaapi vers l'Atelier des bijoutiers",
+      "checklist": []
+    },
+    {
+      "order": 15,
+      "ganymedeStepNumber": 384,
+      "coords": "[-33,-55]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans l'Atelier des bijoutiers.\n\nParlez à Marge Gondersun.\n\nEnsuite allez en [-32,-57]\n\nRessortez\n\nZaapi vers la Milice",
+      "checklist": []
+    },
+    {
+      "order": 16,
+      "ganymedeStepNumber": 385,
+      "coords": "[-32,-57]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Amayiro.\n\nEnsuite allez en [0,-56]\n\nZaap du Village des Kanigs",
+      "checklist": []
+    },
+    {
+      "order": 17,
+      "ganymedeStepNumber": 386,
+      "coords": "[0,-56]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Dans la zone Dents de Pierre et Village des kanigs, allez drop 3 \nMiteters\n à 12% sur les \nAlhyène\n.\n\n[Note RSA : le farm Alhyène doit se faire en dehors du donjon (confirmé par la note de route \"Farm Alhyène obligatoirement en dehors du donjon\"). La route s'arrête ici, AVANT d'entrer dans le donjon Grotte de Kanigroula — ce donjon et la suite de la quête \"Le subterfuge de la corne\" sont repris dans une étape de route ultérieure (pas encore généralisée). Le donjon Grotte de Kanigroula a déjà été fait ailleurs (voyageuse-imprudente-step23.json) mais pour une quête différente (\"Chachyène de vie\") : il faudra probablement y retourner une 2e fois pour celle-ci.]\n\nVérifiez vous avez la \nGraisse mammaire de Kanig\n et les 3 \nMiteters\n.",
+      "checklist": []
+    }
+  ]
+}
