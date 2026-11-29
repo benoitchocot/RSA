@@ -379,7 +379,26 @@ Décision : approche pilote avant généralisation.
       ("Qui nous protège des protecteurs") — probablement la suite directe
       dans ce même guide GP86, à vérifier en premier quand l'étape 51 sera
       traitée (pas encore confirmé)
-- [ ] Généraliser aux ~20 guides restants (19/40 faits) — par vagues
+- [x] **Étape 51 généralisée** : "Qui nous protège des protecteurs" (route
+      id=51), suite directe de `gobstination-grobelin-step44.json` dans le
+      même guide `[GP86]`. Découverte clé : ce succès nécessite 11 sigils
+      au total (étapes 66-95 du guide), mais la route n'en demande que 2
+      (Sigil de Jiva, étapes 67-69 ; Sigil de Sumens, étape 84 — donjon
+      Palais du roi Nidas) — 5 micro-étapes au lieu de ~30 si on avait pris
+      toute la plage. Confirme "Farm Brulame" et "alignement Brakmarien"
+      de la note de route. Les 9 autres sigils (dont un qui referait le
+      donjon Tour de Solar, étapes 88-89) ne sont PAS nécessaires ici :
+      pas de vrai chevauchement avec `dofus-ebene-step52.json` pour cette
+      étape précise
+- [ ] **Point ouvert** : d'où vient la "Clef du Palais du roi Nidas"
+      requise à l'étape Ganymede 84 (non trouvé dans la plage extraite) —
+      probablement un prérequis déjà rempli à ce stade de la route, pas
+      vérifié
+- [ ] **Piste pour l'étape 56** : le même guide `[GP86]` continue après
+      l'étape 95 (fin de liste des sigils) vers "La bête au bois dormant"
+      et mentionne "Aurore Pourpre" (étape 95) — cohérent avec les quêtes
+      attendues par la route 56. Pas encore extrait
+- [ ] Généraliser aux ~19 guides restants (20/40 faits) — par vagues
       sérialisées, sur plusieurs sessions. Rester attentif aux
       chevauchements inter-guides (Damadrya, Demeure des Esprits,
       Korriandre, Tour de Solar...) et au fait qu'une même quête/zone peut
