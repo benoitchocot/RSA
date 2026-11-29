@@ -468,6 +468,37 @@ Décision : approche pilote avant généralisation.
       "Deux souffles, une inspiration" finissent toutes les deux à
       l'étape Ganymede 59). Guide [GP68] Dofus Tacheté entièrement
       généralisé (62/62 étapes couvertes entre les 2 fichiers)
+- [ ] **Piste Eliocalypse précisée (pas encore extraite, chaîne à 3 guides)** :
+      route id=28 "Eliocalypse : Résonance + L'avenir du futur" combine en
+      réalité 3 guides, bornes toutes vérifiées textuellement :
+      1. `[GP66] Eliocalypse RESONANCE`
+         (https://ganymede-app.com/guides/1714, 101 étapes) — guide ENTIER
+         (note de route "Faire tout le succès Eliocalypse: Resonance").
+      2. `[GP78] L'AVENIR DU FUTUR`
+         (https://ganymede-app.com/guides/1914, 54 étapes) — étapes 1 à
+         22 SEULEMENT. L'étape 22 exige de finir GP73 MISERE + GP74
+         CORRUPTION + GP75 GUERRE + GP76 SERVITUDE, mais notre note de
+         route précise "Réaliser pour l'instant UNIQUEMENT les quêtes de
+         la zone Corruption" — donc Misère/Guerre/Servitude ne sont PAS
+         faits ici (probablement une autre étape de route plus loin, ou
+         hors scope du Rush — pas vérifié).
+      3. `[GP74] CORRUPTION` (https://ganymede-app.com/guides/2011, 40
+         étapes, lié explicitement à "GP78 Étape 22" dans son propre
+         texte) — étapes 1 à 26 SEULEMENT. L'étape 27 effectue le donjon
+         "Temple du Grand Ougah" → c'est exactement le point d'arrêt
+         demandé par la note "S'ARRÊTER DEVANT L'OUGAH" (donc exclure
+         l'étape 27).
+      Chevauchement repéré : l'étape 26 de GP74 fait le donjon "Clairière
+      du Chêne Mou", déjà fait dans `dofus-turquoise-step15.json`
+      (étape 8 de ce fichier) — mais pour une raison différente (obtenir
+      l'Idole Mérydique ici vs une transformation/clé là-bas), donc
+      probablement une vraie 2e visite légitime comme les autres cas
+      rencontrés cette nuit (Rituel de Kabahal, etc.), pas un doublon à
+      supprimer.
+      Volume total à extraire : 101 + 22 + 26 = 149 étapes (comparable à
+      la chaîne Frigost déjà faite) — pas extrait cette session (le temps
+      a manqué après la reconnaissance), mais le chemin est entièrement
+      balisé pour une extraction directe au prochain passage
 - [ ] Généraliser aux ~14 guides restants (27/40 faits) — par vagues
       sérialisées, sur plusieurs sessions. Rester attentif aux
       chevauchements inter-guides (Damadrya, Demeure des Esprits,
