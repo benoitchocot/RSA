@@ -256,12 +256,14 @@ Décision : approche pilote avant généralisation.
       Kanigroula et Korriandre" de l'étape de route 15, zone Dofus
       Turquoise) — contexte de quête différent, donc probablement pas un
       vrai conflit, mais à vérifier
-- [ ] **Anomalie trouvée à corriger** : `silvosse-step11.json` (route
-      id=11) s'arrête à l'étape Ganymede 32, mais sa propre quête "L'art de
-      la langue de bois" ne se termine réellement qu'à l'étape 36 (donjon
-      Clairière du Chêne Mou inclus, étapes 33-36 manquantes). Le fichier
-      est donc incomplet de 4 micro-étapes — à corriger dans une tâche
-      dédiée avant de faire confiance à 100% à son contenu
+- [x] **Anomalie corrigée** : `silvosse-step11.json` (route id=11)
+      s'arrêtait à l'étape Ganymede 32 alors que sa propre quête "L'art de
+      la langue de bois" ne se termine qu'à l'étape 36 (donjon Clairière
+      du Chêne Mou inclus). Complété avec les étapes 33-36 (4 micro-étapes
+      ajoutées, 17→21 au total). Note : l'étape 36 apparaît maintenant à
+      la fois en fin de `silvosse-step11.json` et en tête de
+      `silvosse-step29.json` — doublon volontaire et correct, c'est la
+      même étape Ganymede qui termine une quête et en lance une autre
 - [ ] Généraliser aux ~28 guides restants (12/40 faits) — par vagues
       sérialisées, sur plusieurs sessions. Rester attentif aux
       chevauchements inter-guides (Damadrya, Demeure des Esprits,

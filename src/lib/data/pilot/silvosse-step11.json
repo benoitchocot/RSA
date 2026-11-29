@@ -88,6 +88,26 @@
       "order": 17, "ganymedeStepNumber": 32, "coords": "[-11,-13]", "zone": null, "sourceGuideIndex": 0,
       "text": "Parlez à Silvosse.\n\nEnsuite allez en [-14,-13]\n\n3 maps à gauche",
       "checklist": ["3 maps à gauche"]
+    },
+    {
+      "order": 18, "ganymedeStepNumber": 33, "coords": "[-14,-13]", "zone": null, "sourceGuideIndex": 0,
+      "text": "Prenez le passage en haut à gauche.\n\nEffectuez le donjon Clairière du Chêne Mou.\n\nAttention ne sortez pas à la fin !\n\nParlez au Chêne Mou.\n\nEnsuite allez en [-11,-13]\n\nRessortez\n\n3 maps à droite",
+      "checklist": ["Ressortez", "3 maps à droite"]
+    },
+    {
+      "order": 19, "ganymedeStepNumber": 34, "coords": "[-11,-13]", "zone": null, "sourceGuideIndex": 0,
+      "text": "Parlez à Silvosse.\n\nEnsuite allez en [-11,-11]\n\n2 maps en bas",
+      "checklist": ["2 maps en bas"]
+    },
+    {
+      "order": 20, "ganymedeStepNumber": 35, "coords": "[-11,-11]", "zone": null, "sourceGuideIndex": 0,
+      "text": "Cliquez sur le puit ci-dessous :\n\nAllez dans votre Havre-Sac (h) et revenez.\n\nParlez à La Comploteuse pour lancer un combat faisable à plusieurs.\n\nEnsuite allez en [-11,-13]\n\n2 maps en haut",
+      "checklist": ["2 maps en haut"]
+    },
+    {
+      "order": 21, "ganymedeStepNumber": 36, "coords": "[-11,-13]", "zone": null, "sourceGuideIndex": 0,
+      "text": "Parlez à Silvosse pour finir la quête L'art de la langue de bois.\n\nLa prochaine quête nécessite d'être niveau 160 pour être lancée.\n\nLes combats sont trop difficile pour un personnage de niveau 160, il est conseillé d'avoir au moins un stuff 180.\n\nParlez à Kroa et Décider de suivre le corbac pour lancer la quête Les derniers d'entre nous.\n\nEnsuite allez en [-4,-12]\n\nZaap de la Montagne des Craqueleurs\n\n1 map à droite\n\n4 maps en haut",
+      "checklist": ["Zaap de la Montagne des Craqueleurs", "1 map à droite", "4 maps en haut"]
     }
   ]
 }
