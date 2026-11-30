@@ -644,6 +644,44 @@
         "5 maps en bas",
         "1 map à gauche"
       ]
+    },
+    {
+      "order": 52,
+      "ganymedeStepNumber": 86,
+      "coords": "[-25,-52]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Il faut avoir une \nCorde d'escalade\n pour cette étape.\n\nCliquez sur la crevasse dans le sol.",
+      "checklist": []
+    },
+    {
+      "order": 53,
+      "ganymedeStepNumber": 87,
+      "coords": "[-25,-52]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Allez au fond de la grotte.\n\nParlez à Mériana.\n\nPlacez vous sur la case comme ci-dessous :\n\nReparlez à Mériana.\n\nPlacez vous juste à sa droite.",
+      "checklist": []
+    },
+    {
+      "order": 54,
+      "ganymedeStepNumber": 88,
+      "coords": "[-25,-52]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Reparlez à Mériana.\n\nParlez à Crocoburio pour lancer un combat seul.\n\nAstuces :\n\n- Le but du combat est d'atteindre les 3 paliers (7000/5000/2500) de \nCrocoburio\n.\n\n- A chacun des paliers, \nCrocoburio\n devient invulnérable et invoque 1 \nForce de Crocoburio\n et 2 \nÂme de Guerrier Crocodaille\n.\n\n- Pour le rendre vulnérable, utilisez le sort Planter Crocobur au CAC de la \nForce de Crocoburio\n puis le tour suivant utilisez le sort\n\nRécupérer Crocobur sur elle.\n\n- Tuez aussi les 2 \nÂme de Guerrier Crocodaille\n à chaque fois.\n\n- Au début de votre tour de jeu, un glyphe noir apparaît sur votre case qui vous tape et met enraciné si vous finissez votre tour dessus.\n\n- \nCrocoburio\n invoque un glyphe noir de 5 cases autour de lui qui lui donne 25% de résistance distance.\n\n- Dans ce glyphe, vous obtenez 25% résistances distance mais vous subissez des dégâts, perdez jusqu'à 3 PM et entrez dans l'état pesanteur.\n\n- A chaque palier de \nCrocoburio\n, ce glyphe augmente de 3 cases.\n\n- Evitez que \nCrocoburio\n s'attire à vous en ligne à 6 PO.\n\n- La difficulté du combat réside dans le fait de pouvoir atteindre facilement la \nForce de Crocoburio\n.\n\nUne fois vaincu, parlez à Léane.\n\nParlez à Mériana pour finir la quête\nUne douloureuse séparation\n.\n\nContinuez de lui parler pour lancer la quête \nLe dragon noir\n.\n\nAstuce :\n\n- Pour la suite, il faut avoir fait la partie pré requis du \nDofus Ébène\n.\n\n- Elle se trouve dans le guide \n[GP60] ROYAUME DES MARTEGEL.\n\nEnsuite allez en [-62,-70]\n\nZaap du Village enseveli\n\n1 map à gauche\n\n4 maps en bas\n\n6 maps à droite\n\n2 maps en haut\n\n3 maps à droite\n\nPorte\n\n1 map à droite\n\n1 map en bas\n\n5 maps à droite",
+      "checklist": [
+        "Zaap du Village enseveli",
+        "1 map à gauche",
+        "4 maps en bas",
+        "6 maps à droite",
+        "2 maps en haut",
+        "3 maps à droite",
+        "Porte",
+        "1 map à droite",
+        "1 map en bas",
+        "5 maps à droite"
+      ]
     }
   ]
 }
