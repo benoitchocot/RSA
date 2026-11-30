@@ -844,6 +844,150 @@
       "sourceGuideIndex": 0,
       "text": "93\nÉtape 93 [-10,-43]\n\nMontez 2 fois les escaliers.\n\nEntrez dans la maison.\n\nMontez 2 fois les escaliers.\n\nParlez au Courant ascendant.\n\nUne fois téléporté, parlez au Gardien des vents.\n\nUne fois téléporté, parlez à Aerafal pour finir la quête \nLe dragon des vents\n.\n\nEnsuite allez en [15,-31]\n\nZaap du Village de Pandala\n\nSortez\n\n2 maps à gauche\n\n2 maps en haut\n\n3 maps à gauche",
       "checklist": []
+    },
+    {
+      "order": 94,
+      "ganymedeStepNumber": 94,
+      "coords": "[15,-31]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "94\nÉtape 94 [15,-31]\n\nEntrez dans la grotte.\n\nCliquez sur le rocher ci-dessous :\n\nEnsuite allez en [-32,35]\n\nZaap de Brâkmar\n\nZaap vers l'Atelier des bijoutiers\n\n1 map en bas\n\n3 maps à gauche\n\n1 map en bas",
+      "checklist": []
+    },
+    {
+      "order": 95,
+      "ganymedeStepNumber": 95,
+      "coords": "[-32,35]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "95\nÉtape 95 [-32,35]\n\nCliquez sur la roche au milieu.\n\nEnsuite allez en [-4,28]\n\nZaap de la Plaine des Scarafeuilles\n\n3 maps à gauche\n\n4 maps en bas",
+      "checklist": []
+    },
+    {
+      "order": 96,
+      "ganymedeStepNumber": 96,
+      "coords": "[-4,28]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "96\nÉtape 96 [-4,28]\n\nCliquez sur le iop brulé.\n\nEnsuite allez en [-9,-40]\n\nZaap de la Foire du Trool\n\n4 maps en haut\n\n2 maps à droite",
+      "checklist": []
+    },
+    {
+      "order": 97,
+      "ganymedeStepNumber": 97,
+      "coords": "[-9,-40]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "97\nÉtape 97 [-9,-40]\n\nEntrez dans la tente.\n\nParlez à Yova Etna et suivez les lignes de dialogues suivantes :\n\nDonner un ticket pour obtenir des informations sur la localisation d'une creature.\n\nIgnemikhal le dragon primordial des flammes.\n\nEnsuite allez en [-71,-83]\n\nZaap de La Bourgade\n\nPaire de skis rustiques\n\nTransporteur frigostien vers les Larmes d'Ouronigride\n\n2 maps à gauche\n\n4 maps en bas",
+      "checklist": []
+    },
+    {
+      "order": 98,
+      "ganymedeStepNumber": 98,
+      "coords": "[-71,-83]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "98\nÉtape 98 [-71,-83]\n\nEntrez dans la grotte.\n\nAllez dans la première salle du donjon \nHypogée de l'Obsidiantre\n.\n\nParlez au Courant brûlant.\n\nUne fois téléporté, parlez à la Gardienne des flammes.\n\nEnsuite allez en [-42,-17]\n\nRessortez\n\nZaap du Village des Dopeuls\n\n1 maps à gauche\n\n2 maps en haut\n\n1 map à gauche\n\nBateau vers l'Île du Minotoror\n\n2 maps en haut\n\n1 map à droite\n\n1 map en bas",
+      "checklist": []
+    },
+    {
+      "order": 99,
+      "ganymedeStepNumber": 99,
+      "coords": "[-42,-17]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "99\nÉtape 99 [-42,-17]\n\nEntrez dans le \nCentre du Labyrinthe du Minotoror\n.\n\nAllez dans la 13eme salle.\n\nCliquez sur la pierre à droite de Lorkos.\n\nEnsuite allez en [-30,-56]\n\nZaap de Bonta\n\n1 map à droite",
+      "checklist": []
+    },
+    {
+      "order": 100,
+      "ganymedeStepNumber": 100,
+      "coords": "[-30,-56]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "100\nÉtape 100 [-30,-56]\n\nEntrez dans l'Atelier des forgerons.\n\nCliquez sur la flamme.\n\nEnsuite allez en [-71,-83]\n\nZaap de La Bourgade\n\nPaire de skis rustiques\n\nTransporteur frigostien vers les Larmes d'Ouronigride\n\n2 maps à gauche\n\n4 maps en bas",
+      "checklist": []
+    },
+    {
+      "order": 101,
+      "ganymedeStepNumber": 101,
+      "coords": "[-71,-83]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "101\nÉtape 101 [-71,-83]\n\nEntrez dans la grotte.\n\nAllez dans la première salle du donjon \nHypogée de l'Obsidiantre\n.\n\nParlez au Courant brûlant.\n\nUne fois téléporté, parlez à la Gardienne des flammes pour lancer un combat seul.\n\nUne fois fini, reparlez lui.\n\nUne fois téléporté, parlez à Ignemikhal.\n\nEnsuite allez en [-80,-43]\n\nRessortez\n\nZaap de La Bourgade\n\n2 maps en haut\n\n2 maps à gauche",
+      "checklist": []
+    },
+    {
+      "order": 102,
+      "ganymedeStepNumber": 102,
+      "coords": "[-80,-43]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "102\nÉtape 102 [-80,-43]\n\nParlez à l'Adepte du dieu cornu pour lancer un combat seul.\n\nEnsuite allez en [-32,-52]\n\nZaap de Bonta\n\nZaapi vers l'Atelier des paysans\n\n1 map à gauche",
+      "checklist": []
+    },
+    {
+      "order": 103,
+      "ganymedeStepNumber": 103,
+      "coords": "[-32,-52]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "103\nÉtape 103 [-32,-52]\n\nParlez au deuxième Adepte du dieu cornu pour lancer un combat seul.\n\nEnsuite allez en [23,-27]\n\nZaap du Village de Pandala\n\nSortez\n\n2 maps en bas\n\n3 maps à droite",
+      "checklist": []
+    },
+    {
+      "order": 104,
+      "ganymedeStepNumber": 104,
+      "coords": "[23,-27]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "104\nÉtape 104 [23,-27]\n\nParlez au troisième Adepte du dieu cornu pour lancer un combat seul.\n\nEnsuite allez en [3,-18]\n\nZaap de la Cité d'Astrub\n\n2 maps à gauche",
+      "checklist": []
+    },
+    {
+      "order": 105,
+      "ganymedeStepNumber": 105,
+      "coords": "[3,-18]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "105\nÉtape 105 [3,-18]\n\nParlez au quatrième Adepte du dieu cornu pour lancer un combat seul.\n\nEnsuite allez en [4,3]\n\nZaap du Coin des Bouftous\n\n4 maps en haut\n\n1 map à gauche",
+      "checklist": []
+    },
+    {
+      "order": 106,
+      "ganymedeStepNumber": 106,
+      "coords": "[4,3]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "106\nÉtape 106 [4,3]\n\nParlez au cinquième Adepte du dieu cornu pour lancer un combat seul.\n\nEnsuite allez en [9,25]\n\nZaap de Sufokia\n\nZaapi vers le Quai de la bricole\n\n1 map à droite",
+      "checklist": []
+    },
+    {
+      "order": 107,
+      "ganymedeStepNumber": 107,
+      "coords": "[9,25]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "107\nÉtape 107 [9,25]\n\nParlez au sixième Adepte du dieu cornu pour lancer un combat seul.\n\nEnsuite allez en [-27,32]\n\nZaap de Brâkmar\n\nZaapi vers l'Atelier des bûcherons\n\n1 map à droite",
+      "checklist": []
+    },
+    {
+      "order": 108,
+      "ganymedeStepNumber": 108,
+      "coords": "[-27,32]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "108\nÉtape 108 [-27,32]\n\nParlez au septième Adepte du dieu cornu pour lancer un combat seul.\n\nEnsuite allez en [-71,-83]\n\nZaap de La Bourgade\n\nPaire de skis rustiques\n\nTransporteur frigostien vers les Larmes d'Ouronigride\n\n2 maps à gauche\n\n4 maps en bas",
+      "checklist": []
+    },
+    {
+      "order": 109,
+      "ganymedeStepNumber": 109,
+      "coords": "[-71,-83]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "109\nÉtape 109 [-71,-83]\n\nEntrez dans la grotte.\n\nAllez dans la première salle du donjon \nHypogée de l'Obsidiantre\n.\n\nParlez au Courant brûlant.\n\nUne fois téléporté, parlez à la Gardienne des flammes.\n\nUne fois téléporté, parlez à Ignemikhal pour finir la quête \nLe dragon des flammes\n.\n\nEnsuite allez en [-55,15]\n\nAstuce :\n\n- Depuis le Zaap du Village de la Canopée, mettez l'autopilote en [-55,15].",
+      "checklist": []
     }
   ]
 }
