@@ -664,6 +664,15 @@
       "sourceGuideIndex": 0,
       "text": "73\nÉtape 73 [14,-65]\n\nCliquez sur le Puit miroitant puis l'Examiner pour lancer un combat faisable à plusieurs.\n\nAstuce :\n\n- Pour les multicomptes, chaque personnage doit examiner le puit avant de lancer le combat.\n\nEnsuite allez en [-19,-23]\n\nZaap des Routes Rocailleuses\n\n1 map à droite\n\n3 maps en haut",
       "checklist": []
+    },
+    {
+      "order": 74,
+      "ganymedeStepNumber": 74,
+      "coords": "[-19,-23]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "74\nÉtape 74 [-19,-23]\n\nMontez l'échelle.\n\nDescendez l'échelle du milieu.\n\nParlez à Girle Pylote.\n\nAllez 1 map à droite.\n\nEntrez dans le temple.\n\nCliquez sur le bassin d'eau au centre.\n\nParlez à Aguabrial pour finir la quête \nLe dragon des eaux\n.\n\nEnsuite allez en [-28,-26]\n\nRessortez\n\nZaap des Champs de Cania\n\n1 map à gauche\n\n10 maps en bas",
+      "checklist": []
     }
   ]
 }
