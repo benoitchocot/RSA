@@ -1031,6 +1031,76 @@ Décision : approche pilote avant généralisation.
       la fin) pour qu'une coupure ne fasse perdre que l'extraction en cours,
       jamais les guides déjà terminés.
 
+- [x] **Étape 54 généralisée** : "Frigost : l'âme de glace" (route id=54, 2
+      quêtes + 1 donjon), suite directe de `frigost-step34.json` dans le
+      même guide `[GP50] DDG-FRIGOST 3`, étapes Ganymede 86 à 118 (33
+      micro-étapes, `frigost-step54.json`).
+      **Vérification "Chaud et Froid" faite, pas supposée** : confirmé en
+      relisant le texte brut de l'étape 85 (déjà dans
+      `frigost-step34.json`) — "Parlez à Nileza et Donner les trois
+      ingrédients pour finir la quête **Chaud et froid**." La quête est
+      donc bien déjà intégralement terminée à l'étape 34, sans étape de
+      conclusion supplémentaire après le dialogue Nileza (recherche
+      textuelle de "Chaud et froid" sur les 121 étapes du guide : aucune
+      occurrence après l'étape 85). La note "Terminer Chaud et Froid" de
+      route.json id=54 est donc un rappel redondant, pas une action
+      distincte à extraire ici.
+      **Frontière de fin ("jusqu'au Comte") trouvée texte pour texte** :
+      l'étape 117 fait le donjon "Donjon du Comte Harebourg" et
+      "Affrontez le Comte Harebourg", avec la consigne "Attention ne
+      sortez pas à la fin !" ; l'étape 118 (immédiatement après, dialogue
+      Djaul/Jiva selon alignement) dit littéralement "Ce qui termine la
+      quête **Le givre des révélations**." — correspondance exacte avec
+      la note de route "Aller jusqu'au Comte dans Le givre des
+      révélations". Les étapes 119-121 (fin du guide, 121/121) sortent du
+      scope de la route 54 : elles terminent "Le Dofus des Glaces" (le
+      Dofus lui-même, étape 119) et "Mille et un jours, un destin" (étape
+      120-121), deux quêtes qui ne sont PAS dans les `related_quests` de
+      route.json id=54 (seulement "Chaud et Froid" et "Le givre des
+      révélations") — probablement le contenu d'une étape de route future
+      non identifiée (achievement "Six sur Six" mentionne d'ailleurs
+      explicitement dans sa propre note route.json id=55 : "Une fois le
+      Comte Harebourg vaincu, en profiter pour faire tous les dialogues et
+      terminer Le givre des révélations" — confirme/recoupe la même
+      frontière vue ici depuis un guide différent, cohérent).
+      **Chevauchement "Forgefroide de Missiz Frizz" confirmé, documenté
+      sans suppression** : le donjon attendu par `route.json` id=54 est
+      fait ICI à l'étape 106 (4 premières salles seulement, farm de 2
+      "Métal Éternel" sur les Frimar) — texte identique au donjon déjà vu
+      à l'étape 83 de `frigost-step34.json` (route id=34, quête "La
+      dernière carte", donjon complet cette fois) et à l'étape 717 de
+      `alignement-bonta-step35.json` (guide différent `[GP9]`, quête
+      "Fée d'hiver"/"Ça fait froid dans le dos" côté Alignement Bonta) —
+      3e visite légitime de ce même donjon dans le projet, pour 3 quêtes
+      différentes selon la source.
+      **Autre chevauchement repéré en passant** : l'étape 94 fait le
+      donjon "Donjon de la mine de Sakaï" (déjà fait dans
+      `alignement-bonta-step35.json`, même nom exact) — pour la quête
+      "La machine à démonter le temps" ici, vs "On se calme"/Ali 93 côté
+      Bonta — probable 2e visite légitime, même famille que les autres cas
+      déjà rencontrés (Domaine Ancestral, Rituel de Kabahal...).
+      **Piste "Lumière sur l'ombre" retrouvée** : l'étape 97 mentionne
+      explicitement cette quête ("vérifiez que vous avez fait la quête
+      Lumière sur l'ombre dans le guide [GP43] DDG-FRIGOST 2") comme
+      prérequis conditionnel pour une astuce, sans la faire elle-même —
+      confirme la piste déjà notée pour route id=4 (6 `related_quests`
+      introuvables dans `[GP30]`, supposées être dans les étapes 1-46 de
+      `[GP43]` non extraites) sans la résoudre.
+      **Incohérence d'auteur trouvée et corrigée pour ce fichier (pas
+      pour `frigost-step34.json`, volontairement laissé tel quel)** :
+      `frigost-step34.json` indique `"author": "Ganymede"` pour ce même
+      guide `[GP50]`, mais la page affiche en réalité deux informations
+      distinctes — "CRÉÉ PAR Ganymede" (compte éditeur de la page) et
+      "Guide écrit par **Fladam**" (auteur réel du contenu) — cohérent
+      avec la convention déjà établie ailleurs dans ce projet (ex: GP30
+      Frigost 1, "auteur Fladam (créateur de la page : Ganymede)"). Ce
+      fichier (`frigost-step54.json`) utilise donc `"author": "Fladam"`,
+      en désaccord avec `frigost-step34.json` — à corriger dans ce
+      dernier dans une session future si on veut une cohérence stricte
+      (pas fait ici, hors scope de la tâche demandée).
+      `npm run check` et `npm run build` passent sans erreur après ajout
+      de ce fichier.
+
 Note usage : contenu Ganymede copié à usage strictement personnel/local
 (pas de republication), avec attribution conservée (auteur + lien source).
 
