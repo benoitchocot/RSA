@@ -304,6 +304,92 @@
         "Prenez les 3 portes en haut à gauche",
         "Descendes les escaliers jusqu'à atteindre les Salles des Embruns"
       ]
+    },
+    {
+      "order": 27,
+      "ganymedeStepNumber": 61,
+      "coords": "[22,19]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Allez drop 10 \nMétal abyssal\n à 25% sur les monstres de la zone Base Abyssale.\n\nAstuce :\n\n- Ils peuvent être achetés en HDV des ressources.\n\n- Vous pouvez en drop plus pour les vendre en HDV si vous le voulez.\n\nFabriquez vous même un \nAlliage abyssal\n avec le métier mineur 20 et les ressources suivantes :\n\n10 \nMétal abyssal\n\n10 \nObsidienne\n\n10 \nDolomite\n\n10 \nÉcume de mer\n\nEnsuite allez en [10,7]\n\nZaap du Coin des Bouftous\n\n5 maps à droite",
+      "checklist": [
+        "10 Métal abyssal",
+        "10 Obsidienne",
+        "10 Dolomite",
+        "10 Écume de mer",
+        "Zaap du Coin des Bouftous",
+        "5 maps à droite"
+      ]
+    },
+    {
+      "order": 28,
+      "ganymedeStepNumber": 62,
+      "coords": "[10,7]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Cliquez sur les 2 Lin du Destin pour obtenir 2 \nBrin des possibles\n.\n\nAstuces :\n\n- Il faut être paysan 80 pour pouvoir cliquer sur les Lin du Destin.\n\n- Il est possible qu'elle ne soit pas là car elle a un temps de réapparition de 3 minutes.\n\n- Vous retrouverez une liste des 9 positions à l'Etape 64.\n\nEnsuite allez en [11,7]\n\n1 map à droite",
+      "checklist": [
+        "1 map à droite"
+      ]
+    },
+    {
+      "order": 29,
+      "ganymedeStepNumber": 63,
+      "coords": "[11,7]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Cliquez sur les 2 Lin du Destin pour obtenir à nouveau 2 \nBrin des possibles\n.\n\nAstuces :\n\n- Il faut être paysan 80 pour pouvoir cliquer sur les Lin du Destin.\n\n- Il est possible qu'elle ne soit pas là car elle a un temps de réapparition de 3 minutes.\n\n- Vous retrouverez une liste des 9 positions à l'Etape 64.\n\nEnsuite allez en [11,6]\n\n1 map en haut",
+      "checklist": [
+        "1 map en haut"
+      ]
+    },
+    {
+      "order": 30,
+      "ganymedeStepNumber": 64,
+      "coords": "[11,6]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Cliquez sur les 3 Lin du Destin pour obtenir 3 \nBrin des possibles\n.\n\nAstuces :\n\n- Il faut être paysan 80 pour pouvoir cliquer sur les Lin du Destin.\n\n- Il est possible qu'elle ne soit pas là car elle a un temps de réapparition de 3 minutes.\n\nSi vous n'avez pas 7 \nBrin des possibles\n, vous trouverez leurs positions ci-dessous :\n\n[10,7] : 2 Lin du Destin.\n\n[11,6] : 3 Lin du Destin.\n\n[11,7] : 2 Lin du Destin.\n\n[12,6] : 2 Lin du Destin.\n\nEnsuite allez en [-10,-12]\n\nZaap de la Montagne des Craqueleurs\n\n1 map en haut\n\n1 map à gauche\n\n3 maps en haut\n\n4 maps à gauche",
+      "checklist": [
+        "[10,7] : 2 Lin du Destin.",
+        "[11,6] : 3 Lin du Destin.",
+        "[11,7] : 2 Lin du Destin.",
+        "[12,6] : 2 Lin du Destin.",
+        "Zaap de la Montagne des Craqueleurs",
+        "1 map en haut",
+        "1 map à gauche",
+        "3 maps en haut",
+        "4 maps à gauche"
+      ]
+    },
+    {
+      "order": 31,
+      "ganymedeStepNumber": 65,
+      "coords": "[-10,-12]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à la Branche pérenne pour obtenir une \nBranche pérenne\n.\n\nUn combat réalisable à plusieurs peut se lancer.\n\nAstuce :\n\n- A la fin du combat, reparlez lui pour obtenir une \nBranche pérenne\n.\n\nEnsuite allez en [24,-32]\n\nZaap du Village de Pandala\n\nSortez\n\n5 maps à droite\n\n3 maps en haut\n\n1 map à gauche",
+      "checklist": [
+        "Zaap du Village de Pandala",
+        "Sortez",
+        "5 maps à droite",
+        "3 maps en haut",
+        "1 map à gauche"
+      ]
+    },
+    {
+      "order": 32,
+      "ganymedeStepNumber": 66,
+      "coords": "[24,-32]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à la Branche pérenne pour obtenir une \nBranche pérenne\n.\n\nUn combat réalisable à plusieurs peut se lancer.\n\nAstuce :\n\n- A la fin du combat, reparlez lui pour obtenir une \nBranche pérenne\n.\n\nEnsuite allez en [30,11]\n\nZaap de la Plage de la Tortue\n\n4 maps à gauche\n\n1 map en haut\n\n1 map à gauche",
+      "checklist": [
+        "Zaap de la Plage de la Tortue",
+        "4 maps à gauche",
+        "1 map en haut",
+        "1 map à gauche"
+      ]
     }
   ]
 }
