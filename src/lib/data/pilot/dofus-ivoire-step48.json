@@ -516,6 +516,51 @@
       "sourceGuideIndex": 1,
       "text": "Parlez à Stinn Watson pour Parler du problème de Jano Wapin.\n\nEnsuite allez en [-65,33]\n\n3 maps en bas",
       "checklist": []
+    },
+    {
+      "order": 57,
+      "ganymedeStepNumber": 56,
+      "coords": "[-65,33]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "Parlez à Jano Wapin.\n\nEnsuite allez en [-65,30]\n\n3 maps en haut",
+      "checklist": []
+    },
+    {
+      "order": 58,
+      "ganymedeStepNumber": 57,
+      "coords": "[-65,30]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "Parlez à Stinn Watson pour Présenter Jano Wapin.\n\nFabriquez 1 \nImplants Rustiques\n avec le métier forgeron 190 et les ressources suivantes :\n\n1 \nSchéma d'Implants Rustiques\n : obtenu plus tôt.\n\n1 \nPyrute\n\n1 \nViande Noire\n\nReparlez lui pour lui Donner les implants.\n\nPuis parlez à Jano Wapin.\n\nEnfin parlez à Stinn Watson pour Parler de Jano Wapin.\n\nEnsuite allez en [-67,31]\n\n1 map en bas\n\n2 maps à gauche",
+      "checklist": []
+    },
+    {
+      "order": 59,
+      "ganymedeStepNumber": 58,
+      "coords": "[-67,31]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "Cliquez sur le fusil de chasseur posé contre le tonneau.\n\nEnsuite allez en [-65,33]\n\n2 maps à droite\n\n2 maps en bas",
+      "checklist": []
+    },
+    {
+      "order": 60,
+      "ganymedeStepNumber": 59,
+      "coords": "[-65,33]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "Parlez à Jano Wapin.\n\nReparlez lui pour finir la quête \nÀ armes égales\n.\n\nLa quête suivante change selon les personnages et/ou l'heure !\n\nAllez aux positions suivantes et vérifiez si vous pouvez soit en:\n\n[-67,30] : cliquez sur les débris.\n\n[-67,29] : cliquez sur le piège.\n\n[-68,30] : parlez à Misha Braque.\n\nEnsuite allez en [-67,31]",
+      "checklist": []
+    },
+    {
+      "order": 61,
+      "ganymedeStepNumber": 60,
+      "coords": "[-67,31]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "A nouveau essayez de parlez aux pnj Narco Leptik et Chasram.\n\nSinon allez en [-68,31] et parlez au Marin bougon.\n\nUne fois la quête \nIl a fui, il a tout compris\n à jour, allez en [-67,32]",
+      "checklist": []
     }
   ]
 }
