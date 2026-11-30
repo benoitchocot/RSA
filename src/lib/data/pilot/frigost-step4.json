@@ -1,0 +1,2337 @@
+{
+  "routeStepId": 4,
+  "sourceGuides": [
+    {
+      "name": "[GP30] Frigost 1",
+      "url": "https://ganymede-app.com/guides/98",
+      "author": "Fladam"
+    }
+  ],
+  "microSteps": [
+    {
+      "order": 1,
+      "ganymedeStepNumber": 1,
+      "coords": null,
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Ce guide couvre toutes les quêtes relatives à Frigost 1 pour l'obtention du \nDofus des Glaces\n.\n\nIl est conseillé d'être environ au niveau 150 pour faire ce guide.\n\nEn affrontant les monstres de Frigost, vous avez une chance de contracter \nLe rube\n, ce qui vous empêche de parler aux PNJ de Frigost.\n\nPour vous en débarrasser, faites le nombre de combat restants de l'altération.\n\nIl est conseillé que vous ne vendiez aucunes ressources des monstres des zones suivantes :\n\nLa Bourgade\n\nChamps de glace\n\nForêt des pins perdus\n\nLac gelé\n\nVous en aurez besoin pour la fin du guide \n[GP43] DDG-FRIGOST 2 : Etape 1.",
+      "checklist": [
+        "La Bourgade",
+        "Champs de glace",
+        "Forêt des pins perdus",
+        "Lac gelé"
+      ]
+    },
+    {
+      "order": 2,
+      "ganymedeStepNumber": 2,
+      "coords": null,
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Prévoyez les ressources suivantes :\n\nEn semant se ment\n :\n\n10 \nFrostiz\n\nPêche en eaux gelées\n :\n\n35 \nBois de Tremble\n\n30 \nLaine de Boufmouth\n\n15 \nLaine de Boufmouth légendaire\n\n1 \nLaine du Royalmouth\n\n5 \nDéfense du Sanglacier\n\n5 \nDent de Smilomouth",
+      "checklist": [
+        "10 \nFrostiz",
+        "35 \nBois de Tremble",
+        "30 \nLaine de Boufmouth",
+        "15 \nLaine de Boufmouth légendaire",
+        "1 \nLaine du Royalmouth",
+        "5 \nDéfense du Sanglacier",
+        "5 \nDent de Smilomouth"
+      ]
+    },
+    {
+      "order": 3,
+      "ganymedeStepNumber": 3,
+      "coords": null,
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Selon votre alignement la première quête se lance à différent endroit :\n\nNeutre : En [4,-6], parlez à Emmie Nansgriz et Offrir votre aide en tant que fidèle sujet pour lancer la quête \nLa rivalité\n.\n\nBrâkmar : En [-25,33], parlez à Oto Mustam et Engager la conversation pour lancer la quête \nLa fatalité\n.\n\nBonta : En [-32,-57], parlez à Amayiro Demander s'il a du travail pour vous pour lancer la quête \nLa destinée\n.\n\nUne fois lancée, allez en [-34,-16] via la diligence d'Astrub (Baie de Cania).",
+      "checklist": [
+        "Neutre : En [4,-6], parlez à Emmie Nansgriz et Offrir votre aide en tant que fidèle sujet pour lancer la quête \nLa rivalité\n.",
+        "Brâkmar : En [-25,33], parlez à Oto Mustam et Engager la conversation pour lancer la quête \nLa fatalité\n.",
+        "Bonta : En [-32,-57], parlez à Amayiro Demander s'il a du travail pour vous pour lancer la quête \nLa destinée\n."
+      ]
+    },
+    {
+      "order": 4,
+      "ganymedeStepNumber": 4,
+      "coords": "[-34,-16]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez au Capitaine Ardier et Se rendre sur l'Île de Frigost pour lancer la quête \nLa terre banquise\n.\n\nReparlez lui 3 fois pour arriver à Frigost.",
+      "checklist": []
+    },
+    {
+      "order": 5,
+      "ganymedeStepNumber": 5,
+      "coords": "[-81,-37]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez au Capitaine Ardier pour finir la quête \nLa terre banquise\n.\n\nParlez à Mousse Haka pour lancer la quête \nLa maire de glace\n.\n\nEnsuite allez en [-78,-41]\n\n3 maps à droite\n\n3 maps en haut",
+      "checklist": [
+        "3 maps à droite",
+        "3 maps en haut"
+      ]
+    },
+    {
+      "order": 6,
+      "ganymedeStepNumber": 6,
+      "coords": "[-78,-41]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Sauvegardez le Zaap de La Bourgade pour utiliser les \nPotion de Rappel\n.\n\nEnsuite allez en [-77,-42]\n\n1 map en haut\n\n1 map à droite",
+      "checklist": [
+        "1 map en haut",
+        "1 map à droite"
+      ]
+    },
+    {
+      "order": 7,
+      "ganymedeStepNumber": 7,
+      "coords": "[-77,-42]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans l'Hôtel de Ville.\n\nParlez à Lucette Brifian pour mettre à jour la quête lancée à l'\nEtape 3 selon votre alignement.\n\nMontez les escaliers.\n\nParlez à la Maire Cantile et Demander des informations sur Frigost pour finir la quête \nLa maire de glace\n.\n\nCe qui lance aussi la quête \nFull contact\n.\n\nReparlez lui et Discuter de la vie à Frigost pour lance la quête \nBienvenue à Frigost\n.\n\nEnfin, reparlez lui et Poser des questions... pour mettre à jour la quête lancée à l'\nEtape 3 selon votre alignement.\n\nDescendez les escaliers.\n\nParlez à Lucette Brifian.\n\nEnsuite allez en [-77,-38]\n\nRessortez\n\n4 maps en bas",
+      "checklist": [
+        "Ressortez",
+        "4 maps en bas"
+      ]
+    },
+    {
+      "order": 8,
+      "ganymedeStepNumber": 8,
+      "coords": "[-77,-38]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la Taverne du Paradis Frigostien.\n\nParlez à Jean-Pierre Kofkof.\n\nEnsuite allez en [-75,-38]\n\nRessortez\n\n2 maps à droite",
+      "checklist": [
+        "Ressortez",
+        "2 maps à droite"
+      ]
+    },
+    {
+      "order": 9,
+      "ganymedeStepNumber": 9,
+      "coords": "[-75,-38]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans l'Atelier des bricoleurs.\n\nParlez à Francky pour lancer la quête \nBricole Girl\n.\n\nEnsuite allez en [-76,-33]\n\nRessortez\n\nZaapi vers la Sortie Sud\n\n3 maps à gauche\n\n1 map en bas",
+      "checklist": [
+        "Ressortez",
+        "Zaapi vers la Sortie Sud",
+        "3 maps à gauche",
+        "1 map en bas"
+      ]
+    },
+    {
+      "order": 10,
+      "ganymedeStepNumber": 10,
+      "coords": "[-76,-33]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez au Chef Rhonté.\n\nEnsuite allez en [-72,-40]\n\n1 map en haut\n\n3 maps à droite\n\nZaapi vers l'Atelier des sculpteurs",
+      "checklist": [
+        "1 map en haut",
+        "3 maps à droite",
+        "Zaapi vers l'Atelier des sculpteurs"
+      ]
+    },
+    {
+      "order": 11,
+      "ganymedeStepNumber": 11,
+      "coords": "[-72,-40]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans l'Atelier des bûcherons et des sculpteurs.\n\nParlez à Annette Daimpeau.\n\nEnsuite allez en [-76,-42]\n\nRessortez\n\n4 maps à gauche\n\n2 maps en haut",
+      "checklist": [
+        "Ressortez",
+        "4 maps à gauche",
+        "2 maps en haut"
+      ]
+    },
+    {
+      "order": 12,
+      "ganymedeStepNumber": 12,
+      "coords": "[-76,-42]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la Milice.\n\nParlez à Bonnie Barrow.\n\nParlez à Clyde Parker.\n\nAstuces :\n\n- En parlant à Clyde Parker, vous pouvez lancer 1 parmi 6 quête quotidienne qui demande de tuer 50 monstres d'une zone à Frigost.\n\n- Ces quêtes sont optionnelle et ne sont pas nécessaire pour le \nDofus des Glaces\n.\n\n- Liste des quêtes possibles :\n\nMichel Shel enquille un Bouftonmouth\n (zone : Champs de glace)\n\nEspèce menacée\n (zone : Forêt des pins perdus)\n\nPied joyeux\n (zone : Lac gelé)\n\nLa mort vous va si bien\n (zone : Berceau d'Alma)\n\nUne mine patibulaire\n (zone : \nHypogée de l'Obsidiantre\n)\n\nPasse ta larme à gauche\n (zone : Larmes d'Ouronigride)\n\n- Pensez à prendre les avis de recherche de Frigost dans la pièce de gauche.\n\nEnsuite allez en [-76,-46]\n\nRessortez\n\n4 maps en haut",
+      "checklist": [
+        "Michel Shel enquille un Bouftonmouth\n (zone : Champs de glace)",
+        "Espèce menacée\n (zone : Forêt des pins perdus)",
+        "Pied joyeux\n (zone : Lac gelé)",
+        "La mort vous va si bien\n (zone : Berceau d'Alma)",
+        "Une mine patibulaire\n (zone : \nHypogée de l'Obsidiantre\n)",
+        "Passe ta larme à gauche\n (zone : Larmes d'Ouronigride)",
+        "Ressortez",
+        "4 maps en haut"
+      ]
+    },
+    {
+      "order": 13,
+      "ganymedeStepNumber": 13,
+      "coords": "[-76,-46]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Casper Kolateur.\n\nEnsuite allez en [-77,-44]\n\n1 map à gauche\n\n2 maps en bas",
+      "checklist": [
+        "1 map à gauche",
+        "2 maps en bas"
+      ]
+    },
+    {
+      "order": 14,
+      "ganymedeStepNumber": 14,
+      "coords": "[-77,-44]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la Taverne d'Argent.\n\nParlez à Walter Aygo.\n\nMontez les escaliers.\n\nParlez à Laurent Gebleuh.\n\nParlez à Paul Igam.\n\nDescendez 2 fois les escaliers.\n\nParlez à Germain Danlsak.\n\nEnsuite allez en [-78,-43]\n\nRessortez\n\n1 map à gauche\n\n1 map en bas",
+      "checklist": [
+        "Ressortez",
+        "1 map à gauche",
+        "1 map en bas"
+      ]
+    },
+    {
+      "order": 15,
+      "ganymedeStepNumber": 15,
+      "coords": "[-78,-43]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la Tour des archives.\n\nParlez à Hugo Frais.\n\nCe qui met aussi à jour la quête lancée à l'\nEtape 3 selon votre alignement.\n\nEnsuite allez en [-79,-42]\n\nRessortez\n\n1 map en bas\n\n1 map à gauche",
+      "checklist": [
+        "Ressortez",
+        "1 map en bas",
+        "1 map à gauche"
+      ]
+    },
+    {
+      "order": 16,
+      "ganymedeStepNumber": 16,
+      "coords": "[-79,-42]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la Bibliothèque à gauche.\n\nMontez les escaliers.\n\nParlez à Hyppolite Tairmy.\n\nEnsuite allez en [-80,-45]\n\nRessortez\n\n1 map à gauche\n\n3 maps en haut",
+      "checklist": [
+        "Ressortez",
+        "1 map à gauche",
+        "3 maps en haut"
+      ]
+    },
+    {
+      "order": 17,
+      "ganymedeStepNumber": 17,
+      "coords": "[-80,-45]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez chez le Médecin de Frigost.\n\nParlez à Albert Paisse pour lancer la quête \nLes monologues du vaccin\n.\n\nCe qui met aussi à jour la quête \nFull contact\n.\n\nEnsuite allez en [-80,-46]\n\nRessortez\n\n1 map en haut",
+      "checklist": [
+        "Ressortez",
+        "1 map en haut"
+      ]
+    },
+    {
+      "order": 18,
+      "ganymedeStepNumber": 18,
+      "coords": "[-80,-46]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Ken Tucky pour lancer la quête \nLa marche de l'impératrice\n.\n\nEnsuite allez en [-81,-46]\n\n1 map à gauche",
+      "checklist": [
+        "1 map à gauche"
+      ]
+    },
+    {
+      "order": 19,
+      "ganymedeStepNumber": 19,
+      "coords": "[-81,-46]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Diana Jaune.\n\nEnsuite allez en [-82,-46]\n\n1 map à gauche",
+      "checklist": [
+        "1 map à gauche"
+      ]
+    },
+    {
+      "order": 20,
+      "ganymedeStepNumber": 20,
+      "coords": "[-82,-46]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez chez le Fabricant de skis.\n\nParlez à Justin Dwa.\n\nContinuez de lui parler et dites Oui pour lancer la quête \nStar ski et Dutch\n.\n\nAstuces :\n\n- Cette quête est optionnelle mais très pratique pour la suite, nous la ferons de l'\nEtape 55 à l'\nEtape 66.\n\n- Elle permet de débloquer les skis qui permettent de se téléporter à plusieurs endroits de Frigost.\n\n- Les skis sont liés au compte, si vous les avez débloqués sur un autre perso, achetez les sur celui-ci.\n\nEnsuite allez en [-81,-44]\n\nRessortez\n\n2 maps en bas\n\n1 map à droite",
+      "checklist": [
+        "Ressortez",
+        "2 maps en bas",
+        "1 map à droite"
+      ]
+    },
+    {
+      "order": 21,
+      "ganymedeStepNumber": 21,
+      "coords": "[-81,-44]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans l'Atelier des alchimistes.\n\nParlez à Eric Azaraille.\n\nEnsuite allez en [-82,-42]\n\nRessortez\n\n2 maps en bas\n\n1 map à gauche",
+      "checklist": [
+        "Ressortez",
+        "2 maps en bas",
+        "1 map à gauche"
+      ]
+    },
+    {
+      "order": 22,
+      "ganymedeStepNumber": 22,
+      "coords": "[-82,-42]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans l'Atelier des pêcheurs.\n\nParlez à Clarisse Tosha.\n\nEnsuite allez en [-81,-41]\n\nRessortez\n\n1 map en bas\n\n1 map à droite",
+      "checklist": [
+        "Ressortez",
+        "1 map en bas",
+        "1 map à droite"
+      ]
+    },
+    {
+      "order": 23,
+      "ganymedeStepNumber": 23,
+      "coords": "[-81,-41]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la Taverne de Lisa Kaya.\n\nParlez à Firmin Tassion.\n\nParlez à Quentin Flush.\n\nEnsuite allez en [-81,-39]\n\nRessortez\n\n2 maps en bas",
+      "checklist": [
+        "Ressortez",
+        "2 maps en bas"
+      ]
+    },
+    {
+      "order": 24,
+      "ganymedeStepNumber": 24,
+      "coords": "[-81,-39]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Abdhoul Heure.\n\nEnsuite allez en [-85,-36]\n\nBarque vers le phare",
+      "checklist": [
+        "Barque vers le phare"
+      ]
+    },
+    {
+      "order": 25,
+      "ganymedeStepNumber": 25,
+      "coords": "[-85,-36]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans le phare.\n\nParlez au Capitaine Gneux.\n\nEnsuite allez en [-77,-42]\n\nZaap de La Bourgade\n\n1 map en haut\n\n1 map à droite",
+      "checklist": [
+        "Zaap de La Bourgade",
+        "1 map en haut",
+        "1 map à droite"
+      ]
+    },
+    {
+      "order": 26,
+      "ganymedeStepNumber": 26,
+      "coords": "[-77,-42]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans l'Hôtel de ville.\n\nMontez les escaliers.\n\nParlez à la Maire Cantille pour finir la quête \nFull contact\n.\n\nFélicitations ! Vous obtenez le succès Fri carré.\n\nEnsuite allez en [-82,-48]\n\nRessortez\n\n1 map à gauche\n\n1 map en bas\n\nZaapi vers la Sortie Nord\n\n2 maps en haut\n\n6 maps à gauche",
+      "checklist": [
+        "Ressortez",
+        "1 map à gauche",
+        "1 map en bas",
+        "Zaapi vers la Sortie Nord",
+        "2 maps en haut",
+        "6 maps à gauche"
+      ]
+    },
+    {
+      "order": 27,
+      "ganymedeStepNumber": 27,
+      "coords": "[-82,-48]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Cassiopée Hisane pour lancer la quête \nEn semant se ment\n.\n\nAstuces :\n\n- Il existe 2 séries de quêtes qui demandent d'aider soit les paysans soit les alchimistes de Frigost.\n\n- En lançant la quête ci-dessus vous faites le choix d'aider les paysans.\n\n- Ce choix n'a aucune importance pour la suite.\n\n- La différence réside uniquement dans les éléments récoltables sinon le farm de monstre est identique.\n\n- Si vous avez lancé la série de quête pour aider les alchimistes, sur les étapes demandant de récolter des graines à des positions précises, référez vous au nom de votre quête et à ce lien pour récolter des fleurs à la place.\n\nEnsuite allez en [-84,-49] pour faire le donjon \nSerre du Royalmouth\n.\n\n1 map en bas\n\n2 maps à gauche\n\n2 maps en haut",
+      "checklist": [
+        "1 map en bas",
+        "2 maps à gauche",
+        "2 maps en haut"
+      ]
+    },
+    {
+      "order": 28,
+      "ganymedeStepNumber": 28,
+      "coords": "[-84,-49]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Effectuez le donjon \nSerre du Royalmouth\n.\n\nEn entrant la quête \nAntiroyaliste\n se lance, celle-ci se termine en parlant à Truffo à la fin du donjon.\n\nAstuces :\n\n- Profitez des doubles challenges pour drop les \nEchantillon de sang de Boufmouth\n.\n\n- Pour rendre vulnérable le \nRoyalmouth\n, il faut le déplacer mais surtout sans lui faire de DO POU.\n\n- Faire des DO POU sur le \nRoyalmouth\n OS tous les personnages en ligne avec lui.\n\nVérifiez que vous avez drop 6 \nEchantillon de sang de Boufmouth\n à 30% sur les \nBoufmouth\n.\n\nUne fois drop, allez en [-80,-45]\n\nZaap de La Bourgade\n\nZaapi vers le Médecin de Frigost",
+      "checklist": [
+        "Zaap de La Bourgade",
+        "Zaapi vers le Médecin de Frigost"
+      ]
+    },
+    {
+      "order": 29,
+      "ganymedeStepNumber": 29,
+      "coords": "[-80,-45]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez chez le Médecin de Frigost.\n\nParlez à Albert Paisse.\n\nEnsuite allez en [-85,-36]\n\nRessortez\n\n1 map à gauche\n\n6 maps en bas\n\nBarque vers le phare",
+      "checklist": [
+        "Ressortez",
+        "1 map à gauche",
+        "6 maps en bas",
+        "Barque vers le phare"
+      ]
+    },
+    {
+      "order": 30,
+      "ganymedeStepNumber": 30,
+      "coords": "[-85,-36]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans le phare.\n\nParlez au Capitaine Gneux.\n\nEnsuite allez en [-85,-37]\n\nRessortez\n\n1 map en haut",
+      "checklist": [
+        "Ressortez",
+        "1 map en haut"
+      ]
+    },
+    {
+      "order": 31,
+      "ganymedeStepNumber": 31,
+      "coords": "[-85,-37]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Cliquez sur la plante blanche ci-dessous pour récupérer 1 \nGraine d'Engrain\n.\n\nAstuces :\n\n- Il est possible qu'elle ne soit pas là car elle a un temps de réapparition de 5 minutes, passez quand même à l'étape suivante.\n\n- Vous retrouverez une liste des 9 positions à l'\nEtape 53.\n\nEnsuite allez en [-81,-44]\n\nZaap de La Bourgade\n\nZaapi vers le Médecin de Frigost\n\n1 map en bas\n\n1 map à gauche",
+      "checklist": [
+        "Zaap de La Bourgade",
+        "Zaapi vers le Médecin de Frigost",
+        "1 map en bas",
+        "1 map à gauche"
+      ]
+    },
+    {
+      "order": 32,
+      "ganymedeStepNumber": 32,
+      "coords": "[-81,-44]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans l'Atelier des alchimistes.\n\nParlez à Eric Azaraille puis Proposer un dîner en tête à tête.\n\nEnsuite allez en [-85,-36]\n\nRessortez\n\n5 maps en bas\n\nBarque vers le phare",
+      "checklist": [
+        "Ressortez",
+        "5 maps en bas",
+        "Barque vers le phare"
+      ]
+    },
+    {
+      "order": 33,
+      "ganymedeStepNumber": 33,
+      "coords": "[-85,-36]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans le phare.\n\nParlez au Capitaine Gneux puis Proposer un rendez-vous en tête à tête ensuite choisissez la tranche horaire qui vous convient.\n\nAstuce :\n\n- Choisissez une tranche horaire dans laquelle vous devrez vous connecter pour continuer la quête !\n\n- Au bout de 24h, vous avez la possibilité de changer la tranche horaire.\n\nVous obtenez un \nHoraires de rendez-vous\n qui vous permet de savoir ce que vous avez choisi.\n\nEnsuite allez en [-85,-37]\n\nRessortez\n\n1 map en haut",
+      "checklist": [
+        "Ressortez",
+        "1 map en haut"
+      ]
+    },
+    {
+      "order": 34,
+      "ganymedeStepNumber": 34,
+      "coords": "[-85,-37]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Cliquez sur la plante blanche ci-dessous pour récupérer 1 \nGraine d'Engrain\n.\n\nAstuces :\n\n- Il est possible qu'elle ne soit pas là car elle a un temps de réapparition de 5 minutes.\n\n- Vous retrouverez une liste des 9 positions à l'\nEtape 53.\n\nEnsuite allez en [-72,-32]\n\nZaap de La Bourgade\n\nZaapi vers la Sortie Sud\n\n1 map à droite\n\n2 maps en bas",
+      "checklist": [
+        "Zaap de La Bourgade",
+        "Zaapi vers la Sortie Sud",
+        "1 map à droite",
+        "2 maps en bas"
+      ]
+    },
+    {
+      "order": 35,
+      "ganymedeStepNumber": 35,
+      "coords": "[-72,-32]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Cliquez sur les plantes blanches ci-dessous pour récupérer 2 \nGraine d'Engrain\n.\n\nAstuces :\n\n- Il est possible qu'elles ne soient pas là car elles ont un temps de réapparition de 5 minutes.\n\n- Vous retrouverez une liste des 9 positions à l'\nEtape 53.\n\nEnsuite allez en [-69,-37]\n\n2 maps à droite\n\n5 maps en haut\n\n1 map à droite",
+      "checklist": [
+        "2 maps à droite",
+        "5 maps en haut",
+        "1 map à droite"
+      ]
+    },
+    {
+      "order": 36,
+      "ganymedeStepNumber": 36,
+      "coords": "[-69,-37]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Cliquez sur la plante blanche ci-dessous pour récupérer 1 \nGraine d'Engrain\n.\n\nAstuces :\n\n- Il est possible qu'elle ne soit pas là car elle a un temps de réapparition de 5 minutes.\n\n- Vous retrouverez une liste des 9 positions à l'\nEtape 53.\n\nEnsuite allez en [-68,-40]\n\n1 map à droite\n\n3 maps en haut",
+      "checklist": [
+        "1 map à droite",
+        "3 maps en haut"
+      ]
+    },
+    {
+      "order": 37,
+      "ganymedeStepNumber": 37,
+      "coords": "[-68,-40]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez au Bonhomme de neige pour l'Examiner.\n\nEnsuite allez en [-75,-38]\n\nZaap de La bourgade\n\nZaapi vers l'Atelier des bricoleurs",
+      "checklist": [
+        "Zaap de La bourgade",
+        "Zaapi vers l'Atelier des bricoleurs"
+      ]
+    },
+    {
+      "order": 38,
+      "ganymedeStepNumber": 38,
+      "coords": "[-75,-38]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans l'Atelier des bricoleurs.\n\nParlez à Francky.\n\nEnsuite allez en [-77,-38]\n\nRessortez\n\n2 maps à gauche",
+      "checklist": [
+        "Ressortez",
+        "2 maps à gauche"
+      ]
+    },
+    {
+      "order": 39,
+      "ganymedeStepNumber": 39,
+      "coords": "[-77,-38]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la Taverne du Paradis Frigostien.\n\nParlez à Jean-Pierre Kofkof.\n\nEnsuite allez en [-68,-40]\n\n\nAstuce :\n\n- Passez en [-70,-41], [-69,-37] ou [-68,-41] pour récupérer la dernière \nGraine d'Engrain\n.",
+      "checklist": []
+    },
+    {
+      "order": 40,
+      "ganymedeStepNumber": 40,
+      "coords": "[-68,-40]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Jean-Pierre Kofkof.\n\nParlez à Valy Domidat pour finir la quête \nBricole Girl\n.\n\nUne fois la bonne tranche horaire de l'\nHoraires de rendez-vous\n.\n\nAllez en [-77,-38]\n\nZaap de La Bourgade\n\n3 maps en bas\n\n1 map à droite",
+      "checklist": [
+        "Zaap de La Bourgade",
+        "3 maps en bas",
+        "1 map à droite"
+      ]
+    },
+    {
+      "order": 41,
+      "ganymedeStepNumber": 41,
+      "coords": "[-77,-38]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la Taverne du Paradis Frigostien.\n\nParlez au Capitaine Gneux.\n\nUne fois téléporté au phare, allez en [-81,-44]\n\nZaap de La Bourgade\n\nZaapi vers le Médecin de Frigost\n\n1 map en bas\n\n1 map à gauche",
+      "checklist": [
+        "Zaap de La Bourgade",
+        "Zaapi vers le Médecin de Frigost",
+        "1 map en bas",
+        "1 map à gauche"
+      ]
+    },
+    {
+      "order": 42,
+      "ganymedeStepNumber": 42,
+      "coords": "[-81,-44]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans l'Atelier des alchimistes.\n\nParlez à Eric Azaraille.\n\nEnsuite allez en [-85,-36]\n\nRessortez\n\n5 maps en bas\n\nBarque vers le phare",
+      "checklist": [
+        "Ressortez",
+        "5 maps en bas",
+        "Barque vers le phare"
+      ]
+    },
+    {
+      "order": 43,
+      "ganymedeStepNumber": 43,
+      "coords": "[-85,-36]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans le phare.\n\nParlez au Capitaine Gneux.\n\nEnsuite allez en [-80,-45]\n\nZaap de La Bourgade\n\nZaapi vers le Médecin de Frigost",
+      "checklist": [
+        "Zaap de La Bourgade",
+        "Zaapi vers le Médecin de Frigost"
+      ]
+    },
+    {
+      "order": 44,
+      "ganymedeStepNumber": 44,
+      "coords": "[-80,-45]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez chez le Médecin de Frigost.\n\nParlez à Albert Paisse.\n\nAvec l'aide de 3 personnages, descendez les escaliers.\n\nPlacez vous sur les 4 dalles ci-dessous :\n\nPuis lancez le combat contre la \nLa Bête\n.\n\nAstuce :\n\n- Durant le combat vous obtenez le sort : Sortilège d'Albert Paisse qui doit être lancé 1 ou 2 tours avant la fin du combat sinon vous êtes OS.\n\nUne fois vaincu, remontez les escaliers.\n\nParlez à Albert Paisse pour finir la quête \nLes monologues du vaccin\n.\n\nReparlez lui pour lancer la quête \nÉpis d'Emi\n.\n\nEnsuite allez en [-80,-46]\n\nRessortez\n\n1 map en haut",
+      "checklist": [
+        "Ressortez",
+        "1 map en haut"
+      ]
+    },
+    {
+      "order": 45,
+      "ganymedeStepNumber": 45,
+      "coords": "[-80,-46]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Ken Tucky.\n\nEnsuite allez en [-84,-42]\n\n1 map en bas\n\nZaapi vers l'Atelier des pêcheurs\n\n2 maps à gauche",
+      "checklist": [
+        "1 map en bas",
+        "Zaapi vers l'Atelier des pêcheurs",
+        "2 maps à gauche"
+      ]
+    },
+    {
+      "order": 46,
+      "ganymedeStepNumber": 46,
+      "coords": "[-84,-42]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez au Barin enrubé.\n\nEnsuite allez en [-77,-38]\n\nZaap de La Bourgade\n\n1 map à droite\n\n3 maps en bas",
+      "checklist": [
+        "Zaap de La Bourgade",
+        "1 map à droite",
+        "3 maps en bas"
+      ]
+    },
+    {
+      "order": 47,
+      "ganymedeStepNumber": 47,
+      "coords": "[-77,-38]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez au Docker enrubé.\n\nEnsuite allez en [-77,-42]\n\n4 maps en haut",
+      "checklist": [
+        "4 maps en haut"
+      ]
+    },
+    {
+      "order": 48,
+      "ganymedeStepNumber": 48,
+      "coords": "[-77,-42]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans l'Hôtel de ville.\n\nMontez les escaliers.\n\nParlez à la Maire Cantile pour finir la quête \nBienvenue à Frigost\n.\n\nReparlez lui pour lancer la quête \nL'essentiel est dans Lac Gelé\n.\n\nEnsuite allez en [-77,-45]\n\nRessortez\n\n3 maps en haut",
+      "checklist": [
+        "Ressortez",
+        "3 maps en haut"
+      ]
+    },
+    {
+      "order": 49,
+      "ganymedeStepNumber": 49,
+      "coords": "[-77,-45]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans l'Epicerie.\n\nParlez à Ernest Laye.\n\nEnsuite allez en [-71,-43]\n\nRessortez\n\n1 map en haut\n\n6 maps à droite\n\n3 maps en bas",
+      "checklist": [
+        "Ressortez",
+        "1 map en haut",
+        "6 maps à droite",
+        "3 maps en bas"
+      ]
+    },
+    {
+      "order": 50,
+      "ganymedeStepNumber": 50,
+      "coords": "[-71,-43]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Circé Réal.\n\nEnsuite allez en [-64,-51]\n\n8 maps en haut\n\n7 maps à droite",
+      "checklist": [
+        "8 maps en haut",
+        "7 maps à droite"
+      ]
+    },
+    {
+      "order": 51,
+      "ganymedeStepNumber": 51,
+      "coords": "[-64,-51]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Bambelle.\n\nEnsuite allez en [-60,-59]\n\n4 maps à droite\n\n8 maps en haut",
+      "checklist": [
+        "4 maps à droite",
+        "8 maps en haut"
+      ]
+    },
+    {
+      "order": 52,
+      "ganymedeStepNumber": 52,
+      "coords": "[-60,-59]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Jarvi Jukkas.\n\nEnsuite allez en [-80,-45]\n\nZaap de La Bourgade\n\nZaapi vers le Médecin de Frigost",
+      "checklist": [
+        "Zaap de La Bourgade",
+        "Zaapi vers le Médecin de Frigost"
+      ]
+    },
+    {
+      "order": 53,
+      "ganymedeStepNumber": 53,
+      "coords": "[-80,-45]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez chez le Médecin de Frigost.\n\nParlez à Albert Paisse pour finir la quête \nÉpis d'Emi\n.\n\nVérifiez que vous avez les ressources suivante:\n\n40 \nGraine de Pois\n : drop à 100% sur les monstres de la zone Champs de glace.\n\n5 \nGraine d'Engrain\n\n10 \nFrostiz\n\nAstuce :\n\n- Pos des \nGraine d'Engrain\n : [-72,-32], [-69,-37], [-70,-41], [-68,-41], [-74,-47], [-83,-47], [-87,-41], [-85,-37].\n\nEnsuite allez en [-82,-48]\n\nRessortez\n\n4 maps à droite\n\n3 maps en haut\n\n6 maps à gauche",
+      "checklist": [
+        "40 \nGraine de Pois\n : drop à 100% sur les monstres de la zone Champs de glace.",
+        "5 \nGraine d'Engrain",
+        "10 \nFrostiz",
+        "Ressortez",
+        "4 maps à droite",
+        "3 maps en haut",
+        "6 maps à gauche"
+      ]
+    },
+    {
+      "order": 54,
+      "ganymedeStepNumber": 54,
+      "coords": "[-82,-48]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Cassiopée Hisane pour finir la quête \nEn semant se ment\n.\n\nReparlez lui pour lancer la quête \nPomdeupin vaut mieux que trois tu l'auras\n.",
+      "checklist": []
+    },
+    {
+      "order": 55,
+      "ganymedeStepNumber": 55,
+      "coords": null,
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Nous allons faire la quête \nStar ski et Dutch\n qui est optionnelle, si vous ne souhaitez pas la faire allez à la fin de l'\nEtape 66 :\n\nPrévoyez les ressources suivantes :\n\n2 \nPlanche à Repasser\n\n2 \nPlanche de Salut\n\n2 \nPlanche à Pain\n\n2 \nPlanche à Pâtisserie\n\n35 \nObsidienne\n\n2 \nFer\n\nEnsuite allez en [-82,-46]",
+      "checklist": [
+        "2 \nPlanche à Repasser",
+        "2 \nPlanche de Salut",
+        "2 \nPlanche à Pain",
+        "2 \nPlanche à Pâtisserie",
+        "35 \nObsidienne",
+        "2 \nFer"
+      ]
+    },
+    {
+      "order": 56,
+      "ganymedeStepNumber": 56,
+      "coords": "[-82,-46]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez chez le Fabricant de skis.\n\nParlez 5 fois à Justin Dwa.\n\nAstuce :\n\n- Si vous avez le rube, pensez à vous soigner en vérifiant combien de combats réaliser afin de le faire disparaître !\n\nEnsuite allez en [-75,-38]\n\nRessortez\n\n2 maps à droite\n\n1 map en bas\n\nZaapi vers l'Atelier des bricoleurs",
+      "checklist": [
+        "Ressortez",
+        "2 maps à droite",
+        "1 map en bas",
+        "Zaapi vers l'Atelier des bricoleurs"
+      ]
+    },
+    {
+      "order": 57,
+      "ganymedeStepNumber": 57,
+      "coords": "[-75,-38]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans l'Atelier des bricoleurs.\n\nParlez à Francky.\n\nAllez drop les ressources de quête suivantes :\n\n10 \nLong poil de Kaniglou\n à 100% sur les \nKaniglou\n.\n\n5 \nSève de Mycos\n à 13.2% sur les \nÉcumouth\n.\n\nAstuces :\n\n- Pour trouver des \nÉcumouth\n plus facilement, vous pouvez faire les quêtes \nScierie Bambelle\n et \nSemer ses graines\n.\n\n- Vous les trouverez dans le guide \n[GP89] 100% FRIGOST.\n\n- Si vous avez accès à la zone Forêt pétrifiée, les monstres de la zone drop les \nSève de Mycos\n à 25% de taux de drop.\n\nEnsuite retournez en [-75,-38]\n\nZaap de La Bourgade\n\nZaapi vers l'Atelier des bricoleurs",
+      "checklist": [
+        "10 \nLong poil de Kaniglou\n à 100% sur les \nKaniglou\n.",
+        "5 \nSève de Mycos\n à 13.2% sur les \nÉcumouth\n.",
+        "Zaap de La Bourgade",
+        "Zaapi vers l'Atelier des bricoleurs"
+      ]
+    },
+    {
+      "order": 58,
+      "ganymedeStepNumber": 58,
+      "coords": "[-75,-38]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans l'Atelier des bricoleurs.\n\nParlez à Francky puis Donner les matériaux pour la brosse/les ciseaux/le rabot...\n\nEnsuite allez en [-82,-46]\n\nRessortez\n\nZaapi vers le Médecin de Frigost\n\n1 map en haut\n\n2 maps à gauche",
+      "checklist": [
+        "Ressortez",
+        "Zaapi vers le Médecin de Frigost",
+        "1 map en haut",
+        "2 maps à gauche"
+      ]
+    },
+    {
+      "order": 59,
+      "ganymedeStepNumber": 59,
+      "coords": "[-82,-46]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez chez le Fabricant de skis.\n\nParlez à Justin Dwa pour Donner les outils.\n\nEnfin reparlez lui.\n\nEnsuite allez en [-74,-42]\n\nRessortez\n\n2 maps à droite\n\n1 map en bas\n\nZaapi vers l'Atelier des sculpteurs\n\n2 maps à gauche\n\n2 maps en haut",
+      "checklist": [
+        "Ressortez",
+        "2 maps à droite",
+        "1 map en bas",
+        "Zaapi vers l'Atelier des sculpteurs",
+        "2 maps à gauche",
+        "2 maps en haut"
+      ]
+    },
+    {
+      "order": 60,
+      "ganymedeStepNumber": 60,
+      "coords": "[-74,-42]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans l'Atelier des cordonniers.\n\nParlez à Dutch.\n\nEnsuite allez en [-82,-46]\n\nRessortez\n\n2 maps en bas\n\n2 maps à droite\n\nZaapi vers le Médecin de Frigost\n\n1 map en haut\n\n2 maps à gauche",
+      "checklist": [
+        "Ressortez",
+        "2 maps en bas",
+        "2 maps à droite",
+        "Zaapi vers le Médecin de Frigost",
+        "1 map en haut",
+        "2 maps à gauche"
+      ]
+    },
+    {
+      "order": 61,
+      "ganymedeStepNumber": 61,
+      "coords": "[-82,-46]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez chez le Fabricant de skis.\n\nParlez à Justin Dwa.\n\nEnsuite allez en [-80,-46]\n\nRessortez\n\n2 maps à droite",
+      "checklist": [
+        "Ressortez",
+        "2 maps à droite"
+      ]
+    },
+    {
+      "order": 62,
+      "ganymedeStepNumber": 62,
+      "coords": "[-80,-46]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Prévoyez 200 d'agilité.\n\nParlez à Ken Tucky puis Faire une démonstration d'habilité.\n\nEnsuite allez en [-81,-41]\n\nZaap de La Bourgade\n\n3 maps à gauche",
+      "checklist": [
+        "Zaap de La Bourgade",
+        "3 maps à gauche"
+      ]
+    },
+    {
+      "order": 63,
+      "ganymedeStepNumber": 63,
+      "coords": "[-81,-41]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Prévoyez 200 de chance ou de force.\n\nEntrez dans la Taverne de Lisa Kaya.\n\nParlez à Lisa Kaya puis Montrer la robustesse des ski ou Vanter l'esthétique des skis.\n\nEnsuite allez en [-77,-42]\n\nRessortez\n\n4 maps à droite\n\n1 map en haut",
+      "checklist": [
+        "Ressortez",
+        "4 maps à droite",
+        "1 map en haut"
+      ]
+    },
+    {
+      "order": 64,
+      "ganymedeStepNumber": 64,
+      "coords": "[-77,-42]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans l'Hôtel de ville.\n\nMontez les escaliers.\n\nPrévoyez 200 d'intelligence ou de sagesse.\n\nParlez à la Maire Cantile puis Parler économie locale ou Parler élection.\n\nEnsuite allez en [-60,-59]",
+      "checklist": []
+    },
+    {
+      "order": 65,
+      "ganymedeStepNumber": 65,
+      "coords": "[-60,-59]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Prévoyez 200 d'intelligence ou de sagesse.\n\nParlez à Jarvi Jukkas et Baratiner le client ou Argumenter sur l'utilité des skis.\n\nPensez à remettre vos caractéristiques.\n\nEnsuite allez en [-82,-46]\n\nZaap de La Bourgade\n\nZaapi vers le Médecin de Frigost\n\n1 map en haut\n\n2 maps à gauche",
+      "checklist": [
+        "Zaap de La Bourgade",
+        "Zaapi vers le Médecin de Frigost",
+        "1 map en haut",
+        "2 maps à gauche"
+      ]
+    },
+    {
+      "order": 66,
+      "ganymedeStepNumber": 66,
+      "coords": "[-82,-46]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez chez le Fabricant de skis.\n\nParlez à Justin Dwa pour finir la quête \nStar ski et Dutch\n.\n\nSortez du Fabricant de skis puis entrez à nouveau pour acheter à la Vendeuse de ski :\n\nPaire de skis rustiques jetables\n : téléporte au Transporteur frigostien.\n\nPaire de skis glissants jetables\n : téléporte au donjon Royalmouth.\n\nPaire de skis sombres jetables\n : téléporte au donjon Mansot Royal.\n\nPaire de skis souples jetables\n : téléporte à l'Entrée de La Bourgade.\n\nAchetez en 20 de chaque pour être tranquille un moment.\n\nEnsuite allez en [-76,-33]\n\nRessortez\n\n2 maps à droite\n\n1 map en bas\n\nZaapi vers la Sortie Sud\n\n3 maps à gauche\n\n1 map en bas",
+      "checklist": [
+        "Paire de skis rustiques jetables\n : téléporte au Transporteur frigostien.",
+        "Paire de skis glissants jetables\n : téléporte au donjon Royalmouth.",
+        "Paire de skis sombres jetables\n : téléporte au donjon Mansot Royal.",
+        "Paire de skis souples jetables\n : téléporte à l'Entrée de La Bourgade.",
+        "Ressortez",
+        "2 maps à droite",
+        "1 map en bas",
+        "Zaapi vers la Sortie Sud",
+        "3 maps à gauche",
+        "1 map en bas"
+      ]
+    },
+    {
+      "order": 67,
+      "ganymedeStepNumber": 67,
+      "coords": "[-76,-33]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez au Chef Rhonté pour lancer la quête \nPromenons-nous dans les bois\n.\n\nEnsuite allez en [-59,-52]\n\nPaire de skis sombres jetables\n\n3 maps en bas\n\n5 maps à droite",
+      "checklist": [
+        "Paire de skis sombres jetables",
+        "3 maps en bas",
+        "5 maps à droite"
+      ]
+    },
+    {
+      "order": 68,
+      "ganymedeStepNumber": 68,
+      "coords": "[-59,-52]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Richard Rouge.\n\nPuis parlez à Staurme Sioux pour qu'elle vous suive.\n\nEnsuite allez en [-76,-33]\n\nZaap de La Bourgade\n\nZaapi vers la Sortie Sud\n\n3 maps à gauche\n\n1 map en bas",
+      "checklist": [
+        "Zaap de La Bourgade",
+        "Zaapi vers la Sortie Sud",
+        "3 maps à gauche",
+        "1 map en bas"
+      ]
+    },
+    {
+      "order": 69,
+      "ganymedeStepNumber": 69,
+      "coords": "[-76,-33]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez au Chef Rhonté.\n\nEnsuite allez en [-59,-52]\n\nPaire de skis sombres jetables\n\n3 maps en bas\n\n5 maps à droite",
+      "checklist": [
+        "Paire de skis sombres jetables",
+        "3 maps en bas",
+        "5 maps à droite"
+      ]
+    },
+    {
+      "order": 70,
+      "ganymedeStepNumber": 70,
+      "coords": "[-59,-52]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Richard Rouge.\n\nPuis parlez à Staurme Jauni pour qu'il vous suive.\n\nEnsuite allez en [-76,-33]\n\nZaap de La Bourgade\n\nZaapi vers la Sortie Sud\n\n3 maps à gauche\n\n1 map en bas",
+      "checklist": [
+        "Zaap de La Bourgade",
+        "Zaapi vers la Sortie Sud",
+        "3 maps à gauche",
+        "1 map en bas"
+      ]
+    },
+    {
+      "order": 71,
+      "ganymedeStepNumber": 71,
+      "coords": "[-76,-33]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez au Chef Rhonté.\n\nEnsuite allez en [-59,-52]\n\nPaire de skis sombres jetables\n\n3 maps en bas\n\n5 maps à droite",
+      "checklist": [
+        "Paire de skis sombres jetables",
+        "3 maps en bas",
+        "5 maps à droite"
+      ]
+    },
+    {
+      "order": 72,
+      "ganymedeStepNumber": 72,
+      "coords": "[-59,-52]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Richard Rouge pour qu'il vous suive.\n\nEnsuite allez en [-76,-33]\n\nZaap de La Bourgade\n\nZaapi vers la Sortie Sud\n\n3 maps à gauche\n\n1 map en bas",
+      "checklist": [
+        "Zaap de La Bourgade",
+        "Zaapi vers la Sortie Sud",
+        "3 maps à gauche",
+        "1 map en bas"
+      ]
+    },
+    {
+      "order": 73,
+      "ganymedeStepNumber": 73,
+      "coords": "[-76,-33]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez au Chef Rhonté.\n\nEnsuite allez en [-59,-52]\n\nPaire de skis sombres jetables\n\n3 maps en bas\n\n5 maps à droite",
+      "checklist": [
+        "Paire de skis sombres jetables",
+        "3 maps en bas",
+        "5 maps à droite"
+      ]
+    },
+    {
+      "order": 74,
+      "ganymedeStepNumber": 74,
+      "coords": "[-59,-52]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Grimebène et Combattre les smilomouths pour lancer un combat faisable à plusieurs.\n\nAstuces :\n\n- Pour éviter le combat, choisissez de S'enfuir comme un tofu puis allez 1 map à droite pour continuer l'étape.\n\n- Si vous lancez le combat, vous n'êtes pas obliger de gagner pour valider la quête.\n\nUne fois fini, reparlez lui.\n\nEnsuite allez en [-76,-33]\n\nZaap de La Bourgade\n\nZaapi vers la Sortie Sud\n\n3 maps à gauche\n\n1 map en bas",
+      "checklist": [
+        "Zaap de La Bourgade",
+        "Zaapi vers la Sortie Sud",
+        "3 maps à gauche",
+        "1 map en bas"
+      ]
+    },
+    {
+      "order": 75,
+      "ganymedeStepNumber": 75,
+      "coords": "[-76,-33]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez au Chef Rhonté pour finir la quête \nPromenons-nous dans les bois\n.\n\nEnsuite allez en [-72,-55]\n\nPaire de skis sombres jetables\n\n8 maps à gauche",
+      "checklist": [
+        "Paire de skis sombres jetables",
+        "8 maps à gauche"
+      ]
+    },
+    {
+      "order": 76,
+      "ganymedeStepNumber": 76,
+      "coords": "[-72,-55]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Maintenant on va devoir obtenir les ressources de quêtes suivantes :\n\n40 \nGraine Ola\n sur les monstres de la Forêt des pins perdus.\n\n5 \nGraine Deupin\n\nAstuces :\n\n- Pos des \nGraine Deupin\n : [-73,-50], [-72,-55], [-67,-59], [-64,-60], [-66,-61], [-57,-60], [-56,-61], [-59,-53], [-63,-50].\n\n- En attendant les 5 minutes pour que les \nGraine Deupin\n réapparaisse, profitez en pour taper les mobs.\n\nUne fois fini, allez en [-76,-42]\n\nZaap de La Bourgade\n\n1 map en haut\n\n2 maps à droite",
+      "checklist": [
+        "40 \nGraine Ola\n sur les monstres de la Forêt des pins perdus.",
+        "5 \nGraine Deupin",
+        "Zaap de La Bourgade",
+        "1 map en haut",
+        "2 maps à droite"
+      ]
+    },
+    {
+      "order": 77,
+      "ganymedeStepNumber": 77,
+      "coords": "[-76,-42]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la Milice.\n\nParlez à Clyde Parker et Demander un autre type de mission pour lancer la quête \nLes chasseurs\n.\n\nEnsuite allez en [-82,-48]\n\nPaire de skis glissants jetables\n\n2 maps en bas\n\n2 maps à droite\n\n1 map en haut",
+      "checklist": [
+        "Paire de skis glissants jetables",
+        "2 maps en bas",
+        "2 maps à droite",
+        "1 map en haut"
+      ]
+    },
+    {
+      "order": 78,
+      "ganymedeStepNumber": 78,
+      "coords": "[-82,-48]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Cassiopée Hisane pour finir la quête \nPomdeupin vaut mieux que trois tu l'auras\n.\n\nReparlez lui pour lancer la quête \nMassacre au hakapik\n.\n\nEnsuite allez en [-67,-54]\n\nPaire de skis sombres jetables\n\n3 maps à gauche\n\n1 map en bas",
+      "checklist": [
+        "Paire de skis sombres jetables",
+        "3 maps à gauche",
+        "1 map en bas"
+      ]
+    },
+    {
+      "order": 79,
+      "ganymedeStepNumber": 79,
+      "coords": "[-67,-54]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Damar puis Demander s'il a besoin d'aide pour lancer la quête \nPêche en eaux gelées\n.\n\nReparlez lui pour Demander s'il a aperçu Gérard, le chasseur.\n\nEnsuite allez en [-61,-58]\n\n6 maps à droite\n\n4 maps en haut",
+      "checklist": [
+        "6 maps à droite",
+        "4 maps en haut"
+      ]
+    },
+    {
+      "order": 80,
+      "ganymedeStepNumber": 80,
+      "coords": "[-61,-58]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Aurore Boréale pour Demander si elle a vu Gérard, le chasseur.\n\nMaintenant, tuez une \nMamansot\n et ramenez la à Ken Tucky en [-80,-46].\n\nPuis recommencez cela 5 autres fois.\n\nAstuces :\n\n- Utilisez les \nPaire de skis sombres jetables\n pour aller dans la zone Lac gelé.\n\n- Puis utilisez les \nPaire de skis souples jetables\n pour aller devant la Sortie Nord.\n\n- Enfin utilisez le Zaapi vers le Médecin de Frigost et allez 1 map en haut.\n\nA la dernière \nMamansot\n, parlez à Ken Tucky pour Dénoncer sa supercherie à la milice.\n\nEnsuite passez à l'étape suivante.",
+      "checklist": []
+    },
+    {
+      "order": 81,
+      "ganymedeStepNumber": 81,
+      "coords": "[-77,-40]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Vérifiez que vous avez les ressources suivantes :\n\n35 \nBois de Tremble\n\n30 \nLaine de Boufmouth\n\n15 \nLaine de Boufmouth légendaire\n\n1 \nLaine du Royalmouth\n\n5 \nDéfense du Sanglacier\n\n5 \nDent de Smilomouth\n\n50 \nGraisse de mansot\n.\n\nAstuce :\n\n- Les 50 \nGraisse de mansot\n se drop sur les monstres du Lac gelé.\n\nEnsuite allez en [-67,-54]\n\nPaire de skis sombres jetables\n\n1 map en bas\n\n3 maps à gauche",
+      "checklist": [
+        "35 \nBois de Tremble",
+        "30 \nLaine de Boufmouth",
+        "15 \nLaine de Boufmouth légendaire",
+        "1 \nLaine du Royalmouth",
+        "5 \nDéfense du Sanglacier",
+        "5 \nDent de Smilomouth",
+        "50 \nGraisse de mansot\n.",
+        "Paire de skis sombres jetables",
+        "1 map en bas",
+        "3 maps à gauche"
+      ]
+    },
+    {
+      "order": 82,
+      "ganymedeStepNumber": 82,
+      "coords": "[-67,-54]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Vérifiez que vous avez 50 \nGraisse de mansot\n.\n\nAstuce :\n\n- Allez les drop sur les monstres du Lac gelé.\n\nParlez à Damar pour Donner les matériaux de réparation.\n\nEnsuite allez en [-75,-38]\n\nZaap de La Bourgade\n\nZaapi vers l'Atelier des bricoleurs",
+      "checklist": [
+        "Zaap de La Bourgade",
+        "Zaapi vers l'Atelier des bricoleurs"
+      ]
+    },
+    {
+      "order": 83,
+      "ganymedeStepNumber": 83,
+      "coords": "[-75,-38]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans l'Atelier des bricoleurs.\n\nParlez à Valy Domidat.\n\nEnsuite allez en [-67,-54]\n\nPaire de skis sombres jetables\n\n1 map en bas\n\n3 maps à gauche",
+      "checklist": [
+        "Paire de skis sombres jetables",
+        "1 map en bas",
+        "3 maps à gauche"
+      ]
+    },
+    {
+      "order": 84,
+      "ganymedeStepNumber": 84,
+      "coords": "[-67,-54]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Damar pour Donner la réponse de Valy Domidat.\n\nEnsuite allez en [-64,-55]\n\n3 maps à droite\n\n1 map en haut",
+      "checklist": [
+        "3 maps à droite",
+        "1 map en haut"
+      ]
+    },
+    {
+      "order": 85,
+      "ganymedeStepNumber": 85,
+      "coords": "[-64,-55]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Mel.\n\nPuis parlez à Waldos FieldChester Potcobble.\n\nUne fois descendu, allez 2 maps à gauche.",
+      "checklist": []
+    },
+    {
+      "order": 86,
+      "ganymedeStepNumber": 86,
+      "coords": "[-64,-55]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Attention ! Cliquez sur le traineau de glace à droite avant de faire le donjon ci-dessous.\n\nEffectuez le donjon \nExcavation du Mansot Royal\n.\n\nAstuces :\n\n- Soignez-vous au CAC du \nMansot Royal\n pour le délocke.\n\n- Tuez le en premier pour éviter qu'il se boost après la mort de ses alliés.\n\nUne fois fini, vous obtenez sur le \nMansot Royal\n les objets de quêtes suivants :\n\nAlliance de Damar\n\nBijoux de famille de Gérard\n\nEnsuite allez en [-75,-38]\n\nZaap de La Bourgade\n\nZaapi vers l'Atelier des bricoleurs",
+      "checklist": [
+        "Alliance de Damar",
+        "Bijoux de famille de Gérard",
+        "Zaap de La Bourgade",
+        "Zaapi vers l'Atelier des bricoleurs"
+      ]
+    },
+    {
+      "order": 87,
+      "ganymedeStepNumber": 87,
+      "coords": "[-75,-38]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans l'Atelier des bricoleurs.\n\nParlez à Valy Domidat.\n\nEnsuite allez en [-76,-42]\n\n1 map à gauche\n\n4 maps en haut",
+      "checklist": [
+        "1 map à gauche",
+        "4 maps en haut"
+      ]
+    },
+    {
+      "order": 88,
+      "ganymedeStepNumber": 88,
+      "coords": "[-76,-42]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la Milice.\n\nParlez à Clyde Parker et Donner les restes de Gérard pour finir la quête \nLes chasseurs\n.\n\nReparlez lui pour Dénoncer Ken Tucky pour finir la quête \nLa marche de l'impératrice\n.\n\nVérifiez que vous avez 40 \nGraine de Lentille\n.\n\nEnsuite allez en [-82,-48]\n\nPaire de skis glissants jetables\n\n2 maps en bas\n\n2 maps à droite\n\n1 map en haut",
+      "checklist": [
+        "Paire de skis glissants jetables",
+        "2 maps en bas",
+        "2 maps à droite",
+        "1 map en haut"
+      ]
+    },
+    {
+      "order": 89,
+      "ganymedeStepNumber": 89,
+      "coords": "[-82,-48]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Cassiopée Hisane pour finir la quête \nMassacre au hakapik\n.\n\nReparlez lui pour lancer la quête \nMettre son grain de sel\n.\n\nEnsuite allez en [-67,-54]\n\nPaire de skis sombres jetables\n\n1 map en bas\n\n3 maps à gauche",
+      "checklist": [
+        "Paire de skis sombres jetables",
+        "1 map en bas",
+        "3 maps à gauche"
+      ]
+    },
+    {
+      "order": 90,
+      "ganymedeStepNumber": 90,
+      "coords": "[-67,-54]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Damar et Donner la réponse de Valy Domidat pour finir la quête \nPêche en eaux gelées\n.\n\nEnsuite allez en [-64,-55]\n\n3 maps à droite\n\n1 map en haut",
+      "checklist": [
+        "3 maps à droite",
+        "1 map en haut"
+      ]
+    },
+    {
+      "order": 91,
+      "ganymedeStepNumber": 91,
+      "coords": "[-64,-55]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Mel et Comprendre que vous n'aurez qu'une chance... pour lancer la quête \nLa pêche à Mel\n.\n\nReparlez lui pour Combattre les éclaireurs mansots... pour lancer un combat faisable à plusieurs.\n\nAstuce :\n\n- Si vous êtes plusieurs, le combat se met à jour sur tout le monde.\n\nUne fois fini, parlez à Mel pour finir la quête \nLa pêche à Mel\n.\n\nCe qui lance aussi la quête \nMel odieuse\n.\n\nEnsuite passez à l'étape suivante.",
+      "checklist": []
+    },
+    {
+      "order": 92,
+      "ganymedeStepNumber": 92,
+      "coords": "[-64,-55]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Mel pour lancer un combat faisable à plusieurs.\n\nReparlez lui pour finir la quête \nMel odieuse\n.\n\nCe qui lance aussi la quête \nMel au drame\n.\n\nReparlez lui pour lancer un combat faisable à plusieurs.\n\nParlez à Mel pour finir la quête \nMel au drame\n.\n\nLa quête \nIl est frais mon pichon\n se lance automatiquement.\n\nEnsuite allez en [-67,-54]\n\n3 maps à gauche\n\n1 map en bas",
+      "checklist": [
+        "3 maps à gauche",
+        "1 map en bas"
+      ]
+    },
+    {
+      "order": 93,
+      "ganymedeStepNumber": 93,
+      "coords": "[-67,-54]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Damar pour Annoncer l'échec des assauts des mansots.\n\nEnsuite allez en [-66,-54]\n\n1 map à droite",
+      "checklist": [
+        "1 map à droite"
+      ]
+    },
+    {
+      "order": 94,
+      "ganymedeStepNumber": 94,
+      "coords": "[-66,-54]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Ordralfabétist.\n\nAttention ! Vous avez 30 minutes pour faire chaque aller-retour entre la destination et Ordralfabétist.\n\nEnsuite allez en [-64,-51]\n\nEn arrivant sur la map, un combat faisable à plusieurs se lance.\n\n3 maps en bas\n\n2 maps à droite",
+      "checklist": [
+        "3 maps en bas",
+        "2 maps à droite"
+      ]
+    },
+    {
+      "order": 95,
+      "ganymedeStepNumber": 95,
+      "coords": "[-64,-51]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "En arrivant sur la map, un combat faisable à plusieurs se lance.\n\nUne fois fini, parlez à Bambelle pour Livrer les poisskailles.\n\nAstuces :\n\n- Pour les multicomptes, chaque personnage est agressé dans un combat séparé.\n\n- Si vous perdez le combat, retournez en [-66,-54] pour récupérer un \nMansobèse apprivoisé\n.\n\n- Puis ramenez le en [-64,-51], il n'y aura pas de combat cette fois-ci.\n\nEnsuite allez en [-66,-54]\n\n2 maps à gauche\n\n3 maps en haut",
+      "checklist": [
+        "2 maps à gauche",
+        "3 maps en haut"
+      ]
+    },
+    {
+      "order": 96,
+      "ganymedeStepNumber": 96,
+      "coords": "[-66,-54]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Ordralfabétist.\n\nEnsuite allez en [-61,-58]\n\n5 maps à droite\n\n4 maps en haut",
+      "checklist": [
+        "5 maps à droite",
+        "4 maps en haut"
+      ]
+    },
+    {
+      "order": 97,
+      "ganymedeStepNumber": 97,
+      "coords": "[-61,-58]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Aurore Boréale pour Livrer les poisskailles.\n\nEnsuite allez en [-66,-54]\n\n4 maps en bas\n\n5 maps à gauche",
+      "checklist": [
+        "4 maps en bas",
+        "5 maps à gauche"
+      ]
+    },
+    {
+      "order": 98,
+      "ganymedeStepNumber": 98,
+      "coords": "[-66,-54]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Ordralfabétist.\n\nEnsuite allez en [-82,-42]\n\nZaap de La Bourgade\n\nZaapi vers l'Atelier des pêcheurs",
+      "checklist": [
+        "Zaap de La Bourgade",
+        "Zaapi vers l'Atelier des pêcheurs"
+      ]
+    },
+    {
+      "order": 99,
+      "ganymedeStepNumber": 99,
+      "coords": "[-82,-42]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans l'Atelier des pêcheurs.\n\nParlez à Clarisse Tosha pour Livrer les poisskailles.\n\nEnsuite allez en [-66,-54]\n\nPaire de skis sombres jetables\n\n1 map en bas\n\n2 maps à gauche",
+      "checklist": [
+        "Paire de skis sombres jetables",
+        "1 map en bas",
+        "2 maps à gauche"
+      ]
+    },
+    {
+      "order": 100,
+      "ganymedeStepNumber": 100,
+      "coords": "[-66,-54]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Ordralfabétist pour finir la quête \nIl est frais mon pichon\n.\n\nEnsuite allez en [-77,-42]\n\nZaap de La Bourgade\n\n1 map en haut\n\n1 map à droite",
+      "checklist": [
+        "Zaap de La Bourgade",
+        "1 map en haut",
+        "1 map à droite"
+      ]
+    },
+    {
+      "order": 101,
+      "ganymedeStepNumber": 101,
+      "coords": "[-77,-42]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans l'Hôtel de ville.\n\nMontez les escaliers.\n\nParlez à la Maire Cantile pour finir la quête \nL'essentiel est dans Lac Gelé\n.\n\nReparlez lui pour lancer la quête \nLes rescapés de Frigost\n.\n\nRedescendez les escaliers.\n\nParlez à Lucette Brifian pour Discuter des ressources naturelles de l'île pour lancer la quête \nDéveloppement durable\n.\n\nReparlez lui pour Demander des informations sur les donjons pour lancer la quête \nDonjons et trouffions\n.\n\nEnfin reparlez lui et Demander un guide touristique pour lancer la quête \nFrigost, une île pas comme les autres\n.\n\nEnsuite allez en [-77,-44]\n\nRessortez\n\n2 maps en haut",
+      "checklist": [
+        "Ressortez",
+        "2 maps en haut"
+      ]
+    },
+    {
+      "order": 102,
+      "ganymedeStepNumber": 102,
+      "coords": "[-77,-44]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la Taverne d'Argent.\n\nDescendez à la cave.\n\nParlez à Germain Danlsak pour lancer la quête \nIl préfère la mort en mer\n.\n\nPrévoyez 1 \nMoyenne pierre d'âme\n ainsi que le sort : Capture d'âmes.\n\nEnsuite allez en [-68,-34]\n\nPaire de skis rustiques jetables",
+      "checklist": [
+        "Paire de skis rustiques jetables"
+      ]
+    },
+    {
+      "order": 103,
+      "ganymedeStepNumber": 103,
+      "coords": "[-68,-34]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à l'Agent de la compagnie Asfog et Fils pour Se rendre au berceau d'Alma.\n\nAstuces :\n\n- Ce PNJ vous permet de vous téléporter dans plusieurs zones de Frigost 1 et 2.\n\n- Les donjons de Frigost vous débloque de nouvelles zones à chacune de leur réalisation.\n\nEnsuite allez en [-56,-77]\n\n3 maps en haut",
+      "checklist": [
+        "3 maps en haut"
+      ]
+    },
+    {
+      "order": 104,
+      "ganymedeStepNumber": 104,
+      "coords": "[-56,-77]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Equipez la \nMoyenne pierre d'âme parfaite\n.\n\nParlez à Lafairé Danlsak puis Combattre pour capturer l'âme pour lancer un combat seul.\n\nAttention ! Vous devez lancer le sort : Capture d'âmes.\n\nEnsuite allez en [-58,-83]\n\nEn arrivant, un combat faisable à plusieurs se lance.\n\n4 maps en haut\n\n2 maps à gauche\n\n2 maps en haut",
+      "checklist": [
+        "4 maps en haut",
+        "2 maps à gauche",
+        "2 maps en haut"
+      ]
+    },
+    {
+      "order": 105,
+      "ganymedeStepNumber": 105,
+      "coords": "[-58,-83]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "En arrivant, un combat faisable à plusieurs se lance.\n\nUne fois fini, parlez à Lafairé Danlsak pour Entrer dans l'épave.\n\nIl faudra faire un mini-donjon avec 2 salles où l'on a l'apparence d'un \nHarpirate\n.\n\nVoici un tuto pour le soloter : https://www.youtube.com/watch?v=u34eJFDZcOY&ab_channel=Max\n\nUne fois fini, parlez à Lafairé Danlsak pour Demander où se trouve le butin.\n\nEnsuite allez en [-60,-84]\n\n2 maps à gauche\n\n1 map en haut",
+      "checklist": [
+        "2 maps à gauche",
+        "1 map en haut"
+      ]
+    },
+    {
+      "order": 106,
+      "ganymedeStepNumber": 106,
+      "coords": "[-60,-84]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Effectuez le donjon \nÉpave du Grolandais violent\n.\n\nAstuces :\n\n- Poussez ou taclez \nBen le Ripate\n proche du \nHamrack\n.\n\n- Tentez de retirer des PM à l'\nHamrack\n pour le boost en PM.\n\nA la fin, parlez au Fantômahawk pour Sortir vers le berceau d'Alma.\n\nEnsuite allez en [-52,-71]\n\n1 map à droite\n\n5 maps en bas\n\n3 maps à droite\n\n8 maps en bas\n\n4 maps à droite",
+      "checklist": [
+        "1 map à droite",
+        "5 maps en bas",
+        "3 maps à droite",
+        "8 maps en bas",
+        "4 maps à droite"
+      ]
+    },
+    {
+      "order": 107,
+      "ganymedeStepNumber": 107,
+      "coords": "[-52,-71]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Cliquez sur le coffre.\n\nFinissez de drop les 40 \nGrain de Sel\n à 100% sur les monstres de la zone Berceau d'Alma.\n\nEnsuite allez en [-77,-44]\n\nZaap de La Bourgade\n\n3 maps en haut\n\n1 map à droite",
+      "checklist": [
+        "Zaap de La Bourgade",
+        "3 maps en haut",
+        "1 map à droite"
+      ]
+    },
+    {
+      "order": 108,
+      "ganymedeStepNumber": 108,
+      "coords": "[-77,-44]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la Taverne d'Argent.\n\nDescendez dans la cave.\n\nParlez à Germain Danlsak pour finir la quête \nIl préfère la mort en mer\n.\n\nEnsuite allez en [-82,-48]\n\nPaire de skis glissants jetables\n\n2 maps en bas\n\n2 maps à droite\n\n1 map en haut",
+      "checklist": [
+        "Paire de skis glissants jetables",
+        "2 maps en bas",
+        "2 maps à droite",
+        "1 map en haut"
+      ]
+    },
+    {
+      "order": 109,
+      "ganymedeStepNumber": 109,
+      "coords": "[-82,-48]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Cassiopée Hisane pour finir la quête \nMettre son grain de sel\n.\n\nReparlez lui pour lancer la quête \nMauvaise graine\n.\n\nEnsuite allez en [-79,-42]\n\nZaap de La Bourgade\n\n1 map en haut\n\n1 map à gauche",
+      "checklist": [
+        "Zaap de La Bourgade",
+        "1 map en haut",
+        "1 map à gauche"
+      ]
+    },
+    {
+      "order": 110,
+      "ganymedeStepNumber": 110,
+      "coords": "[-79,-42]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la Bibliothèque.\n\nMontez les escaliers.\n\nParlez à Hyppolite Tairmy pour lancer la quête \nChauffage à moindre frais\n.\n\nEnsuite allez en [-68,-85]\n\nPaire de skis rustiques jetables\n\nTransporteur frigostien vers les Larmes d'Ouronigride\n\n1 map à droite\n\n2 maps en bas",
+      "checklist": [
+        "Paire de skis rustiques jetables",
+        "Transporteur frigostien vers les Larmes d'Ouronigride",
+        "1 map à droite",
+        "2 maps en bas"
+      ]
+    },
+    {
+      "order": 111,
+      "ganymedeStepNumber": 111,
+      "coords": "[-68,-85]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Pleni l'Ancien.\n\nEnsuite allez en [20,-29]\n\nZaap du Village de Pandala",
+      "checklist": [
+        "Zaap du Village de Pandala"
+      ]
+    },
+    {
+      "order": 112,
+      "ganymedeStepNumber": 112,
+      "coords": "[20,-29]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Achetez à Hintikou une \nPandaburg\n.\n\nEnsuite allez en [-85,-36]\n\nZaap de La Bourgade\n\nZaapi vers l'Hôtel de vente des runes\n\n2 maps à droite\n\n1 map en bas\n\nBarque vers le phare",
+      "checklist": [
+        "Zaap de La Bourgade",
+        "Zaapi vers l'Hôtel de vente des runes",
+        "2 maps à droite",
+        "1 map en bas",
+        "Barque vers le phare"
+      ]
+    },
+    {
+      "order": 113,
+      "ganymedeStepNumber": 113,
+      "coords": "[-85,-36]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans le phare.\n\nParlez 2 fois au Capitaine Gneux pour donner la \nPandaburg\n.\n\nEnsuite allez en [-69,-87]\n\nPaire de skis rustiques jetables\n\nTransporteur frigostien vers les Larmes d'Ouronigride",
+      "checklist": [
+        "Paire de skis rustiques jetables",
+        "Transporteur frigostien vers les Larmes d'Ouronigride"
+      ]
+    },
+    {
+      "order": 114,
+      "ganymedeStepNumber": 114,
+      "coords": "[-68,-34]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Allez drop un \nAtomystique intrigant\n à 100% sur les \nAtomystique\n.\n\nEnsuite allez en [-68,-85]",
+      "checklist": []
+    },
+    {
+      "order": 115,
+      "ganymedeStepNumber": 115,
+      "coords": "[-68,-85]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Pleni l'Ancien.\n\nEnsuite allez en [-81,-44]\n\nZaap de La Bourgade\n\nZaapi vers le Médecin de Frigost\n\n1 map en bas\n\n1 map à gauche",
+      "checklist": [
+        "Zaap de La Bourgade",
+        "Zaapi vers le Médecin de Frigost",
+        "1 map en bas",
+        "1 map à gauche"
+      ]
+    },
+    {
+      "order": 116,
+      "ganymedeStepNumber": 116,
+      "coords": "[-81,-44]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans l'Atelier d'Alchimiste.\n\nParlez à Eric Azaraille.\n\nEnsuite allez en [-68,-34]\n\nPaire de skis rustiques jetables\n\nTransporteur frigostien vers les Larmes d'Ouronigride",
+      "checklist": [
+        "Paire de skis rustiques jetables",
+        "Transporteur frigostien vers les Larmes d'Ouronigride"
+      ]
+    },
+    {
+      "order": 117,
+      "ganymedeStepNumber": 117,
+      "coords": "[-68,-34]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Réalisez les tâches suivantes :\n\n10 \nRose à Lysa\n : drop à 20% sur les monstres et 100% sur les \nAtomystique\n.\n\n5 \nRose Ejoséphine\n : ​[-67,-84], [-69,-87], [-70,-87], [-71,-87], [-71,-85], [-72,-84], [-73,-85], [-73,-86], [-74,-84].\n\n5 \nGraine Haye\n :​ [-64,-86], [-66,-85], [-67,-84], [-69,-87], [-70,-86], [-71,-87], [-71,-83], [-74,-85], [-77,-85].\n\nAstuce :\n\n- La \nRose Ejoséphine\n apparaît toute les 10 minutes et la \nGraine Haye\n toute les 5 minutes.\n\nEnsuite allez en [-81,-44]\n\nZaap de La Bourgade\n\nZaapi vers le Médecin de Frigost\n\n1 map en bas\n\n1 map à gauche",
+      "checklist": [
+        "10 \nRose à Lysa\n : drop à 20% sur les monstres et 100% sur les \nAtomystique\n.",
+        "5 \nRose Ejoséphine\n : ​[-67,-84], [-69,-87], [-70,-87], [-71,-87], [-71,-85], [-72,-84], [-73,-85], [-73,-86], [-74,-84].",
+        "5 \nGraine Haye\n :​ [-64,-86], [-66,-85], [-67,-84], [-69,-87], [-70,-86], [-71,-87], [-71,-83], [-74,-85], [-77,-85].",
+        "Zaap de La Bourgade",
+        "Zaapi vers le Médecin de Frigost",
+        "1 map en bas",
+        "1 map à gauche"
+      ]
+    },
+    {
+      "order": 118,
+      "ganymedeStepNumber": 118,
+      "coords": "[-81,-44]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans l'Atelier des alchimistes.\n\nParlez à Eric Azaraille.\n\nPuis parlez à Judas Sticau pour obtenir \nJudas Sticau\n en personnage suiveur.\n\nEnsuite allez en [-68,-85]\n\nPaire de skis rustiques jetables\n\nTransporteur frigostien vers les Larmes d'Ouronigride\n\n1 map à droite\n\n2 map en bas",
+      "checklist": [
+        "Paire de skis rustiques jetables",
+        "Transporteur frigostien vers les Larmes d'Ouronigride",
+        "1 map à droite",
+        "2 map en bas"
+      ]
+    },
+    {
+      "order": 119,
+      "ganymedeStepNumber": 119,
+      "coords": "[-68,-85]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Pleni l'Ancien puis prenez le Premier choix.\n\nFinissez de drop les 40 \nGraine Hade\n sur les monstres de la zone Larmes d'Ouronigride.\n\nEnsuite allez en [-79,-42]\n\nZaap de La Bourgade\n\n1 map en haut\n\n1 map à gauche",
+      "checklist": [
+        "Zaap de La Bourgade",
+        "1 map en haut",
+        "1 map à gauche"
+      ]
+    },
+    {
+      "order": 120,
+      "ganymedeStepNumber": 120,
+      "coords": "[-79,-42]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la Bibliothèque.\n\nMontez les escaliers.\n\nParlez à Hyppolite Tairmy pour finir la quête \nChauffage à moindre frais\n.\n\nEnsuite allez en [-82,-48]\n\nPaire de skis glissants jetables\n\n2 maps en bas\n\n2 maps à droite\n\n1 map en haut",
+      "checklist": [
+        "Paire de skis glissants jetables",
+        "2 maps en bas",
+        "2 maps à droite",
+        "1 map en haut"
+      ]
+    },
+    {
+      "order": 121,
+      "ganymedeStepNumber": 121,
+      "coords": "[-82,-48]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Cassiopée Hisane pour finir la quête \nMauvaise graine\n.\n\nReparlez lui pour lancer la quête \nChamp Pomy\n.\n\nEnsuite allez en [-72,-40]\n\nZaap de La Bourgade\n\nZaapi vers l'Atelier des sculpteurs",
+      "checklist": [
+        "Zaap de La Bourgade",
+        "Zaapi vers l'Atelier des sculpteurs"
+      ]
+    },
+    {
+      "order": 122,
+      "ganymedeStepNumber": 122,
+      "coords": "[-72,-40]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans l'Atelier de sculpteurs.\n\nParlez à Annette Daimpeau pour lancer la quête \nÀ la recherche de Dan Lavy\n.\n\nAchetez ou fabriquez une \nClef de l'hypogée de l'Obsidiantre\n.\n\nAstuce :\n\n- Inutile d'acheter la \nClef de l'hypogée de l'Obsidiantre\n si vous faites le donjon en butin 8.\n\nEnsuite allez en [-71,-87]\n\nPaire de skis rustiques jetables\n\nTransporteur frigostien vers les Larmes d'Ouronigride\n\n2 maps à gauche",
+      "checklist": [
+        "Paire de skis rustiques jetables",
+        "Transporteur frigostien vers les Larmes d'Ouronigride",
+        "2 maps à gauche"
+      ]
+    },
+    {
+      "order": 123,
+      "ganymedeStepNumber": 123,
+      "coords": "[-71,-87]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Ogivol Victor pour Poser des questions sur Dan Lavy.\n\nEnsuite allez en [-71,-83]\n\n4 maps en bas",
+      "checklist": [
+        "4 maps en bas"
+      ]
+    },
+    {
+      "order": 124,
+      "ganymedeStepNumber": 124,
+      "coords": "[-71,-83]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la grotte.\n\nParlez à Lave Azza pour Poser des questions sur Dan Lavy.\n\nEntrez dans le donjon \nHypogée de l'Obsidiantre\n.\n\nDepuis la salle 1, allez 1 map en bas et faites les tâches dans les salles suivantes :\n\nSalle 3 : cliquez sur la plante pour récupérer 1 \nGraine Houille\n.\n\nAstuce :\n\n- Si vous ratez la \nGraine Houille\n dans la salle 3, vous en trouverez une dans les salles 4,5,6 et la salle de sortie.\n\nSalle 4 : parlez à Dan Lavy.\n\nAttention ne continuez pas le donjon après la salle 4 !\n\nEnsuite allez en [-72,-40]\n\nRessortez\n\nZaap de La Bourgade\n\nZaapi vers l'Atelier des sculpteurs",
+      "checklist": [
+        "Ressortez",
+        "Zaap de La Bourgade",
+        "Zaapi vers l'Atelier des sculpteurs"
+      ]
+    },
+    {
+      "order": 125,
+      "ganymedeStepNumber": 125,
+      "coords": "[-72,-40]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans l'Atelier des sculpteurs.\n\nParlez à Annette Daimpeau.\n\nRetournez dans la salle 4 du donjon \nHypogée de l'Obsidiantre\n.",
+      "checklist": []
+    },
+    {
+      "order": 126,
+      "ganymedeStepNumber": 126,
+      "coords": "[-71,-83]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Une fois dans la salle 4, parlez à Dan Lavy et Attaquer Gros Med pour lancer un combat faisable à plusieurs.\n\nPrincipe du combat :\n\n- \nGros Med\n érode de 25%.\n\n- Il ne peut pas être porté/jeté par un pandawa.\n\n- Il ne faut pas le déplacer ou lui retirer des PM sinon il se soigne et boost ses dégâts.\n\nUne fois vaincu, finissez le donjon \nHypogée de l'Obsidiantre\n.\n\nAstuces :\n\n- Il faut do pou un allié sur l'\nObsidiantre\n pour le délocke.\n\n- Au tour 5 la \nPougnette\n explose et OS les personnages à plus de 7PO.\n\nA la fin, parlez à Lave Azza pour Sortir vers les larmes d'Ouronigride.",
+      "checklist": []
+    },
+    {
+      "order": 127,
+      "ganymedeStepNumber": 127,
+      "coords": "[-71,-83]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Recommencez le donjon \nHypogée de l'Obsidiantre\n pour finir de drop les \nGraine de Basalte\n.\n\nAstuce :\n\n- Pas besoin de refaire si vous avez fais le précédent donjon en butin 8.\n\n- Salle 3 cliquez sur la plante pour récupérer 1 \nGraine Houille\n si vous ne l'avez pas fais plus tôt.\n\nEnsuite allez en [-72,-40]\n\nRessortez\n\nZaap de La Bourgade\n\nZaapi vers l'Atelier des sculpteurs",
+      "checklist": [
+        "Ressortez",
+        "Zaap de La Bourgade",
+        "Zaapi vers l'Atelier des sculpteurs"
+      ]
+    },
+    {
+      "order": 128,
+      "ganymedeStepNumber": 128,
+      "coords": "[-72,-40]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans l'Atelier des sculpteurs.\n\nParlez à Annete Daimpeau pour finir la quête \nÀ la recherche de Dan Lavy\n.\n\nEnsuite allez en [-69,-42]\n\n3 maps à droite\n\n2 maps en haut",
+      "checklist": [
+        "3 maps à droite",
+        "2 maps en haut"
+      ]
+    },
+    {
+      "order": 129,
+      "ganymedeStepNumber": 129,
+      "coords": "[-69,-42]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Jozébo Vez et Demander ce qui le tracasse pour lancer la quête \nÀ qui profite le boufmouth\n.\n\nFinissez l'une des quêtes suivantes selon votre alignement :\n\nNeutre : \nLa rivalité\n parlez à Emmie Nansgriz en [4,-6]\n\nBrâkmar : \nLa fatalité\n parlez à Oto Mustam en [-25,33]\n\nBonta : \nLa destinée\n parlez à Amayiro en [-32,-57]\n\nReparlez à la personne à qui vous avez rendu l'une des quêtes ci-dessus pour lancer la quête \nMalédiction !\n.\n\nAllez à l'une des positions selon votre alignement :\n\nNeutre : parlez à Emmie Nansgriz en [4,-6]\n\nBrâkmar : parlez au Général Kel Krakdel en [-22,33]\n\nBonta : parlez à Fine Razil en [-34,-58]\n\nEnsuite allez en [-77,-42]\n\nZaap de La Bourgade\n\n1 map en haut\n\n1 map à droite",
+      "checklist": [
+        "Neutre : \nLa rivalité\n parlez à Emmie Nansgriz en [4,-6]",
+        "Brâkmar : \nLa fatalité\n parlez à Oto Mustam en [-25,33]",
+        "Bonta : \nLa destinée\n parlez à Amayiro en [-32,-57]",
+        "Neutre : parlez à Emmie Nansgriz en [4,-6]",
+        "Brâkmar : parlez au Général Kel Krakdel en [-22,33]",
+        "Bonta : parlez à Fine Razil en [-34,-58]",
+        "Zaap de La Bourgade",
+        "1 map en haut",
+        "1 map à droite"
+      ]
+    },
+    {
+      "order": 130,
+      "ganymedeStepNumber": 130,
+      "coords": "[-77,-42]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans l'Hôtel de ville.\n\nMontez les escaliers.\n\nParlez à la Maire Cantile pour Accepter la proposition...\n\nEnsuite allez en [3,-21]\n\nZaap de la Cité d'Astrub\n\n1 map à gauche\n\n3 maps en haut\n\n1 map à gauche",
+      "checklist": [
+        "Zaap de la Cité d'Astrub",
+        "1 map à gauche",
+        "3 maps en haut",
+        "1 map à gauche"
+      ]
+    },
+    {
+      "order": 131,
+      "ganymedeStepNumber": 131,
+      "coords": "[3,-21]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans l'Atelier des alchimistes.\n\nParlez au Mage Ax pour L'interroger à propos de la malédiction de Frigost.\n\nEnsuite allez en [-5,-13]\n\nZaap de la Montagne des Craqueleurs\n\n1 map à droite\n\n5 maps en haut\n\n1 map à gauche",
+      "checklist": [
+        "Zaap de la Montagne des Craqueleurs",
+        "1 map à droite",
+        "5 maps en haut",
+        "1 map à gauche"
+      ]
+    },
+    {
+      "order": 132,
+      "ganymedeStepNumber": 132,
+      "coords": "[-5,-13]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans l'Atelier des forgemages.\n\nParlez à Hel Munster pour Demander son avis sur la malédiction de Frigost.\n\nEnsuite allez en [-5,10]\n\nZaap du Bord de la forêt maléfique\n\n5 maps en haut\n\nPortail des Bworks\n\n2 maps à gauche\n\n2 maps en bas\n\n1 map à gauche",
+      "checklist": [
+        "Zaap du Bord de la forêt maléfique",
+        "5 maps en haut",
+        "Portail des Bworks",
+        "2 maps à gauche",
+        "2 maps en bas",
+        "1 map à gauche"
+      ]
+    },
+    {
+      "order": 133,
+      "ganymedeStepNumber": 133,
+      "coords": "[-5,10]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans le crâne.\n\nAllez 1 map à gauche.\n\nParlez à Bworknroll pour lancer un combat seul.\n\nEnsuite allez en [1,19]\n\nRessortez\n\nZaap du Bord de la forêt maléfique\n\n2 maps à droite\n\n6 maps en bas",
+      "checklist": [
+        "Ressortez",
+        "Zaap du Bord de la forêt maléfique",
+        "2 maps à droite",
+        "6 maps en bas"
+      ]
+    },
+    {
+      "order": 134,
+      "ganymedeStepNumber": 134,
+      "coords": "[1,19]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Cliquez sur le panneau.\n\nEnsuite allez en [20,25]\n\nZaap de Sufokia\n\nZaapi vers le Quai des marchands\n\n2 maps à droite\n\n1 map en bas",
+      "checklist": [
+        "Zaap de Sufokia",
+        "Zaapi vers le Quai des marchands",
+        "2 maps à droite",
+        "1 map en bas"
+      ]
+    },
+    {
+      "order": 135,
+      "ganymedeStepNumber": 135,
+      "coords": "[20,25]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la Bibliothèque.\n\nParlez au Docteur Hou pour Lui demander ce qu'il pense...\n\nEnsuite allez en [-77,-42]\n\nZaap de La Bourgade\n\n1 map en haut\n\n1 map à droite",
+      "checklist": [
+        "Zaap de La Bourgade",
+        "1 map en haut",
+        "1 map à droite"
+      ]
+    },
+    {
+      "order": 136,
+      "ganymedeStepNumber": 136,
+      "coords": "[-77,-42]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans l'Hôtel de ville.\n\nMontez les escaliers.\n\nParlez à la Maire Cantile.\n\nEnsuite allez en [-54,-76]\n\nPaire de skis rustiques jetables\n\nTransporteur frigostien vers le Berceau d'Alma\n\n2 maps en haut\n\n2 maps à droite",
+      "checklist": [
+        "Paire de skis rustiques jetables",
+        "Transporteur frigostien vers le Berceau d'Alma",
+        "2 maps en haut",
+        "2 maps à droite"
+      ]
+    },
+    {
+      "order": 137,
+      "ganymedeStepNumber": 137,
+      "coords": "[-54,-76]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Cliquez sur le tonneau enfoui.\n\nParlez au Spectre de Badmorva pour Répondre que vous n'avez pas d'ordre...\n\nEnsuite allez en [-80,-45]\n\nZaap de La Bourgade\n\nZaapi vers le Médecin de Frigost",
+      "checklist": [
+        "Zaap de La Bourgade",
+        "Zaapi vers le Médecin de Frigost"
+      ]
+    },
+    {
+      "order": 138,
+      "ganymedeStepNumber": 138,
+      "coords": "[-80,-45]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez chez le Médecin de Frigost.\n\nParlez à Albert Paisse pour Demander un remède pour soigner...\n\nVérifiez que vous avez les ressources de quête suivants :\n\n40 \nGraine de Basalte\n\n1 \nGraine Houille\n\nEnsuite allez en [-82,-48]\n\nPaire de skis glissants jetables\n\n2 maps en bas\n\n2 maps à droite\n\n1 map en haut",
+      "checklist": [
+        "40 \nGraine de Basalte",
+        "1 \nGraine Houille",
+        "Paire de skis glissants jetables",
+        "2 maps en bas",
+        "2 maps à droite",
+        "1 map en haut"
+      ]
+    },
+    {
+      "order": 139,
+      "ganymedeStepNumber": 139,
+      "coords": "[-82,-48]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Cassiopée Hisane pour finir la quête \nChamp Pomy\n.\n\nMaintenant allez drop 5 \nBave de Kaniglou\n à 30% sur les \nKaniglou\n dans la zone Forêt des pins perdus.\n\nEnsuite allez en [-80,-45]\n\nZaap de La Bourgade\n\nZaapi vers le Médecin de Frigost",
+      "checklist": [
+        "Zaap de La Bourgade",
+        "Zaapi vers le Médecin de Frigost"
+      ]
+    },
+    {
+      "order": 140,
+      "ganymedeStepNumber": 140,
+      "coords": "[-80,-45]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez chez le Médecin de Frigost.\n\nParlez à Albert Paisse pour Donner la bave de kaniglou.\n\nEnsuite allez en [-54,-76]\n\nPaire de skis rustiques jetables\n\nTransporteur frigostien vers le Berceau d'Alma\n\n2 maps à droite\n\n2 maps en haut",
+      "checklist": [
+        "Paire de skis rustiques jetables",
+        "Transporteur frigostien vers le Berceau d'Alma",
+        "2 maps à droite",
+        "2 maps en haut"
+      ]
+    },
+    {
+      "order": 141,
+      "ganymedeStepNumber": 141,
+      "coords": "[-54,-76]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez au Spectre de Badmorva.\n\nEnsuite allez en [-75,-83]\n\n2 maps à gauche\n\n2 maps en bas\n\nTransporteur frigostien vers la Crevasse Perge\n\n3 maps à droite\n\n1 map en haut",
+      "checklist": [
+        "2 maps à gauche",
+        "2 maps en bas",
+        "Transporteur frigostien vers la Crevasse Perge",
+        "3 maps à droite",
+        "1 map en haut"
+      ]
+    },
+    {
+      "order": 142,
+      "ganymedeStepNumber": 142,
+      "coords": "[-75,-83]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Cliquez sur la grille.\n\nEnsuite allez en [-76,-80]\n\n1 map à gauche\n\n3 maps en bas",
+      "checklist": [
+        "1 map à gauche",
+        "3 maps en bas"
+      ]
+    },
+    {
+      "order": 143,
+      "ganymedeStepNumber": 143,
+      "coords": "[-76,-80]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez au Gardien du Destin.\n\nEnsuite allez en [-71,-43]\n\nZaap de La Bourgade\n\nZaapi vers la Sortie Est\n\n1 map à droite\n\n3 maps en haut",
+      "checklist": [
+        "Zaap de La Bourgade",
+        "Zaapi vers la Sortie Est",
+        "1 map à droite",
+        "3 maps en haut"
+      ]
+    },
+    {
+      "order": 144,
+      "ganymedeStepNumber": 144,
+      "coords": "[-71,-43]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Circé Réal pour lancer la quête \nGant graine\n.\n\nEnsuite allez en [-69,-42]\n\n1 map en bas\n\n2 maps à droite",
+      "checklist": [
+        "1 map en bas",
+        "2 maps à droite"
+      ]
+    },
+    {
+      "order": 145,
+      "ganymedeStepNumber": 145,
+      "coords": "[-69,-42]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Jozébo Vez pour Dévoiler votre découverte...\n\nEnsuite allez en [-12,-39]\n\nZaap de la Foire du Trool\n\n3 maps en haut\n\n1 map à gauche",
+      "checklist": [
+        "Zaap de la Foire du Trool",
+        "3 maps en haut",
+        "1 map à gauche"
+      ]
+    },
+    {
+      "order": 146,
+      "ganymedeStepNumber": 146,
+      "coords": "[-12,-39]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans l'Atelier d'emballage de cadeaux.\n\nAchetez à Jean Balle un \nEmballage surprise\n.\n\nUtilisez un Atelier d'Emballage et déposez votre \nEmballage surprise\n ainsi qu'une ressource que vous allez perdre.\n\nEnsuite allez en [-77,-44]\n\nZaap de La Bourgade\n\n3 maps en haut\n\n1 map à droite",
+      "checklist": [
+        "Zaap de La Bourgade",
+        "3 maps en haut",
+        "1 map à droite"
+      ]
+    },
+    {
+      "order": 147,
+      "ganymedeStepNumber": 147,
+      "coords": "[-77,-44]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la Taverne d'Argent.\n\nMontez les escaliers.\n\nParlez à Laurent Gebleuh.\n\nEnsuite allez en [-56,-74]\n\nPaire de skis rustiques jetables\n\nTransporteur frigostien vers le Berceau d'Alma",
+      "checklist": [
+        "Paire de skis rustiques jetables",
+        "Transporteur frigostien vers le Berceau d'Alma"
+      ]
+    },
+    {
+      "order": 148,
+      "ganymedeStepNumber": 148,
+      "coords": "[-56,-74]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Allez drop un \nÉcho du Passé\n à 12% sur les monstres de la zone Berceau d'Alma.\n\nEnsuite allez en [-69,-87]\n\nAstuce :\n\n- Utilisez le Transporteur frigostien vers les Larmes d'Ouronigride en [-56,-74].",
+      "checklist": []
+    },
+    {
+      "order": 149,
+      "ganymedeStepNumber": 149,
+      "coords": "[-69,-87]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Allez drop 1 \nMorceau de Futur\n à 15% sur les \nAtomystique\n.\n\nEnsuite allez en [-75,-83] dans la Crevasse Perge.\n\nAstuce :\n\n- Utilisez le Transporteur frigostien vers la Crevasse Perge en [-69,-87].\n\n- Passez en [-76,-82] pour récupérer une \nGraine de Star\n.",
+      "checklist": []
+    },
+    {
+      "order": 150,
+      "ganymedeStepNumber": 150,
+      "coords": "[-75,-83]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Cliquez sur la fleur en haut pour récupérer une \nGraine de Star\n.\n\nCliquez sur la grille.\n\nEntrez dans la grotte.\n\nParlez à Richard Cutier pour lancer un combat faisable à plusieurs.\n\nUne fois fini, reparlez lui.\n\nEnsuite allez en [-76,-80]\n\nRessortez\n\n1 map à gauche\n\n3 maps en bas",
+      "checklist": [
+        "Ressortez",
+        "1 map à gauche",
+        "3 maps en bas"
+      ]
+    },
+    {
+      "order": 151,
+      "ganymedeStepNumber": 151,
+      "coords": "[-76,-80]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez au Gardien du Destin et Annoncer que vous êtes prêt... pour lancer un combat seul.\n\nUne fois fini, reparlez lui.\n\nParlez à Clothurde puis Refuser poliment et lui demander qui elle est.\n\nParlez à Lachandi pour Lui demander qui elle est.\n\nParlez à Atroskulda.\n\nEnsuite allez en [-77,-42]\n\nRessortez\n\nZaap de La Bourgade\n\n1 map en haut\n\n1 map à droite",
+      "checklist": [
+        "Ressortez",
+        "Zaap de La Bourgade",
+        "1 map en haut",
+        "1 map à droite"
+      ]
+    },
+    {
+      "order": 152,
+      "ganymedeStepNumber": 152,
+      "coords": "[-77,-42]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans l'Hôtel de ville.\n\nMontez les escaliers.\n\nParlez à la Maire Cantille.\n\nAllez à l'une des positions suivantes selon votre alignement :\n\nNeutre : parlez à Emmie Nansgriz en [4,-6]\n\nBrâkmar : parlez au Général Kel Krakdel en [-22,33]\n\nBonta : parlez à Fine Razil en [-34,-58]\n\nEnsuite retournez en [-77,-42]\n\nZaap de La Bourgade\n\n1 map en haut\n\n1 map à droite",
+      "checklist": [
+        "Neutre : parlez à Emmie Nansgriz en [4,-6]",
+        "Brâkmar : parlez au Général Kel Krakdel en [-22,33]",
+        "Bonta : parlez à Fine Razil en [-34,-58]",
+        "Zaap de La Bourgade",
+        "1 map en haut",
+        "1 map à droite"
+      ]
+    },
+    {
+      "order": 153,
+      "ganymedeStepNumber": 153,
+      "coords": "[-77,-42]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans l'Hôtel de ville.\n\nMontez les escaliers.\n\nParlez à la Maire Cantile pour finir la quête \nMalédiction !\n.\n\nContinuez de lui parler pour lancer la quête \nMission Solution\n.\n\nEnsuite allez en [-81,-46]\n\nRessortez\n\n1 map à gauche\n\n1 map en bas\n\nZaapi vers le Médecin de Frigost\n\n1 map en haut\n\n1 map à gauche",
+      "checklist": [
+        "Ressortez",
+        "1 map à gauche",
+        "1 map en bas",
+        "Zaapi vers le Médecin de Frigost",
+        "1 map en haut",
+        "1 map à gauche"
+      ]
+    },
+    {
+      "order": 154,
+      "ganymedeStepNumber": 154,
+      "coords": "[-81,-46]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Diana Jaune.\n\nEnsuite allez en [-77,-45]\n\n4 maps à droite\n\n1 map en bas",
+      "checklist": [
+        "4 maps à droite",
+        "1 map en bas"
+      ]
+    },
+    {
+      "order": 155,
+      "ganymedeStepNumber": 155,
+      "coords": "[-77,-45]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans l'Epicerie.\n\nParlez à Mamie Rexpress pour Demander si elle reconnait l'anneau.\n\nEnsuite allez en [-81,-41]\n\nRessortez\n\n3 maps à gauche\n\nZaapi vers l'Atelier des pêcheurs\n\n1 map en bas\n\n1 map à droite",
+      "checklist": [
+        "Ressortez",
+        "3 maps à gauche",
+        "Zaapi vers l'Atelier des pêcheurs",
+        "1 map en bas",
+        "1 map à droite"
+      ]
+    },
+    {
+      "order": 156,
+      "ganymedeStepNumber": 156,
+      "coords": "[-81,-41]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la Taverne de Lisa Kaya.\n\nParlez à Quentin Flush.\n\nEnsuite allez en [-76,-42]\n\nZaap de La Bourgade\n\n2 maps à droite\n\n1 map en haut",
+      "checklist": [
+        "Zaap de La Bourgade",
+        "2 maps à droite",
+        "1 map en haut"
+      ]
+    },
+    {
+      "order": 157,
+      "ganymedeStepNumber": 157,
+      "coords": "[-76,-42]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la Milice.\n\nParlez à Clyde Parker pour Demander si Quentin Flush est arrivé.\n\nPrenez la porte à droite ci-dessous :",
+      "checklist": []
+    },
+    {
+      "order": 158,
+      "ganymedeStepNumber": 158,
+      "coords": "[-76,-42]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Quentin Flush.\n\nParlez à Bonnie Barrow.\n\nPuis reparlez à Quentin Flush.\n\nEnfin parlez à Bonnie Barrow.\n\nEnsuite allez en [-82,-42]\n\nRessortez\n\n1 map en bas\n\n2 maps à gauche\n\nZaapi vers l'Atelier des pêcheurs",
+      "checklist": [
+        "Ressortez",
+        "1 map en bas",
+        "2 maps à gauche",
+        "Zaapi vers l'Atelier des pêcheurs"
+      ]
+    },
+    {
+      "order": 159,
+      "ganymedeStepNumber": 159,
+      "coords": "[-82,-42]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans l'Atelier des pêcheurs.\n\nParlez à Clarisse Tosha pour Demander si Quentin Flush...\n\nEnsuite allez en [-76,-42]\n\nRessortez\n\nZaapi vers le Zaap\n\n2 maps à droite\n\n1 map en haut",
+      "checklist": [
+        "Ressortez",
+        "Zaapi vers le Zaap",
+        "2 maps à droite",
+        "1 map en haut"
+      ]
+    },
+    {
+      "order": 160,
+      "ganymedeStepNumber": 160,
+      "coords": "[-76,-42]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la Milice.\n\nPrenez la porte comme à l'\nEtape 157.\n\nParler à Quentin Flush.\n\nReparlez lui et selon vos caractéristiques (Chance, Intelligence, Force et Agilité) choisissez de :\n\nAdopter un style de jeu offensif.\n\nAdopter un style de jeu défensif.\n\nCompter sur la chance uniquement.\n\nEnsuite allez en [-63,-58]\n\nPaire de skis sombres jetables\n\n1 map à droite\n\n3 maps en haut",
+      "checklist": [
+        "Adopter un style de jeu offensif.",
+        "Adopter un style de jeu défensif.",
+        "Compter sur la chance uniquement.",
+        "Paire de skis sombres jetables",
+        "1 map à droite",
+        "3 maps en haut"
+      ]
+    },
+    {
+      "order": 161,
+      "ganymedeStepNumber": 161,
+      "coords": "[-63,-58]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Agnès Péha.\n\nEnsuite allez en [-69,-42]\n\nPaire de skis rustiques jetables\n\n1 map à gauche\n\n8 maps en haut",
+      "checklist": [
+        "Paire de skis rustiques jetables",
+        "1 map à gauche",
+        "8 maps en haut"
+      ]
+    },
+    {
+      "order": 162,
+      "ganymedeStepNumber": 162,
+      "coords": "[-69,-42]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Jozébo Vez pour Demander l'état des relations...\n\nEnsuite allez en [-70,-45]\n\n3 maps en haut\n\n1 map à gauche",
+      "checklist": [
+        "3 maps en haut",
+        "1 map à gauche"
+      ]
+    },
+    {
+      "order": 163,
+      "ganymedeStepNumber": 163,
+      "coords": "[-70,-45]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Richard Cutier.\n\nEnsuite allez en [-65,-50]\n\n5 maps en haut\n\n5 maps à droite",
+      "checklist": [
+        "5 maps en haut",
+        "5 maps à droite"
+      ]
+    },
+    {
+      "order": 164,
+      "ganymedeStepNumber": 164,
+      "coords": "[-65,-50]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Gormor l'Equarrisseur pour Demander où il se trouvait le jour...\n\nEnsuite allez en [-64,-51]\n\n1 map en haut\n\n1 map à droite",
+      "checklist": [
+        "1 map en haut",
+        "1 map à droite"
+      ]
+    },
+    {
+      "order": 165,
+      "ganymedeStepNumber": 165,
+      "coords": "[-64,-51]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Bambelle pour Vérifier l'alibi de Gormor.\n\nEnsuite allez en [-65,-50]\n\n1 map en bas\n\n1 map à gauche",
+      "checklist": [
+        "1 map en bas",
+        "1 map à gauche"
+      ]
+    },
+    {
+      "order": 166,
+      "ganymedeStepNumber": 166,
+      "coords": "[-65,-50]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Gormor l'Equarrisseur pour Demander pourquoi il s'est absenté...\n\nEnsuite allez en [-80,-46]\n\nZaap de La Bourgade\n\nZaapi vers le Médecin de Frigost\n\n1 map en haut",
+      "checklist": [
+        "Zaap de La Bourgade",
+        "Zaapi vers le Médecin de Frigost",
+        "1 map en haut"
+      ]
+    },
+    {
+      "order": 167,
+      "ganymedeStepNumber": 167,
+      "coords": "[-80,-46]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Ken Tucky.\n\nPuis parlez à Agnès Péha.\n\nEnfin reparlez à Ken Tucky.\n\nEnsuite allez en [-82,-42]\n\n1 map en bas\n\nZaapi vers l'Atelier des pêcheurs",
+      "checklist": [
+        "1 map en bas",
+        "Zaapi vers l'Atelier des pêcheurs"
+      ]
+    },
+    {
+      "order": 168,
+      "ganymedeStepNumber": 168,
+      "coords": "[-82,-42]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans l'Atelier des pêcheurs.\n\nParlez à Clarisse Tosha pour Demander si Ken Tucky...\n\nEnsuite allez en [-82,-43]\n\nRessortez\n\n1 map en haut",
+      "checklist": [
+        "Ressortez",
+        "1 map en haut"
+      ]
+    },
+    {
+      "order": 169,
+      "ganymedeStepNumber": 169,
+      "coords": "[-82,-43]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Groméo Montay.\n\nAstuce :\n\n- Si Groméo Montay n'est pas là vous le trouverez aussi en [-74,-32].\n\nEnsuite allez en [-77,-45]\n\n1 map en bas\n\nZaapi vers la Sortie Nord\n\n1 map en bas\n\n1 map à gauche",
+      "checklist": [
+        "1 map en bas",
+        "Zaapi vers la Sortie Nord",
+        "1 map en bas",
+        "1 map à gauche"
+      ]
+    },
+    {
+      "order": 170,
+      "ganymedeStepNumber": 170,
+      "coords": "[-77,-45]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans l'épicerie.\n\nParlez à Mamie Rexpress pour Poser des questions sur...\n\nParlez à Ernest Laye pour Jouer sur sa culpabilité.\n\nAstuce :\n\n- Il est possible que la ligne \"Jouer sur sa culpabilité\" soit remplacée par une autre.\n\nEnsuite allez en [-80,-46]\n\nRessortez\n\n1 map en haut\n\n3 maps à gauche",
+      "checklist": [
+        "Ressortez",
+        "1 map en haut",
+        "3 maps à gauche"
+      ]
+    },
+    {
+      "order": 171,
+      "ganymedeStepNumber": 171,
+      "coords": "[-80,-46]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Ken Tucky.\n\nEnsuite allez en [-82,-42]\n\n1 map en bas\n\nZaapi vers l'Atelier des pêcheurs",
+      "checklist": [
+        "1 map en bas",
+        "Zaapi vers l'Atelier des pêcheurs"
+      ]
+    },
+    {
+      "order": 172,
+      "ganymedeStepNumber": 172,
+      "coords": "[-82,-42]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans l'Atelier des pêcheurs.\n\nParlez à Clarisse Tosha.\n\nEnsuite allez en [-63,-58]\n\nPaire de skis sombres jetables\n\n1 map à droite\n\n3 maps en haut",
+      "checklist": [
+        "Paire de skis sombres jetables",
+        "1 map à droite",
+        "3 maps en haut"
+      ]
+    },
+    {
+      "order": 173,
+      "ganymedeStepNumber": 173,
+      "coords": "[-63,-58]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Agnès Péha.\n\nEnsuite allez en [-65,-50]\n\n2 maps à gauche\n\n8 maps en bas",
+      "checklist": [
+        "2 maps à gauche",
+        "8 maps en bas"
+      ]
+    },
+    {
+      "order": 174,
+      "ganymedeStepNumber": 174,
+      "coords": "[-65,-50]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Gormor l'Equarrisseur pour Demander des explications...\n\nEnsuite allez en [-76,-82]\n\nPaire de skis rustiques jetables\n\nTransporteur frigostion vers la Crevasse Perge\n\n2 maps à droite",
+      "checklist": [
+        "Paire de skis rustiques jetables",
+        "Transporteur frigostion vers la Crevasse Perge",
+        "2 maps à droite"
+      ]
+    },
+    {
+      "order": 175,
+      "ganymedeStepNumber": 175,
+      "coords": "[-76,-82]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Maintenant, obtenez les ressources de quête suivantes :\n\n5 \nGraine de Star\n : [-75,-83], [-76,-82], [-76,-81], [-79,-81], [-78,-80], [-76,-78], [-80,-78], [-81,-76], [-80,-75].\n\n20 \nGrain de Malice\n drop sur les monstres de la zone Crevasse Perge.\n\nAstuces :\n\n- Si vous ne faites pas le donjon \nTanière Givrefoux\n à l'\nEtape 177 parce que vous l'avez déjà fait une fois, droppez 40 \nGrain de Malice\n.\n\n- Si vous faîtes le donjon à l'\nEtape 177 en Butin(B) 5 et + il faudra drop moins de \nGrain de Malice\n.\n\n- Exemples : B5 -> 15; B6 -> 10; B7 -> 5; B8 -> 0.\n\nUne fois fini, allez en [-80,-75]",
+      "checklist": [
+        "5 \nGraine de Star\n : [-75,-83], [-76,-82], [-76,-81], [-79,-81], [-78,-80], [-76,-78], [-80,-78], [-81,-76], [-80,-75].",
+        "20 \nGrain de Malice\n drop sur les monstres de la zone Crevasse Perge."
+      ]
+    },
+    {
+      "order": 176,
+      "ganymedeStepNumber": 176,
+      "coords": "[-80,-75]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Givrihaltès pour Descendre dans les cavernes.\n\nUne fois en bas, suivez le chemin ci-dessous :",
+      "checklist": []
+    },
+    {
+      "order": 177,
+      "ganymedeStepNumber": 177,
+      "coords": "[-76,-75]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Allez à la salle 5 du donjon \nTanière Givrefoux\n.\n\nUne fois arrivé, parlez à Givrihaltès pour Rendre hommage à Tengu Givrefoux puis Confirmer ce choix.\n\nFinissez le donjon et tombez dans un trou pour sortir.\n\nAstuces :\n\n- Gonflez le \nYomi Givrefoux\n en le frappant avec un coup de CAC.\n\n- Gonflez le \nYokaï Givrefoux\n en le déplaçant.\n\n- Dans le même tour, placez le \nYomi Givrefoux\n en ligne et le \nYokaï Givrefoux\n en diagonale du \nTengu Givrefoux\n.\n\nAllez en [-77,-73] dans le Village enseveli.",
+      "checklist": []
+    },
+    {
+      "order": 178,
+      "ganymedeStepNumber": 178,
+      "coords": "[-77,-73]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Une fois sur place, sauvegardez le Zaap du Village ensevelie.\n\nEnsuite allez en [-70,-45]\n\nZaap de La Bourgade\n\nZaapi vers la Sortie Nord\n\n6 maps à droite\n\n1 map en bas",
+      "checklist": [
+        "Zaap de La Bourgade",
+        "Zaapi vers la Sortie Nord",
+        "6 maps à droite",
+        "1 map en bas"
+      ]
+    },
+    {
+      "order": 179,
+      "ganymedeStepNumber": 179,
+      "coords": "[-70,-45]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Richard Cutier et Dénoncer les agresseurs pour finir la quête \nÀ qui profite le boufmouth\n.\n\nEnsuite allez en [-71,-43]\n\n1 map à gauche\n\n2 maps en bas",
+      "checklist": [
+        "1 map à gauche",
+        "2 maps en bas"
+      ]
+    },
+    {
+      "order": 180,
+      "ganymedeStepNumber": 180,
+      "coords": "[-71,-43]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Circé Réal pour finir la quête \nGant graine\n.\n\nReparlez lui pour lancer la quête \nLes graines de la discorde\n.\n\nEnsuite allez en [-77,-42]\n\nZaap de La Bourgade\n\n1 map en haut\n\n1 map à droite",
+      "checklist": [
+        "Zaap de La Bourgade",
+        "1 map en haut",
+        "1 map à droite"
+      ]
+    },
+    {
+      "order": 181,
+      "ganymedeStepNumber": 181,
+      "coords": "[-77,-42]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans l'Hôtel de ville.\n\nMontez les escaliers.\n\nParlez à la Maire Cantille pour finir la quête \nLes rescapés de Frigost\n.\n\nFélicitation ! Vous venez de finir la première partie des quêtes du \nDofus des Glaces\n.\n\nRetrouvez la suite ici : \n[GP43] DDG-FRIGOST 2 : Etape 1.",
+      "checklist": []
+    }
+  ]
+}

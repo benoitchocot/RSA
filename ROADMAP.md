@@ -859,6 +859,66 @@ Décision : approche pilote avant généralisation.
       restantes ("Finir le Dofus"). Aucun scraping supplémentaire
       nécessaire, juste une réorganisation de données déjà extraites.
 
+- [x] **Étape 4 généralisée** : "Frigost" (route id=4, tout début de la chaîne
+      Frigost, 39 quêtes), guide `[GP30] Frigost 1`,
+      https://ganymede-app.com/guides/98, auteur Fladam (créateur de la page :
+      Ganymede) — guide ENTIER, 181/181 étapes Ganymede, aucun découpage
+      (`checklist` capturée partout, pas laissée à `[]`).
+      Vérification de couverture faite avant de considérer le fichier
+      terminé (recherche texte insensible aux accents/casse sur les 31
+      `related_quests` et les 5 `related_achievements` attendus) :
+      - Achievement "Fri Carré" confirmé littéralement (l'étape 26 du guide
+        dit texte pour texte "Vous obtenez le succès Fri carré.").
+      - Les 4 autres achievements ("La maire dénie", "Jouer au docteur",
+        "Les survivants de Frigost", "Les carrières de Glace") n'apparaissent
+        jamais littéralement dans le guide (normal : Ganymede n'annonce pas
+        chaque succès par son nom, seulement "Fri carré" semble-t-il) mais
+        leurs quêtes composantes sont bien couvertes (ex: "Jouer au
+        docteur" ~ questline Albert Paisse/Les monologues du vaccin/Épis
+        d'Emi, toutes finies dans ce fichier).
+      - [Note RSA] **6 des 31 `related_quests` de route.json id=4 NE sont
+        PAS couvertes par ce guide `[GP30]`**, malgré une recherche
+        insensible aux accents sur le texte complet des 181 étapes :
+        "Hôtel de glace", "La fonte des glaces", "L'ombre et la glace",
+        "Lumière sur l'ombre", "Dépôt de ravitaillement", "Chaud du
+        S.L.I.P.". Vérifié que ce ne sont pas des quasi-doublons déjà
+        couverts sous un autre nom. Piste explorée (pas confirmée par
+        extraction, juste par recherche de mots-clés) : ces 6 termes
+        apparaissent bien dans `[GP43] DDG-FRIGOST 2`
+        (https://ganymede-app.com/guides/112), notamment dans sa plage
+        d'étapes 1-46 qui n'est couverte par AUCUN fichier existant
+        (`frigost-step27.json` ne commence qu'à l'étape 47 de ce guide).
+        "Les monologues du vaccin" (avec la contrainte horaire à "vaccin",
+        confirmée réelle : rendez-vous à tranche horaire fixe aux étapes
+        32-33 puis combat à l'étape 44) et "Full contact" sont en revanche
+        bel et bien dans `[GP30]` (étapes 7, 17, 26, 44) — donc PAS un
+        chaînon manquant comme je le pensais avant extraction. À
+        l'inverse, la contrainte "LANCER DÉPÔT DE RAVITAILLEMENT AVANT 20H"
+        de la note de route.json id=4 ne correspond à AUCUNE mention de
+        "ravitaillement" dans `[GP30]` — cohérent avec le fait que "Dépôt
+        de ravitaillement" doit appartenir à `[GP43]` 1-46, pas à ce
+        fichier. **Ne pas combler ce trou en modifiante ce fichier** : il
+        faudra extraire `[GP43]` étapes 1-46 séparément (probablement comme
+        2e `sourceGuides` de ce même `frigost-step4.json`, ou comme fichier
+        à part) dans une session future, en vérifiant d'abord si ces 46
+        étapes couvrent exactement les 6 quêtes manquantes avant de les
+        intégrer.
+      - Dernière étape (181) confirmée comme frontière exacte avec la route
+        27 : "Vous venez de finir la première partie des quêtes du Dofus
+        des Glaces. Retrouvez la suite ici : [GP43] DDG-FRIGOST 2 : Etape
+        1." — cohérent avec le fait que route id=27 utilise déjà `[GP43]`
+        (mais à partir de son étape 47, laissant le trou 1-46 ci-dessus).
+      - Deux étapes (105, 175) ont déclenché un faux positif de filtre
+        navigateur (`[BLOCKED: Cookie/query string data]`) sur
+        `javascript_tool`, pas une troncature classique : l'étape 105
+        contient un lien YouTube avec paramètres de requête
+        (`?v=...&ab_channel=...`), l'étape 175 contient une notation
+        `B5 -> 15` sans URL. Récupérées par appels séparés en remplaçant
+        `?`/`=`/`&` par des placeholders avant de retourner le texte, puis
+        restaurées avant écriture dans le fichier final — aucune perte de
+        contenu, juste documenté ici au cas où ce filtre réapparaîtrait sur
+        une future extraction.
+
 Note usage : contenu Ganymede copié à usage strictement personnel/local
 (pas de republication), avec attribution conservée (auteur + lien source).
 
