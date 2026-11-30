@@ -598,6 +598,52 @@
         "5 maps en bas",
         "1 map à gauche"
       ]
+    },
+    {
+      "order": 48,
+      "ganymedeStepNumber": 82,
+      "coords": "[-25,-52]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Il faut avoir une \nCorde d'escalade\n pour cette étape.\n\nCliquez sur la crevasse ci-dessous :",
+      "checklist": []
+    },
+    {
+      "order": 49,
+      "ganymedeStepNumber": 83,
+      "coords": "[-25,-52]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Allez 1 map à gauche.\n\nParlez à la Vapeur délétère pour lancer un combat réalisable en groupe.\n\nPrenez le passage en bas à droite.\n\nParlez à l'une des Vapeur délétère pour lancer un combat réalisable en groupe.\n\nUne fois le combat remporté, parlez à la seconde Vapeur délétère pour lancer un combat réalisable en groupe.\n\nCliquez sur la corde pour sortir.",
+      "checklist": []
+    },
+    {
+      "order": 50,
+      "ganymedeStepNumber": 84,
+      "coords": "[-25,-52]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez aux Milicien bontarien pour Accompagner les miliciens.\n\nUne fois téléporté, parlez au Capitaine bontarien pour Accepter et avouer à demi-mots...\n\nParlez à Strig.\n\nCliquez sur le banc.\n\nReparlez au Capitaine bontarien.\n\nUne fois téléporté, reparlez lui pour lancer un combat seul.\n\nAstuces :\n\n- Vous êtes accompagné de \nJoris Jurgen\n.\n\n- Si vous perdez le combat, retournez en [-25,-52] pour parler aux miliciens.\n\nUne fois fini, parlez à Joris Jurgen.\n\nEnsuite allez en [-36,-60]\n\n1 map à droite\n\nZaapi vers l'Hôtel de vente des cosmétiques\n\n1 map à gauche",
+      "checklist": [
+        "1 map à droite",
+        "Zaapi vers l'Hôtel de vente des cosmétiques",
+        "1 map à gauche"
+      ]
+    },
+    {
+      "order": 51,
+      "ganymedeStepNumber": 85,
+      "coords": "[-36,-60]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans le Palais de Bonta.\n\nTraversez la première salle.\n\nParlez a Roi Beldarion.\n\nVérifiez que vous avez une \nCorde d'escalade\n.\n\nEnsuite allez en [-25,-52]\n\nZaap de Bonta\n\nZaapi vers l'Atelier des Bûcherons\n\nPéniche vers le cimetière\n\n5 maps en bas\n\n1 map à gauche",
+      "checklist": [
+        "Zaap de Bonta",
+        "Zaapi vers l'Atelier des Bûcherons",
+        "Péniche vers le cimetière",
+        "5 maps en bas",
+        "1 map à gauche"
+      ]
     }
   ]
 }
