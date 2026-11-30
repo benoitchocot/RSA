@@ -988,6 +988,123 @@
       "sourceGuideIndex": 0,
       "text": "109\nÉtape 109 [-71,-83]\n\nEntrez dans la grotte.\n\nAllez dans la première salle du donjon \nHypogée de l'Obsidiantre\n.\n\nParlez au Courant brûlant.\n\nUne fois téléporté, parlez à la Gardienne des flammes.\n\nUne fois téléporté, parlez à Ignemikhal pour finir la quête \nLe dragon des flammes\n.\n\nEnsuite allez en [-55,15]\n\nAstuce :\n\n- Depuis le Zaap du Village de la Canopée, mettez l'autopilote en [-55,15].",
       "checklist": []
+    },
+    {
+      "order": 110,
+      "ganymedeStepNumber": 110,
+      "coords": "[-55,15]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "110\nÉtape 110 [-55,15]\n\nEntrez dans la maison.\n\nParlez à Otomaï pour Dire que vous aurez besoin pour votre guérison...\n\nEnsuite allez en [20,-27]\n\nRessortez\n\nZaap du Village de Pandala\n\nSortez\n\n2 maps en bas",
+      "checklist": []
+    },
+    {
+      "order": 111,
+      "ganymedeStepNumber": 111,
+      "coords": "[20,-27]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "111\nÉtape 111 [20,-27]\n\nParlez à Toungousa.\n\nAstuce :\n\n- Pour utiliser le scaéroplane ci-dessous, il faut avoir fait le guide \n[GP24] OTOMAÏ 2.\n\nEnsuite allez en [-57,-1]\n\nZaap du Village de la Canopée\n\n3 maps en bas\n\nScaéroplane vers Le Scaéroport du Village des Plaines Herbeuses\n\n1 map à droite\n\n4 maps en haut\n\nTraversez le pont",
+      "checklist": []
+    },
+    {
+      "order": 112,
+      "ganymedeStepNumber": 112,
+      "coords": "[-57,-1]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "112\nÉtape 112 [-57,-1]\n\nParlez à Toungousa.\n\nEquipez votre \nDofus Ocre\n.\n\nUne fois téléporté, prenez le chemin éclairé en haut à gauche.\n\nCliquez sur les plantes dans l'ordre ci-dessous :\n\nEntrez dans le tronc.\n\nParlez au Gardien Polter.\n\nEnsuite allez en [-55,15]\n\nAstuce :\n\n- Depuis le Zaap du Village de la Canopée, mettez l'autopilote en [-55,15].",
+      "checklist": []
+    },
+    {
+      "order": 113,
+      "ganymedeStepNumber": 113,
+      "coords": "[-55,15]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "113\nÉtape 113 [-55,15]\n\nEntrez dans la maison.\n\nParlez à Otomaï pour Raconter votre brève discussion avec le polter.\n\nPrenez la porte à gauche.\n\nCliquez sur la trappe.\n\nParlez à Otomaï pour Demander quel est cet endroit.\n\nAstuce :\n\n- Pour utiliser le scaéroplane ci-dessous, il faut avoir fait le guide \n[GP24] OTOMAÏ 2.\n\nEnsuite allez en [-57,-1]\n\nZaap du Village de la Canopée\n\n3 maps en bas\n\nScaéroplane vers Le Scaéroport du Village des Plaines Herbeuses\n\n1 map à droite\n\n4 maps en haut\n\nTraversez le pont",
+      "checklist": []
+    },
+    {
+      "order": 114,
+      "ganymedeStepNumber": 114,
+      "coords": "[-57,-1]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "114\nÉtape 114 [-57,-1]\n\nParlez à Toungousa.\n\nUne fois téléporté, prenez le chemin éclairé en haut à gauche.\n\nEntrez dans le tronc.\n\nParlez au Gardien Polter pour Donner le faux Dofus Ocre.\n\nEnsuite allez en [-59,-7]\n\nRessortez\n\n1 map à gauche\n\n4 maps en haut\n\nTraversez le pont\n\n1 map à droite",
+      "checklist": []
+    },
+    {
+      "order": 115,
+      "ganymedeStepNumber": 115,
+      "coords": "[-59,-7]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "115\nÉtape 115 [-59,-7]\n\nCliquez sur la plante marron au milieu.\n\nEnsuite allez en [30,7]\n\nZaap de la Plage de la Tortue\n\n4 maps à gauche\n\n5 maps en haut\n\n1 map à gauche",
+      "checklist": []
+    },
+    {
+      "order": 116,
+      "ganymedeStepNumber": 116,
+      "coords": "[30,7]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "116\nÉtape 116 [30,7]\n\nCliquez sur la plante ci-dessous :\n\nAstuce :\n\n- Pour utiliser le scaéroplane ci-dessous, il faut avoir fait le guide \n[GP24] OTOMAÏ 2.\n\nEnsuite allez en [-57,-1]\n\nZaap du Village de la Canopée\n\n3 maps en bas\n\nScaéroplane vers Le Scaéroport du Village des Plaines Herbeuses\n\n1 map à droite\n\n4 maps en haut\n\nTraversez le pont",
+      "checklist": []
+    },
+    {
+      "order": 117,
+      "ganymedeStepNumber": 117,
+      "coords": "[-57,-1]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "117\nÉtape 117 [-57,-1]\n\nParlez à Toungousa.\n\nUne fois téléporté, prenez le chemin éclairé en haut à gauche.\n\nEntrez dans le tronc.\n\nParlez au Gardien Polter et suivez les dialogues suivants :\n\nDonner les deux clefs.\n\nDans le rêve de Terrakourial.\n\nLe fragment de l'âme d'un dragon.\n\nUn mortel qui suit le chemin tissé par les Nordes.\n\nUne fois téléporté, parlez à Terrakourial pour Vous incliner devant le dragon...\n\nParlez au Gardien Polter.\n\nEnsuite allez en [-55,15]\n\nAstuce :\n\n- Depuis le Zaap du Village de la Canopée, mettez l'autopilote en [-55,15].",
+      "checklist": []
+    },
+    {
+      "order": 118,
+      "ganymedeStepNumber": 118,
+      "coords": "[-55,15]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "118\nÉtape 118 [-55,15]\n\nEntrez dans la maison.\n\nPrenez la porte à gauche.\n\nParlez à Rosal pour Dire que le dragon des forêts...\n\nEnsuite allez en [-17,23]\n\nRessortez\n\nZaap du Cimetière Primitif\n\n1 map à gauche\n\nEntrez dans la grotte\n\nRessortez à gauche\n\n2 maps à gauche\n\n4 maps en bas\n\n1 map à gauche",
+      "checklist": []
+    },
+    {
+      "order": 119,
+      "ganymedeStepNumber": 119,
+      "coords": "[-17,23]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "119\nÉtape 119 [-17,23]\n\nCliquez sur la petite roche au milieu.\n\nParlez à l'Arbre verdoyant pour lancer un combat faisable à plusieurs.\n\nAstuce :\n\n- L'\nEsprit mortifère\n possède 100% de résistances terre et eau.\n\nEnsuite allez en [16,-62]\n\nZaap de la Dune des ossements\n\n2 maps à droite\n\n4 maps en haut\n\n1 map à gauche",
+      "checklist": []
+    },
+    {
+      "order": 120,
+      "ganymedeStepNumber": 120,
+      "coords": "[16,-62]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "120\nÉtape 120 [16,-62]\n\nCliquez sur les herbes hautes en haut à gauche.\n\nParlez à l'Arbre verdoyant pour lancer un combat faisable à plusieurs.\n\nEnsuite allez en [-76,-69]\n\nZaap du Village enseveli\n\n1 map à gauche\n\n4 maps en bas\n\n2 maps à droite",
+      "checklist": []
+    },
+    {
+      "order": 121,
+      "ganymedeStepNumber": 121,
+      "coords": "[-76,-69]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "121\nÉtape 121 [-76,-69]\n\nCliquez sur le petit rocher à gauche.\n\nParlez à l'Arbre verdoyant pour lancer un combat faisable à plusieurs.\n\nAstuce :\n\n- Pour utiliser le scaéroplane ci-dessous, il faut avoir fait le guide \n[GP24] OTOMAÏ 2.\n\nEnsuite allez en [-57,-1]\n\nZaap du Village de la Canopée\n\n3 maps en bas\n\nScaéroplane vers Le Scaéroport du Village des Plaines Herbeuses\n\n1 map à droite\n\n4 maps en haut\n\nTraversez le pont",
+      "checklist": []
+    },
+    {
+      "order": 122,
+      "ganymedeStepNumber": 122,
+      "coords": "[-57,-1]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "122\nÉtape 122 [-57,-1]\n\nParlez à Toungousa.\n\nUne fois téléporté, prenez le chemin éclairé en haut à gauche.\n\nEntrez dans le tronc.\n\nParlez au Gardien Polter pour Demander à être conduit devant Terrakourial.\n\nUne fois téléporté, parlez à Terrakourial et Lui annoncer que les racines... pour finir la quête \nLe dragon des forêts\n.\n\nEnsuite allez en [-55,15]\n\nAstuce :\n\n- Depuis le Zaap du Village de la Canopée, mettez l'autopilote en [-55,15].",
+      "checklist": []
     }
   ]
 }
