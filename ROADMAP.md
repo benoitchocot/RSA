@@ -345,12 +345,122 @@ Décision : approche pilote avant généralisation.
       confirme des prérequis déjà couverts (`dorigami-step18.json` pour
       "Jusqu'à leur dernier soupir" — "Deux souffles, une inspiration" dans
       `[GP68] Dofus Tacheté` reste à faire, guide pour la route 19/38)
-- [ ] **Piste non aboutie** : "Quêtes Necronyx" (route id=33, quête
-      "L'arme fatale", achievement "L'armée des morts") — guide Ganymede
-      non identifié après recherche dans GP60 (Royaume des Martegel) et
-      GP59 (Fratrie des Oubliés), aucun des deux ne contient ces termes.
-      À rechercher autrement (peut-être un guide communautaire non-GP, ou
-      un nom d'achievement différent de celui affiché par Dofusyelle)
+- [ ] **"Quêtes Necronyx" (route id=33) : recherche EXHAUSTIVE terminée,
+      AUCUN guide Ganymede ne couvre ce contenu — conclusion ferme, ne pas
+      rechercher une 3e fois sans lire ce qui suit.**
+      Rappel du point de départ : note de route.json id=33 = "S'arreter au
+      drop des sacrifices. Si possible lier le drop aux salles des donjons
+      Missiz, Tal Kasha." ; 1 quête ("L'arme fatale."), achievement
+      "L'armée des morts", zone "Necronyx" (libellé Dofusyelle).
+      Pistes déjà éliminées avant cette session : `[GP60] Royaume des
+      Martegel` et les 46 premières étapes de `[GP59] Fratrie des Oubliés`
+      (voir plus bas).
+      **Vérifications faites cette session (toutes négatives) :**
+      1. Relecture du texte déjà extrait de `dofus-ivoire-step48.json` et
+         `dofus-ivoire-step53.json` : aucune occurrence de "Necronyx",
+         "arme fatale", "armée des morts" ou "sacrifice". Le donjon
+         "Chambre de Tal Kasha" y apparaît bien (étapes Ganymede 26-27 de
+         `[GP51]` dans step48, étapes 55-56 dans step53, coords
+         `[11,-77]`/`[12,-77]`, zone Pyramide/Enutrosor) mais c'est une
+         coïncidence de nom sans lien avec Necronyx : ce donjon sert ici à
+         la quête "Casse en Enutrosor" de la chaîne Dofus Ivoire, rien à
+         voir avec un "drop de sacrifices".
+      2. `[GP59] La Fratrie des Oubliés` (https://ganymede-app.com/guides/427),
+         étapes Ganymede 47 à 87 (la portion jamais extraite) lues
+         intégralement via `javascript_tool`+`innerText` et passées au
+         crible des mots-clés "Necronyx", "arme fatale", "armée des morts",
+         "sacrifice", "Missiz", "Tal Kasha" : AUCUN match. Seul faux positif :
+         "Relik le nécromancien" (un PNJ/personnage suiveur, étapes 24/26/31),
+         sans rapport. Les 4 dernières quêtes du guide ("Le gang des
+         Toxines", "Sombres desseins", "Le jour des assassins", "Le piège
+         se referme", confirmées présentes dans le texte) ne mentionnent
+         pas Necronyx. `[GP59]` est donc éliminé à 100% (87/87 étapes
+         désormais vérifiées, pas seulement les 46 premières).
+      3. `[GP56] Dofus Abyssal` (https://ganymede-app.com/guides/1729,
+         174 étapes, sous-titre "Mystère abyssal") lu intégralement (une
+         seule page `stepsPerPage=200`) et passé au crible des mêmes
+         mots-clés + "Missiz"/"Tal Kasha" : AUCUN match. Piste éliminée.
+      4. Catalogue complet de `https://ganymede-app.com/tree?view=list`
+         (95 liens de guides au total : les ~90 GP + 5 guides évènementiels
+         hors-numérotation "Halouine", "Nowel", "Pwak", "Vulkania" et "Le
+         guide suprême") entièrement extrait via `querySelectorAll('a[href*="/guides/"]')`
+         (pas `innerText`, pour contourner un éventuel lazy-rendering) :
+         aucun titre/sous-titre ne contient "Necronyx", "arme fatale",
+         "armée des morts", "dieu", "inglorium", "tour(s) de la fratrie",
+         "gobanos" ou "sadida". Seul "fratrie" matche (`[GP59]`, déjà
+         éliminé au point 2).
+      5. **Vérification la plus probante** : la barre de recherche native
+         du site (`input[type="search"]`, placeholder "Rechercher un
+         guide, une zone…") a été testée avec les mêmes mots-clés sur LES
+         DEUX catalogues du site, pas seulement les guides principaux :
+         `https://ganymede-app.com/tree?view=list` (95 Guides Principaux)
+         ET `https://ganymede-app.com/guides` (TOUS les guides, y compris
+         les guides communautaires non-GP). Résultat identique sur les
+         deux pages pour "necronyx", "arme fatale", "dieux", "tours de la
+         fratrie", "gobanos", "sadida" : **"0 GUIDES DISPONIBLES" / "Aucun
+         guide ne correspond à cette recherche."** Seul "fratrie" renvoie 1
+         résultat (`[GP59]`, déjà éliminé). Ce test couvre donc l'intégralité
+         du catalogue Ganymede (principaux + communautaires), pas juste les
+         guides déjà dans `ganymede-catalog.json` — **conclusion : aucun
+         guide Ganymede, de quelque nature que ce soit, ne traite de ce
+         contenu, à la date de cette recherche.**
+      6. **Recherche web (WebSearch) : la piste "Necronyx" elle-même était
+         mal posée — ce n'est pas un nom de zone Dofus.** Confirmé par
+         plusieurs pages Breakflip (dofus-l-arme-fatale-guide-de-la-quete-2268,
+         dofus-guides-des-quetes-des-tours-de-la-fratrie-2335) : "Nécronyx"
+         est en réalité une RESSOURCE d'artisanat ("bloc de nécronyx brut")
+         et le sort qui en résulte, obtenus via la quête **"L'arme fatale"**.
+         Cette quête appartient à la série de quêtes **"Les Tours de la
+         Fratrie"** (achievement "L'armée des morts" : quêtes "La colère
+         des Dieux", "L'arme fatale", "Les cœurs livides", "La guerre des
+         Marches", "La quête sous l'eau", "Craquements de cœur"), qui se
+         déroule dans **l'Inglorium / le Domaine des dieux** — une
+         sous-zone spéciale accessible via le Temple des Douze (Cité
+         d'Astrub, PNJ "Envoyée des Douze") puis la statue de son propre
+         Temple de classe. La quête se lance auprès du forgeron **Gobanos**
+         dans ce Domaine des dieux, après avoir indiqué être envoyé par sa
+         propre déesse/dieu de classe (dialogue "La colère des Dieux"). Le
+         "drop de sacrifices" de la note de route correspond au passage où
+         il faut sacrifier un monstre (Armutin/Brûlame/Goule/Maudit) pour
+         nourrir une poupée rituelle.
+         **"Necronyx" est donc un libellé de zone inventé/choisi par
+         Dofusyelle pour cette étape de route** (probablement d'après le
+         nom de la ressource/sort), PAS un nom de zone ou de donjon
+         existant dans le jeu ni chez Ganymede — ce qui explique
+         structurellement pourquoi aucun guide Ganymede nommé "Necronyx"
+         ne peut exister : les guides Ganymede sont organisés par
+         zone/donjon de progression, pas par nom de ressource.
+      7. **Piste "Gobanos" vérifiée dans nos données déjà extraites — fausse
+         piste, mais instructive.** `grep` sur tous les fichiers pilotes
+         existants trouve "Gobanos le forgeron" dans
+         `six-sur-six-step55.json` (route id=55, guide `[GP82]`, étape
+         Ganymede 38, coords `[0,0]`). Le texte confirme qu'on y accède
+         bien via "le Domaine des dieux" (étape 37 : "Entrez... dans le
+         Domaine des dieux", via Temple des Douze + statue de classe —
+         EXACTEMENT le mécanisme d'accès décrit par Breakflip pour
+         l'Inglorium). Donc le lieu et le PNJ existent réellement et sont
+         déjà traversés par notre route ailleurs. **Mais** la quête en
+         cours à ce moment-là dans `[GP82]` est "S'armer contre le destin"
+         (chaîne des Ciseaux du Destin), PAS "L'arme fatale" — lu
+         intégralement autour (étapes 32 à 43), aucune mention de "arme
+         fatale", "nécronyx", "sacrifice" ou dialogue "déesse/dieu". C'est
+         donc un cas de PNJ/lieu partagé entre deux chaînes de quêtes
+         différentes (même famille que Domaine Ancestral, Rituel de
+         Kabahal, etc. déjà documentés plus haut), pas une résolution de
+         la piste Necronyx.
+      **Conclusion et recommandation pour une session future** : la série
+      "Tours de la Fratrie"/"L'arme fatale" est très probablement une
+      courte quête annexe ("quête des dieux", liée au Temple de classe,
+      donc potentiellement différente pour chaque classe de personnage) que
+      Ganymede n'a jamais documentée, peut-être parce qu'elle n'est
+      prérequis d'aucun des ~90 guides principaux. Si cette étape doit un
+      jour être couverte dans l'app, il faudra soit écrire un fichier pilote
+      "à la main" à partir d'une source non-Ganymede (ex: Breakflip, avec
+      une attribution différente et en gardant à l'esprit que ce n'est pas
+      la convention habituelle du projet), soit accepter ce trou de contenu
+      comme limite documentée. **Ne pas créer `necronyx-step33.json` sans
+      une vraie source de contenu identifiée** — ce point reste donc
+      volontairement non généralisé.
 - [x] **Étape 45 généralisée** : "Quêtes Ravageurs" (route id=45, 3
       quêtes), guide `[GP71] Ravagés`,
       https://ganymede-app.com/guides/2022, auteur Ganymede — 25
