@@ -390,6 +390,61 @@
         "1 map en haut",
         "1 map à gauche"
       ]
+    },
+    {
+      "order": 33,
+      "ganymedeStepNumber": 67,
+      "coords": "[30,11]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à la Branche pérenne pour obtenir une \nBranche pérenne\n.\n\nUn combat réalisable à plusieurs peut se lancer.\n\nAstuce :\n\n- A la fin du combat, reparlez lui pour obtenir une \nBranche pérenne\n.\n\nEnsuite allez en [4,14]\n\nZaap du Bord de la Forêt Maléfique\n\n1 map en bas\n\n5 maps à droite",
+      "checklist": [
+        "Zaap du Bord de la Forêt Maléfique",
+        "1 map en bas",
+        "5 maps à droite"
+      ]
+    },
+    {
+      "order": 34,
+      "ganymedeStepNumber": 68,
+      "coords": "[4,14]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à la Branche pérenne pour obtenir une \nBranche pérenne\n.\n\nUn combat réalisable à plusieurs peut se lancer.\n\nAstuce :\n\n- A la fin du combat, reparlez lui pour obtenir une \nBranche pérenne\n.\n\nEnsuite allez en [-5,18]\n\nZaap du Bord de la Forêt Maléfique\n\n4 maps à gauche\n\n5 maps en bas",
+      "checklist": [
+        "Zaap du Bord de la Forêt Maléfique",
+        "4 maps à gauche",
+        "5 maps en bas"
+      ]
+    },
+    {
+      "order": 35,
+      "ganymedeStepNumber": 69,
+      "coords": "[-5,18]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à la Branche pérenne pour obtenir une \nBranche pérenne\n.\n\nUn combat réalisable à plusieurs peut se lancer.\n\nAstuce :\n\n- A la fin du combat, reparlez lui pour obtenir une \nBranche pérenne\n.\n\nEnsuite allez en [-53,-43]\n\nZaap de La Bourgade\n\nPaire de skis rustiques jetables\n\nTransporteur frigostien vers l'Île de Sakaï\n\n2 maps à droite\n\n2 maps en haut",
+      "checklist": [
+        "Zaap de La Bourgade",
+        "Paire de skis rustiques jetables",
+        "Transporteur frigostien vers l'Île de Sakaï",
+        "2 maps à droite",
+        "2 maps en haut"
+      ]
+    },
+    {
+      "order": 36,
+      "ganymedeStepNumber": 70,
+      "coords": "[-53,-43]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à la Branche pérenne pour obtenir une \nBranche pérenne\n.\n\nUn combat réalisable à plusieurs peut se lancer.\n\nAstuce :\n\n- A la fin du combat, reparlez lui pour obtenir une \nBranche pérenne\n.\n\nEnsuite allez en [-74,-66]\n\n2 maps en bas\n\n2 maps à gauche\n\nTransporteur frigostien vers la Forêt Pétrifié\n\n2 maps à droite",
+      "checklist": [
+        "2 maps en bas",
+        "2 maps à gauche",
+        "Transporteur frigostien vers la Forêt Pétrifié",
+        "2 maps à droite"
+      ]
     }
   ]
 }
