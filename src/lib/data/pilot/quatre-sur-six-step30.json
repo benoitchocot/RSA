@@ -673,6 +673,177 @@
       "sourceGuideIndex": 0,
       "text": "74\nÉtape 74 [-19,-23]\n\nMontez l'échelle.\n\nDescendez l'échelle du milieu.\n\nParlez à Girle Pylote.\n\nAllez 1 map à droite.\n\nEntrez dans le temple.\n\nCliquez sur le bassin d'eau au centre.\n\nParlez à Aguabrial pour finir la quête \nLe dragon des eaux\n.\n\nEnsuite allez en [-28,-26]\n\nRessortez\n\nZaap des Champs de Cania\n\n1 map à gauche\n\n10 maps en bas",
       "checklist": []
+    },
+    {
+      "order": 75,
+      "ganymedeStepNumber": 75,
+      "coords": "[-28,-26]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "75\nÉtape 75 [-28,-26]\n\nMontez les escaliers.\n\nAllez 1 map à droite.\n\nCliquez sur les rochers ci-dessous :\n\nEnsuite allez en [37,-19]\n\n1 map à gauche\n\nDescendez les escaliers\n\nZaap du Village d'Amakna\n\n2 maps en haut\n\n2 maps à gauche\n\nPlate-forme Huppermage",
+      "checklist": []
+    },
+    {
+      "order": 76,
+      "ganymedeStepNumber": 76,
+      "coords": "[37,-19]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "76\nÉtape 76 [37,-19]\n\nCliquez sur la plante ci-dessous :\n\nEnsuite allez en [-54,15]\n\nAstuce :\n\n- Depuis le Zaap du Village de la Canopée, mettez l'autopilote en [-55,15] puis 1 map à droite d'Otomaï.",
+      "checklist": []
+    },
+    {
+      "order": 77,
+      "ganymedeStepNumber": 77,
+      "coords": "[-54,15]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "77\nÉtape 77 [-54,15]\n\nCliquez sur la caisse cassé ci-dessous :\n\nEnsuite allez en [-11,-36]\n\nZaap de la Foire du Trool",
+      "checklist": []
+    },
+    {
+      "order": 78,
+      "ganymedeStepNumber": 78,
+      "coords": "[-11,-36]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "78\nÉtape 78 [-11,-36]\n\nAchetez à la Vendeuse de Tickets 2 \nTicket de la Foire du Trool\n.\n\nAstuce :\n\n- Vous aurez besoin du second \nTicket de la Foire du Trool\n à l'\nEtape 97.\n\nEnsuite allez en [-9,-40]\n\n4 maps en haut\n\n2 maps à droite",
+      "checklist": []
+    },
+    {
+      "order": 79,
+      "ganymedeStepNumber": 79,
+      "coords": "[-9,-40]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "79\nÉtape 79 [-9,-40]\n\nEntrez dans la tente.\n\nParlez à Yova Etna et suivez les lignes de dialogues suivantes :\n\nDonner un ticket pour obtenir des informations sur la localisation d'une creature.\n\nAerafal le dragon primordial des vents.\n\nEnsuite allez en [-10,-43]\n\nZaap du Lac de Cania\n\n7 maps à gauche\n\n1 map en haut",
+      "checklist": []
+    },
+    {
+      "order": 80,
+      "ganymedeStepNumber": 80,
+      "coords": "[-10,-43]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "80\nÉtape 80 [-10,-43]\n\nMontez 2 fois les escaliers.\n\nEntrez dans la maison.\n\nMontez 2 fois les escaliers.\n\nParlez au Courant ascendant.\n\nUne fois téléporté, parlez au Gardien des vents.\n\nEnsuite allez en [4,-3] en Incarnam.\n\nZaap de la Cité d'Astrub\n\n1 map en haut\n\n1 map à droite\n\nEntrez dans le Temple des Douze\n\nPortail",
+      "checklist": []
+    },
+    {
+      "order": 81,
+      "ganymedeStepNumber": 81,
+      "coords": "[4,-3]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "81\nÉtape 81 [4,-3]\n\nCliquez sur le Tonneau rouge.\n\nEnsuite allez en [-5,17]\n\nPortail vers Astrub\n\nZaap du Bord de la forêt maléfique\n\n4 maps à gauche\n\n4 maps en bas",
+      "checklist": []
+    },
+    {
+      "order": 82,
+      "ganymedeStepNumber": 82,
+      "coords": "[-5,17]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "82\nÉtape 82 [-5,17]\n\nMontez les escaliers.\n\nCliquez sur la plante ci-dessous :\n\nEnsuite allez en [-10,-43]\n\nRessortez\n\nZaap du Lac de Cania\n\n7 maps à gauche\n\n1 map en haut",
+      "checklist": []
+    },
+    {
+      "order": 83,
+      "ganymedeStepNumber": 83,
+      "coords": "[-10,-43]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "83\nÉtape 83 [-10,-43]\n\nMontez 2 fois les escaliers.\n\nEntrez dans la maison.\n\nMontez 2 fois les escaliers.\n\nParlez au Courant ascendant.\n\nUne fois téléporté, parlez au Gardien des vents pour lancer un combat seul.\n\nUne fois fini, reparlez lui.\n\nUne fois téléporté, parlez à Aerafal.\n\nEnsuite allez en [-19,-23]\n\nZaap des Routes Rocailleuses\n\n1 map à droite\n\n3 maps en haut",
+      "checklist": []
+    },
+    {
+      "order": 84,
+      "ganymedeStepNumber": 84,
+      "coords": "[-19,-23]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "84\nÉtape 84 [-19,-23]\n\nMontez à l'échelle.\n\nParlez à Mama Ayuto pour Dire que vous voulez capturer le feu du ciel.\n\nDescendez l'échelle du milieu.\n\nParlez à Violette.\n\nEnsuite allez en [-12,-29]\n\nRessortez\n\nZaap du Massif de Cania\n\n1 map en haut\n\n1 map à droite",
+      "checklist": []
+    },
+    {
+      "order": 85,
+      "ganymedeStepNumber": 85,
+      "coords": "[-12,-29]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "85\nÉtape 85 [-12,-29]\n\nParlez à Jennifer Hayeuse.\n\nEnsuite allez en [-12,-32]\n\n3 maps en haut",
+      "checklist": []
+    },
+    {
+      "order": 86,
+      "ganymedeStepNumber": 86,
+      "coords": "[-12,-32]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "86\nÉtape 86 [-12,-32]\n\nParlez à Albert Patate.\n\nAllez 1 map à gauche.\n\nCliquez sur la tombe ci-dessous :\n\nAllez 1 map à droite.\n\nCliquez sur la grande caisse.\n\nEnsuite allez en [-9,-22]\n\nZaap de la Plaine des Porkass\n\n1 map en bas\n\n4 maps à gauche",
+      "checklist": []
+    },
+    {
+      "order": 87,
+      "ganymedeStepNumber": 87,
+      "coords": "[-9,-22]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "87\nÉtape 87 [-9,-22]\n\nParlez à Nobir.\n\nParlez au Bwork pacifique.\n\nEnsuite allez en [-11,-19]\n\n3 maps en bas\n\n2 maps à gauche",
+      "checklist": []
+    },
+    {
+      "order": 88,
+      "ganymedeStepNumber": 88,
+      "coords": "[-11,-19]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "88\nÉtape 88 [-11,-19]\n\nParlez au Vieux chef Bwork pour Parler du petit désagrément de Nobir.\n\nEnsuite allez en [-8,-25]\n\nZaap de la Plaine des Porkass\n\n2 maps en haut\n\n3 maps à gauche",
+      "checklist": []
+    },
+    {
+      "order": 89,
+      "ganymedeStepNumber": 89,
+      "coords": "[-8,-25]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "89\nÉtape 89 [-8,-25]\n\nCliquez sur la plante rose.\n\nEnsuite allez en [-9,-22]\n\n3 maps en bas\n\n1 map à gauche",
+      "checklist": []
+    },
+    {
+      "order": 90,
+      "ganymedeStepNumber": 90,
+      "coords": "[-9,-22]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "90\nÉtape 90 [-9,-22]\n\nParlez à Nobir.\n\nEnsuite allez en [-15,-18]\n\nZaap des Routes Rocailleuses\n\n5 maps à droite\n\n2 maps en bas",
+      "checklist": []
+    },
+    {
+      "order": 91,
+      "ganymedeStepNumber": 91,
+      "coords": "[-15,-18]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "91\nÉtape 91 [-15,-18]\n\nParlez à l'Abraknyde ignifugé pour lancer un combat faisable à plusieurs.\n\nEnsuite allez en [-19,-23]\n\nZaap des Routes Rocailleuses\n\n1 map à droite\n\n3 maps en haut",
+      "checklist": []
+    },
+    {
+      "order": 92,
+      "ganymedeStepNumber": 92,
+      "coords": "[-19,-23]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "92\nÉtape 92 [-19,-23]\n\nMontez à l'échelle.\n\nDescendez l'échelle du milieu.\n\nParlez à Violette.\n\nUne fois téléporté, équipez le \nPatatonnerre\n.\n\n\nReparlez lui puis S'équiper du patatonnerre et affronter l'orage pour lancer un combat faisable à plusieurs.\n\nAstuce :\n\n- Gardez le \nPatatonnerre\n équipé pour le combat.\n\nEnsuite allez en [-10,-43]\n\nRessortez\n\nZaap du Lac de Cania\n\n7 maps à gauche\n\n1 map en haut",
+      "checklist": []
+    },
+    {
+      "order": 93,
+      "ganymedeStepNumber": 93,
+      "coords": "[-10,-43]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "93\nÉtape 93 [-10,-43]\n\nMontez 2 fois les escaliers.\n\nEntrez dans la maison.\n\nMontez 2 fois les escaliers.\n\nParlez au Courant ascendant.\n\nUne fois téléporté, parlez au Gardien des vents.\n\nUne fois téléporté, parlez à Aerafal pour finir la quête \nLe dragon des vents\n.\n\nEnsuite allez en [15,-31]\n\nZaap du Village de Pandala\n\nSortez\n\n2 maps à gauche\n\n2 maps en haut\n\n3 maps à gauche",
+      "checklist": []
     }
   ]
 }
