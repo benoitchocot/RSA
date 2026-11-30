@@ -490,6 +490,68 @@
         "4 maps à droite",
         "2 maps en bas"
       ]
+    },
+    {
+      "order": 41,
+      "ganymedeStepNumber": 75,
+      "coords": "[7,-19]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la Bibliothèque.\n\nMontez les escaliers.\n\nParlez à Aisling pour Lui demander si les registres de la cité font mention de l'alchimiste Yliaste.\n\nEnsuite allez en [-27,17]\n\nZaap de la Route des Roulottes\n\n5 maps en bas\n\n2 maps à gauche",
+      "checklist": [
+        "Zaap de la Route des Roulottes",
+        "5 maps en bas",
+        "2 maps à gauche"
+      ]
+    },
+    {
+      "order": 42,
+      "ganymedeStepNumber": 76,
+      "coords": "[-27,17]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans l'auberge.\n\nCliquez sur le carton au fond de la salle.\n\nEnsuite allez en [-18,33]\n\nZaap de Brâkmar\n\nZaapi vers l'Hôtel de vente des consommables\n\n4 maps à droite\n\n4 maps en haut",
+      "checklist": [
+        "Zaap de Brâkmar",
+        "Zaapi vers l'Hôtel de vente des consommables",
+        "4 maps à droite",
+        "4 maps en haut"
+      ]
+    },
+    {
+      "order": 43,
+      "ganymedeStepNumber": 77,
+      "coords": "[-18,33]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez au Spectre désabusé.\n\nEnsuite allez en [-9,33] dans la Caverne des Fungus :\n\nZaap de la Cité d'Astrub\n\n5 maps à gauche\n\nDiligence vers le Cimetière des Torturés\n\n1 map à gauche\n\n5 maps en haut\n\n2 maps à droite\n\n2 maps en bas\n\n1 map à gauche\n\n1 map en bas\n\n1 map à droite\n\n1 map en bas",
+      "checklist": [
+        "Zaap de la Cité d'Astrub",
+        "5 maps à gauche",
+        "Diligence vers le Cimetière des Torturés",
+        "1 map à gauche",
+        "5 maps en haut",
+        "2 maps à droite",
+        "2 maps en bas",
+        "1 map à gauche",
+        "1 map en bas",
+        "1 map à droite",
+        "1 map en bas"
+      ]
+    },
+    {
+      "order": 44,
+      "ganymedeStepNumber": 78,
+      "coords": "[-9,33]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à la Mycologue sombre.\n\nEnsuite allez en [-18,27]\n\nZaap de Brâkmar\n\nZaapi vers l'Hôtel de vente des consommables\n\n4 maps à droite\n\n10 maps en haut",
+      "checklist": [
+        "Zaap de Brâkmar",
+        "Zaapi vers l'Hôtel de vente des consommables",
+        "4 maps à droite",
+        "10 maps en haut"
+      ]
     }
   ]
 }
