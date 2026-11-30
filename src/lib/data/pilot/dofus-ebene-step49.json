@@ -445,6 +445,51 @@
         "Transporteur frigostien vers la Forêt Pétrifié",
         "2 maps à droite"
       ]
+    },
+    {
+      "order": 37,
+      "ganymedeStepNumber": 71,
+      "coords": "[-74,-66]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à la Branche pérenne pour obtenir une \nBranche pérenne\n.\n\nUn combat réalisable à plusieurs peut se lancer.\n\nAstuce :\n\n- A la fin du combat, reparlez lui pour obtenir une \nBranche pérenne\n.\n\nPrenez le Zaap du Village des Eleveurs et allez dans les Marécages nauséabonds en [-6,-3]",
+      "checklist": []
+    },
+    {
+      "order": 38,
+      "ganymedeStepNumber": 72,
+      "coords": "[-6,-3]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la maison.\n\nCliquez sur le Sac de terreau sous l'estrade.\n\nDouble cliquez sur le \nTerreau alchimique\n dans vos objets de quête.\n\nEnsuite allez en [-55,15]\n\nAstuce :\n\n- Depuis le Zaap du Village de la Canopée, mettez l'autopilote en [-55,15]",
+      "checklist": []
+    },
+    {
+      "order": 39,
+      "ganymedeStepNumber": 73,
+      "coords": "[-55,15]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la maison.\n\nParlez à Otomaï pour Lui demander s'il possède une pierre alchimique.\n\nEnsuite allez en [3,-21]\n\nZaap de la Cité d'Astrub\n\n1 map à gauche\n\n3 maps en haut\n\n1 map à gauche",
+      "checklist": [
+        "Zaap de la Cité d'Astrub",
+        "1 map à gauche",
+        "3 maps en haut",
+        "1 map à gauche"
+      ]
+    },
+    {
+      "order": 40,
+      "ganymedeStepNumber": 74,
+      "coords": "[3,-21]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans l'Atelier des alchimistes.\n\nParlez au Mage Ax pour Lui demander s'il a accompli le Grand Œuvre.\n\nEnsuite allez en [7,-19]\n\nRessortez\n\n4 maps à droite\n\n2 maps en bas",
+      "checklist": [
+        "Ressortez",
+        "4 maps à droite",
+        "2 maps en bas"
+      ]
     }
   ]
 }
