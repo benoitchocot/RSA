@@ -623,8 +623,23 @@ Décision : approche pilote avant généralisation.
       objet, sans aller jusqu'au bout) pour la quête "Gelé à pierre fendre"
       — ce n'est donc pas une contradiction, juste un niveau de profondeur
       différent dans le même donjon
+- [ ] **Route 35 en cours (pas terminée)** : Alignement Bonta, 81
+      micro-étapes écrites (Ganymede 605 à 685), **8 des 15 quêtes
+      couvertes** (L'ascension de Qu'Tan, Il ne faut pas se fier aux
+      apparences, On se calme, Tout est bien qui finit mal, Ça fait froid
+      dans le dos [donjon Mine de Sakaï fait], Cambriolage à durée
+      déterminée, C'est toujours dur le matin, Je panse donc j'essuie).
+      **Point de reprise exact : étape Ganymede 686**, qui vient de lancer
+      la quête "L'aube des morts-vivants" (9e quête). Restent : L'aube des
+      morts-vivants, Un chemin tout tracé, Enigma, À glacer le sang, À
+      l'ombre des murs, Fée d'hiver, puis le donjon Forgefroide de Missiz
+      Frizz (2e des 2 donjons attendus), puis s'arrêter devant le donjon
+      Ilyzaelle (note de route.json id=35) sans y entrer. Checklists
+      capturées pour la plupart des étapes de ce fichier (pas de `[]`
+      généralisé cette fois)
 - [ ] Généraliser aux ~9 guides restants (34/40 faits, Bonta id=3/7/12/24
-      terminés — reste id=35/47,
+      terminés, id=35 commencée (voir ci-dessus) — reste la fin de id=35
+      et id=47,
       Frigost id=4, Necronyx id=33, Pandala 3, Ivoire, et la fin de route
       57/58) — par vagues sérialisées, sur plusieurs sessions. Rester
       attentif aux chevauchements inter-guides (Damadrya, Demeure des
