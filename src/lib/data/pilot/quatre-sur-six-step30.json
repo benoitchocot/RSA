@@ -637,6 +637,33 @@
       "sourceGuideIndex": 0,
       "text": "70\nÉtape 70 [18,-60]\n\nParlez au Sourcier hagard pour lancer un combat faisable à plusieurs.\n\nUne fois fini, reparlez lui.\n\nMaintenant allez aux positions suivantes pour lancer des combats seul :\n\n[20,-61] : \nRib desséché\n\n[18,-61] : \nRib desséché\n\n[15,-64] : \nVieille Cactiflore\n\n[15,-65] : \nVieux Cactoblongo\n\n[14,-64] : \nVieux Cactana\n\nEnsuite allez aux positions suivantes pour cliquer sur une plante :\n\n[13,-58], [14,-58], [15,-58], [16,-58] et [17,-58].\n\nVérifiez que vous avez les ressources de quête suivantes :\n\n4 \nJus de vieux cacterre\n\n2 \nOs desséché par le soleil\n\n5 \nRose des sables de Saharach\n\nEnsuite allez en [18,-60]\n\n2 maps en haut\n\n1 map à droite",
       "checklist": []
+    },
+    {
+      "order": 71,
+      "ganymedeStepNumber": 71,
+      "coords": "[18,-60]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "71\nÉtape 71 [18,-60]\n\nParlez au Sourcier hagard.\n\nEquipez la \nBaguette de Sourcier\n.\n\nEnsuite allez en [15,-61]\n\n1 map en haut\n\n3 maps à gauche",
+      "checklist": []
+    },
+    {
+      "order": 72,
+      "ganymedeStepNumber": 72,
+      "coords": "[15,-61]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "72\nÉtape 72 [15,-61]\n\nCliquez sur le cactus à droite.\n\nEquipez la \nBaguette de Sourcier bénie\n.\n\nEnsuite allez en [14,-65]\n\n2 maps à gauche\n\n4 maps en haut\n\n1 map à droite",
+      "checklist": []
+    },
+    {
+      "order": 73,
+      "ganymedeStepNumber": 73,
+      "coords": "[14,-65]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "73\nÉtape 73 [14,-65]\n\nCliquez sur le Puit miroitant puis l'Examiner pour lancer un combat faisable à plusieurs.\n\nAstuce :\n\n- Pour les multicomptes, chaque personnage doit examiner le puit avant de lancer le combat.\n\nEnsuite allez en [-19,-23]\n\nZaap des Routes Rocailleuses\n\n1 map à droite\n\n3 maps en haut",
+      "checklist": []
     }
   ]
 }
