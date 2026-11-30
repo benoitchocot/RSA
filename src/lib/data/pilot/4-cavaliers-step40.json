@@ -1,0 +1,1179 @@
+{
+  "routeStepId": 40,
+  "sourceGuides": [
+    {
+      "name": "[GP73] MISERE",
+      "url": "https://ganymede-app.com/guides/2010",
+      "author": "Fladam"
+    },
+    {
+      "name": "[GP75] GUERRE",
+      "url": "https://ganymede-app.com/guides/2007",
+      "author": "Fladam"
+    },
+    {
+      "name": "[GP76] SERVITUDE",
+      "url": "https://ganymede-app.com/guides/2009",
+      "author": "Fladam"
+    },
+    {
+      "name": "[GP78] L'AVENIR DU FUTUR",
+      "url": "https://ganymede-app.com/guides/1914",
+      "author": "Fladam"
+    }
+  ],
+  "microSteps": [
+    {
+      "order": 1,
+      "ganymedeStepNumber": 1,
+      "coords": null,
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "1\nÉtape 1\n\nCe guide est lié au guide\n[GP78] L'AVENIR DU FUTUR : Etape 1.\n\nIl est nécessaire d'être à l'étape 22 de ce même guide.\n\nIl permet d'obtenir le succès : Jugement dernier.\n\nIl est nécessaire d'avoir un métier au niveau 180.\n\nRespectez les guides prérequis du guide\n[GP78] L'AVENIR DU FUTUR : Etape 1 pour éviter tout soucis.",
+      "checklist": []
+    },
+    {
+      "order": 2,
+      "ganymedeStepNumber": 2,
+      "coords": null,
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "2\nÉtape 2\n\nPrévoyez les ressources suivantes :\n\nLe vent se lève\n :\n\n16\nPlanche de Salut\n\n16\nPlanche de Gravure\n\n16\nPlanche de Surf\n\n16\nPlanche de Toilette\n\nAvis de tempête\n :\n\n1\nCorde d'escalade\n\nEnsuite allez en [3,1] dans la zone Désert de Misère.",
+      "checklist": []
+    },
+    {
+      "order": 3,
+      "ganymedeStepNumber": 3,
+      "coords": "[3,1]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "3\nÉtape 3 [3,1]\n\nMISERE\n\nParlez au Gardien de l’Oasis pour lancer la quête\nLe vent se lève\n.\n\nEnsuite allez en [3,2]\n\n1 map en bas",
+      "checklist": []
+    },
+    {
+      "order": 4,
+      "ganymedeStepNumber": 4,
+      "coords": "[3,2]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "4\nÉtape 4 [3,2]\n\nMISERE\n\nParlez à Bascova Silemphra pour Lui poser des questions à propos de l’insigne des Collecteurs d’impôts.\n\nEnsuite allez en [2,3]\n\n1 map en bas\n\n1 map à gauche",
+      "checklist": []
+    },
+    {
+      "order": 5,
+      "ganymedeStepNumber": 5,
+      "coords": "[2,3]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "5\nÉtape 5 [2,3]\n\nMISERE\n\nParlez à Lame Pysca pour Le saluer et le questionner à propos de l’oasis.\n\nEnsuite allez en [4,3]\n\n2 maps à droite",
+      "checklist": []
+    },
+    {
+      "order": 6,
+      "ganymedeStepNumber": 6,
+      "coords": "[4,3]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "6\nÉtape 6 [4,3]\n\nMISERE\n\nParlez à Lavra Jamahder pour Demander ce qu’est un Collecteur d’impôts.\n\nEnsuite allez en [3,3]\n\n1 map à gauche",
+      "checklist": []
+    },
+    {
+      "order": 7,
+      "ganymedeStepNumber": 7,
+      "coords": "[3,3]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "7\nÉtape 7 [3,3]\n\nMISERE\n\nParlez au Conseiller de Laroka.\n\nParlez au Corbemisère.\n\nReparlez au Conseiller de Laroka.\n\nAstuces :\n\n- A partir de maintenant et ce jusqu'à l'\nEtape 32 vous avez une chance d'être agressé à chaque map.\n\n- Pour les multicomptes, mariez vos persos pour éviter le maximum d'aggressions.\n\n- Utilisez 2 personnages mariés pour limiter les déplacements sur l'un.\n\n- Retenez le numéro de l'étape, pour vous aider lors des combats seul plus tard.\n\n- Pousser ou faire des DO POU au\nVent Kissabah\n le rend invulnérable pendant 1 tour.\n\n- A sa mort, vous êtes repoussé de 6 cases.\n\n- Il invoque 3\nChoune\n qui vous téléporte par rapport à eux et explose au CAC.\n\n- Il est plus facile de jouer à distance.\n\nEnsuite allez en [0,-1]\n\n2 maps en haut\n\n3 maps à gauche\n\n2 maps en haut",
+      "checklist": []
+    },
+    {
+      "order": 8,
+      "ganymedeStepNumber": 8,
+      "coords": "[0,-1]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "8\nÉtape 8 [0,-1]\n\nMISERE\n\nParlez à Reg Chanamo.\n\nVérifiez que vous avez les ressources suivantes :\n\n16\nPlanche de Surf\n\n16\nPlanche de Toilette\n\n16\nPlanche de Gravure\n\n16\nPlanche de Salut\n\nFabriquez 4\nPlanche hatoufer\n avec le métier bûcheron 100.\n\nEnsuite allez en [-1,3] dans la zone Désert de Misère.\n\nZaap de l'Arche de Vili\n\nZaap pour Voyager dans le temps\n\n1 map à droite\n\nEscaliers\n\n1 map en haut\n\nPortail vers le Désert de Misère\n\n1 map en bas\n\n1 map à gauche",
+      "checklist": []
+    },
+    {
+      "order": 9,
+      "ganymedeStepNumber": 9,
+      "coords": "[-1,3]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "9\nÉtape 9 [-1,3]\n\nMISERE\n\nCliquez sur les ruines en pierre en haut.\n\nEnsuite allez en [0,1]\n\n1 map en haut\n\n1 map à droite\n\n1 map en haut",
+      "checklist": []
+    },
+    {
+      "order": 10,
+      "ganymedeStepNumber": 10,
+      "coords": "[0,1]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "10\nÉtape 10 [0,1]\n\nMISERE\n\nCliquez sur le palmier.\n\nEnsuite allez en [0,-1]\n\n2 maps en haut",
+      "checklist": []
+    },
+    {
+      "order": 11,
+      "ganymedeStepNumber": 11,
+      "coords": "[0,-1]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "11\nÉtape 11 [0,-1]\n\nMISERE\n\nParlez à Reg Chanamo pour Donner les derniers éléments nécessaires à l’élaboration de l’explosif.\n\nCliquez sur le Rocher pour l'Examiner.\n\nPlacez vous comme ci-dessous :\n\nParlez à Reg Chanamo.\n\nEntrez dans la grotte et passez à l'étape suivante.",
+      "checklist": []
+    },
+    {
+      "order": 12,
+      "ganymedeStepNumber": 12,
+      "coords": "[0,-1]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "12\nÉtape 12 [0,-1]\n\nMISERE\n\nParlez à Reg Chanamo pour lancer un combat seul.\n\nAstuces :\n\n- Vous êtes accompagné de\nReg Chanamo\n.\n\n- Le\nGros Troolgrodyte\n tape jusqu'à 2 PO maximum tout en vous repoussant et retirant des RE POU.\n\n- S'il vous tape pas durant un tour alors il gagne 400 Puissance, 2 PM et 150 DO POU le tour prochain.\n\nUne fois fini, reparlez lui.\n\nCliquez sur les objets ci-dessous :\n\nDouble cliquez sur les objets suivants :\n\nPetit poème\n\nInventaire\n\nJournal de Siv Striknos\n\nParlez à Reg Chanamo pour obtenir\nReg Chanamo\n en personnage suiveur.\n\nAstuce :\n\n- Si vous perdez\nReg Chanamo\n lors d'une agression, revenez le prendre ici.\n\nEnsuite allez en [3,3]\n\nRessortez\n\n3 maps en bas\n\n3 maps à droite\n\n1 map en bas",
+      "checklist": []
+    },
+    {
+      "order": 13,
+      "ganymedeStepNumber": 13,
+      "coords": "[3,3]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "13\nÉtape 13 [3,3]\n\nMISERE\n\nParlez au Conseiller de Laroka.\n\nAstuces :\n\n- Pour éviter les agressions, sortez de la zone avec une\nPotion de Rappel\n ou en abandonnant un combat.\n\n- Revenez dans la zone et allez 1 map en bas.\n\n- Sinon suivez le chemin plus bas.\n\nEnsuite allez en [0,3]\n\n1 map en haut\n\n3 map à gauche\n\n1 map en bas",
+      "checklist": []
+    },
+    {
+      "order": 14,
+      "ganymedeStepNumber": 14,
+      "coords": "[0,3]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "14\nÉtape 14 [0,3]\n\nMISERE\n\nParlez à Shi Oro pour lancer un combat seul.\n\nAstuces :\n\n- Le but du combat est de taper la\nSource du Vent Kissabah\n au CAC.\n\n- Elle gagne des résistances distances quand vous la tapez mais a -50% résistance au CAC.\n\n- Plus vous vous rapprocher et plus les glyphes vous retire de PM et PO.\n\n- Elle peut invoquer des\nVent Kissabah\n et des\nChoune\n. (voir\nEtape 7)\n\n- Ignorez les invocations.\n\n- Prenez vos sorts de boost PM et téléportation.\n\n- Equipez un\nDofus Ivoire\n,\nDorigami\n et\nDokoko\n.\n\n- Prenez une map avec un placement CAC.\n\nEnsuite allez en [0,0]\n\n3 maps en haut",
+      "checklist": []
+    },
+    {
+      "order": 15,
+      "ganymedeStepNumber": 15,
+      "coords": "[0,0]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "15\nÉtape 15 [0,0]\n\nMISERE\n\nParlez à Shi Oro pour lancer un combat seul.\n\nAstuces :\n\n- Il s'agit du même combat que l'étape précédente.\n\nEnsuite allez en [2,0]\n\n2 maps à droite",
+      "checklist": []
+    },
+    {
+      "order": 16,
+      "ganymedeStepNumber": 16,
+      "coords": "[2,0]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "16\nÉtape 16 [2,0]\n\nMISERE\n\nParlez à Shi Oro pour lancer un combat seul.\n\nAstuces :\n\n- Il s'agit du même combat que l'\nEtape 14.\n\nUne fois fini, parlez à Mazaithe.\n\nParlez à Shi Oro.\n\nEnsuite allez en [3,3]\n\n1 map en bas\n\n1 map à droite\n\n2 maps en bas",
+      "checklist": []
+    },
+    {
+      "order": 17,
+      "ganymedeStepNumber": 17,
+      "coords": "[3,3]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "17\nÉtape 17 [3,3]\n\nMISERE\n\nParlez au Conseiller de Laroka pour finir la quête\nLe vent se lève\n.\n\nContinuez de lui parler pour lancer la quête\nTournent les vents\n.\n\nEnsuite allez en [3,1]\n\n2 maps en haut",
+      "checklist": []
+    },
+    {
+      "order": 18,
+      "ganymedeStepNumber": 18,
+      "coords": "[3,1]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "18\nÉtape 18 [3,1]\n\nMISERE\n\nParlez au Gardien de l’Oasis.\n\nTuez 5 fois les monstres suivants :\n\n5\nDawaj\n\n5\nDésosseur\n\n5\nKrèvladal\n\n5\nSkentu\n\nAstuce :\n\n- Vous pouvez faire les 4 salles du donjon\nSentence de la Balance\n.\n\nUne fois fini, retournez en [3,1]",
+      "checklist": []
+    },
+    {
+      "order": 19,
+      "ganymedeStepNumber": 19,
+      "coords": "[3,1]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "19\nÉtape 19 [3,1]\n\nMISERE\n\nParlez au Gardien de l’Oasis.\n\nAllez aux positions suivantes pour récupérer 5\nCorde solide\n :\n\n[2,1] : cliquez sur les débris en bas à droite.\n\n[2,0] : cliquez sur la barrière en haut.\n\n[1,1] : cliquez sur le poteau.\n\n[0,1] : cliquez sur la tente cassée.\n\n[-1,0] : cliquez sur l'ombrelle.\n\nEnsuite allez en [3,1]\n\n1 map à droite\n\n1 map en bas\n\n3 maps à droite",
+      "checklist": []
+    },
+    {
+      "order": 20,
+      "ganymedeStepNumber": 20,
+      "coords": "[3,1]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "20\nÉtape 20 [3,1]\n\nMISERE\n\nParlez au Gardien de l’Oasis.\n\nDouble cliquez sur la\nListe des Impôts à prélever\n dans vos objets de quête.\n\nEnsuite allez en [3,2]\n\n1 map en bas",
+      "checklist": []
+    },
+    {
+      "order": 21,
+      "ganymedeStepNumber": 21,
+      "coords": "[3,2]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "21\nÉtape 21 [3,2]\n\nMISERE\n\nParlez à Bascova Silemphra pour Lui dire qu’elle figure parmi les personnes ayant un impôt à reverser.\n\nEnsuite allez en [4,2]\n\n1 map à droite",
+      "checklist": []
+    },
+    {
+      "order": 22,
+      "ganymedeStepNumber": 22,
+      "coords": "[4,2]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "22\nÉtape 22 [4,2]\n\nMISERE\n\nParlez à Koriolys.\n\nFaites les tâches suivantes :\n\nEn [2,2] : cliquez sur le crâne de dragon.\n\nEn [1,2] : cliquez sur le petit crâne.\n\nEn [-1,3] : cliquez sur les côtes humaines.\n\nTuez 5\nKrèvladal\n pour obtenir 5\nBesace de nourriture\n.\n\nAstuces :\n\n- Il vous faut 6\nPoudre d'os\n au total.\n\n- Chaque ossement vous donne 1\nPoudre d'os\n et à un temps de réapparition de 5 minutes.\n\n- Profitez en pour tuer les\nKrèvladal\n en attendant.\n\nUne fois fini, retournez en [3,2]",
+      "checklist": []
+    },
+    {
+      "order": 23,
+      "ganymedeStepNumber": 23,
+      "coords": "[3,2]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "23\nÉtape 23 [3,2]\n\nMISERE\n\nParlez à Bascova Silemphra pour Lui tendre les besaces de nourriture...\n\nEnsuite allez en [4,2]\n\n1 map à droite",
+      "checklist": []
+    },
+    {
+      "order": 24,
+      "ganymedeStepNumber": 24,
+      "coords": "[4,2]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "24\nÉtape 24 [4,2]\n\nMISERE\n\nParlez à Koriolys.\n\nEnsuite allez en [2,3]\n\n1 map à gauche\n\n1 map en bas\n\n1 map à gauche",
+      "checklist": []
+    },
+    {
+      "order": 25,
+      "ganymedeStepNumber": 25,
+      "coords": "[2,3]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "25\nÉtape 25 [2,3]\n\nMISERE\n\nParlez à Lame Pysca pour Lui demander les étoffes rapiécées en guise d’impôt à payer.\n\nCliquez sur la caisse cassée à gauche.\n\nCliquez sur les déchets en haut pour fabriquer 3\nÉtoffe rapiécée\n.\n\nAstuce :\n\n- Il est nécessaire d'avoir un métier de récolte, craft ou FM au niveau 180.\n\nEnsuite allez en [4,3]\n\n2 maps à droite",
+      "checklist": []
+    },
+    {
+      "order": 26,
+      "ganymedeStepNumber": 26,
+      "coords": "[4,3]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "26\nÉtape 26 [4,3]\n\nMISERE\n\nParlez à Lavra Jamahder pour Lui demander l’eau réclamée dans le cadre de la collecte d’impôts.\n\nParlez à Tofétéo pour Tenter d’assommer le volatile pour lancer un combat seul.\n\nAstuce :\n\n- Il bond et tape fort à 5 PO maximum.\n\nUne fois fini, parlez à Lavra Jamahder pour Lui dire que vous avez récupéré...\n\nEnsuite allez en [3,1]\n\n1 map à gauche\n\n2 maps en haut",
+      "checklist": []
+    },
+    {
+      "order": 27,
+      "ganymedeStepNumber": 27,
+      "coords": "[3,1]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "27\nÉtape 27 [3,1]\n\nMISERE\n\nParlez au Gardien de l’Oasis.\n\nEnsuite allez en [4,1]\n\n1 map à droite",
+      "checklist": []
+    },
+    {
+      "order": 28,
+      "ganymedeStepNumber": 28,
+      "coords": "[4,1]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "28\nÉtape 28 [4,1]\n\nMISERE\n\nParlez à Mazaithe.\n\nUne fois téléporté, parlez à la Source du Vent Kissabah pour lancer un combat seul.\n\nAstuces :\n\n- Le but du combat est de taper la\nSource du Vent Kissabah\n au CAC.\n\n- Elle gagne des résistances distances quand vous la tapez mais a -50% résistance au CAC.\n\n- Plus vous vous rapprocher et plus les glyphes vous retire de PM et PO.\n\n- Elle peut invoquer des\nVent Kissabah\n et des\nChoune\n. (voir\nEtape 7)\n\n- Ignorez les invocations.\n\n- Prenez vos sorts de boost PM et téléportation.\n\n- Equipez un\nDofus Ivoire\n,\nDorigami\n et\nDokoko\n.\n\n- Prenez une map avec un placement CAC.\n\nUne fois fini, parlez à Mazaithe.\n\nEnsuite allez en [3,3]\n\n1 map à gauche\n\n2 maps en bas",
+      "checklist": []
+    },
+    {
+      "order": 29,
+      "ganymedeStepNumber": 29,
+      "coords": "[3,3]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "29\nÉtape 29 [3,3]\n\nMISERE\n\nParlez au Conseiller de Laroka.\n\nEnsuite allez en [3,4]\n\n1 map en bas",
+      "checklist": []
+    },
+    {
+      "order": 30,
+      "ganymedeStepNumber": 30,
+      "coords": "[3,4]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "30\nÉtape 30 [3,4]\n\nMISERE\n\nParlez à Cozaithe.\n\nEnsuite allez en [3,1]\n\n3 maps en haut",
+      "checklist": []
+    },
+    {
+      "order": 31,
+      "ganymedeStepNumber": 31,
+      "coords": "[3,1]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "31\nÉtape 31 [3,1]\n\nMISERE\n\nParlez au Gardien de l’Oasis.\n\nEnsuite allez en [3,0]\n\n1 map en haut",
+      "checklist": []
+    },
+    {
+      "order": 32,
+      "ganymedeStepNumber": 32,
+      "coords": "[3,0]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "32\nÉtape 32 [3,0]\n\nMISERE\n\nParlez à Mazaithe et Se tenir prêt pour l’attaque de l’escorte pour lancer un combat faisable à plusieurs.\n\nAstuces :\n\n- Il est conseillé de faire le combat à plusieurs.\n\n- L'\nEscorte Skentu\n vole 200 intelligence et 2 PO cumulable et infini entre 3 et 8 PO.\n\nUne fois fini, reparlez lui pour finir la quête\nTournent les vents\n.\n\nAstuce :\n\n- Dorénavant vous ne vous ferez plus agresser.\n\nContinuez de lui parler pour lancer la quête\nAvis de tempête\n.\n\nVérifiez que vous avez une\nCorde d'escalade\n.\n\nEnsuite allez en [2,0]\n\n1 map à gauche",
+      "checklist": []
+    },
+    {
+      "order": 33,
+      "ganymedeStepNumber": 33,
+      "coords": "[2,0]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "33\nÉtape 33 [2,0]\n\nMISERE\n\nCliquez sur les planches ci-dessous :\n\nParlez à Mazaithe.\n\nReparlez lui pour obtenir\nMazaithe\n en personnage suiveur.\n\nEnsuite allez en [3,4]\n\n1 map à droite\n\n4 maps en bas",
+      "checklist": []
+    },
+    {
+      "order": 34,
+      "ganymedeStepNumber": 34,
+      "coords": "[3,4]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "34\nÉtape 34 [3,4]\n\nMISERE\n\nParlez à Mazaithe.\n\nCliquez sur les débris sous la tente verte.\n\nDouble cliquez sur la\nLettre de convocation\n.\n\nParlez à Mazaithe.\n\nEnsuite allez en [1,0]\n\n3 maps en haut\n\n2 maps à gauche\n\n1 map en haut",
+      "checklist": []
+    },
+    {
+      "order": 35,
+      "ganymedeStepNumber": 35,
+      "coords": "[1,0]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "35\nÉtape 35 [1,0]\n\nMISERE\n\nEffectuez le donjon\nSentence de la Balance\n.\n\nAttention ne sortez pas à la fin !\n\nParlez à Misère pour Expliquer votre lien avec Mazaithe et Cozaithe.\n\nEnsuite allez en [3,4]\n\n1 map à gauche\n\n4 maps en bas",
+      "checklist": []
+    },
+    {
+      "order": 36,
+      "ganymedeStepNumber": 36,
+      "coords": "[3,4]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "36\nÉtape 36 [3,4]\n\nMISERE\n\nParlez à Mazaithe pour Raconter votre rencontre avec Misère...\n\nEnsuite allez en [3,0]\n\n4 maps en haut",
+      "checklist": []
+    },
+    {
+      "order": 37,
+      "ganymedeStepNumber": 37,
+      "coords": "[3,0]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "37\nÉtape 37 [3,0]\n\nMISERE\n\nParlez au Collecteur d’impôts anonyme.\n\nEnsuite allez en [4,1]\n\n1 map en bas\n\n1 map à droite",
+      "checklist": []
+    },
+    {
+      "order": 38,
+      "ganymedeStepNumber": 38,
+      "coords": "[4,1]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "38\nÉtape 38 [4,1]\n\nMISERE\n\nParlez au Collecteur d’impôts aguerri.\n\nEnsuite allez en [-1,0]\n\n4 maps à gauche\n\n1 map en haut\n\n1 map à gauche",
+      "checklist": []
+    },
+    {
+      "order": 39,
+      "ganymedeStepNumber": 39,
+      "coords": "[-1,0]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "39\nÉtape 39 [-1,0]\n\nMISERE\n\nCliquez sur l’épave de bateau.\n\nParlez à Siv Striknos.\n\nEnsuite allez en [3,3]\n\n1 map à droite\n\n1 map en bas\n\n3 maps à droite\n\n2 maps en bas",
+      "checklist": []
+    },
+    {
+      "order": 40,
+      "ganymedeStepNumber": 40,
+      "coords": "[3,3]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "40\nÉtape 40 [3,3]\n\nMISERE\n\nParlez au Conseiller de Laroka.\n\nEnsuite allez en [-1,0]\n\n2 maps en haut\n\n3 maps à gauche\n\n1 map en haut\n\n1 map à gauche",
+      "checklist": []
+    },
+    {
+      "order": 41,
+      "ganymedeStepNumber": 41,
+      "coords": "[-1,0]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "41\nÉtape 41 [-1,0]\n\nMISERE\n\nParlez à Siv Striknos.\n\nEnsuite allez en [4,0]\n\n1 map à droite\n\n1 map en bas\n\n4 maps à droite\n\n1 map en haut",
+      "checklist": []
+    },
+    {
+      "order": 42,
+      "ganymedeStepNumber": 42,
+      "coords": "[4,0]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "42\nÉtape 42 [4,0]\n\nMISERE\n\nParlez au Gardien de la Sentence pour Dire que vous êtes attendu par Misère...\n\nParlez à Misère pour Annoncer votre retour puis Tenter de vous justifier en vain pour lancer un combat de 3 vagues faisable à plusieurs.\n\nAstuces :\n\n- Plus vous êtes nombreux dans le combat plus les monstres ont d'HP.\n\n- Il est conseillé de faire le combat seul sauf si vous n'avez pas de dégats de zone/soin/vol de vie.\n\n- Priorisez les monstres les uns après les autres.\n\nUne fois fini, reparlez lui pour Dire abruptement que la voleuse est déjà morte...\n\nEnsuite allez en [3,4]\n\n1 map à droite\n\n1 map en bas\n\n1 map à droite\n\n3 maps en bas",
+      "checklist": []
+    },
+    {
+      "order": 43,
+      "ganymedeStepNumber": 43,
+      "coords": "[3,4]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "43\nÉtape 43 [3,4]\n\nMISERE\n\nParlez à Mazaithe pour finir la quête\nAvis de tempête\n.\n\nVous obtenez la\nVolonté de Misère\n.\n\nSi vous n'avez pas fait les autres cavaliers vous trouverez les guides ci-dessous :\n\n[GP74] CORRUPTION\n\n[GP75] GUERRE\n\n[GP76] SERVITUDE\n\nSinon vous si vous avez terminé, vous pouvez reprendre le guide\n[GP78] L'AVENIR DU FUTUR : Etape 22.",
+      "checklist": []
+    },
+    {
+      "order": 44,
+      "ganymedeStepNumber": 1,
+      "coords": null,
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "1\nÉtape 1\n\nCe guide est lié au guide\n[GP78] L'AVENIR DU FUTUR : Etape 1.\n\nIl est nécessaire d'être à l'étape 22 de ce même guide.\n\nIl permet d'obtenir le succès : La guerre éternelle.\n\nVous avez besoin d'avoir le métier mineur 40.\n\nRespectez les guides prérequis du guide\n[GP78] L'AVENIR DU FUTUR : Etape 1 pour éviter tout soucis.",
+      "checklist": []
+    },
+    {
+      "order": 45,
+      "ganymedeStepNumber": 2,
+      "coords": null,
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "2\nÉtape 2\n\nPrévoyez les ressources suivantes :\n\nLe jour le plus long\n :\n\n5\nArdonite\n\n1\nDiamant\n\n2\nEclat temporel\n\n500\nPépite\n\nAu-delà de la gloire\n :\n\n5\nHuile de Frostiz\n\n50\nChanvre\n\n10\nLanière en cuir de Gliglitch\n\nVoyage au bout de l'Externam\n :\n\n20\nPotion d'altération\n\n20\nArtefact Pandawushu\n\n100\nPépite\n\n100\nÉklâme suprême\n\n3\nGalet Solaire\n\n1\nGalet brasillant\n\nEnsuite allez en [0,0] dans la zone Blessures de Guerre.",
+      "checklist": []
+    },
+    {
+      "order": 46,
+      "ganymedeStepNumber": 3,
+      "coords": "[0,0]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "3\nÉtape 3 [0,0]\n\nGUERRE\n\nCliquez sur la Tombe Sanguinolente et Décider d'en savoir plus... pour lancer la quête\nLe jour le plus long\n.\n\nEnsuite allez en [3,-1]\n\n3 maps à droite\n\n1 map en haut",
+      "checklist": []
+    },
+    {
+      "order": 47,
+      "ganymedeStepNumber": 4,
+      "coords": "[3,-1]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "4\nÉtape 4 [3,-1]\n\nGUERRE\n\nEn arrivant sur la map, la quête\nLe jour le plus long\n se met à jour.\n\nEnsuite allez en [2,-2]\n\n1 map à gauche\n\n1 map en haut",
+      "checklist": []
+    },
+    {
+      "order": 48,
+      "ganymedeStepNumber": 5,
+      "coords": "[2,-2]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "5\nÉtape 5 [2,-2]\n\nGUERRE\n\nParlez à Filco Norse pour S’approcher pour l’aider à se dégager.\n\nReparlez lui pour lancer un combat faisable à plusieurs.\n\nUne fois fini, reparlez lui pour Accepter de chercher sa fiancée.\n\nEnsuite allez en [3,1]\n\n3 maps en bas\n\n1 map à droite",
+      "checklist": []
+    },
+    {
+      "order": 49,
+      "ganymedeStepNumber": 6,
+      "coords": "[3,1]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "6\nÉtape 6 [3,1]\n\nGUERRE\n\nCliquez sur le squelette en haut à gauche.\n\nEnsuite allez en [2,-2]\n\n3 maps en haut\n\n1 map à gauche",
+      "checklist": []
+    },
+    {
+      "order": 50,
+      "ganymedeStepNumber": 7,
+      "coords": "[2,-2]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "7\nÉtape 7 [2,-2]\n\nGUERRE\n\nEntrez dans la cave ci-dessous :\n\nParlez à Filco Norse pour Donner l’Alliance Ternie à Filco Norse.\n\nEnsuite allez en [4,-3]\n\nRessortez\n\n2 maps à droite\n\n1 map en haut\n\n1 map à droite\n\n1 map en bas\n\nEscaliers",
+      "checklist": []
+    },
+    {
+      "order": 51,
+      "ganymedeStepNumber": 8,
+      "coords": "[4,-3]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "8\nÉtape 8 [4,-3]\n\nGUERRE\n\nParlez au Cadavre de Denn Kratz pour Remarquer un papier proche de l’échafaud.\n\nEnsuite allez en [15,-20] dans l'Eliocalypse.\n\n1 map en bas\n\n1 map en haut\n\n1 map à gauche\n\n3 maps en bas\n\n4 maps à gauche\n\nPortail\n\n1 map à gauche",
+      "checklist": []
+    },
+    {
+      "order": 52,
+      "ganymedeStepNumber": 9,
+      "coords": "[15,-20]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "9\nÉtape 9 [15,-20]\n\nGUERRE\n\nParlez à Martalo pour Demander son avis sur les évènement étranges de la dimension Guerre.\n\nVérifiez que vous avez les ressources suivantes pour l'\nEtape 11 :\n\n5\nArdonite\n\n1\nDiamant\n\n2\nEclat temporel\n\n500\nPépite\n\nEnsuite allez en [1,6] dans la dimension Xélorium.\n\nPortail vers la dimension Xélorium\n\n1 map en bas",
+      "checklist": []
+    },
+    {
+      "order": 53,
+      "ganymedeStepNumber": 10,
+      "coords": "[1,6]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "10\nÉtape 10 [1,6]\n\nGUERRE\n\nEntrez dans l'Avant-poste des Voyageurs.\n\nPrenez le passage à gauche.\n\nParlez au Doc Emiette Borgne pour Demander au Doc s’il peut vous aider... puis Le remercier et partir apporter...\n\nEnsuite allez en [-22,-24]\n\nRessortez\n\n1 map en haut\n\nPortail pour Quitter la dimension",
+      "checklist": []
+    },
+    {
+      "order": 54,
+      "ganymedeStepNumber": 11,
+      "coords": "[-22,-24]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "11\nÉtape 11 [-22,-24]\n\nGUERRE\n\nPrenez le téléporteur vers la Salle du Générateur.\n\nParlez au Major Qiu pour Apporter les objets nécessaires à la fabrication du prisme temporel.\n\nEnsuite allez en [3,1] dans la zone Blessures de Guerre.\n\nZaap de l'Arche de Vili\n\nZaap pour Voyager dans le temps\n\n1 map à droite\n\nEscaliers\n\n1 map en haut\n\nPortail vers les Blessures de guerre\n\n3 maps à droite\n\n1 map en bas",
+      "checklist": []
+    },
+    {
+      "order": 55,
+      "ganymedeStepNumber": 12,
+      "coords": "[3,1]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "12\nÉtape 12 [3,1]\n\nGUERRE\n\nDouble cliquez sur le\nPrisme Temporel\n.\n\nExaminer la Faille d'anomalie temporelle pour S’engouffrer dans l’anomalie.\n\nParlez à Grita Hamson et S’interposer entre le monstre et elle pour lancer un combat seul.\n\nAstuce :\n\n- Les\nRavalame éclaireur\n frappent très fort à PO infini s'ils n'ont pas de ligne de vue sur vous.\n\nUne fois fini, reparlez lui.\n\nCliquez sur le Passage instable.\n\nEnsuite allez en [2,0]\n\n1 map en haut\n\n1 map à gauche",
+      "checklist": []
+    },
+    {
+      "order": 56,
+      "ganymedeStepNumber": 13,
+      "coords": "[2,0]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "13\nÉtape 13 [2,0]\n\nGUERRE\n\nDouble cliquez sur le\nPrisme Temporel\n.\n\nExaminer la Faille d'anomalie temporelle pour S’engouffrer dans l’anomalie.\n\nParlez à Denn Kratz pour Annoncer à Denn que... pour lancer un combat seul.\n\nAstuces :\n\n- Vous êtes accompagné de\nDenn Kratz\n qui peut mourir.\n\n-\nGragamemnon\n peut retirer 100 PM et tape très fort au CAC.\n\n-\nZénoubie\n peut vous téléporté symétriquement à lui à 8 PO.\n\nUne fois fini, reparlez lui et Combattre Fléaunidas pour lancer un combat seul.\n\nAstuces :\n\n- Vous êtes accompagné de\nDenn Kratz\n qui peut mourir.\n\n-\nFléaunidas\n tape très fort en mêlée et fort de loin.\n\nUne fois fini, reparlez lui pour Lui demander s’il tient le coup.\n\nCliquez sur le Passage instable.\n\n\nEnsuite allez en [4,-3]\n\n2 maps en haut\n\n2 maps à droite\n\n1 map en haut\n\n1 map à droite\n\n1 map en bas\n\nEscaliers",
+      "checklist": []
+    },
+    {
+      "order": 57,
+      "ganymedeStepNumber": 14,
+      "coords": "[4,-3]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "14\nÉtape 14 [4,-3]\n\nGUERRE\n\nParlez à Guerre pour Accepter son défi.\n\nEffectuez le donjon\nTrône de Sang\n.\n\nAttention ne sortez pas à la fin !\n\nParlez à Guerre et Décliner la proposition en comprenant qu’elle est immortelle pour finir la quête\nLe jour le plus long\n.\n\nReparlez lui et Proposer de lui ramener un guerrier... pour lancer la quête\nAu-delà de la gloire\n.\n\nEnsuite allez en [1,3] dans le Monde des Douze.\n\nRessortez\n\n1 map en bas\n\n1 map en haut\n\n1 map à gauche\n\n3 maps en bas\n\n4 maps à gauche\n\nPortail\n\n1 map à gauche\n\nEscaliers\n\n1 map en bas\n\nZaap du sanctuaire\n\nZaap du Village d'Amakna\n\n3 maps à droite\n\n3 maps en bas",
+      "checklist": []
+    },
+    {
+      "order": 58,
+      "ganymedeStepNumber": 15,
+      "coords": "[1,3]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "15\nÉtape 15 [1,3]\n\nGUERRE\n\nEntrez dans le Temple Iop.\n\nParlez à Rish Claymore et Demander à Rish Claymore s’il connait... puis Se préparer pour le combat pour lancer un combat seul.\n\nAstuces :\n\n-\nRish Claymore\n peut bond à 5 PO tout en augmentant vos dégâts subis de 15%.\n\n- Lance une Colère de Iop au CAC qui 3 tours après tape très fort.\n\n- Il peut se boost PA, PM et Puissance pendant 1 tour.\n\n- Anticipez son tour Colère de Iop car avec ses boosts et/ou son bond les dégât montent très haut.\n\nUne fois fini, reparlez lui pour Demander à nouveau s’il possède...\n\nPrenez le passage à gauche.\n\nCliquez sur l'origami en forme de bateau.\n\nRevenez 1 map en arrière.\n\nParlez à Rish Claymore pour Lui demander où trouver Goultard.\n\nEnsuite allez en [-15,19]\n\nZaap du Cimetière primitif\n\n1 map à gauche\n\nEntrez dans la grotte\n\nSortez par la gauche\n\n1 map à gauche",
+      "checklist": []
+    },
+    {
+      "order": 59,
+      "ganymedeStepNumber": 16,
+      "coords": "[-15,19]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "16\nÉtape 16 [-15,19]\n\nGUERRE\n\nParlez à Goultard pour Lui demander son aide pour combattre Guerre.\n\nEnsuite allez en [1,3]\n\nZaap du Village d'Amakna\n\n3 maps à droite\n\n3 maps en bas",
+      "checklist": []
+    },
+    {
+      "order": 60,
+      "ganymedeStepNumber": 17,
+      "coords": "[1,3]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "17\nÉtape 17 [1,3]\n\nGUERRE\n\nEntrez dans le Temple Iop.\n\nParlez à Rish Claymore pour Demander s’il connaît Sigrid d’Astirite.\n\nVérifiez que vous avez les ressources suivantes :\n\n5\nHuile de Frostiz\n\n50\nChanvre\n\n10\nLanière en cuir de Gliglitch\n\nEnsuite allez en [4,1]\n\nRessortez\n\n3 maps à droite\n\n2 maps en haut",
+      "checklist": []
+    },
+    {
+      "order": 61,
+      "ganymedeStepNumber": 18,
+      "coords": "[4,1]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "18\nÉtape 18 [4,1]\n\nGUERRE\n\nEntrez dans la Bibliothèque.\n\nParlez à Harry Stote pour Lui demander si le nom de Sigrid d’Astirite lui dit quelque chose.\n\nMontez les escaliers.\n\nCliquez sur le livre sur l'étagère à droite.\n\nRevenez 1 map en arrière.\n\nParlez à Harry Stote pour Lui rapporter ce que vous avez appris... et Accepter de l’aider.\n\nDescendez les escaliers.\n\nCliquez sur la Table de Travail et avec les ressources de l'\nEtape 17, fabriquez un\nLivre Restauré\n.\n\nMontez les escaliers.\n\nParlez à Harry Stote pour Rapporter le livre restauré par vos soins.\n\nEnsuite allez en [4,-6]\n\nZaap du Château d'Amakna\n\n1 map en haut\n\n1 map à droite",
+      "checklist": []
+    },
+    {
+      "order": 62,
+      "ganymedeStepNumber": 19,
+      "coords": "[4,-6]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "19\nÉtape 19 [4,-6]\n\nGUERRE\n\nEntrez dans le Château.\n\nTraversez la première pièce.\n\nAllez 1 map à gauche.\n\nParlez à Georges de Segrob.\n\nCliquez sur le livre sur l'étagère à gauche de Georges de Segrob.\n\nEnsuite allez en [7,-19]\n\nZaap de la Cité d'Astrub\n\n2 maps à droite\n\n1 map en haut",
+      "checklist": []
+    },
+    {
+      "order": 63,
+      "ganymedeStepNumber": 20,
+      "coords": "[7,-19]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "20\nÉtape 20 [7,-19]\n\nGUERRE\n\nEntrez dans la Bibliothèque.\n\nMontez les escaliers.\n\nParlez à Aisling pour Lui rapporter vos découvertes sur Sigrid d’Astirite...\n\nEnsuite allez en [0,-10]\n\nZaap de la Montagne des Craqueleurs\n\n2 maps à droite\n\n2 maps en haut\n\n3 maps à droite",
+      "checklist": []
+    },
+    {
+      "order": 64,
+      "ganymedeStepNumber": 21,
+      "coords": "[0,-10]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "21\nÉtape 21 [0,-10]\n\nGUERRE\n\nCliquez sur la tombe en haut à gauche.\n\nEnsuite allez en [7,-19]\n\nZaap de la Cité d'Astrub\n\n2 maps à droite\n\n1 map en haut",
+      "checklist": []
+    },
+    {
+      "order": 65,
+      "ganymedeStepNumber": 22,
+      "coords": "[7,-19]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "22\nÉtape 22 [7,-19]\n\nGUERRE\n\nEntrez dans la Bibliothèque.\n\nMontez les escaliers.\n\nParlez à Aisling pour Lui annoncer que la tombe n’était pas la bonne.\n\nEnsuite allez en [6,-21]\n\nRessortez\n\n2 maps en haut\n\n1 map à gauche",
+      "checklist": []
+    },
+    {
+      "order": 66,
+      "ganymedeStepNumber": 23,
+      "coords": "[6,-21]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "23\nÉtape 23 [6,-21]\n\nGUERRE\n\nEntrez chez la fleuriste.\n\nParlez à Sirea pour Demander si elle possède des registres de vente datant de l’âge primitif.\n\nEnsuite allez en [7,-19]\n\nRessortez\n\n1 map à droite\n\n2 maps en bas",
+      "checklist": []
+    },
+    {
+      "order": 67,
+      "ganymedeStepNumber": 24,
+      "coords": "[7,-19]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "24\nÉtape 24 [7,-19]\n\nGUERRE\n\nEntrez dans la maison en bas à gauche.\n\nParlez à Grand-mère.\n\nDescendez les escaliers.\n\nCliquez sur le tonneau d'outils.\n\nRessortez de la maison.\n\nEntrez dans la Bibliothèque.\n\nMontez les escaliers.\n\nParlez à Aisling pour Dire ce que vous avez appris sur la Rose d’Astrub.\n\nRessortez de la Bibliothèque.\n\nEntrez dans la maison en bas à gauche.\n\nParlez à Grand-mère.\n\nEnsuite allez en [5,-19]\n\nZaap de la Cité d'Astrub\n\n1 map en haut",
+      "checklist": []
+    },
+    {
+      "order": 68,
+      "ganymedeStepNumber": 25,
+      "coords": "[5,-19]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "25\nÉtape 25 [5,-19]\n\nGUERRE\n\nEntrez dans la Milice.\n\nParlez à Badufron.\n\nEnsuite allez en [5,-6]\n\nZaap du Château d'Amakna\n\n1 map en haut\n\n2 maps à droite",
+      "checklist": []
+    },
+    {
+      "order": 69,
+      "ganymedeStepNumber": 26,
+      "coords": "[5,-6]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "26\nÉtape 26 [5,-6]\n\nGUERRE\n\nEntrez dans la Milice.\n\nParlez au Colonel Rumo pour Demander des informations...\n\nCliquez sur l'épée ci-dessous :\n\nEnsuite allez en [7,-19]\n\nZaap de la Cité d'Astrub\n\n2 maps à droite\n\n1 map en haut",
+      "checklist": []
+    },
+    {
+      "order": 70,
+      "ganymedeStepNumber": 27,
+      "coords": "[7,-19]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "27\nÉtape 27 [7,-19]\n\nGUERRE\n\nEntrez dans la Bibliothèque.\n\nMontez les escaliers.\n\nParlez à Aisling pour Lui annoncer avec fierté vos avancées.\n\nEnsuite allez en [4,-19]\n\nZaap de la Cité d'Astrub\n\n1 map en haut\n\n1 map à gauche",
+      "checklist": []
+    },
+    {
+      "order": 71,
+      "ganymedeStepNumber": 28,
+      "coords": "[4,-19]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "28\nÉtape 28 [4,-19]\n\nGUERRE\n\nEntrez dans la Tour du conseil.\n\nMontez les escaliers.\n\nMontez les escaliers de droite.\n\nParlez à Rathrosk pour Lui raconter vos recherches et demander...\n\nAstuces :\n\n- Si Rathrosk n'est pas là, vérifiez que vous ayez fait le guide\n[GP1] Incarnam Astrub : Etape 1.\n\n- Vérifiez aussi que la quête\nLe silence est d'Aure\n ne soit pas lancée, sinon vous la trouverez dans le guide\n[GP82] DOFUS ARGENTE SCINTILLANT : Etape 1.\n\nEnsuite allez en [4,8] dans la dimension Srambad.",
+      "checklist": []
+    },
+    {
+      "order": 72,
+      "ganymedeStepNumber": 29,
+      "coords": "[4,8]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "29\nÉtape 29 [4,8]\n\nGUERRE\n\nDescendez dans la bouche d'égout.\n\nCliquez sur les bombes à droite.\n\nPrenez le passage à gauche.\n\nParlez à Euph le Nécromant.\n\nEnsuite allez en [-55,15] dans le Monde des Douze.\n\nQuitter la dimension\n\nZaap du Village de la Canopée\n\nAstuce :\n\n- Mettez l'autopilote pour aller en [-55,15].",
+      "checklist": []
+    },
+    {
+      "order": 73,
+      "ganymedeStepNumber": 30,
+      "coords": "[-55,15]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "30\nÉtape 30 [-55,15]\n\nGUERRE\n\nEntrez dans la maison.\n\nParlez à Otomaï pour Demander à Otomaï s’il peut vous aider... et Soupirer et partir chercher les ressources.\n\nEnsuite allez en [2,-2] dans la zone Blessures de Guerre.\n\nZaap de l'Arche de Vili\n\nZaap pour Voyager dans le temps\n\n1 map à droite\n\nEscaliers\n\n1 map en haut\n\nPortail vers les Blessures de guerre\n\n2 maps à droite\n\n2 maps en haut",
+      "checklist": []
+    },
+    {
+      "order": 74,
+      "ganymedeStepNumber": 31,
+      "coords": "[2,-2]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "31\nÉtape 31 [2,-2]\n\nGUERRE\n\nParlez à Filco Norse pour S’approcher pour l’aider à se dégager.\n\nReparlez lui pour finir la quête\nAu-delà de la gloire\n.\n\nEntrez dans la cave comme à l'\nEtape 7.\n\nParlez à Filco Norse et Demander à Filco Norse s'il a déjà vu une Valkyr pour lancer la quête\nVoyage au bout de l'Externam\n.\n\nRessortez de la cave.",
+      "checklist": []
+    },
+    {
+      "order": 75,
+      "ganymedeStepNumber": 32,
+      "coords": "[2,-2]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "32\nÉtape 32 [2,-2]\n\nGUERRE\n\nTuez 5 fois les monstres suivants dans la zone Blessures de Guerre :\n\n5\nRavalame\n\n5\nMacabrateur\n\n5\nFléaunide\n\n5\nTrancharnier\n\nUne fois fini, retournez en [2,-2]",
+      "checklist": []
+    },
+    {
+      "order": 76,
+      "ganymedeStepNumber": 33,
+      "coords": "[2,-2]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "33\nÉtape 33 [2,-2]\n\nGUERRE\n\nCliquez sur la porte de la cave sans succès.\n\nParlez au Soldat Étrange pour Dégainer votre arme et lui faire face.\n\nEnsuite allez en [1,0]\n\n2 maps en bas\n\n1 map à gauche",
+      "checklist": []
+    },
+    {
+      "order": 77,
+      "ganymedeStepNumber": 34,
+      "coords": "[1,0]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "34\nÉtape 34 [1,0]\n\nGUERRE\n\nPrenez le passage ci-dessous :\n\nParlez au Commandant Che Guevaria.\n\nParlez aux PNJ suivants pour Se présenter et demander son rôle dans le groupe :\n\nSirop le Redondant\n\nRaoul Gastro\n\nRouan Almedia\n\nNeil Fuagos\n\nUne fois fini, parlez au Commandant Che Guevaria pour Dire que vous avez discuté avec tous les guerriers lyéros.\n\nEnsuite allez en [2,1]\n\nRessortez\n\n1 map à droite\n\n1 map en bas",
+      "checklist": []
+    },
+    {
+      "order": 78,
+      "ganymedeStepNumber": 35,
+      "coords": "[2,1]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "35\nÉtape 35 [2,1]\n\nGUERRE\n\nParlez à l’Espion de Guerre et Se préparer au combat pour lancer un combat faisable à plusieurs.\n\nAstuces :\n\n- Le\nTrancharnier pisteur\n se téléporte à votre CAC à PO infini et tape feu au CAC.\n\n- L'\nEspion Fléaunide\n retire 10% résistance au CAC et tape jusqu'à 7 PO.\n\nEnsuite allez en [0,0]\n\n1 map en haut\n\n2 maps à gauche",
+      "checklist": []
+    },
+    {
+      "order": 79,
+      "ganymedeStepNumber": 36,
+      "coords": "[0,0]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "36\nÉtape 36 [0,0]\n\nGUERRE\n\nParlez à l’Espion de Guerre et Se préparer au combat pour lancer un combat faisable à plusieurs.\n\nAstuces :\n\n- Le\nTrancharnier pisteur\n se téléporte à votre CAC à PO infini et tape feu au CAC.\n\n- L'\nEspion Olgoth\n est invulnérable en mêlée au-delà de 50% de ses HP et invulnérable à distance en dessous de 50% ses HP.\n\n- L'\nEspion Ravalame\n frappent très fort à PO infini s'il n'a pas de ligne de vue sur vous.\n\nEnsuite allez en [1,0]\n\n1 map à droite",
+      "checklist": []
+    },
+    {
+      "order": 80,
+      "ganymedeStepNumber": 37,
+      "coords": "[1,0]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "37\nÉtape 37 [1,0]\n\nGUERRE\n\nPrenez le passage comme à l'\nEtape 34.\n\nParlez au Commandant Che Guevaria pour Dire que vous avez tué tous les espions.\n\nEnsuite allez en [1,-1]\n\nRessortez\n\n1 map en haut",
+      "checklist": []
+    },
+    {
+      "order": 81,
+      "ganymedeStepNumber": 38,
+      "coords": "[1,-1]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "38\nÉtape 38 [1,-1]\n\nGUERRE\n\nParlez à Mass Dharm pour obtenir le\nRapport de Mass Dharm\n.\n\nEnsuite allez en [4,-3]\n\n3 maps à droite\n\n2 maps en haut\n\n1 map à droite",
+      "checklist": []
+    },
+    {
+      "order": 82,
+      "ganymedeStepNumber": 39,
+      "coords": "[4,-3]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "39\nÉtape 39 [4,-3]\n\nGUERRE\n\nParlez à Marto Dharm pour obtenir le\nRapport de Marto Dharm\n.\n\nAllez 1 map en bas et passez à l'étape suivante.",
+      "checklist": []
+    },
+    {
+      "order": 83,
+      "ganymedeStepNumber": 40,
+      "coords": "[4,-3]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "40\nÉtape 40 [4,-3]\n\nGUERRE\n\nParlez à Fléo Dharm pour obtenir le\nRapport de Fléo Dharm\n.\n\nEnsuite allez en [1,0]\n\n1 map en haut\n\n1 map à gauche\n\n3 maps en bas\n\n3 maps à gauche",
+      "checklist": []
+    },
+    {
+      "order": 84,
+      "ganymedeStepNumber": 41,
+      "coords": "[1,0]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "41\nÉtape 41 [1,0]\n\nGUERRE\n\nPrenez le passage.\n\nParlez au Commandant Che Guevaria pour Remettre les rapports des frères Dharm.\n\nEnsuite allez en [1,-1]\n\nRessortez\n\n1 map en haut",
+      "checklist": []
+    },
+    {
+      "order": 85,
+      "ganymedeStepNumber": 42,
+      "coords": "[1,-1]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "42\nÉtape 42 [1,-1]\n\nGUERRE\n\nCliquez sur les 2 Machines de Siège.\n\nEnsuite allez en [4,-3]\n\n3 maps à droite\n\n2 maps en haut",
+      "checklist": []
+    },
+    {
+      "order": 86,
+      "ganymedeStepNumber": 43,
+      "coords": "[4,-3]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "43\nÉtape 43 [4,-3]\n\nGUERRE\n\nSuivez le chemin ci-dessous :\n\n1 map à droite\n\n1 map en bas\n\n1 map à droite\n\nCliquez sur le Vestiaire du milieu.\n\nEnsuite allez en [1,0]\n\n1 map à gauche\n\n1 map en haut\n\n1 map à gauche\n\n3 maps en bas\n\n3 maps à gauche",
+      "checklist": []
+    },
+    {
+      "order": 87,
+      "ganymedeStepNumber": 44,
+      "coords": "[1,0]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "44\nÉtape 44 [1,0]\n\nGUERRE\n\nPrenez le passage.\n\nParlez au Commandant Che Guevaria pour Annoncer que vous vous êtes acquitté de vos tâches.\n\nEnsuite allez en [1,1]\n\nRessortez\n\n1 map en bas",
+      "checklist": []
+    },
+    {
+      "order": 88,
+      "ganymedeStepNumber": 45,
+      "coords": "[1,1]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "45\nÉtape 45 [1,1]\n\nGUERRE\n\nDouble cliquez sur le\nTambour de Guerre\n.\n\nParlez au Commandant Che Guevaria et Démarrer le bataille pour lancer un combat de 3 vagues faisable à plusieurs.\n\nAstuces :\n\n- Il est conseillé de faire le combat à plusieurs.\n\n- Vous affrontez les monstres du donjon\nTrône de Sang\n mais qui ont des HP réduit.\n\nUne fois fini, double cliquez sur la\nPotion Brisâme\n.\n\nParlez à Valkyr.\n\nUne fois téléporté, passez à l'étape suivante.",
+      "checklist": []
+    },
+    {
+      "order": 89,
+      "ganymedeStepNumber": 46,
+      "coords": null,
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "46\nÉtape 46\n\nParlez à Valkyr.\n\nParlez au Chevalier de l’Automne et Affronter le chevalier de l’automne en duel pour lancer un combat seul.\n\nAstuces :\n\n- Le\nChevalier de l'automne\n selon la distance vous retire de 1 à 5 PM et se shield de 4% à 15% de ses HP max.\n\n- Plus vous êtes loin plus la valeur est élevé.\n\n- Au fur et à mesure du combat, il gagne de plus en plus de PA, PM et Puissance.\n\n- Il peut invoquer plusieurs glyphes, passer dessus vous frappe mais commencer son tour dessus ne frappe pas.\n\n- Prenez un stuff full dégât car si le combat dure c'est vous qui perdez au vu de ses boosts.\n\nUne fois fini, reparlez lui.\n\nParlez à Valkyr pour Accepter de revenir...\n\nEnsuite allez en [4,-3]\n\n1 map en haut\n\n3 maps à droite\n\n3 maps en haut\n\n1 map à droite\n\n1 map en bas\n\nEscaliers",
+      "checklist": []
+    },
+    {
+      "order": 90,
+      "ganymedeStepNumber": 47,
+      "coords": "[4,-3]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "47\nÉtape 47 [4,-3]\n\nGUERRE\n\nParlez à Guerre pour Dire que vous avez trouvé un héros à sa hauteur mais qu’il lui faut un nouveau corps.\n\nEnsuite allez en [4,-3]\n\n1 map en bas\n\n1 map en haut\n\n1 map à droite",
+      "checklist": []
+    },
+    {
+      "order": 91,
+      "ganymedeStepNumber": 48,
+      "coords": "[4,-3]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "48\nÉtape 48 [4,-3]\n\nGUERRE\n\nParlez à Ralag Vivargent pour Dire que c’est Guerre qui vous envoie pour créer un nouveau corps au Chevalier de l’automne.\n\nEnsuite allez en [-55,15]\n\n2 maps à gauche\n\n3 maps en bas\n\n4 maps à gauche\n\nPortail\n\n1 map à gauche\n\nDescendez les escaliers\n\n1 map à gauche\n\nZaap du Village de la Canopée\n\nAutopilote pour aller en [-55,15]",
+      "checklist": []
+    },
+    {
+      "order": 92,
+      "ganymedeStepNumber": 49,
+      "coords": "[-55,15]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "49\nÉtape 49 [-55,15]\n\nGUERRE\n\nEntrez dans la maison.\n\nParlez à Otomaï pour Demander s’il est possible de créer une pierre d’âme...\n\nVérifiez que vous avez les ressources suivantes :\n\n20\nPotion d'altération\n\n20\nArtefact Pandawushu\n\n100\nPépite\n\n100\nÉklâme suprême\n\n3\nGalet Solaire\n\n1\nGalet brasillant\n\nFabriquez vous même une\nPierre d'âme héroïque\n à l'aide d'une Meule et du métier mineur 40.\n\nEnsuite allez en [2,-10]\n\nZaap de la Montagne des Craqueleurs\n\n2 maps à droite\n\n3 maps en haut\n\n5 maps à droite\n\n1 map en bas",
+      "checklist": []
+    },
+    {
+      "order": 93,
+      "ganymedeStepNumber": 50,
+      "coords": "[2,-10]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "50\nÉtape 50 [2,-10]\n\nGUERRE\n\nCliquez sur l’épée sur la tombe.\n\nEnsuite allez en [1,1] dans la zone Blessures de Guerre.\n\nZaap de l'Arche de Vili\n\nZaap pour Voyager dans le temps\n\n1 map à droite\n\nEscaliers\n\n1 map en haut\n\nPortail vers les Blessures de guerre\n\n1 map à droite\n\n1 map en bas",
+      "checklist": []
+    },
+    {
+      "order": 94,
+      "ganymedeStepNumber": 51,
+      "coords": "[1,1]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "51\nÉtape 51 [1,1]\n\nGUERRE\n\nParlez à Valkyr pour Accéder au Hall des Valeureux.\n\nUne fois téléporté, parlez au Chevalier de l’Automne pour Lui montrer la pierre d’âme.\n\nReparlez à Valkyr pour Accepter de revenir...\n\nEnsuite allez en [4,-3]\n\n1 map en haut\n\n3 maps à droite\n\n3 maps en haut\n\n2 maps à droite",
+      "checklist": []
+    },
+    {
+      "order": 95,
+      "ganymedeStepNumber": 52,
+      "coords": "[4,-3]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "52\nÉtape 52 [4,-3]\n\nGUERRE\n\nParlez à Ralag Vivargent pour Remercier Ralag et aller discuter avec le Chevalier de l’Automne.\n\nParlez au Chevalier de l’Automne.\n\nEnsuite allez en [4,-3]\n\n1 map à gauche\n\n1 map en bas\n\nEscaliers",
+      "checklist": []
+    },
+    {
+      "order": 96,
+      "ganymedeStepNumber": 53,
+      "coords": "[4,-3]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "53\nÉtape 53 [4,-3]\n\nGUERRE\n\nParlez à Guerre.\n\nParlez au Chevalier de l’Automne pour finir la quête\nVoyage au bout de l'Externam\n.\n\nVous obtenez la\nVolonté de Guerre\n.\n\nSi vous n'avez pas fait les autres cavaliers vous trouverez les guides ci-dessous :\n\n[GP73] MISERE\n\n[GP74] CORRUPTION\n\n[GP76] SERVITUDE\n\nSinon vous si vous avez terminé, vous pouvez reprendre le guide\n[GP78] L'AVENIR DU FUTUR : Etape 22.",
+      "checklist": []
+    },
+    {
+      "order": 97,
+      "ganymedeStepNumber": 1,
+      "coords": null,
+      "zone": null,
+      "sourceGuideIndex": 2,
+      "text": "1\nÉtape 1\n\nCe guide est lié au guide\n[GP78] L'AVENIR DU FUTUR : Etape 1.\n\nIl est nécessaire d'être à l'étape 22 de ce même guide.\n\nIl permet d'obtenir le succès : Prisonniers de la mer.\n\nRespectez les guides prérequis du guide\n[GP78] L'AVENIR DU FUTUR : Etape 1 pour éviter tout soucis.",
+      "checklist": []
+    },
+    {
+      "order": 98,
+      "ganymedeStepNumber": 2,
+      "coords": null,
+      "zone": null,
+      "sourceGuideIndex": 2,
+      "text": "2\nÉtape 2\n\nPrévoyez les ressources suivantes :\n\nBriser ses chaines\n :\n\n1\nGrande fiole\n (Sotsiah Peh en [-22,33])\n\n10\nBlague de Soufre\n (Ernest Laye en [-77,-45])\n\n2\nSubstrat de Sylve\n\n1\nMarteau de Boisaille\n\nEnsuite allez en [2,-1] dans la zone Galère de Servitude.",
+      "checklist": []
+    },
+    {
+      "order": 99,
+      "ganymedeStepNumber": 3,
+      "coords": "[2,-1]",
+      "zone": null,
+      "sourceGuideIndex": 2,
+      "text": "3\nÉtape 3 [2,-1]\n\nSERVITUDE\n\nDescendez les escaliers.\n\nPrenez la porte en haut.\n\nParlez à l’Esclave emplumé pour lancer la quête\nLe navire aux esclaves\n.\n\nPrenez la porte en haut à droite.",
+      "checklist": []
+    },
+    {
+      "order": 100,
+      "ganymedeStepNumber": 4,
+      "coords": "[3,-2]",
+      "zone": null,
+      "sourceGuideIndex": 2,
+      "text": "4\nÉtape 4 [3,-2]\n\nSERVITUDE\n\nParlez à l’Esclavagiste jaseur.\n\nPrenez la porte en haut à droite.",
+      "checklist": []
+    },
+    {
+      "order": 101,
+      "ganymedeStepNumber": 5,
+      "coords": "[3,-2]",
+      "zone": null,
+      "sourceGuideIndex": 2,
+      "text": "5\nÉtape 5 [3,-2]\n\nSERVITUDE\n\nPlacez vous comme ci-dessous :\n\nParlez à l’Esclave au cachot.\n\nEnsuite allez en [2,-1]\n\n2 fois la porte en bas à gauche",
+      "checklist": []
+    },
+    {
+      "order": 102,
+      "ganymedeStepNumber": 6,
+      "coords": "[2,-1]",
+      "zone": null,
+      "sourceGuideIndex": 2,
+      "text": "6\nÉtape 6 [2,-1]\n\nSERVITUDE\n\nParlez à l’Esclave emplumé.\n\nEnsuite allez en [4,-2]\n\n2 fois la porte en haut à droite\n\nEscaliers\n\n1 map à droite",
+      "checklist": []
+    },
+    {
+      "order": 103,
+      "ganymedeStepNumber": 7,
+      "coords": "[4,-2]",
+      "zone": null,
+      "sourceGuideIndex": 2,
+      "text": "7\nÉtape 7 [4,-2]\n\nSERVITUDE\n\nCliquez sur la caisse d’outils.\n\nEnsuite allez en [2,-1]\n\n2 maps à gauche\n\n1 map en bas",
+      "checklist": []
+    },
+    {
+      "order": 104,
+      "ganymedeStepNumber": 8,
+      "coords": "[2,-1]",
+      "zone": null,
+      "sourceGuideIndex": 2,
+      "text": "8\nÉtape 8 [2,-1]\n\nSERVITUDE\n\nCliquez sur la chaîne ci-dessous :\n\nEnsuite allez en [0,0]\n\n1 map en bas\n\n2 maps à gauche",
+      "checklist": []
+    },
+    {
+      "order": 105,
+      "ganymedeStepNumber": 9,
+      "coords": "[0,0]",
+      "zone": null,
+      "sourceGuideIndex": 2,
+      "text": "9\nÉtape 9 [0,0]\n\nSERVITUDE\n\nCliquez sur la bitte d'amarrage ci-dessous :\n\nEnsuite allez en [2,-1]\n\n2 maps à droite\n\n1 map en haut",
+      "checklist": []
+    },
+    {
+      "order": 106,
+      "ganymedeStepNumber": 10,
+      "coords": "[2,-1]",
+      "zone": null,
+      "sourceGuideIndex": 2,
+      "text": "10\nÉtape 10 [2,-1]\n\nSERVITUDE\n\nDescendez les escaliers.\n\nCliquez sur la chaîne ci-dessous :\n\nPrenez la porte en haut à droite.",
+      "checklist": []
+    },
+    {
+      "order": 107,
+      "ganymedeStepNumber": 11,
+      "coords": "[2,-1]",
+      "zone": null,
+      "sourceGuideIndex": 2,
+      "text": "11\nÉtape 11 [2,-1]\n\nSERVITUDE\n\nParlez à l’Esclave emplumé.\n\nEnsuite allez en [3,-3]\n\n2 fois la porte en haut à droite\n\nEscaliers\n\n1 map en haut",
+      "checklist": []
+    },
+    {
+      "order": 108,
+      "ganymedeStepNumber": 12,
+      "coords": "[3,-3]",
+      "zone": null,
+      "sourceGuideIndex": 2,
+      "text": "12\nÉtape 12 [3,-3]\n\nSERVITUDE\n\nParlez à l’Esclavagiste revêche.\n\nParlez à l’Esclave rebelle.\n\nEnsuite allez en [2,-1]\n\n1 map en bas\n\nEscaliers\n\n2 fois la porte en bas à gauche",
+      "checklist": []
+    },
+    {
+      "order": 109,
+      "ganymedeStepNumber": 13,
+      "coords": "[2,-1]",
+      "zone": null,
+      "sourceGuideIndex": 2,
+      "text": "13\nÉtape 13 [2,-1]\n\nSERVITUDE\n\nParlez à l’Esclavagiste emplumé.\n\nTuez 5 fois les monstres suivants :\n\n5\nTambourreau\n\n5\nGentyran\n\n5\nBoularbin\n\n5\nEcaptif\n\nUne fois fini, allez en [2,0]",
+      "checklist": []
+    },
+    {
+      "order": 110,
+      "ganymedeStepNumber": 14,
+      "coords": "[2,0]",
+      "zone": null,
+      "sourceGuideIndex": 2,
+      "text": "14\nÉtape 14 [2,0]\n\nSERVITUDE\n\nParlez aux Restes de cadavres d’asservi.\n\nEnsuite allez en [0,0]\n\n2 maps à gauche",
+      "checklist": []
+    },
+    {
+      "order": 111,
+      "ganymedeStepNumber": 15,
+      "coords": "[0,0]",
+      "zone": null,
+      "sourceGuideIndex": 2,
+      "text": "15\nÉtape 15 [0,0]\n\nSERVITUDE\n\nDescendez les escaliers.\n\nParlez à l’Artefact enchaîné pour finir la quête\nLe navire aux esclaves\n.\n\nReparlez lui pour lancer la quête\nBriser ses chaines\n.\n\nParlez aux chaînes dans l'ordre suivant :\n\nPremière chaîne de Servitude.\n\nDeuxième chaîne de Servitude pour lancer un combat seul.\n\nTroisième chaîne de Servitude.\n\nAstuces :\n\n- Vous affrontez la\nDeuxième chaîne de Servitude\n.\n\n- Elle tape à 3 PO maximum.\n\nUne fois fini, parlez à l’Âme prisonnière de Draconiros.\n\nEnsuite allez en [-23,21]\n\nZaap de la Route des Roulottes\n\n8 maps en bas\n\n2 maps à droite\n\n1 map en bas",
+      "checklist": []
+    },
+    {
+      "order": 112,
+      "ganymedeStepNumber": 16,
+      "coords": "[-23,21]",
+      "zone": null,
+      "sourceGuideIndex": 2,
+      "text": "16\nÉtape 16 [-23,21]\n\nSERVITUDE\n\nEntrez dans la grotte.\n\nutilisez l'autopilote pour aller en [-29,25].\n\nUne fois téléporté, parlez à Volkaragnar pour Lui expliquer la situation de Draconiros.\n\nVérifiez que vous avez les ressources suivantes :\n\n1\nGrande fiole\n (Sotsiah Peh en [-22,33])\n\n10\nBlague de Soufre\n (Ernest Laye en [-77,-45])\n\n2\nSubstrat de Sylve\n\n1\nMarteau de Boisaille\n\nAllez drop 10\nMorceau de chaîne asservissante\n à 15% sur les\nBoularbin\n et\nEcaptif\n dans la zone Galère de Servitude.\n\nAstuce :\n\n- Faites les 4 premières salles du donjon\nFers de la Tyrannie\n pour profiter des doubles challenges et préparer la suite.\n\nUne fois le tout rassemblé, revenez en [-23,21].",
+      "checklist": []
+    },
+    {
+      "order": 113,
+      "ganymedeStepNumber": 17,
+      "coords": "[-23,21]",
+      "zone": null,
+      "sourceGuideIndex": 2,
+      "text": "17\nÉtape 17 [-23,21]\n\nSERVITUDE\n\nEntrez dans la grotte.\n\nUtilisez l'autopilote pour aller en [-29,25].\n\nUne fois téléporté, parlez à Volkaragnar pour Donner les ingrédients pour le fortifiant.\n\nEnsuite allez en [-29,29]\n\nZaap de Brâkmar\n\nZaapi vers l'Hôtel de vente des ressources\n\n2 maps en haut\n\n1 map à droite\n\n1 map en haut\n\n4 maps à gauche",
+      "checklist": []
+    },
+    {
+      "order": 114,
+      "ganymedeStepNumber": 18,
+      "coords": "[-29,29]",
+      "zone": null,
+      "sourceGuideIndex": 2,
+      "text": "18\nÉtape 18 [-29,29]\n\nSERVITUDE\n\nCliquez sur le plus petit volcan pour lancer un combat faisable à plusieurs.\n\nAstuces :\n\n- Il est conseillé de faire le combat à plusieurs.\n\n- Vous aurez besoin au minimum un personnage avec le sort : Nécronyx.\n\n- Lancez le sort : Nécronyx sur un ennemi avant de le finir.\n\n- Le\nMoribombe en fusion\n shield lui et ses alliés à 2 PO et augmente vos dégâts subis de 50%.\n\n- L'\nHacharné en fusion\n retire 6 PO à 12 PO et tape au CAC uniquement.\n\n- Le\nTrépavois en fusion\n peut se rendre invulnérable à distance et indéplaçable pendant 2 tours.\n\n- L'\nHalbardent en fusion\n érode 30% à 2 PO.\n\nUne fois fini, recliquez sur le plus petit volcan.\n\nEquipez le\nMarteau de boisaille fortifié\n.\n\nEnsuite allez en [0,0] dans la zone Galère de Servitude.\n\nZaap de l'Arche de Vili\n\nZaap pour Voyager dans le temps\n\n1 map à droite\n\nEscaliers\n\n1 map en haut\n\nPortail vers la Galère de Servitude\n\n1 map à gauche",
+      "checklist": []
+    },
+    {
+      "order": 115,
+      "ganymedeStepNumber": 19,
+      "coords": "[0,0]",
+      "zone": null,
+      "sourceGuideIndex": 2,
+      "text": "19\nÉtape 19 [0,0]\n\nSERVITUDE\n\nDescendez les escaliers.\n\nParlez à la Troisième chaîne de Servitude.\n\nParlez à la Quatrième chaîne de Servitude et suivez les lignes de dialogues suivantes :\n\nSe figer et attendre quelques instants.\n\nS’avancer lentement de deux pas vers elle, patienter et dégainer votre arme.\n\nLever le bras portant votre arme et faire mine de vous recoiffer.\n\nParlez à la Cinquième chaîne de Servitude.\n\nParlez à l’Âme prisonnière de Draconiros.\n\nEnsuite allez en [4,-3]\n\nRessortez\n\n2 maps à droite\n\n3 maps en haut\n\n2 maps à droite",
+      "checklist": []
+    },
+    {
+      "order": 116,
+      "ganymedeStepNumber": 20,
+      "coords": "[4,-3]",
+      "zone": null,
+      "sourceGuideIndex": 2,
+      "text": "20\nÉtape 20 [4,-3]\n\nSERVITUDE\n\nEffectuez le donjon\nFers de la Tyrannie\n.\n\nUne fois\nServitude\n vaincu, retournez en [0,0]\n\nRessortez\n\n2 maps à gauche\n\n3 maps en bas\n\n2 maps à gauche",
+      "checklist": []
+    },
+    {
+      "order": 117,
+      "ganymedeStepNumber": 21,
+      "coords": "[0,0]",
+      "zone": null,
+      "sourceGuideIndex": 2,
+      "text": "21\nÉtape 21 [0,0]\n\nSERVITUDE\n\nDescendez les escaliers.\n\nParlez à Draconiros affaibli pour finir la quête\nBriser ses chaines\n.\n\nContinuez de lui parler pour lancer la quête\nUne boite pour les asservir tous\n.\n\nEnsuite allez en [15,-20]\n\n1 map à droite\n\nPortail\n\n1 map à gauche",
+      "checklist": []
+    },
+    {
+      "order": 118,
+      "ganymedeStepNumber": 22,
+      "coords": "[15,-20]",
+      "zone": null,
+      "sourceGuideIndex": 2,
+      "text": "22\nÉtape 22 [15,-20]\n\nSERVITUDE\n\nParlez à Martalo pour Lui demander des informations à propos d’une boîte à douze faces.\n\nAllez 1 map à droite.",
+      "checklist": []
+    },
+    {
+      "order": 119,
+      "ganymedeStepNumber": 23,
+      "coords": "[15,-20]",
+      "zone": null,
+      "sourceGuideIndex": 2,
+      "text": "23\nÉtape 23 [15,-20]\n\nSERVITUDE\n\nCliquez sur la machine en bas à gauche.\n\nMontez les escaliers.",
+      "checklist": []
+    },
+    {
+      "order": 120,
+      "ganymedeStepNumber": 24,
+      "coords": "[15,-20]",
+      "zone": null,
+      "sourceGuideIndex": 2,
+      "text": "24\nÉtape 24 [15,-20]\n\nSERVITUDE\n\nParlez à Martalo pour Lui donner la pointe de l’aiguille trouvée dans l’ancienne bibliothèque du Sanctuaire.\n\nDouble cliquez sur la\nMontre de Martalo\n.\n\nParlez à Pandora pour lancer un combat seul.\n\nPrincipes du combat :\n\n- Vous êtes accompagné de\nPandora\n que vous contrôlez.\n\n- Elle ne doit pas mourir sinon le combat est perdu.\n\n- Tant que\nBavdur\n est en vie, chaque ligne de dégât que vous faites l'attire d'1 case.\n\n- S'il est au CAC et ne peut plus être attiré, il vous tape pour chaque ligne de dégât que vous faites.\n\n- Utilisez une arme pour annuler ces effets.\n\nAstuces :\n\n- Gardez\nBavdur\n à distance en utilisant les attirances à votre avantage.\n\n- Tapez tous les tours l'\nArmécréante en mission\n pour qu'elle n'invoque pas de\nIopprimé\n.\n\n- Elle met un effet qui vous renvoie à votre position de début de tour à la fin de votre tour.\n\n- Commencez par le\nGentyran en mission\n qui soigne ses alliés.\n\n- Equipez un\nDofus des Veilleurs\n et finissez au maximum en ligne de\nPandora\n.\n\nUne fois fini, parlez à Pandora.\n\nReparlez lui pour Oser lui demander ce qu’il a derrière la tête.\n\nDouble cliquez sur la\nMontre de Martalo\n.\n\nEnsuite allez en [4,-3] dans la zone Galère de Servitude.\n\n1 map en haut\n\nPortail vers la Galère de Servitude\n\nRessortez\n\n2 maps à droite\n\n3 maps en haut\n\n1 map à droite",
+      "checklist": []
+    },
+    {
+      "order": 121,
+      "ganymedeStepNumber": 25,
+      "coords": "[4,-3]",
+      "zone": null,
+      "sourceGuideIndex": 2,
+      "text": "25\nÉtape 25 [4,-3]\n\nSERVITUDE\n\nParlez à Miradar pour Prétexter qu’un problème est survenu au niveau d’une des petites galères...\n\nEnsuite allez en [1,-2]\n\n1 map en bas\n\n3 maps à gauche",
+      "checklist": []
+    },
+    {
+      "order": 122,
+      "ganymedeStepNumber": 26,
+      "coords": "[1,-2]",
+      "zone": null,
+      "sourceGuideIndex": 2,
+      "text": "26\nÉtape 26 [1,-2]\n\nSERVITUDE\n\nDescendez les escaliers.\n\nParlez à Gobesclave.\n\nAllez drop une\nClé des entraves\n à 10% sur les monstres suivants :\n\nArmécréante\n\n\nGentyran\n\n\nTambourreau\n\n\nUne fois obtenue, retournez en [1,-2]",
+      "checklist": []
+    },
+    {
+      "order": 123,
+      "ganymedeStepNumber": 27,
+      "coords": "[1,-2]",
+      "zone": null,
+      "sourceGuideIndex": 2,
+      "text": "27\nÉtape 27 [1,-2]\n\nSERVITUDE\n\nDescendez les escaliers.\n\nParlez à Gobesclave.\n\nParlez aux Entraves détachées.\n\nEnsuite allez en [4,-3]\n\nSortez par les escaliers\n\n3 maps à droite\n\n1 map en haut",
+      "checklist": []
+    },
+    {
+      "order": 124,
+      "ganymedeStepNumber": 28,
+      "coords": "[4,-3]",
+      "zone": null,
+      "sourceGuideIndex": 2,
+      "text": "28\nÉtape 28 [4,-3]\n\nSERVITUDE\n\nParlez à Miradar pour Montrer la chaine du gobelin et dire que...\n\nParlez à Servitude.\n\nParlez à Pandora pour lancer un combat seul.\n\nAstuces :\n\n- Chaque chaine à sa mort donne un boost à ses alliés.\n\n- Laissez la\nTroisième chaîne de Servitude\n en dernier pour éviter le boost 15% résistances.\n\n- Commencez par la\nPremière chaîne de Servitude\n puis la\nDeuxième chaîne de Servitude\n.\n\n- La\nPremière chaîne de Servitude\n se boost en crit à l'infini à chaque ligne de dégât qu'elle vous fait.\n\n- La\nDeuxième chaîne de Servitude\n retire 3 PA et 150 Puissances à 2 PO et tape à 3 PO.\n\n- La\nTroisième chaîne de Servitude\n shield et boost en vita ses allié à 3 PO.\n\n- Elle tape en ligne à 7 PO et pose un glyphe qui réduit les dégâts de 75%.\n\n- La\nQuatrième chaîne de Servitude\n met l'état pesanteur tout en repoussant de 5 cases en ligne à 8 PO.\n\n- La\nCinquième chaîne de Servitude\n bond à 2 PO et tape au CAC uniquement.\n\nUne fois fini, reparlez lui.\n\nUne fois téléporté, passez à l'étape suivante.",
+      "checklist": []
+    },
+    {
+      "order": 125,
+      "ganymedeStepNumber": 29,
+      "coords": "[4,-3]",
+      "zone": null,
+      "sourceGuideIndex": 2,
+      "text": "29\nÉtape 29 [4,-3]\n\nSERVITUDE\n\nParlez à Servitude pour finir la quête\nUne boite pour les asservir tous\n.\n\nVous obtenez la\nVolonté de Servitude\n.\n\nSi vous n'avez pas fait les autres cavaliers vous trouverez les guides ci-dessous :\n\n[GP73] MISERE\n\n[GP74] CORRUPTION\n\n[GP75] GUERRE\n\nSinon vous si vous avez terminé, vous pouvez reprendre le guide\n[GP78] L'AVENIR DU FUTUR : Etape 22.",
+      "checklist": []
+    },
+    {
+      "order": 126,
+      "ganymedeStepNumber": 23,
+      "coords": "[17,32]",
+      "zone": null,
+      "sourceGuideIndex": 3,
+      "text": "23\nÉtape 23 [17,32]\n\nParlez à Maisial.\n\nDouble cliquez sur la\nTranscription d'une autre prophétie\n.\n\nReparlez lui.\n\nEnsuite allez en [-15,-62]\n\nZaap de la Cité d'Astrub\n\n5 maps à gauche\n\nDiligence vers le Cimetière des Héros\n\n2 maps en haut\n\n6 maps à droite\n\n2 maps en haut",
+      "checklist": []
+    },
+    {
+      "order": 127,
+      "ganymedeStepNumber": 24,
+      "coords": "[-15,-62]",
+      "zone": null,
+      "sourceGuideIndex": 3,
+      "text": "24\nÉtape 24 [-15,-62]\n\nParlez à Virgil pour Dire que vous êtes à la recherche de l’Archiduk Hiboukin.\n\nLisez la salle qu'il vous donne à la fin de son dialogue.\n\nPrévoyez l'aide de plusieurs personnages.\n\nEntrez dans le donjon\nBibliothèque du Maître Corbac\n.\n\nAllez dans la salle qu'il vous a indiqué.\n\nAstuce :\n\n- Si vous avez oublié, reparlez à Virgil dans le donjon pour qu'il vous la redonne.\n\nParlez à Maître Hiboukin et Sommer le groupe... pour lancer un combat faisable à plusieurs.\n\nAstuces :\n\n- Il est conseillé de faire le combat à plusieurs.\n\n- Priorisez les ennemis suivant :\nAventurière ignare\n,\nAventurier injurieux\n et\nAventurière psychopathe\n.\n\nUne fois fini, reparlez lui.\n\nParlez à Folyo pour Lui demander de réciter un incipit.\n\nParlez à Maître Hiboukin pour Accepter.\n\nEnsuite allez en [-10,-31]\n\nZaap de la Plaine des Porkass\n\n5 maps en haut\n\n4 maps à gauche\n\n3 maps en haut",
+      "checklist": []
+    },
+    {
+      "order": 128,
+      "ganymedeStepNumber": 25,
+      "coords": "[-10,-31]",
+      "zone": null,
+      "sourceGuideIndex": 3,
+      "text": "25\nÉtape 25 [-10,-31]\n\nParlez à Maisial pour Prendre une grande inspiration et acquiescer de la tête.\n\nUne fois téléporté, parlez 2 fois à Servitude.\n\nParlez à Thanatena pour Rester silencieux puis Fermer les yeux.\n\nUne fois téléporté, parlez à Maisial pour finir la quête\nLes quatre volontés\n.\n\nContinuez de lui parler pour lancer la quête\nPrise de conscience\n.\n\nEnsuite allez en [3,1]\n\nZaap du Village d'Amakna\n\n5 maps à droite\n\n1 map en bas\n\n[Note RSA : on s'arrête ici, juste après le LANCEMENT de la quête \"Prise de conscience\" (texte exact du guide : \"Continuez de lui parler pour lancer la quête Prise de conscience.\"), conformément à la note de route \"Continuer jusqu'à l'étape de songe de 'Prise de conscience'\" - pas à sa résolution, qui n'intervient que tout à la fin du guide [GP78] (étape 54/54, hors scope de cette étape de route). Les quêtes \"L'avis de la Mort.\" (lancée étape 26, finie étape 37), \"La guerre de Cania n'aura pas lieu\" (lancée étape 2, finie étape 37/45) et les donjons \"Arbre de Mort\", \"Cour du Bouftou Royal\" (étape 32), \"Tempête de l'Eliocalypse\" (étape 46) et \"Belvédère d'Ilyzaelle\" (étape 28) de [GP78] ne sont donc PAS couverts ici malgré leur présence dans les related_quests/dungeons de route.json id=40 - ils appartiennent à la suite du guide (étapes 26-54), non extraite, probablement une future étape de route. La quête \"La garde meurt mais ne se rend pas\" n'a été trouvée dans AUCUN des 4 guides de cette étape (Misère/Guerre/Servitude/Avenir du Futur étapes 1-25) - origine non identifiée, piste ouverte comme Necronyx.]",
+      "checklist": []
+    }
+  ]
+}

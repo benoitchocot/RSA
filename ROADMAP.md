@@ -961,6 +961,76 @@ Décision : approche pilote avant généralisation.
       `npm run check` et `npm run build` passent sans erreur après ajout de
       ce fichier.
 
+- [x] **Étape 40 "Quêtes des 4 Cavaliers" généralisée** (chaîne à 4 guides,
+      128 micro-étapes au total, `4-cavaliers-step40.json`) :
+      route id=40 combine `[GP73] MISERE` (entier, 43 étapes),
+      `[GP75] GUERRE` (entier, 53 étapes), `[GP76] SERVITUDE` (entier, 29
+      étapes) et la suite de `[GP78] L'AVENIR DU FUTUR` (étapes 23 à 25
+      SEULEMENT, 3 étapes) — les étapes 1-22 de GP78 sont déjà dans
+      `eliocalypse-step28.json` (route 28), et GP74 CORRUPTION (étapes 1-26)
+      y est aussi déjà fait, donc non re-extrait ici.
+      **Ordre choisi Misère → Guerre → Servitude → Avenir du Futur** :
+      les 3 guides des Cavaliers (GP73/75/76, plus GP74 déjà fait ailleurs)
+      n'imposent aucun ordre entre eux (chacun se termine par le même texte
+      générique "Si vous n'avez pas fait les autres cavaliers vous
+      trouverez les guides ci-dessous : [...]. Sinon [...] vous pouvez
+      reprendre le guide [GP78] L'AVENIR DU FUTUR : Etape 22.") — ordre
+      alphabétique de guide (73/75/76) choisi arbitrairement, puis GP78 en
+      dernier car c'est bien lui qui enchaîne après les 3 autres. Les 4
+      auteurs sont identiques : écrit par **Fladam** (vérifié sur chaque
+      page, section "À PROPOS DU GUIDE").
+      **Frontière de fin dans GP78 vérifiée textuellement, pas devinée** :
+      l'étape 25 contient littéralement "Continuez de lui parler pour
+      lancer la quête Prise de conscience." — c'est le LANCEMENT exact
+      demandé par la note de route ("Continuer jusqu'à l'étape de songe de
+      'Prise de conscience'"), pas sa résolution (qui n'intervient qu'à
+      l'étape 54/54, la toute fin du guide GP78 : "parlez à Draconiros [...]
+      pour finir la quête Prise de conscience" + obtention du succès complet
+      "L'avenir du futur").
+      **Conséquence documentée (pas comblée silencieusement)** : plusieurs
+      quêtes/donjons listés dans route.json id=40 ne sont donc PAS couverts
+      par ce fichier car ils appartiennent à la suite de GP78 (étapes
+      26-54, hors scope de cette étape de route, probablement une étape de
+      route future non identifiée) :
+      - Quête "L'avis de la Mort." : lancée étape 26, finie étape 37.
+      - Quête "La guerre de Cania n'aura pas lieu" : lancée étape 2 (déjà
+        dans `eliocalypse-step28.json`), mais finie seulement étape 37/45.
+      - Donjon "Belvédère d'Ilyzaelle" : étape 28 de GP78 (3e usage
+        rencontré dans le projet après `valonia-step39.json` et
+        `alignement-bonta-step35.json` — cohérent avec la remarque de la
+        consigne initiale).
+      - Donjon "Cour du Bouftou Royal" : étape 32 de GP78.
+      - Donjon "Tempête de l'Eliocalypse" : étape 46 de GP78.
+      - Donjon "Arbre de Mort" : non trouvé dans AUCUNE des 54 étapes de
+        GP78 ni dans Misère/Guerre/Servitude — origine non identifiée.
+      - Quête "La garde meurt mais ne se rend pas" (note de route
+        mentionnant un "Pré-requis Nordalie") : non trouvée non plus dans
+        aucun des 4 guides (recherche textuelle sur les 4 guides complets,
+        y compris les portions 26-54 de GP78 lues en diagonale pour
+        vérifier) — origine non identifiée, nouvelle piste ouverte du même
+        type que Necronyx (route id=33).
+      Donjons effectivement couverts et confirmés texte pour texte dans ce
+      fichier : "Fers de la Tyrannie" (Servitude étape 20), "Sentence de la
+      Balance" (Misère étape 35, + farm étape 18), "Trône de Sang" (Guerre
+      étape 14, + répétition en combat de vagues étape 45).
+      Note technique : les étapes 24 (Servitude) et 28 (Servitude) et 24
+      (Avenir du Futur) dépassaient la limite de troncature de
+      `javascript_tool` (~1000-1100 caractères) même seules — récupérées en
+      2 appels avec `slice()` sur `innerText` et recollées bout à bout,
+      sans perte (vérifié par relecture de la jointure).
+      `checklist` laissée à `[]` partout dans ce fichier (comme pour
+      `eliocalypse-step28.json`), le `text` complet brut restant la
+      source de vérité. `npm run check` et `npm run build` passent sans
+      erreur après ajout de ce fichier.
+      **Incident de session** : une coupure de quota (limite de 5h) a
+      interrompu l'extraction en plein travail, juste après la fin de
+      Misère/Guerre/Servitude côté lecture de données mais avant toute
+      écriture sur disque. Reprise sans re-scraper (le texte était encore
+      dans le contexte de conversation) — leçon confirmée : écrire le
+      fichier progressivement après CHAQUE guide complété (pas seulement à
+      la fin) pour qu'une coupure ne fasse perdre que l'extraction en cours,
+      jamais les guides déjà terminés.
+
 Note usage : contenu Ganymede copié à usage strictement personnel/local
 (pas de republication), avec attribution conservée (auteur + lien source).
 
