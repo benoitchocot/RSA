@@ -1,20 +1,309 @@
 {
   "routeStepId": 49,
   "sourceGuides": [
-    { "name": "[GP61] Dofus Ébène", "url": "https://ganymede-app.com/guides/705", "author": "Mazette" }
+    {
+      "name": "[GP61] Dofus Ébène",
+      "url": "https://ganymede-app.com/guides/705",
+      "author": "Mazette"
+    }
   ],
   "microSteps": [
-    { "order": 1, "ganymedeStepNumber": 35, "coords": "[-6,-3]", "zone": null, "sourceGuideIndex": 0, "text": "Entrez dans la maison.\n\nParlez à Mériana et Dire que Crocobur a retrouvé son pouvoir pour finir la quête Jusqu'au bout du rêve.\n\nAstuce :\n\n- Il faut avoir fait la quête La colère des dieux pour continuer.\n\n- Elle se trouve dans le guide [GP62] DOFUS FORGELAVE.\n\nContinuez de lui parler pour lancer la quête À la recherche de Crocoburio.\n\nEnsuite allez en [-53,-73]\n\nZaap de La Bourgade\n\nPaire de skis rustiques jetables\n\nTransporteur frigostien vers le Berceau d'Alma\n\n1 map en bas\n\n3 maps à droite", "checklist": [] },
-    { "order": 2, "ganymedeStepNumber": 36, "coords": "[-53,-73]", "zone": null, "sourceGuideIndex": 0, "text": "Parlez au Marin frigostien pour Grimper à bord de la barque.\n\nDescendez les escaliers.\n\nParlez à Sramsara.\n\nMontez les escaliers.\n\nParlez au Marin Frigostien pour S'installer dans la cloche.\n\nPrenez le tourbillon.\n\nEnsuite allez en [-48,-82]\n\n1 map en haut\n\n1 map à gauche\n\n2 maps en haut\n\n1 map à droite", "checklist": [] },
-    { "order": 3, "ganymedeStepNumber": 37, "coords": "[-48,-82]", "zone": "EPAVE", "sourceGuideIndex": 0, "text": "EPAVE\n\nEffectuez le donjon Tour de Bethel.\n\nVous obtenez une Coquille d'âme corrompue sur le Bethel Akarna.\n\nAstuce :\n\n- Si vous faites le guide [GP62] DOFUS FORGELAVE, oubliez pas d'aller dans la salle.\n\nEnsuite allez en [-48,-78]\n\nRessortez\n\n1 map à gauche\n\n2 maps en bas\n\n1 map à droite\n\n1 map en bas\n\nTourbillon\n\nCloche", "checklist": [] },
-    { "order": 4, "ganymedeStepNumber": 38, "coords": "[-48,-78]", "zone": null, "sourceGuideIndex": 0, "text": "Descendez les escaliers.\n\nParlez à Sramsara.\n\nParlez au Spectre crocodaille pour Prononcer le nom de Rathrosk.\n\nReparlez à Sramsara.\n\nDouble cliquez sur le Parchemin magique de Sramsara dans vos objets de quête.\n\nEnsuite allez en [-13,-51]\n\nZaap des Plaines Rocheuses\n\n4 maps à droite\n\n4 maps en haut", "checklist": [] },
-    { "order": 5, "ganymedeStepNumber": 39, "coords": "[-13,-51]", "zone": null, "sourceGuideIndex": 0, "text": "Entrez dans l'Atelier des bûcherons.\n\nParlez à Larvenia pour Demander si elle connaît une famille bontarienne vivant dans les environs.\n\nEnsuite allez en [-14,-53]\n\nRessortez\n\n1 map à gauche\n\n2 maps en haut", "checklist": [] },
-    { "order": 6, "ganymedeStepNumber": 40, "coords": "[-14,-53]", "zone": null, "sourceGuideIndex": 0, "text": "Parlez au Chasseur bontarien.\n\nDouble cliquez sur le Parchemin magique de Sramsara dans vos objets de quête.\n\nEnsuite allez en [-76,-45]\n\nZaap de La Bourgade\n\nZaapi vers la Sortie Nord\n\n1 map en bas", "checklist": [] },
-    { "order": 7, "ganymedeStepNumber": 41, "coords": "[-76,-45]", "zone": null, "sourceGuideIndex": 0, "text": "Parlez à l'Habitante de la Bourgade.\n\nEnsuite allez en [-73,-47]\n\n2 maps en haut\n\n3 maps à droite", "checklist": [] },
-    { "order": 8, "ganymedeStepNumber": 42, "coords": "[-73,-47]", "zone": null, "sourceGuideIndex": 0, "text": "Parlez à Kolas.\n\nDouble cliquez sur le Parchemin magique de Sramsara dans vos objets de quête.\n\nEnsuite allez en [-65,-60]\n\nPaire de skis sombres jetables\n\n1 map à gauche\n\n5 maps en haut", "checklist": [] },
-    { "order": 9, "ganymedeStepNumber": 43, "coords": "[-65,-60]", "zone": null, "sourceGuideIndex": 0, "text": "Parlez à Bruce Epett.\n\nEnsuite allez en [-56,-60]\n\n9 maps à droite", "checklist": [] },
-    { "order": 10, "ganymedeStepNumber": 44, "coords": "[-56,-60]", "zone": null, "sourceGuideIndex": 0, "text": "Parlez à Ligotar pour Proposer d'aider le garçon à terminer sa corvée.\n\nEnsuite allez en [-64,-63]\n\n3 maps en haut\n\n8 maps à gauche", "checklist": [] },
-    { "order": 11, "ganymedeStepNumber": 45, "coords": "[-64,-63]", "zone": null, "sourceGuideIndex": 0, "text": "Parlez à Krobur pour lancer un combat réalisable en groupe.\n\nUne fois le combat remporté, reparlez à Krobur.\n\nEnsuite allez en [-65,-60]\n\n3 maps en bas\n\n1 map à gauche", "checklist": [] },
-    { "order": 12, "ganymedeStepNumber": 46, "coords": "[-65,-60]", "zone": null, "sourceGuideIndex": 0, "text": "Parlez à Bruce Epett pour lancer un combat seul.\n\nDouble cliquez sur le Parchemin magique de Sramsara dans vos objets de quête.\n\nEnsuite allez en [-81,-37]\n\nZaap de La Bourgade\n\n3 maps en bas\n\n3 maps à gauche", "checklist": [] }
+    {
+      "order": 1,
+      "ganymedeStepNumber": 35,
+      "coords": "[-6,-3]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la maison.\n\nParlez à Mériana et Dire que Crocobur a retrouvé son pouvoir pour finir la quête Jusqu'au bout du rêve.\n\nAstuce :\n\n- Il faut avoir fait la quête La colère des dieux pour continuer.\n\n- Elle se trouve dans le guide [GP62] DOFUS FORGELAVE.\n\nContinuez de lui parler pour lancer la quête À la recherche de Crocoburio.\n\nEnsuite allez en [-53,-73]\n\nZaap de La Bourgade\n\nPaire de skis rustiques jetables\n\nTransporteur frigostien vers le Berceau d'Alma\n\n1 map en bas\n\n3 maps à droite",
+      "checklist": []
+    },
+    {
+      "order": 2,
+      "ganymedeStepNumber": 36,
+      "coords": "[-53,-73]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez au Marin frigostien pour Grimper à bord de la barque.\n\nDescendez les escaliers.\n\nParlez à Sramsara.\n\nMontez les escaliers.\n\nParlez au Marin Frigostien pour S'installer dans la cloche.\n\nPrenez le tourbillon.\n\nEnsuite allez en [-48,-82]\n\n1 map en haut\n\n1 map à gauche\n\n2 maps en haut\n\n1 map à droite",
+      "checklist": []
+    },
+    {
+      "order": 3,
+      "ganymedeStepNumber": 37,
+      "coords": "[-48,-82]",
+      "zone": "EPAVE",
+      "sourceGuideIndex": 0,
+      "text": "EPAVE\n\nEffectuez le donjon Tour de Bethel.\n\nVous obtenez une Coquille d'âme corrompue sur le Bethel Akarna.\n\nAstuce :\n\n- Si vous faites le guide [GP62] DOFUS FORGELAVE, oubliez pas d'aller dans la salle.\n\nEnsuite allez en [-48,-78]\n\nRessortez\n\n1 map à gauche\n\n2 maps en bas\n\n1 map à droite\n\n1 map en bas\n\nTourbillon\n\nCloche",
+      "checklist": []
+    },
+    {
+      "order": 4,
+      "ganymedeStepNumber": 38,
+      "coords": "[-48,-78]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Descendez les escaliers.\n\nParlez à Sramsara.\n\nParlez au Spectre crocodaille pour Prononcer le nom de Rathrosk.\n\nReparlez à Sramsara.\n\nDouble cliquez sur le Parchemin magique de Sramsara dans vos objets de quête.\n\nEnsuite allez en [-13,-51]\n\nZaap des Plaines Rocheuses\n\n4 maps à droite\n\n4 maps en haut",
+      "checklist": []
+    },
+    {
+      "order": 5,
+      "ganymedeStepNumber": 39,
+      "coords": "[-13,-51]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans l'Atelier des bûcherons.\n\nParlez à Larvenia pour Demander si elle connaît une famille bontarienne vivant dans les environs.\n\nEnsuite allez en [-14,-53]\n\nRessortez\n\n1 map à gauche\n\n2 maps en haut",
+      "checklist": []
+    },
+    {
+      "order": 6,
+      "ganymedeStepNumber": 40,
+      "coords": "[-14,-53]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez au Chasseur bontarien.\n\nDouble cliquez sur le Parchemin magique de Sramsara dans vos objets de quête.\n\nEnsuite allez en [-76,-45]\n\nZaap de La Bourgade\n\nZaapi vers la Sortie Nord\n\n1 map en bas",
+      "checklist": []
+    },
+    {
+      "order": 7,
+      "ganymedeStepNumber": 41,
+      "coords": "[-76,-45]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à l'Habitante de la Bourgade.\n\nEnsuite allez en [-73,-47]\n\n2 maps en haut\n\n3 maps à droite",
+      "checklist": []
+    },
+    {
+      "order": 8,
+      "ganymedeStepNumber": 42,
+      "coords": "[-73,-47]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Kolas.\n\nDouble cliquez sur le Parchemin magique de Sramsara dans vos objets de quête.\n\nEnsuite allez en [-65,-60]\n\nPaire de skis sombres jetables\n\n1 map à gauche\n\n5 maps en haut",
+      "checklist": []
+    },
+    {
+      "order": 9,
+      "ganymedeStepNumber": 43,
+      "coords": "[-65,-60]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Bruce Epett.\n\nEnsuite allez en [-56,-60]\n\n9 maps à droite",
+      "checklist": []
+    },
+    {
+      "order": 10,
+      "ganymedeStepNumber": 44,
+      "coords": "[-56,-60]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Ligotar pour Proposer d'aider le garçon à terminer sa corvée.\n\nEnsuite allez en [-64,-63]\n\n3 maps en haut\n\n8 maps à gauche",
+      "checklist": []
+    },
+    {
+      "order": 11,
+      "ganymedeStepNumber": 45,
+      "coords": "[-64,-63]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Krobur pour lancer un combat réalisable en groupe.\n\nUne fois le combat remporté, reparlez à Krobur.\n\nEnsuite allez en [-65,-60]\n\n3 maps en bas\n\n1 map à gauche",
+      "checklist": []
+    },
+    {
+      "order": 12,
+      "ganymedeStepNumber": 46,
+      "coords": "[-65,-60]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Bruce Epett pour lancer un combat seul.\n\nDouble cliquez sur le Parchemin magique de Sramsara dans vos objets de quête.\n\nEnsuite allez en [-81,-37]\n\nZaap de La Bourgade\n\n3 maps en bas\n\n3 maps à gauche",
+      "checklist": []
+    },
+    {
+      "order": 13,
+      "ganymedeStepNumber": 47,
+      "coords": "[-81,-37]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez au Capitaine Ardier pour Demander s'il n'aurait pas vu une petite fille nommée Léane.\n\nDouble cliquez sur le \nParchemin magique de Sramsara\n dans vos objets de quête.\n\nEnsuite allez en [-19,-23]\n\nZaap des Routes Rocailleuses\n\n1 map à droite\n\n3 maps en haut",
+      "checklist": [
+        "Zaap des Routes Rocailleuses",
+        "1 map à droite",
+        "3 maps en haut"
+      ]
+    },
+    {
+      "order": 14,
+      "ganymedeStepNumber": 48,
+      "coords": "[-19,-23]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Montez l'échelle.\n\nParlez à Mama Ayuto pour Demander si elle a aperçu une jeune fille nommée Léane.\n\nEnsuite allez en [-13,-23] dans le Village des Brigandins.\n\nMontez par l'ascenseur\n\nUtilisez la tirolienne\n\n3 maps à droite\n\n1 map en haut",
+      "checklist": [
+        "Montez par l'ascenseur",
+        "Utilisez la tirolienne",
+        "3 maps à droite",
+        "1 map en haut"
+      ]
+    },
+    {
+      "order": 15,
+      "ganymedeStepNumber": 49,
+      "coords": "[-13,-23]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Yan Chenap pour lancer un combat réalisable en groupe.\n\nUne fois le combat remporté, parlez à Léane.\n\nVous obtenez \nLéane\n en personnage suiveur.\n\nPrenez le Zaap du Village des Eleveurs et allez dans les Marécages nauséabonds en [-6,-3]",
+      "checklist": []
+    },
+    {
+      "order": 16,
+      "ganymedeStepNumber": 50,
+      "coords": "[-6,-3]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la maison.\n\nParlez à Mériana et Présenter Léane à Mériana pour finir la quête \nÀ la recherche de Crocoburio\n.\n\nContinuez de lui parler pour lancer la quête \nLe creuset de Mériana\n.\n\nDouble cliquez sur la \nPage du grimoire de Mériana\n dans vos objets de quête.\n\nEnsuite allez en [-3,-40]\n\nZaap du Lac de Cania\n\n2 maps en bas",
+      "checklist": [
+        "Zaap du Lac de Cania",
+        "2 maps en bas"
+      ]
+    },
+    {
+      "order": 17,
+      "ganymedeStepNumber": 51,
+      "coords": "[-3,-40]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à l'Eau courante.\n\nVous obtenez l'\nEau courante\n en personnage suiveur.\n\nEnsuite allez en [-1,0]\n\nZaap du Village d'Amakna\n\n1 map à droite",
+      "checklist": [
+        "Zaap du Village d'Amakna",
+        "1 map à droite"
+      ]
+    },
+    {
+      "order": 18,
+      "ganymedeStepNumber": 52,
+      "coords": "[-1,0]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Astuce :\n\n- Le puits en [2,0] est valable aussi si celui ci-dessous n'est pas plein.\n\nCliquez sur le puits qui doit être plein.\n\nUn combat seul peut se lancer.\n\nEnsuite allez en [-7,-40]\n\nZaap du Lac de Cania\n\n4 maps à gauche\n\n2 maps en bas",
+      "checklist": [
+        "Zaap du Lac de Cania",
+        "4 maps à gauche",
+        "2 maps en bas"
+      ]
+    },
+    {
+      "order": 19,
+      "ganymedeStepNumber": 53,
+      "coords": "[-7,-40]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à l'Eau courante.\n\nVous obtenez l'\nEau courante\n en personnage suiveur.\n\nEnsuite allez en [-1,0]\n\nZaap du Village d'Amakna\n\n1 map à droite",
+      "checklist": [
+        "Zaap du Village d'Amakna",
+        "1 map à droite"
+      ]
+    },
+    {
+      "order": 20,
+      "ganymedeStepNumber": 54,
+      "coords": "[-1,0]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Astuce :\n\n- Le puits en [2,0] est valable aussi si celui ci-dessous n'est pas plein.\n\nCliquez sur le puits qui doit être plein.\n\nUn combat seul peut se lancer.\n\nEnsuite allez en [-6,-36]\n\nZaap de la Foire du Trool\n\n5 maps à droite",
+      "checklist": [
+        "Zaap de la Foire du Trool",
+        "5 maps à droite"
+      ]
+    },
+    {
+      "order": 21,
+      "ganymedeStepNumber": 55,
+      "coords": "[-6,-36]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à l'Eau courante.\n\nVous obtenez l'\nEau courante\n en personnage suiveur.\n\nEnsuite allez en [-1,0]\n\nZaap du Village d'Amakna\n\n1 map à droite",
+      "checklist": [
+        "Zaap du Village d'Amakna",
+        "1 map à droite"
+      ]
+    },
+    {
+      "order": 22,
+      "ganymedeStepNumber": 56,
+      "coords": "[-1,0]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Astuce :\n\n- Le puits en [2,0] est valable aussi si celui ci-dessous n'est pas plein.\n\nCliquez sur le puits qui doit être plein.\n\nUn combat seul peut se lancer.\n\nEnsuite allez en [17,-61]\n\nZaap des Dunes des ossements\n\n2 maps à droite\n\n3 maps en haut",
+      "checklist": [
+        "Zaap des Dunes des ossements",
+        "2 maps à droite",
+        "3 maps en haut"
+      ]
+    },
+    {
+      "order": 23,
+      "ganymedeStepNumber": 57,
+      "coords": "[17,-61]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez au Chafer Millénaire pour lancer un combat seul.\n\nUne fois le combat remporté, allez en [22,-7]\n\nZaap de l'Île de la Cawotte\n\n1 map à gauche\n\n1 map en haut\n\n1 map à gauche\n\n3 maps en haut\n\n1 map à gauche\n\n1 map en bas\n\nEntrez dans la maison\n\nSouterrain",
+      "checklist": [
+        "Zaap de l'Île de la Cawotte",
+        "1 map à gauche",
+        "1 map en haut",
+        "1 map à gauche",
+        "3 maps en haut",
+        "1 map à gauche",
+        "1 map en bas",
+        "Entrez dans la maison",
+        "Souterrain"
+      ]
+    },
+    {
+      "order": 24,
+      "ganymedeStepNumber": 58,
+      "coords": "[22,-7]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Suivez le tunnel pour ressortir sur l'Îlot des Tombeaux en [21,-11].\n\nAllez 1 map à droite sans tomber dans les trous.\n\nParlez au Chafer millénaire pour lancer un combat seul.\n\nEnsuite allez en [-12,17]\n\nZaap du Cimetière Primitif\n\n2 maps en haut",
+      "checklist": [
+        "Zaap du Cimetière Primitif",
+        "2 maps en haut"
+      ]
+    },
+    {
+      "order": 25,
+      "ganymedeStepNumber": 59,
+      "coords": "[-12,17]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez au Chafer millénaire pour lancer un combat seul.\n\nEnsuite allez en [27,26] dans les Abysses de Sufokia devant le donjon \nTemple de Koutoulou\n.\n\nZaap de Sufokia\n\nZaapi vers le Quai de la voie du temple\n\n1 map à gauche\n\n1 map en bas\n\n2 maps à droite\n\nPalais de Sufokia\n\nDescendez les escaliers à gauche\n\nCliquez sur l'eau\n\nSortez\n\n4 maps à droite",
+      "checklist": [
+        "Zaap de Sufokia",
+        "Zaapi vers le Quai de la voie du temple",
+        "1 map à gauche",
+        "1 map en bas",
+        "2 maps à droite",
+        "Palais de Sufokia",
+        "Descendez les escaliers à gauche",
+        "Cliquez sur l'eau",
+        "Sortez",
+        "4 maps à droite"
+      ]
+    },
+    {
+      "order": 26,
+      "ganymedeStepNumber": 60,
+      "coords": "[27,26]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "ABYSSES\n\nEffectuez le donjon \nTemple de Koutoulou\n.\n\nVous obtenez une \nHuile immiscible et indicible\n sur la \nLarve de Koutoulou\n.\n\nEnsuite allez en [22,19]\n\nZaap de Sufokia\n\nZaapi vers le Quai de la voie du temple\n\n1 map en haut\n\nPassage à droite\n\nPrenez les 3 portes en haut à gauche\n\nDescendes les escaliers jusqu'à atteindre les Salles des Embruns",
+      "checklist": [
+        "Zaap de Sufokia",
+        "Zaapi vers le Quai de la voie du temple",
+        "1 map en haut",
+        "Passage à droite",
+        "Prenez les 3 portes en haut à gauche",
+        "Descendes les escaliers jusqu'à atteindre les Salles des Embruns"
+      ]
+    }
   ]
 }
