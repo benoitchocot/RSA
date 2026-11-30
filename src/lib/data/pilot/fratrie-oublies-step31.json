@@ -1,0 +1,644 @@
+{
+  "routeStepId": 31,
+  "sourceGuides": [
+    {
+      "name": "[GP59] La Fratrie des Oubliés",
+      "url": "https://ganymede-app.com/guides/427",
+      "author": "Ganymede"
+    }
+  ],
+  "microSteps": [
+    {
+      "order": 1,
+      "ganymedeStepNumber": 1,
+      "coords": null,
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Niveau minimum conseillé : 50+\n\nCe guide vise à vous faire réaliser les 10 quêtes du succès : La fratrie des oubliés.\n\nAventure miniature\n (\nCache de Kankreblath\n)\n\nNe tirez pas sur le messager\n\nÀ la rescousse des magypus\n\nDernier contact\n\nLa voix des morts\n\nLe fléau de Burin\n (prérequis \nDofus Ébène\n)\n\nLe gang des Toxines\n\nSombres desseins\n\nLe jour des assassins\n\nLe piège se referme\n\nIl est nécessaire d'avoir fait les quêtes suivantes :\n\nLa quête \nMieux vaut ne pas se fier à la première impression\n du \n[GP2] Krosmoz.\n\nLa quête \nL'île des naufragés\n du \n[GP6] OTOMAÏ 1 pour avoir accès à l'Île d'Otomaï.\n\nLa quête \nLa colère des dieux\n du \n[GP62] DOFUS FORGELAVE pour avoir accès au Domaine des dieux.\n\nToutes les quêtes sont à niveaux modulables, vous pouvez donc vous y atteler dès que vous possédez un (très) bon stuff de votre tranche de niveaux.\n\nTous les combats se réalisent seul et sont plutôt difficiles.\n\nLes quêtes \nAventure miniature\n jusqu'à la quête \nLe fléau de Burin\n comprise sont des prérequis pour :\n\nLa série de quêtes des 4 cavaliers de l'Eliocalypse et donc l'obtention du \nDofus du Cauchemar\n.\n\nL'obtention du \nDofus Ébène\n.\n\nL'obtention du \nDofus Forgelave\n.\n\n[Note RSA : ce guide couvre 10 quêtes de l'achievement « La fratrie des oubliés », mais seules 5 (Ne tirez pas sur le messager, À la rescousse des magypus, Dernier contact, La voix des morts, Le fléau de Burin) sont attendues par la route 31 — ce sont exactement les quêtes 2 à 6 listées ci-dessus. « Aventure miniature » (quête 1) est déjà couverte par la route id=2. Les 4 dernières (Le gang des Toxines, Sombres desseins, Le jour des assassins, Le piège se referme) ne sont pas couvertes par ce fichier : elles appartiennent à une étape de route ultérieure non identifiée, voir ROADMAP.md.]",
+      "checklist": [
+        "Aventure miniature (Cache de Kankreblath)",
+        "Ne tirez pas sur le messager",
+        "À la rescousse des magypus",
+        "Dernier contact",
+        "La voix des morts",
+        "Le fléau de Burin (prérequis Dofus Ébène)",
+        "Le gang des Toxines",
+        "Sombres desseins",
+        "Le jour des assassins",
+        "Le piège se referme",
+        "La quête Mieux vaut ne pas se fier à la première impression du [GP2] Krosmoz.",
+        "La quête L'île des naufragés du [GP6] OTOMAÏ 1 pour avoir accès à l'Île d'Otomaï.",
+        "La quête La colère des dieux du [GP62] DOFUS FORGELAVE pour avoir accès au Domaine des dieux.",
+        "La série de quêtes des 4 cavaliers de l'Eliocalypse et donc l'obtention du Dofus du Cauchemar.",
+        "L'obtention du Dofus Ébène.",
+        "L'obtention du Dofus Forgelave."
+      ]
+    },
+    {
+      "order": 2,
+      "ganymedeStepNumber": 2,
+      "coords": null,
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Voici la liste des ressources et items à prévoir :\n\nAventure miniature\n :\n\n1 \nBaguette Rikiki\n\nLa voix des morts\n :\n\n1 \nEau Potable\n\nSombres desseins\n :\n\n50 \nTrèfle à 5 feuilles",
+      "checklist": [
+        "1 Baguette Rikiki",
+        "1 Eau Potable",
+        "50 Trèfle à 5 feuilles"
+      ]
+    },
+    {
+      "order": 3,
+      "ganymedeStepNumber": 3,
+      "coords": "[3,-17]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Si vous avez déjà la \nCroquette Magique\n, allez à l'étape suivante.\n\nSinon prévoyez une \nBaguette Rikiki\n.\n\nEffectuez le donjon \nCache de Kankreblath\n.\n\nAttention ne sortez pas à la fin !\n\nUne fois à la fin, parlez à la Croquette Magique et Décider d'en apprendre plus... pour lancer la quête \nAventure miniature\n.\n\nParlez à Kankreblath pour L'interroger à propos de... puis Menacer de nettoyer à grande eau...\n\nEquipez votre \nBaguette Rikiki\n.\n\nParlez à la Croquette Magique pour l'Examiner et obtenir une \nCroquette Magique\n.\n\nRessortez du donjon.\n\nDescendez les escaliers.",
+      "checklist": []
+    },
+    {
+      "order": 4,
+      "ganymedeStepNumber": 4,
+      "coords": "[3,-17]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Kerubim Crépin pour Montrer la croquette.\n\nEnsuite allez en [1,-16]\n\nRessortez\n\n1 map en haut\n\n2 maps à gauche\n\n2 maps en bas",
+      "checklist": [
+        "Ressortez",
+        "1 map en haut",
+        "2 maps à gauche",
+        "2 maps en bas"
+      ]
+    },
+    {
+      "order": 5,
+      "ganymedeStepNumber": 5,
+      "coords": "[1,-16]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans l'Epicerie.\n\nEquipez une \nBaguette Rikiki\n.\n\nCliquez sur le tonneau.\n\nParlez à Cendre Mystigrize et Dire que vous êtes envoyés... puis Se défendre contre l'attaque pour lancer un combat seul.\n\nAstuce :\n\n- Commencez par \nEcatchit\n mais faites attention au renvoi de dégât qui est débuffable.\n\nUne fois fini, reparlez lui Répondre que vous n'êtes guerre impressionné par ses menaces.\n\nEnsuite allez en [3,-17]\n\nRessortez\n\nZaap de la Cité d'Astrub\n\n2 maps à gauche\n\n1 map en bas",
+      "checklist": [
+        "Ressortez",
+        "Zaap de la Cité d'Astrub",
+        "2 maps à gauche",
+        "1 map en bas"
+      ]
+    },
+    {
+      "order": 6,
+      "ganymedeStepNumber": 6,
+      "coords": "[3,-17]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la maison.\n\nMontez les escaliers.\n\nParlez à Kerubim Crépin et Parler de votre discussion mouvementée... pour finir la quête \nAventure miniature\n.\n\nEnsuite allez en [8,-67]\n\nZaap du Coin des Bouftous\n\n7 maps à droite\n\n4 maps en haut\n\nBateau Ouginak\n\n1 map à droite\n\n1 map en haut",
+      "checklist": [
+        "Zaap du Coin des Bouftous",
+        "7 maps à droite",
+        "4 maps en haut",
+        "Bateau Ouginak",
+        "1 map à droite",
+        "1 map en haut"
+      ]
+    },
+    {
+      "order": 7,
+      "ganymedeStepNumber": 7,
+      "coords": "[8,-67]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans le Temple Ouginak.\n\nParlez à Chalcas et Se renseigner sur les Ouginaks pour lancer la quête \nNe tirez pas sur le messager\n.\n\nEnsuite allez en [3,-17]\n\nZaap de la Cité d'Astrub\n\n2 maps à gauche\n\n1 map en bas",
+      "checklist": [
+        "Zaap de la Cité d'Astrub",
+        "2 maps à gauche",
+        "1 map en bas"
+      ]
+    },
+    {
+      "order": 8,
+      "ganymedeStepNumber": 8,
+      "coords": "[3,-17]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la maison.\n\nMontez les escaliers.\n\nParlez à Kérubim Crépin pour Lui remettre le parchemin écrit par Chalcas.\n\nRessortez de la maison.\n\nParlez à la Mouette voyageuse pour Remarquer une bouteille incrustée...\n\nDouble cliquez sur la \nBouteille incrustée de coquillages\n.\n\nDouble cliquez sur le \nMessage taché d'eau de mer\n.\n\nEnsuite allez en [-28,-31]\n\nZaap des Champs de Cania\n\n5 maps en bas\n\n1 map à gauche",
+      "checklist": [
+        "Zaap des Champs de Cania",
+        "5 maps en bas",
+        "1 map à gauche"
+      ]
+    },
+    {
+      "order": 9,
+      "ganymedeStepNumber": 9,
+      "coords": "[-28,-31]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "[Note RSA : cette micro-étape (quête \"À plus dans l'muldobus\") ne fait partie d'aucune des 5 quêtes attendues par la route 31 — son achievement est \"La chasse aux chasseurs\" (prérequis du Dofus Ivoire), déjà traité dans dofus-ivoire-step48.json où cette même étape Ganymede est documentée en détail. Elle est reprise ici telle quelle uniquement pour la continuité de navigation du guide GP59 (l'étape 8 amène physiquement à ce point, et l'étape 10 part du point où elle se termine) — ce n'est pas un doublon de contenu caché, voir ROADMAP.md.]\n\nParlez à Agathe Mainate pour lancer la quête \nÀ plus dans l'muldobus\n.\n\nChoisissez les lignes de dialogues suivantes :\n\nOui !\n\nLe rose.\n\nJe leur fait tout plein de bisous.\n\nJe suis un aventurier avant tout.\n\nCe qui termine la quête \nÀ plus dans l'muldobus\n.\n\nEnsuite allez en [-63,29]\n\n5 maps en haut\n\n2 maps à droite",
+      "checklist": [
+        "Oui !",
+        "Le rose.",
+        "Je leur fait tout plein de bisous.",
+        "Je suis un aventurier avant tout.",
+        "5 maps en haut",
+        "2 maps à droite"
+      ]
+    },
+    {
+      "order": 10,
+      "ganymedeStepNumber": 10,
+      "coords": "[-63,29]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Coqueline.\n\nEnsuite allez en [-68,31]\n\n2 maps en bas\n\n5 maps à gauche",
+      "checklist": [
+        "2 maps en bas",
+        "5 maps à gauche"
+      ]
+    },
+    {
+      "order": 11,
+      "ganymedeStepNumber": 11,
+      "coords": "[-68,31]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Bébert pour Insister puis S'en aller et réfléchir à un stratagème pour tromper Bébert.\n\nEnsuite allez en [-63,28]\n\n5 maps à droite\n\n3 maps en haut",
+      "checklist": [
+        "5 maps à droite",
+        "3 maps en haut"
+      ]
+    },
+    {
+      "order": 12,
+      "ganymedeStepNumber": 12,
+      "coords": "[-63,28]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Mama Wawa et :\n\nCliquez sur les pots de peinture sur la carte actuelle.\n\nAllez 1 map en bas et parlez à Gobisou.\n\nAllez 1 map à gauche et cliquez sur les pierres cylindriques.\n\nAllez 1 map en haut et cliquez sur le sac de laine.\n\nEnsuite allez en [-67,31]\n\n3 maps en bas\n\n3 maps à gauche",
+      "checklist": [
+        "Cliquez sur les pots de peinture sur la carte actuelle.",
+        "Allez 1 map en bas et parlez à Gobisou.",
+        "Allez 1 map à gauche et cliquez sur les pierres cylindriques.",
+        "Allez 1 map en haut et cliquez sur le sac de laine.",
+        "3 maps en bas",
+        "3 maps à gauche"
+      ]
+    },
+    {
+      "order": 13,
+      "ganymedeStepNumber": 13,
+      "coords": "[-67,31]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Cliquez sur l'atelier pour obtenir une \nPeluche de bouftou arc-en-ciel\n.\n\nEnsuite allez en [-68,31]\n\n1 map à gauche",
+      "checklist": [
+        "1 map à gauche"
+      ]
+    },
+    {
+      "order": 14,
+      "ganymedeStepNumber": 14,
+      "coords": "[-68,31]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Bébert.\n\nParlez à Gérard Barbak pour lancer un combat seul.\n\nAstuces :\n\n- Tuez son \nLolito\n rapidement et jouez le distance.\n\n- \nGérard Barbak\n attire en ligne et fait de gros dégâts au CAC.\n\nUne fois fini, reparlez lui pour Lui ordonner de vous remettre les clefs...\n\nUne fois téléporté, parlez aux PNJ suivants dans l'ordre :\n\nPoolay parlant\n\nKaskargo géant\n\nScarafeuille nain\n\nMouette couronnée\n\nReparlez au Poolay parlant.\n\nEnsuite allez en [-63,29]\n\nRessortez\n\n5 maps à droite\n\n2 maps en haut",
+      "checklist": [
+        "Poolay parlant",
+        "Kaskargo géant",
+        "Scarafeuille nain",
+        "Mouette couronnée",
+        "Ressortez",
+        "5 maps à droite",
+        "2 maps en haut"
+      ]
+    },
+    {
+      "order": 15,
+      "ganymedeStepNumber": 15,
+      "coords": "[-63,29]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Coqueline puis En savoir plus sur les animaux rares disparus pour finir la quête \nNe tirez pas sur le messager\n.\n\nContinuez de lui parler pour lancer la quête \nÀ la rescousse des magypus\n.\n\nEnsuite allez en [-68,31]\n\n2 maps en bas\n\n5 maps à gauche",
+      "checklist": [
+        "2 maps en bas",
+        "5 maps à gauche"
+      ]
+    },
+    {
+      "order": 16,
+      "ganymedeStepNumber": 16,
+      "coords": "[-68,31]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Bébert.\n\nCliquez sur le coffre pour vous transformer.\n\nRessortez de la tente.\n\nParlez au Marin bougon.\n\nEnsuite allez en [-20,39]\n\nZaap de Brâkmar\n\nZaapi vers l'Atelier des pêcheurs\n\n2 maps à droite",
+      "checklist": [
+        "Zaap de Brâkmar",
+        "Zaapi vers l'Atelier des pêcheurs",
+        "2 maps à droite"
+      ]
+    },
+    {
+      "order": 17,
+      "ganymedeStepNumber": 17,
+      "coords": "[-20,39]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Portim Portex pour Proposer dix mille et un kamas.\n\nDouble cliquez sur la \nPage du registre de Portim Portex\n.\n\nAstuce :\n\n- Si la période de Vulkania est en cours alors allez en [-47,42] et non à la position plus bas.\n\nEnsuite allez en [1,13]\n\nZaap du Bord de la forêt maléfique\n\n2 maps à droite",
+      "checklist": [
+        "Zaap du Bord de la forêt maléfique",
+        "2 maps à droite"
+      ]
+    },
+    {
+      "order": 18,
+      "ganymedeStepNumber": 18,
+      "coords": "[1,13]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans l'Atelier des chasseurs.\n\nParlez à Nevark le Chasseur pour Lui mettre sous le nez... puis En déduire que quelqu'un cherche...\n\nAstuce :\n\n- Si la période de Vulkania est en cours alors Nevark le Chasseur n'est pas dans son atelier mais en [-47,42].\n\nEnsuite allez en [9,-4]\n\nZaap du Port de Madrestam\n\n1 map en bas\n\n2 maps à droite\n\n1 map en haut",
+      "checklist": [
+        "Zaap du Port de Madrestam",
+        "1 map en bas",
+        "2 maps à droite",
+        "1 map en haut"
+      ]
+    },
+    {
+      "order": 19,
+      "ganymedeStepNumber": 19,
+      "coords": "[9,-4]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la maison.\n\nParlez à Mori Arty pour Montrer le document et le sommer de s'expliquer sur son implication.\n\nEnsuite allez en [-19,-19]\n\nZaap des Routes Rocailleuses\n\n1 map à droite\n\n1 map en bas",
+      "checklist": [
+        "Zaap des Routes Rocailleuses",
+        "1 map à droite",
+        "1 map en bas"
+      ]
+    },
+    {
+      "order": 20,
+      "ganymedeStepNumber": 20,
+      "coords": "[-19,-19]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez au Ruffian affamé pour lancer un combat seul.\n\nUne fois fini, parlez au Magypus.\n\nVous obtenez les \nMagypus\n en personnages suiveurs.\n\nEnsuite allez en [-63,29]\n\nZaap de Nimotopia\n\n4 maps à droite",
+      "checklist": [
+        "Zaap de Nimotopia",
+        "4 maps à droite"
+      ]
+    },
+    {
+      "order": 21,
+      "ganymedeStepNumber": 21,
+      "coords": "[-63,29]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Coqueline pour Lui dire que les magypus sont saints et saufs.\n\nEnsuite allez en [3,-17]\n\nZaap de la Cité d'Astrub\n\n2 maps à gauche\n\n1 map en bas",
+      "checklist": [
+        "Zaap de la Cité d'Astrub",
+        "2 maps à gauche",
+        "1 map en bas"
+      ]
+    },
+    {
+      "order": 22,
+      "ganymedeStepNumber": 22,
+      "coords": "[3,-17]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la maison.\n\nMontez les escaliers.\n\nParlez à Kerubim Crépin et Relater votre discussion avec Coqueline pour finir la quête \nÀ la rescousse des magypus\n.\n\nEnsuite allez en [8,-67]\n\nZaap du Coin des Bouftous\n\n7 maps à droite\n\n4 maps en haut\n\nBateau Ouginak\n\n1 map à droite\n\n1 map en haut",
+      "checklist": [
+        "Zaap du Coin des Bouftous",
+        "7 maps à droite",
+        "4 maps en haut",
+        "Bateau Ouginak",
+        "1 map à droite",
+        "1 map en haut"
+      ]
+    },
+    {
+      "order": 23,
+      "ganymedeStepNumber": 23,
+      "coords": "[8,-67]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans le Temple Ouginak.\n\nParlez à Chalcas et Demander s'il a du nouveau... puis Accepter et partir pour Brâkmar pour lancer la quête \nDernier contact\n.\n\nEnsuite allez en [-27,33]\n\nZaap de Brâkmar\n\nZaapi vers l'Hôtel de vente des ressources\n\nEscaliers le plus à gauche",
+      "checklist": [
+        "Zaap de Brâkmar",
+        "Zaapi vers l'Hôtel de vente des ressources",
+        "Escaliers le plus à gauche"
+      ]
+    },
+    {
+      "order": 24,
+      "ganymedeStepNumber": 24,
+      "coords": "[-27,33]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la Taverne Atolmond.\n\nParlez à Relik le nécromancien.\n\nEnsuite allez en [-15,40]\n\nRessortez\n\nEscaliers à droite\n\nZaapi vers l'Hôtel de vente des consommables\n\n4 maps à droite\n\n2 maps en bas\n\n3 maps à droite\n\n1 map en bas",
+      "checklist": [
+        "Ressortez",
+        "Escaliers à droite",
+        "Zaapi vers l'Hôtel de vente des consommables",
+        "4 maps à droite",
+        "2 maps en bas",
+        "3 maps à droite",
+        "1 map en bas"
+      ]
+    },
+    {
+      "order": 25,
+      "ganymedeStepNumber": 25,
+      "coords": "[-15,40]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez au Chafer maudit pour lancer un combat seul.\n\nAstuces :\n\n- Le \nChafer maudit\n tape uniquement au CAC.\n\n- Il invoque un \nHarceleur maudit\n qui tape sans ligne de vue à 10 PO.\n\nUne fois fini, allez en [-27,33]\n\nZaap de Brâkmar\n\nZaapi vers l'Hôtel de vente des ressources\n\nEscaliers le plus à gauche",
+      "checklist": [
+        "Zaap de Brâkmar",
+        "Zaapi vers l'Hôtel de vente des ressources",
+        "Escaliers le plus à gauche"
+      ]
+    },
+    {
+      "order": 26,
+      "ganymedeStepNumber": 26,
+      "coords": "[-27,33]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la Taverne Atolmond.\n\nParlez à Relik le nécromancien.\n\nEnsuite allez en [-26,-5]\n\nZaap de la Route des Roulottes\n\n1 map à droite\n\n5 fois le Kart de Satanusse\n\n3 maps à gauche\n\n2 maps en bas",
+      "checklist": [
+        "Zaap de la Route des Roulottes",
+        "1 map à droite",
+        "5 fois le Kart de Satanusse",
+        "3 maps à gauche",
+        "2 maps en bas"
+      ]
+    },
+    {
+      "order": 27,
+      "ganymedeStepNumber": 27,
+      "coords": "[-26,-5]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Cronan le Mérien pour Dire ce qui vous amène.\n\nEnsuite allez en [-27,-3]\n\n2 maps en bas\n\n1 map à gauche",
+      "checklist": [
+        "2 maps en bas",
+        "1 map à gauche"
+      ]
+    },
+    {
+      "order": 28,
+      "ganymedeStepNumber": 28,
+      "coords": "[-27,-3]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Hyrini.\n\nEnsuite allez en [-22,-3]\n\n5 maps à droite",
+      "checklist": [
+        "5 maps à droite"
+      ]
+    },
+    {
+      "order": 29,
+      "ganymedeStepNumber": 29,
+      "coords": "[-22,-3]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Cliquez sur le feu de camp.\n\nEnsuite allez en [-29,0]\n\n5 maps à gauche\n\n2 maps en bas\n\n2 map à gauche\n\n1 map en bas",
+      "checklist": [
+        "5 maps à gauche",
+        "2 maps en bas",
+        "2 map à gauche",
+        "1 map en bas"
+      ]
+    },
+    {
+      "order": 30,
+      "ganymedeStepNumber": 30,
+      "coords": "[-29,0]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez au Maraudeur Affamé pour lancer un combat seul.\n\nAstuces :\n\n- Ce combat s'adapte à votre niveaux cependant il peut quand même être difficile.\n\n- Si besoin, montez en niveaux et changer d'équipement.\n\n- Essayez de commencer par le \nMaraudeur affamé\n.\n\nUne fois fini, allez en [-27,33]\n\nZaap de Brâkmar\n\nZaapi vers l'Hôtel de vente des ressources\n\nEscaliers le plus à gauche",
+      "checklist": [
+        "Zaap de Brâkmar",
+        "Zaapi vers l'Hôtel de vente des ressources",
+        "Escaliers le plus à gauche"
+      ]
+    },
+    {
+      "order": 31,
+      "ganymedeStepNumber": 31,
+      "coords": "[-27,33]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la Taverne Atolmond.\n\nParlez à Relik le nécromancien.\n\nVous obtenez \nRelik le nécromancien\n en personnage suiveur.\n\nEnsuite allez en [8,-67]\n\nZaap du Coin des Bouftous\n\n7 maps à droite\n\n4 maps en haut\n\nBateau Ouginak\n\n1 map à droite\n\n1 map en haut",
+      "checklist": [
+        "Zaap du Coin des Bouftous",
+        "7 maps à droite",
+        "4 maps en haut",
+        "Bateau Ouginak",
+        "1 map à droite",
+        "1 map en haut"
+      ]
+    },
+    {
+      "order": 32,
+      "ganymedeStepNumber": 32,
+      "coords": "[8,-67]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans le Temple Ouginak.\n\nParlez à Chalcas pour Annoncer que vous êtes de retour avec le nécromancien.\n\nAllez 2 maps à droite.\n\nPlacez vous sur la case ci-dessous :\n\nParlez à Relik le nécromancien.\n\nAllez 2 maps en bas gauche.\n\nParlez à Chalcas et Raconter ce qui s'est passé... pour finir la quête \nDernier contact\n.\n\nContinuez de lui parler pour lancer la quête \nLa voix des morts\n.\n\nEnsuite allez en [9,-66]\n\nRessortez\n\n1 map en bas\n\n1 map à droite",
+      "checklist": [
+        "Ressortez",
+        "1 map en bas",
+        "1 map à droite"
+      ]
+    },
+    {
+      "order": 33,
+      "ganymedeStepNumber": 33,
+      "coords": "[9,-66]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Nosya la Ronge pour Annoncer que vous comptez ramener Imaguni au temple afin qu'elle soit interrogée.\n\nEnsuite allez en [-26,-5]\n\nZaap de la Route des Roulottes\n\n1 map à droite\n\n5 fois le Kart de Satanusse\n\n2 maps en bas\n\n3 maps à gauche",
+      "checklist": [
+        "Zaap de la Route des Roulottes",
+        "1 map à droite",
+        "5 fois le Kart de Satanusse",
+        "2 maps en bas",
+        "3 maps à gauche"
+      ]
+    },
+    {
+      "order": 34,
+      "ganymedeStepNumber": 34,
+      "coords": "[-26,-5]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Cronan le Mérien pour Dire que vous cherchez à localiser Imaguni.\n\nEnsuite allez en [-23,-10]\n\n5 maps en haut\n\n3 maps à droite",
+      "checklist": [
+        "5 maps en haut",
+        "3 maps à droite"
+      ]
+    },
+    {
+      "order": 35,
+      "ganymedeStepNumber": 35,
+      "coords": "[-23,-10]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Kalidar le Brador et Aider Kalidar pour lancer un combat seul.\n\nAstuces :\n\n- Laissez \nKalidar\n tank les monstres pour vous.\n\n- Si possible, soignez et/ou protégez \nKalidar\n.\n\nUne fois fini, reparlez lui.\n\nEnsuite allez en [-29,5]\n\nZaap de la Route des Roulottes\n\n6 maps en haut\n\n4 maps à gauche\n\n1 map en haut",
+      "checklist": [
+        "Zaap de la Route des Roulottes",
+        "6 maps en haut",
+        "4 maps à gauche",
+        "1 map en haut"
+      ]
+    },
+    {
+      "order": 36,
+      "ganymedeStepNumber": 36,
+      "coords": "[-29,5]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez au Capitaine des Bermanes.\n\nAllez 1 map en haut.\n\nParlez au Partisan d'Imaguni pour Hausser les épaules et s'en aller.\n\nEnsuite allez en [-28,20]\n\nZaap de la Route des Roulottes\n\n7 maps en bas\n\n2 maps à gauche\n\n1 map en bas\n\n1 map à gauche",
+      "checklist": [
+        "Zaap de la Route des Roulottes",
+        "7 maps en bas",
+        "2 maps à gauche",
+        "1 map en bas",
+        "1 map à gauche"
+      ]
+    },
+    {
+      "order": 37,
+      "ganymedeStepNumber": 37,
+      "coords": "[-28,20]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Pongos le Macien.\n\nEnsuite allez en [-21,25]\n\n1 map en bas\n\n3 maps à droite\n\n1 map en haut\n\n4 maps à droite\n\n5 maps en bas",
+      "checklist": [
+        "1 map en bas",
+        "3 maps à droite",
+        "1 map en haut",
+        "4 maps à droite",
+        "5 maps en bas"
+      ]
+    },
+    {
+      "order": 38,
+      "ganymedeStepNumber": 38,
+      "coords": "[-21,25]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Rodak le Pagneul.\n\nEnsuite allez en [-22,23]\n\n3 maps en haut\n\nDescendez les escaliers",
+      "checklist": [
+        "3 maps en haut",
+        "Descendez les escaliers"
+      ]
+    },
+    {
+      "order": 39,
+      "ganymedeStepNumber": 39,
+      "coords": "[-22,23]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à l'Ouginak cuit à point pour Accepter et partir sur le champ pour Brâkmar.\n\nAstuce :\n\n- Il faut lui donner une \nEau Potable\n pour lui parler.\n\nEnsuite allez en [-28,33]\n\nZaap de Brâkmar\n\nZaapi vers l'Atelier des forgerons",
+      "checklist": [
+        "Zaap de Brâkmar",
+        "Zaapi vers l'Atelier des forgerons"
+      ]
+    },
+    {
+      "order": 40,
+      "ganymedeStepNumber": 40,
+      "coords": "[-28,33]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans l'Atelier des forgerons.\n\nMontez les escaliers.\n\nParlez à Mulic Bere pour Acheter un flacon d'onguent pour 2000 kamas.\n\nEnsuite allez en [-22,23]\n\nZaap de la Route des Roulottes\n\n1 map à droite\n\nKart de Satanusse\n\n1 map à droite\n\n1 map en bas\n\nDescendez les escaliers",
+      "checklist": [
+        "Zaap de la Route des Roulottes",
+        "1 map à droite",
+        "Kart de Satanusse",
+        "1 map à droite",
+        "1 map en bas",
+        "Descendez les escaliers"
+      ]
+    },
+    {
+      "order": 41,
+      "ganymedeStepNumber": 41,
+      "coords": "[-22,23]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à l'Ouginak cuit à point.\n\nEnsuite allez en [-13,22]\n\nMontez les escaliers\n\n8 maps à droite",
+      "checklist": [
+        "Montez les escaliers",
+        "8 maps à droite"
+      ]
+    },
+    {
+      "order": 42,
+      "ganymedeStepNumber": 42,
+      "coords": "[-13,22]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Montez 2 fois les escaliers.\n\nParlez à Hinu la Shibak.\n\nEnsuite allez en [-12,22]\n\n2 maps en arrière\n\n1 map à droite",
+      "checklist": [
+        "2 maps en arrière",
+        "1 map à droite"
+      ]
+    },
+    {
+      "order": 43,
+      "ganymedeStepNumber": 43,
+      "coords": "[-12,22]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez au Serviteur d'Imaguni.\n\nUne fois téléporté, parlez à Imaguni.\n\nDouble cliquez sur le \nSifflet enchanté\n.\n\nParlez à Nosya la Ronge pour lancer un combat seul.\n\nAstuces :\n\n- Laissez \nNosya\n tank pour vous.\n\n- Laissez \nImaguni\n en dernier.\n\nUne fois fini, parlez à Imaguni.\n\nParlez à Nosya la Ronge pour finir la quête\nLa voix des morts\n.\n\nContinuez de lui parler pour lancer la quête \nLe fléau de Burin\n.\n\nEnsuite allez en [-28,33]\n\nRessortez\n\nZaap de Brâkmar\n\nZaapi vers l'Atelier des forgerons",
+      "checklist": [
+        "Ressortez",
+        "Zaap de Brâkmar",
+        "Zaapi vers l'Atelier des forgerons"
+      ]
+    },
+    {
+      "order": 44,
+      "ganymedeStepNumber": 44,
+      "coords": "[-28,33]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans l'Atelier des forgerons.\n\nMontez les escaliers.\n\nParlez à Mulic Bere.\n\nEnsuite allez en [-23,21]\n\nZaap de la Route des Roulottes\n\n1 map à droite\n\nKart de Satanusse\n\n1 map à gauche",
+      "checklist": [
+        "Zaap de la Route des Roulottes",
+        "1 map à droite",
+        "Kart de Satanusse",
+        "1 map à gauche"
+      ]
+    },
+    {
+      "order": 45,
+      "ganymedeStepNumber": 45,
+      "coords": "[-23,21]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la grotte.\n\nAllez 1 map à gauche.\n\nPuis descendez 4 fois les escaliers à gauche.\n\nCliquez sur le passage en bas à droite sans succès.\n\nSuivez le chemin ci-dessous :\n\nMontez 4 fois les escaliers\n\nDescendez les escaliers à droite\n\nCliquez sur la tombe pour lancer un combat seul.\n\nAstuces :\n\n- Le \nTrooll des cavernes\n tape à 2 PO tout en retirant des PA.\n\n- Il peut se soigner et se boost en PM.\n\n- Si vous faites une tentative de RET PM alors il gagne 1 PA.\n\n- Si vous faites une tentative de RET PA alors il gagne 1 PM.\n\n- Si vous le poussez alors il gagne 5 PM.\n\nUne fois fini, remontez les escaliers.\n\nPuis descendez 4 fois les escaliers à gauche.\n\nEnfin prenez le passage à droite.",
+      "checklist": [
+        "Montez 4 fois les escaliers",
+        "Descendez les escaliers à droite"
+      ]
+    },
+    {
+      "order": 46,
+      "ganymedeStepNumber": 46,
+      "coords": "[-28,24]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Volkaragnar pour Saluer respectueusement le forgeron.\n\nUne fois téléporté, reparlez lui pour Ne pas se laisser impressionner... puis Montrer votre déception...\n\nReparlez lui pour sortir.\n\nEnsuite allez en [-27,17]\n\n1 map à gauche\n\nZaap de la Route des Roulottes\n\n5 maps en bas\n\n2 maps à gauche\n\n[Note RSA : point d'arrêt exact de la route 31, conformément à la note \"S'arreter au fléau de burin dès qu'on rencontre Volkaragnar\" — c'est ici, à l'étape 46, que Volkaragnar apparaît pour la première fois dans le guide (la quête \"Le fléau de Burin\" a été lancée à l'étape 43, mais ne se termine que bien plus tard, à l'étape 49, après être entré dans un donjon non couvert ici). La suite du guide (étapes 47+) n'est pas incluse dans ce fichier.]",
+      "checklist": [
+        "1 map à gauche",
+        "Zaap de la Route des Roulottes",
+        "5 maps en bas",
+        "2 maps à gauche"
+      ]
+    }
+  ]
+}

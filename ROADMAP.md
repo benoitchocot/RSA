@@ -919,6 +919,48 @@ Décision : approche pilote avant généralisation.
         contenu, juste documenté ici au cas où ce filtre réapparaîtrait sur
         une future extraction.
 
+- [x] **Étape 31 généralisée** : "La Fratrie des oubliés" (route id=31, 5
+      quêtes), guide `[GP59] La Fratrie des Oubliés`,
+      https://ganymede-app.com/guides/427, auteur Ganymede, 87 étapes au
+      total — seules les étapes Ganymede 1 à 46 extraites
+      (`fratrie-oublies-step31.json`, 46 micro-étapes).
+      Frontière confirmée textuellement à deux niveaux : l'étape 1 du guide
+      liste 10 quêtes composant l'achievement "La fratrie des oubliés", dont
+      exactement les 5 attendues par route.json id=31 (quêtes 2 à 6 de la
+      liste : Ne tirez pas sur le messager, À la rescousse des magypus,
+      Dernier contact, La voix des morts, Le fléau de Burin — "Aventure
+      miniature", quête 1, est déjà couverte par la route id=2). La quête
+      "Le fléau de Burin" est lancée à l'étape 43 mais ne se termine qu'à
+      l'étape 49 (après un donjon) ; la note de route "S'arreter au fléau de
+      burin dès qu'on rencontre Volkaragnar" correspond très précisément à
+      l'étape **46**, où le PNJ Volkaragnar apparaît pour la première fois
+      ("Parlez à Volkaragnar pour Saluer respectueusement le forgeron...") —
+      confirmé par recherche textuelle du nom sur les 87 étapes avant de
+      couper, pas deviné depuis le seul numéro d'étape. Les 4 dernières
+      quêtes du guide (Le gang des Toxines, Sombres desseins, Le jour des
+      assassins, Le piège se referme — étapes Ganymede au-delà de 46, non
+      extraites) ne correspondent à aucune étape de route identifiée pour
+      l'instant, pas plus que "L'arme fatale"/"L'armée des morts" de la
+      route id=33 Necronyx (déjà noté plus haut comme non trouvé dans GP59
+      ni GP60) — à rechercher dans une session future, potentiellement dans
+      la suite de ce même guide GP59 au-delà de l'étape 46.
+      **Chevauchement avec l'étape 9 documenté, pas comblé silencieusement** :
+      l'étape Ganymede 9 (coords `[-28,-31]`, quête "À plus dans l'muldobus")
+      est déjà extraite dans `dofus-ivoire-step48.json` (pour l'achievement
+      "La chasse aux chasseurs", prérequis du Dofus Ivoire — sans rapport
+      avec les 5 quêtes de la route 31). Contrairement au cas "Domaine
+      Ancestral" (même donjon utile à 2 quêtes différentes), cette étape 9
+      ne fait partie d'AUCUNE des 5 quêtes attendues par la route 31 — elle
+      a donc été reprise ici avec un `[Note RSA : ...]` explicite plutôt que
+      sautée silencieusement, uniquement parce qu'elle est un point de
+      passage obligatoire dans la marche séquentielle du guide (l'étape 8
+      amène le joueur physiquement à ses coordonnées, et l'étape 10 repart
+      de là où elle se termine) : l'omettre aurait cassé la continuité de
+      navigation sans rien gagner, le texte étant de toute façon identique à
+      celui déjà présent dans le fichier Ivoire.
+      `npm run check` et `npm run build` passent sans erreur après ajout de
+      ce fichier.
+
 Note usage : contenu Ganymede copié à usage strictement personnel/local
 (pas de republication), avec attribution conservée (auteur + lien source).
 
