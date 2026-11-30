@@ -1168,6 +1168,114 @@
       "sourceGuideIndex": 0,
       "text": "129\nÉtape 129 [2,1]\n\nEquipez le \nPetit Chienchien Noir\n.\n\nParlez à Miss Tique pour lancer un combat faisable à plusieurs.\n\nAstuce :\n\n- Il est conseillé de faire le combat à plusieurs.\n\n- \nMiss Tique\n et \nMiss Teigne\n frappe très fort à 3PO maximum.\n\n-\nMiss Teigne\n peut se téléporter à 5PO et mettre pacifiste à 2PO.\n\n- Mettez là en pesanteur et repoussez là au maximum.\n\n- \nMiss Tique\n retire 10PM et peut debuff de 3 tours.\n\n- Bloquez \nMiss Tique\n sur la case isolée avec le \nChienchien noir\n.\n\nUne fois fini, reparlez lui.\n\nParlez à Miss Teigne pour finir la quête \nMississitudes\n.\n\nContinuez de lui parler pour lancer la quête \nLe destin de Kalisthe\n.\n\nEnsuite allez en [-6,-10]\n\nRessortez de la dimension\n\nZaap de la Montagne des Craqueleurs\n\n1 map en haut\n\n1 map à gauche\n\n1 map en haut",
       "checklist": []
+    },
+    {
+      "order": 130,
+      "ganymedeStepNumber": 130,
+      "coords": "[-6,-10]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "130\nÉtape 130 [-6,-10]\n\nParlez à Cornelia Granpa.\n\nAstuces :\n\n- Si vous ne voyez pas Cornelia Granpa, finissez la quête \nLes derniers d'entre nous\n.\n\n- Elle se trouve dans le guide \n[GP86] L'ARBRE QUI CACHE LA FORÊT de l'étape 36 à l'étape 48.\n\nEnsuite allez en [-11,-14]\n\n2 maps en haut\n\n5 maps à gauche\n\n2 maps en haut",
+      "checklist": []
+    },
+    {
+      "order": 131,
+      "ganymedeStepNumber": 131,
+      "coords": "[-11,-14]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "131\nÉtape 131 [-11,-14]\n\nPrenez le passage secret comme à l'\nEtape 59.\n\nParlez à Kokillette pour Dire que vous avez appris qu'elle était autrefois l'amie de Kalisthe.\n\nEnsuite allez en [2,-1]\n\nZaap du Village d'Amakna\n\n4 maps à droite\n\n1 map en haut",
+      "checklist": []
+    },
+    {
+      "order": 132,
+      "ganymedeStepNumber": 132,
+      "coords": "[2,-1]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "132\nÉtape 132 [2,-1]\n\nEntrez dans la Taverne d'Amakna en prenant les escaliers à gauche.\n\nParlez au Corbac porte-bonheur.\n\nEnsuite allez en [9,21]\n\nZaap du Rivage Sufokien\n\n1 map en haut\n\n1 map à gauche",
+      "checklist": []
+    },
+    {
+      "order": 133,
+      "ganymedeStepNumber": 133,
+      "coords": "[9,21]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "133\nÉtape 133 [9,21]\n\nEntrez dans la maison.\n\nCliquez sur le corbac.\n\nEnsuite allez en [12,16]\n\nRessortez\n\n4 maps à droite\n\n5 maps en haut\n\n1 map à gauche",
+      "checklist": []
+    },
+    {
+      "order": 134,
+      "ganymedeStepNumber": 134,
+      "coords": "[12,16]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "134\nÉtape 134 [12,16]\n\nParlez au Corbac effrayé.\n\nEnsuite allez en [-11,-14]\n\nZaap de la Montagne des Craqueleurs\n\n1 map en haut\n\n1 map à gauche\n\n3 maps en haut\n\n5 maps à gauche\n\n2 maps en haut",
+      "checklist": []
+    },
+    {
+      "order": 135,
+      "ganymedeStepNumber": 135,
+      "coords": "[-11,-14]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "135\nÉtape 135 [-11,-14]\n\nPrenez le passage secret comme à l'\nEtape 59.\n\nParlez à Kokillette et suivez les lignes de dialogues suivantes :\n\nMontrer les trois plumes\n\nCroâ !\n\nCroa croâ croa !\n\nCroâ croa crâ croa ?\n\nEnsuite allez en [5,-6]\n\nZaap du Château d'Amakna\n\n1 map en haut\n\n2 maps à droite",
+      "checklist": []
+    },
+    {
+      "order": 136,
+      "ganymedeStepNumber": 136,
+      "coords": "[5,-6]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "136\nÉtape 136 [5,-6]\n\nEntrez dans la Milice.\n\nParler à l'un des corbacs.\n\nEnsuite allez en [-14,-62]\n\nZaap de la Cité d'Astrub\n\n5 maps à gauche\n\nDiligence vers le Cimetière des Héros\n\n3 maps en haut\n\n7 maps à droite\n\n1 map en haut",
+      "checklist": []
+    },
+    {
+      "order": 137,
+      "ganymedeStepNumber": 137,
+      "coords": "[-14,-62]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "137\nÉtape 137 [-14,-62]\n\nParlez au Corbac qui vous dit : \"vous regarde sans rien dire.\"\n\nAstuce :\n\n- Si vous parlez au mauvais corbac, cela vous lance un combat et vous perdez votre apparence qu'il faudra retourner prendre comme à l'\nEtape 135.\n\nEnsuite allez en [-12,-61]\n\n2 maps à droite\n\n1 map en bas",
+      "checklist": []
+    },
+    {
+      "order": 138,
+      "ganymedeStepNumber": 138,
+      "coords": "[-12,-61]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "138\nÉtape 138 [-12,-61]\n\nParlez au Corbac.\n\nEnsuite allez en [-12,-58]\n\n1 map à gauche\n\n3 maps en bas\n\n1 map à droite",
+      "checklist": []
+    },
+    {
+      "order": 139,
+      "ganymedeStepNumber": 139,
+      "coords": "[-12,-58]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "139\nÉtape 139 [-12,-58]\n\nParlez au Corbac.\n\nEntrez dans la crypte.\n\nParlez à Kalisthe.\n\nParlez à la Déesse Crâ.\n\nUne fois téléporté, reparlez lui pour Demander où vous vous trouvez puis Accepter le défi lancé par la déesse pour lancer un combat tactique seul.\n\nVous trouverez les explications à l'étape suivante.",
+      "checklist": []
+    },
+    {
+      "order": 140,
+      "ganymedeStepNumber": 140,
+      "coords": "[-12,-58]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "140\nÉtape 140 [-12,-58]\n\nPrincipes du combat :\n\n- Vous incarnez un crâ qui possède 2 sorts.\n\n- Le sort Contrôle élémentaire change la position entre l'élémentaire que vous ciblez et celui sur la ligne rouge en face de la \nMalédiction de Crâ\n.\n\n- A chaque fois que vous lancez ce sort vous perdez 1 PV mais le sort gagne 1PO.\n\n- Le sort Flèche élémentaire se propage en ligne et diagonale entre les élémentaire de la même couleur.\n\n- Si le dernier élémentaire touché par la propagation est sur la ligne rouge, alors vous serez soigné de 5PV.\n\n- Le but du combat est de réaliser 4 propagations des 4 élémentaires différents.\n\n- A chaque propagation réussi, les élémentaires deviennent neutres.\n\nAstuces :\n\n- Commencez par une propagation air ou eau selon le placement de la \nMalédiction de Crâ\n.\n\n- Décidez quels sont les élémentaires qui vous seront utiles pour faire une propagation.\n\n- Une fois une propagation terminé, ne changez plus de place les élémentaires de cette couleur sur la ligne rouge au risque de vous bloquer.\n\nUne fois fini, parlez à la Déesse Crâ pour Demander à la déesse de tenir sa promesse.\n\nParlez à Kalisthe.\n\nPrenez le Zaap du Village des Eleveurs et allez dans les Marécages nauséabonds en [-6,-3]",
+      "checklist": []
+    },
+    {
+      "order": 141,
+      "ganymedeStepNumber": 141,
+      "coords": "[-6,-3]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "141\nÉtape 141 [-6,-3]\n\nEntrez dans la maison.\n\nParlez à Mériana pour finir la quête \nLe destin de Kalisthe\n.\n\nFélicitation ! vous venez de terminer le succès : Quatre sur Six.",
+      "checklist": []
     }
   ]
 }

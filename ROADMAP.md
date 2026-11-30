@@ -708,7 +708,15 @@ Décision : approche pilote avant généralisation.
       distinct, pas d'indice d'une 3e visite nécessaire. Probablement un
       point de passage/rappel dans le guide source plutôt qu'une vraie
       nouvelle action — pas de fichier pilote à créer pour cette étape
-- [ ] **Route id=30 "Quatre sur Six" : EN COURS, pas terminée (74/141
+- [x] **Route id=30 "Quatre sur Six" : TERMINÉE (141/141 étapes Ganymede,
+      11 quêtes + les 2 donjons attendus — Palais de Dantinéa à l'étape
+      128, donjon "Mississitude" couvert via la quête homonyme finie à
+      l'étape 129). Dépendance notée : le scaéroplane utilisé dans la
+      branche forêts nécessite `[GP24] OTOMAÏ 2` (pas fait dans notre
+      route) — à vérifier si bloquant en pratique. Le Dofus Ocre (GP8)
+      est confirmé nécessaire (équipé à l'étape 112), lui non plus pas
+      fait dans notre route — à garder en tête.**
+      Historique (ancienne note, gardée pour mémoire) : EN COURS (74/141
       étapes Ganymede)**. Guide `[GP81] Quatre sur Six`,
       https://ganymede-app.com/guides/1755, auteur Ganymede, 141 étapes au
       total. **Important** : `related_quests` de route.json id=30 n'est
@@ -746,20 +754,20 @@ Décision : approche pilote avant généralisation.
       plus loin dans vents/flammes/forêts ou après convergence des 4
       branches (~étape 123+). **Reprendre à l'étape Ganymede 75** (début
       de la branche "dragon des vents").
-- [ ] **Non commencées (hors scope de cette session faute de temps)** :
-      route id=43+49 "Dofus Ébène" (suite de `dofus-ebene-step52.json`,
-      guide `[GP61]`, cherche où il s'arrête pour reprendre juste avant) ;
-      route id=46 "Dofus Cauchemar" (guide à identifier — PAS le même que
-      la route 50 qui utilise `[GP80]`, vérifier `related_achievements`
-      "Eliocalypse Reminiscence" dans route.json id=46 pour trouver le bon
-      guide) ; route id=48+53 "Dofus Ivoire" (`[GP51]`,
-      https://ganymede-app.com/guides/658, 118 étapes) ; route id=55 "Six
-      sur Six" (`[GP82]`, https://ganymede-app.com/guides/1891, 56 étapes,
-      prérequis Ivoire+Ébène+Quatre sur Six). Ces 6 zones (+ la fin de la
-      route 30) sont nécessaires pour que la route 57 "Dom de Pin" soit
-      réellement jouable (voir chaîne de prérequis documentée plus haut).
-      Route id=4 (Frigost, 39 quêtes) et id=33 (Necronyx, guide non
-      identifié) restent aussi hors scope.
+- [ ] **Non commencées** : route id=43+49 "Dofus Ébène" (suite de
+      `dofus-ebene-step52.json`, guide `[GP61]`, cherche où il s'arrête
+      pour reprendre juste avant) ; route id=46 "Dofus Cauchemar" (guide à
+      identifier — PAS le même que la route 50 qui utilise `[GP80]`,
+      vérifier `related_achievements` "Eliocalypse Reminiscence" dans
+      route.json id=46 pour trouver le bon guide) ; route id=48+53 "Dofus
+      Ivoire" (`[GP51]`, https://ganymede-app.com/guides/658, 118 étapes) ;
+      route id=55 "Six sur Six" (`[GP82]`,
+      https://ganymede-app.com/guides/1891, 56 étapes, prérequis
+      Ivoire+Ébène+Quatre sur Six — **Quatre sur Six est maintenant fait**,
+      voir juste au-dessus). Ces 5 zones restantes sont nécessaires pour
+      que la route 57 "Dom de Pin" soit réellement jouable (voir chaîne de
+      prérequis documentée plus haut). Route id=4 (Frigost, 39 quêtes) et
+      id=33 (Necronyx, guide non identifié) restent aussi hors scope.
 
 Note usage : contenu Ganymede copié à usage strictement personnel/local
 (pas de republication), avec attribution conservée (auteur + lien source).
