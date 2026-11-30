@@ -825,6 +825,23 @@ Décision : approche pilote avant généralisation.
       prérequis conditionnel `[GP56] Dofus Abyssal` non vérifié comme
       bloquant ou non pour notre route.
 
+- [x] **Route 55 "Six sur Six" — TERMINÉE** (56/56 étapes, guide `[GP82]`,
+      https://ganymede-app.com/guides/1891, auteur Ganymede, guide entier
+      en une seule passe directe). Les 5 quêtes attendues couvertes (Dans
+      la gueule du Dragon, S'armer contre le destin, La fin... ou le
+      commencement [qui regroupe en fait le gros du guide, 4 épreuves
+      "Ce qui a été/est/sera" + "Ce qui sera"], + confirmation textuelle
+      du choix "Djaul" comme branche correcte à l'étape 54, cohérent avec
+      le Sigil de Djaul déjà choisi dans `silvosse-step56.json`).
+      **Chaîne complète Quatre sur Six → Dofus Ivoire/Ébène → Six sur Six
+      confirmée cohérente de bout en bout.** Seul chaînon restant avant
+      Dom de Pin : `[GP84] Le Secret des Dofus: Prologue` (21 étapes,
+      prérequis Six sur Six + Dofus Cauchemar — la route 46 "Dofus
+      Cauchemar", différente de la route 50 déjà faite, reste à faire).
+      Prérequis annexes non couverts par la route mais mentionnés dans le
+      guide (GP20 Dofus des Veilleurs, GP24 Otomaï 2, GP8 Dofus Ocre) :
+      pas bloquants pour la lecture du texte, juste absents de notre app.
+
 Note usage : contenu Ganymede copié à usage strictement personnel/local
 (pas de republication), avec attribution conservée (auteur + lien source).
 
