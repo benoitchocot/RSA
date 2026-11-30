@@ -471,6 +471,51 @@
       "sourceGuideIndex": 1,
       "text": "Effectuez les 4 premières salles du donjon \nCamp du Comte Razof\n.\n\nDans la salle 5, parlez à la Minikrone Effrayée.\n\nBattez le \nComte Razof\n.\n\nAstuce :\n\n- Les invocations qui jouent leur tour font perdre des résistantes au \nComte Razof\n.\n\nAttention ne sortez pas à la fin !\n\nCliquez sur le tonneau sur le tapis en bas.\n\nParlez au Comte Razof pour Demander où se trouvent... et Courir à la poursuite du chasseur.\n\nUne fois sorti, parlez à Misha Braque.\n\nEnsuite allez en [-68,29]\n\n1 map en haut",
       "checklist": []
+    },
+    {
+      "order": 52,
+      "ganymedeStepNumber": 51,
+      "coords": "[-68,29]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "Il suffit de passer sur la map.\n\nEnsuite allez en [-68,31]\n\n2 map en bas",
+      "checklist": []
+    },
+    {
+      "order": 53,
+      "ganymedeStepNumber": 52,
+      "coords": "[-68,31]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "Vous avez 2 possibilités :\n\nVous êtes venu à temps : parlez au Brokouillon Pressé.\n\nVous n'êtes pas venu à temps : continuez quand même.\n\nVérifiez que vous avez les ressources suivantes :\n\n8 \nMandragore\n\n10 \nEau Potable\n\n1 \nCawotte\n\nAstuce :\n\n- Ne fabriquez pas le \nBreuvage Musculaire\n maintenant cela bloque le prochain dialogue.\n\nDans les 2 cas, allez en [-1,-39]\n\nZaap du Lac de Cania\n\n2 maps à droite\n\n3 maps en bas",
+      "checklist": []
+    },
+    {
+      "order": 54,
+      "ganymedeStepNumber": 53,
+      "coords": "[-1,-39]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "Cliquez sur la case ci-dessous :\n\nDescendez l'échelle.\n\nParlez à Wogew l’hewmite pour Parler du cas de Jano Wapin.\n\nFabriquez 1 \nBreuvage Musculaire\n avec le métier alchimiste 190.\n\nEnsuite allez en [-65,33]\n\nZaap de Nimotopia\n\n2 maps à droite\n\n4 maps en bas",
+      "checklist": []
+    },
+    {
+      "order": 55,
+      "ganymedeStepNumber": 54,
+      "coords": "[-65,33]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "Parlez à Jano Wapin.\n\nReparlez lui.\n\nEnsuite allez en [-65,30]\n\n3 maps en haut",
+      "checklist": []
+    },
+    {
+      "order": 56,
+      "ganymedeStepNumber": 55,
+      "coords": "[-65,30]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "Parlez à Stinn Watson pour Parler du problème de Jano Wapin.\n\nEnsuite allez en [-65,33]\n\n3 maps en bas",
+      "checklist": []
     }
   ]
 }
