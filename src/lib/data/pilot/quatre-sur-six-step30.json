@@ -367,6 +367,141 @@
       "sourceGuideIndex": 0,
       "text": "40\nÉtape 40 [-36,-60]\n\nEntrez dans le Palais de Bonta.\n\nTraversez la première salle.\n\nParlez à Jed Reivrepel.\n\nUne fois téléporté, placez vous sur la case devant Jed Reivrepel.\n\nReparlez lui et Attendre ses instructions pour lancer un combat seul.\n\nAstuces :\n\n- Vous êtes accompagné de \nNabrisa\n.\n\n- L'\nOmbre Funeste\n retire 4 PM et met 15% d'érosion de 2 à 5 PO.\n\n- Il tape en fonction de vos HP érodés.\n\nUne fois fini, reparlez lui et Constater que l'Ombre Funeste a disparu pour finir la quête \nL'ombre et la proie\n.\n\nEnsuite allez en [38,-21]\n\nZaap du Village d'Amakna\n\n2 maps en haut\n\n2 maps à gauche\n\nPlate-forme Huppermage\n\n2 maps en haut",
       "checklist": []
+    },
+    {
+      "order": 41,
+      "ganymedeStepNumber": 41,
+      "coords": null,
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "41\nÉtape 41\n\nEntrez dans la maison.\n\nParlez à Rimanda pour lancer la quête \nUne ombre au tableau\n.\n\nEnsuite allez en [38,-20]\n\nRessortez\n\n1 map en bas",
+      "checklist": []
+    },
+    {
+      "order": 42,
+      "ganymedeStepNumber": 42,
+      "coords": "[38,-20]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "42\nÉtape 42 [38,-20]\n\nParlez à Joris Jurgen.\n\nEnsuite allez en [39,-21]\n\n1 map à droite\n\n1 map en haut",
+      "checklist": []
+    },
+    {
+      "order": 43,
+      "ganymedeStepNumber": 43,
+      "coords": "[39,-21]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "43\nÉtape 43 [39,-21]\n\nParlez à Nabrisa.\n\nVous obtenez \nNabrisa\n en personnage suiveur.\n\nVérifiez que vous avez au moins 6 combats restant de la bénédiction : \nCapture élémentale\n.\n\nAstuce :\n\n- Si vous ne l'avez plus, retournez en [38,-21] et parlez à Rimanda.\n\nEnsuite allez en [6,13]\n\nZaap du Bord de la forêt maléfique\n\n7 maps à droite",
+      "checklist": []
+    },
+    {
+      "order": 44,
+      "ganymedeStepNumber": 44,
+      "coords": "[6,13]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "44\nÉtape 44 [6,13]\n\nVérifiez que vous avez au moins 6 combats restant de la bénédiction : \nCapture élémentale\n. (voir étape précédente)\n\nCliquez sur le trou.\n\nPrenez le portail à droite.\n\nEnsuite allez en [5,9] devant le donjon \nPyramide d'Ombre\n.\n\nEffectuez le donjon \nPyramide d'Ombre\n.\n\nAttention ne sortez pas à la fin !\n\nAstuces pour le boss :\n\n- \nOmbre\n est invulnérable.\n\n- Le but est de placer la \nSilhouette\n dans le glyphe blanc du \nGlobilum\n sans que \nOmbre\n n'y soit.\n\n- La \nSilhouette\n retire 10 PM de 2 à 5 PO, subir ou effectuer un déplacement permet de récupérer les PM perdus.\n\n- Vous pouvez déplacer une seul fois par tour global \nOmbre\n et la \nSilhouette\n.\n\nPassez à l'étape suivante.",
+      "checklist": []
+    },
+    {
+      "order": 45,
+      "ganymedeStepNumber": 45,
+      "coords": "[6,13]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "45\nÉtape 45 [6,13]\n\nEquipez la \nPierre d'âme élémentale\n.\n\nVérifiez que vous avez toujours la bénédiction : \nCapture élémentale\n.\n\nAstuce :\n\n- Si vous ne l'avez plus, retournez en [38,-21] et parlez à Rimanda.\n\nParlez à Nabrisa pour lancer un combat seul.\n\nAstuces :\n\n- Utilisez le nouveaux sort Capture élémentale pour rendre l'\nÂme d'Ombre\n vulnérable durant 3 tours.\n\n- Vous êtes accompagné de \nNabrisa\n que vous contrôlez.\n\nUne fois fini, parlez à Kalisthe.\n\nUne fois téléporté, placez vous comme ci-dessous :\n\nParlez à la Voix Familière.\n\nAstuce :\n\n- Utilisez la touche \"z\" par défaut pour voir la Voix Familière.\n\nUne fois téléporté, passez à l'étape suivante.",
+      "checklist": []
+    },
+    {
+      "order": 46,
+      "ganymedeStepNumber": 46,
+      "coords": "[6,13]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "46\nÉtape 46 [6,13]\n\nParlez à Mériana.\n\nParlez à Kalisthe.\n\nReparlez à Mériana.\n\nUne fois téléporté, entrez dans la maison.\n\nParlez à Otomaï et Lui raconter les derniers événements pour finir la quête \nUne ombre au tableau\n.\n\nContinuez de lui parler pour lancer la quête \nUn remède draconien\n.\n\nEnsuite allez en [-27,-34]\n\nRessortez\n\nZaap des Champs de Cania\n\n2 maps en bas",
+      "checklist": []
+    },
+    {
+      "order": 47,
+      "ganymedeStepNumber": 47,
+      "coords": "[-27,-34]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "47\nÉtape 47 [-27,-34]\n\nParlez à Silouate.\n\nAstuce :\n\n- Vous devez avoir dans votre inventaire le \nDofus Pourpre\n, \nDofus Émeraude\n, \nDofus Turquoise\n et \nDofus Ocre\n.\n\nEnsuite allez en [-28,-22]\n\n1 map à gauche\n\n12 maps en bas",
+      "checklist": []
+    },
+    {
+      "order": 48,
+      "ganymedeStepNumber": 48,
+      "coords": "[-28,-22]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "48\nÉtape 48 [-28,-22]\n\nParlez à Taurgnol.\n\nParlez à Ruzo.\n\nEnsuite allez en [-30,-19]\n\n2 maps à gauche\n\n3 maps en bas",
+      "checklist": []
+    },
+    {
+      "order": 49,
+      "ganymedeStepNumber": 49,
+      "coords": "[-30,-19]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "49\nÉtape 49 [-30,-19]\n\nParlez au Sacrieur au foulard rouge pour lancer un combat faisable à plusieurs.\n\nEnsuite allez en [-28,-22]\n\n3 maps en haut\n\n2 maps à droite",
+      "checklist": []
+    },
+    {
+      "order": 50,
+      "ganymedeStepNumber": 50,
+      "coords": "[-28,-22]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "50\nÉtape 50 [-28,-22]\n\nParlez à Taurgnol pour lancer un combat seul.\n\nParlez à Ruzo.\n\nReparlez à Taurgnol pour obtenir \nTaurgnol\n en personnage suiveur.\n\nEnsuite allez en [-27,-34]\n\nZaap des Champs de Cania\n\n2 maps en bas",
+      "checklist": []
+    },
+    {
+      "order": 51,
+      "ganymedeStepNumber": 51,
+      "coords": "[-27,-34]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "51\nÉtape 51 [-27,-34]\n\nParlez à Silouate.\n\nEnsuite allez en [27,-11]\n\nZaap des Laboratoires abandonnés\n\n1 map à droite\n\n4 maps à gauche\n\n2 maps en bas",
+      "checklist": []
+    },
+    {
+      "order": 52,
+      "ganymedeStepNumber": 52,
+      "coords": "[27,-11]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "52\nÉtape 52 [27,-11]\n\nParlez au Wabbit du Matin Pewlant pour Dire que vous avez simplement besoin d'une goutte de rosée matinale.\n\nEnsuite allez en [25,-8]\n\n1 map à gauche\n\nEntrez dans la maison\n\nSouterrain\n\n1 map en bas\n\n1 map en bas à gauche\n\n2 maps à gauche\n\n1 map en bas à gauche\n\nPorte la plus à droite\n\n1 map à droite",
+      "checklist": []
+    },
+    {
+      "order": 53,
+      "ganymedeStepNumber": 53,
+      "coords": "[25,-8]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "53\nÉtape 53 [25,-8]\n\nParlez au Pâtissiew Wabbit.\n\nSortez de la maison.\n\nBaladez vous sur la grande île pour récolter 5 \nCawotte fraîche\n.\n\nAstuce :\n\n- Les \nCawotte fraîche\n sont des ressources récoltables comme un métier de récolte.\n\nEnsuite retournez en [25,-8]",
+      "checklist": []
+    },
+    {
+      "order": 54,
+      "ganymedeStepNumber": 54,
+      "coords": "[25,-8]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "54\nÉtape 54 [25,-8]\n\nEntrez dans la maison.\n\nParlez au Pâtissiew Wabbit.\n\nEnsuite allez en [27,-11]\n\nSouterrain\n\n1 map à gauche\n\nPorte au milieu\n\n2 maps en haut à droite\n\n1 map en haut\n\nPorte en haut à droite\n\n1 map à droite\n\nRessortez\n\n1 map à droite",
+      "checklist": []
+    },
+    {
+      "order": 55,
+      "ganymedeStepNumber": 55,
+      "coords": "[27,-11]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "55\nÉtape 55 [27,-11]\n\nParlez au Wabbit du Matin Pewlant pour Montrer le gâteau aux cawottes.\n\nEnsuite allez en [-27,-34]\n\nZaap des Champs de Cania\n\n2 maps en bas",
+      "checklist": []
     }
   ]
 }

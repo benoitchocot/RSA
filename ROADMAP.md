@@ -708,7 +708,7 @@ Décision : approche pilote avant généralisation.
       distinct, pas d'indice d'une 3e visite nécessaire. Probablement un
       point de passage/rappel dans le guide source plutôt qu'une vraie
       nouvelle action — pas de fichier pilote à créer pour cette étape
-- [ ] **Route id=30 "Quatre sur Six" : EN COURS, pas terminée (40/141
+- [ ] **Route id=30 "Quatre sur Six" : EN COURS, pas terminée (55/141
       étapes Ganymede)**. Guide `[GP81] Quatre sur Six`,
       https://ganymede-app.com/guides/1755, auteur Ganymede, 141 étapes au
       total. **Important** : `related_quests` de route.json id=30 n'est
@@ -734,7 +734,7 @@ Décision : approche pilote avant généralisation.
       route 15 plutôt que 30.
       Fichier `quatre-sur-six-step30.json` écrit avec les étapes 1-40,
       `checklist: []` partout (texte complet fiable, capturé un par un,
-      zéro troncature). **Reprendre à l'étape Ganymede 41**.
+      zéro troncature). **Reprendre à l'étape Ganymede 56**.
 - [ ] **Non commencées (hors scope de cette session faute de temps)** :
       route id=43+49 "Dofus Ébène" (suite de `dofus-ebene-step52.json`,
       guide `[GP61]`, cherche où il s'arrête pour reprendre juste avant) ;
