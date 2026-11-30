@@ -682,6 +682,267 @@
         "1 map en bas",
         "5 maps à droite"
       ]
+    },
+    {
+      "order": 55,
+      "ganymedeStepNumber": 89,
+      "coords": null,
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "[Note RSA : le prérequis \"partie Dofus Ébène\" du guide [GP60] ROYAUME DES MARTEGEL mentionné à l'étape précédente est en fait géré directement ici (le donjon Brasserie du roi Dazak est refait/confirmé dans cette étape même) — pas besoin d'un aller-retour séparé vers GP60.]\n\nPour mettre à jour la quête, il faut obligatoirement passer par la porte en [-69,-71].\n\nAttention ! Avant de faire le donjon, il y a 2 possibilités selon la quête De Brikke et de Brokke :\n\nSi vous l'avez finit alors il faut refaire le donjon ci-dessous.\n\nSi vous êtes au moment \"Entrer dans la Brasserie du roi Dazak\" alors faites le donjon ci-dessous pour les 2 quêtes.\n\nEffectuez le donjon Brasserie du roi Dazak.\n\nAttention ne sortez pas à la fin !\n\nParlez à Dazak Martegel pour Évoquer le portail magique caché dans les marécages.\n\nEnsuite allez en [-63,-75]",
+      "checklist": []
+    },
+    {
+      "order": 56,
+      "ganymedeStepNumber": 90,
+      "coords": "[-63,-75]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la ruche.\n\nSuivez le chemin ci-dessous :\n\n1 map en haut à droite\n\n3 maps à droite\n\n3 map à gauche\n\nDescendez l'échelle\n\n1 map à droite",
+      "checklist": []
+    },
+    {
+      "order": 57,
+      "ganymedeStepNumber": 91,
+      "coords": "[-63,-75]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Ludrune l'Aveugle.\n\nVérifiez que vous avez 20 Perce-Neige.\n\nEnsuite allez en [-65,-72]",
+      "checklist": []
+    },
+    {
+      "order": 58,
+      "ganymedeStepNumber": 92,
+      "coords": "[-65,-72]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Graillevent et Dire que Ludrune a besoin... pour obtenir 2 Soupe au caillou de Graillevent.\n\nAstuce :\n\n- Il faut avoir 20 Perce-Neige pour obtenir les Soupe au caillou de Graillevent.\n\nVérifiez que vous avez les ressources suivantes :\n\n10 Saucisse Fumée\n\n5 Barbarbe (HDV ou Lambik en [-70,-69] si vous avez fait La dernière barbe avant la fin du monde)\n\nEnsuite allez en [-63,-75]",
+      "checklist": []
+    },
+    {
+      "order": 59,
+      "ganymedeStepNumber": 93,
+      "coords": "[-63,-75]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la ruche.\n\nSuivez le chemin ci-dessous :\n\n1 map en haut à droite\n\n3 maps à droite\n\n3 map à gauche\n\nDescendez l'échelle\n\n1 map à droite",
+      "checklist": []
+    },
+    {
+      "order": 60,
+      "ganymedeStepNumber": 94,
+      "coords": "[-63,-75]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Ludrune l'Aveugle.\n\nEnsuite allez en [-63,-93]",
+      "checklist": []
+    },
+    {
+      "order": 61,
+      "ganymedeStepNumber": 95,
+      "coords": "[-63,-93]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Effectuez le donjon Salons privés de Klime.\n\nAttention ne sortez pas à la fin !\n\nParlez à Klime pour Dire que vous auriez peut-être un travail à lui confier.\n\nPrenez le Zaap du Village des Eleveurs et allez dans les Marécages nauséabonds en [-6,-3]",
+      "checklist": []
+    },
+    {
+      "order": 62,
+      "ganymedeStepNumber": 96,
+      "coords": "[-6,-3]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Depuis la position [-6,-3], suivez le chemin ci-dessous pour aller en [-6,3]",
+      "checklist": []
+    },
+    {
+      "order": 63,
+      "ganymedeStepNumber": 97,
+      "coords": "[-6,3]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Placez vous au centre comme ci-dessous :\n\nDouble cliquez sur la Barbarbe de Ludrune dans vos objets de quête.\n\nCliquez sur le portail.\n\nUne fois téléporté, allez 1 map à droite.\n\nParlez à l'une des Sentinelles Vert-de-gris pour Se présenter et demander à voir...\n\nReparlez à l'une des Sentinelles Vert-de-gris pour Se présenter... puis Dire que c'est une surprise, mais que vous êtes prêt...\n\nUne fois téléporté, passez à l'étape suivante.",
+      "checklist": []
+    },
+    {
+      "order": 64,
+      "ganymedeStepNumber": 98,
+      "coords": "[-87,14]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez au Capitaine Vert-de-gris.\n\nEntrez dans la taverne.\n\nParlez à Tressa Vert-de-gris.\n\nRessortez de la taverne.\n\nAllez 1 map en bas.",
+      "checklist": []
+    },
+    {
+      "order": 65,
+      "ganymedeStepNumber": 99,
+      "coords": "[-87,14]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez au Guide Vert-de-gris.\n\nUne fois téléporté, suivez le chemin plus bas.\n\nAttention ! Des combats peuvent se lancer à chaque map. (voir astuces)\n\nLe but est de drop sur l'un des combats une Larves avide de sang à 25% sur les Moskito géant.\n\nAstuces :\n\n- Vous affrontez des Gloutovore affamé et/ou des Moskito géant.\n\n- Les Gloutovore affamé attire en ligne et OS au CAC.",
+      "checklist": []
+    },
+    {
+      "order": 66,
+      "ganymedeStepNumber": 100,
+      "coords": "[-83,9]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Vérifiez que vous avez drop une Larves avide de sang.\n\nAllez 1 map à droite en suivant le chemin ci-dessous : (voir astuces)\n\nAstuces :\n\n- Activez la grille pour voir les cases.\n\n- Avancez case par case, sinon votre personnage se ruera sur les Crocodailles et lancera un combat faisable à plusieurs.\n\n- Utilisez le Crtl + Clic pour vous déplacer en marchant.\n\n- Le Crocodail alarmiste agresse à 3 cases.\n\n- Le Crocodail myope agresse à 1 case.",
+      "checklist": []
+    },
+    {
+      "order": 67,
+      "ganymedeStepNumber": 101,
+      "coords": "[-82,9]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Tout comme l'étape précédente, évitez les Crocodailles.\n\nMontez les escaliers en suivant le chemin ci-dessous :",
+      "checklist": []
+    },
+    {
+      "order": 68,
+      "ganymedeStepNumber": 102,
+      "coords": "[-82,8]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Tout comme l'Etape 100, évitez les Crocodailles.\n\nAllez 1 map à gauche en suivant le chemin ci-dessous :",
+      "checklist": []
+    },
+    {
+      "order": 69,
+      "ganymedeStepNumber": 103,
+      "coords": "[-82,7]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Cliquez sur la vasque pleine de sang à gauche.\n\nMontez les escaliers, un combat faisable à plusieurs peut se lancer.\n\nAllez 1 map en haut pour lancer un combat faisable à plusieurs.\n\nUne fois fini, montez les escaliers.",
+      "checklist": []
+    },
+    {
+      "order": 70,
+      "ganymedeStepNumber": 104,
+      "coords": "[-82,6]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Grougalorasalar pour finir la quête Le dragon noir.\n\nContinuez de lui parler pour lancer la quête La vengeance du dernier empereur.\n\nSuivez le chemin ci-dessous\n\nDescendez les escaliers\n\nPassage en bas à droite\n\n1 map à gauche\n\nCliquez sur le sarcophage vide.\n\nParlez à Crocahualpa.\n\nSuivez le chemin ci-dessous :\n\nPassage en bas à droite\n\n2 maps en haut\n\nParlez à Capacrascar.\n\nEnsuite allez en [7,-19]",
+      "checklist": []
+    },
+    {
+      "order": 71,
+      "ganymedeStepNumber": 105,
+      "coords": "[7,-19]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la Bibliothèque.\n\nMontez les escaliers.\n\nAchetez à Aisling un Dictionnaire paztek.\n\nEnsuite allez en [-10,2]",
+      "checklist": []
+    },
+    {
+      "order": 72,
+      "ganymedeStepNumber": 106,
+      "coords": "[-10,2]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Talok.\n\nDouble cliquez sur le Dictionnaire paztek dans vos consommables.\n\nReparlez lui pour dire Tchala.\n\nEnsuite allez en [-6,-3]",
+      "checklist": []
+    },
+    {
+      "order": 73,
+      "ganymedeStepNumber": 107,
+      "coords": "[-6,-3]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Depuis la position [-6,-3], suivez le chemin ci-dessous pour aller en [-6,3]",
+      "checklist": []
+    },
+    {
+      "order": 74,
+      "ganymedeStepNumber": 108,
+      "coords": "[-6,3]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Cliquez sur la pierre sculptée en forme de corne en bas à droite.\n\nEnsuite allez en [-22,37]",
+      "checklist": []
+    },
+    {
+      "order": 75,
+      "ganymedeStepNumber": 109,
+      "coords": "[-22,37]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans l'Atelier des chasseurs.\n\nParlez à Bout d'chair pour Proposer de le payer en échange... puis Payer sans sourciller.\n\nEnsuite allez en [-16,17]",
+      "checklist": []
+    },
+    {
+      "order": 76,
+      "ganymedeStepNumber": 110,
+      "coords": "[-16,17]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la Tour de Gisgoul.\n\nPrenez le passage derrière la statue.\n\nMontez 2 fois les escaliers.\n\nPlacez vous sur le cercle gravé au sol ci-dessous :",
+      "checklist": []
+    },
+    {
+      "order": 77,
+      "ganymedeStepNumber": 111,
+      "coords": "[-16,17]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Une fois téléporté, parlez à la Prêtresse de Rushu.\n\nEnsuite allez en [-24,-4]",
+      "checklist": []
+    },
+    {
+      "order": 78,
+      "ganymedeStepNumber": 112,
+      "coords": "[-24,-4]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Shushuaïa pour lancer un combat seul.\n\nUne fois le combat remporté, parlez à Shushen.\n\nEnsuite allez en [-36,-10]",
+      "checklist": []
+    },
+    {
+      "order": 79,
+      "ganymedeStepNumber": 113,
+      "coords": "[-36,-10]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez au Iop fiévreux.\n\nParlez à Bulak'Shub'Tan pour lancer un combat seul.\n\nDéroulement du combat :\n\n- Bulak est invulnérable à distance.\n\n- Poussez le pour retirer l'état invulnérable à distance durant 3 tours. Mais vous êtes téléporté à son CAC.\n\n- Il tape très fort au CAC et à 8 PO.\n\n- Il invoque 2 Dopeul Possédé tous les 5 tours qui le boost et le sacrifie.\n\nPrenez le Zaap du Village des Eleveurs et allez dans les Marécages nauséabonds en [-6,-3]",
+      "checklist": []
+    },
+    {
+      "order": 80,
+      "ganymedeStepNumber": 114,
+      "coords": "[-6,-3]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Depuis la position [-6,-3], suivez le chemin ci-dessous pour aller en [-6,3]",
+      "checklist": []
+    },
+    {
+      "order": 81,
+      "ganymedeStepNumber": 115,
+      "coords": "[-6,3]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Cliquez sur le portail.\n\nUne fois téléporté, allez 1 map à droite.\n\nParlez au Guide Vert-de-gris.\n\nUne fois téléporté, suivez le chemin ci-dessous :\n\nComme à l'Etape 99, des combats peuvent se lancer.",
+      "checklist": []
+    },
+    {
+      "order": 82,
+      "ganymedeStepNumber": 116,
+      "coords": "[-83,9]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Suivez le chemin ci-dessous : (Les Crocodailles n'agressent plus)\n\nParlez à Capacrascar.\n\nSuivez le chemin ci-dessous :\n\nParlez à Crocahualpa.\n\nPrenez le Zaap du Village des Eleveurs et allez dans les Marécages nauséabonds en [-6,-3]",
+      "checklist": []
+    },
+    {
+      "order": 83,
+      "ganymedeStepNumber": 117,
+      "coords": "[-6,-3]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la maison.\n\nParlez à Mériana et Faire le résumé des derniers évènements pour finir la quête La vengeance du dernier empereur.\n\nContinuez de lui parler pour lancer la quête L'œuf de Crocabulia.\n\n[Note RSA : la suite (\"L'œuf de Crocabulia\") n'est pas couverte ici ni dans dofus-ebene-step52.json (qui reprend à l'étape 131) — un écart de couverture entre les étapes 118 et 130 existe, non comblé pour l'instant.]",
+      "checklist": []
     }
   ]
 }

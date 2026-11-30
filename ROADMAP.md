@@ -780,27 +780,30 @@ Décision : approche pilote avant généralisation.
       reprend avec la fin de la quête partagée "Jusqu'au bout du rêve".
       Checklist laissée à `[]` (texte complet fiable, repérage par mots-clés
       en amont plutôt que capture de checklist détaillée, pour ce fichier)
-- [ ] **Route 49 "Fin de l'Arme fatale + Dofus Ébène" — partiellement
-      extraite** (même guide `[GP61]`, **54/~96 étapes faites : Ganymede 35
-      à 88**, fichier `dofus-ebene-step49.json`). Progression de cette
-      session : donjon Temple de Koutoulou confirmé (étape 60) ; farm
-      répétitif Eau courante/Branche pérenne (51-56, 65-71) capturé tel
-      quel ; quête "Le creuset de Mériana" terminée et "Une douloureuse
-      séparation" lancée puis terminée à l'étape 88 (boss Crocoburio,
-      3 paliers 7000/5000/2500) ; quête "Le dragon noir" lancée.
-      **Point de reprise exact : continuer à l'étape Ganymede 89.**
-      **Dépendance croisée découverte (texte Ganymede lui-même, étape 88)** :
-      la suite de "Le dragon noir" nécessite d'avoir fait "la partie
-      pré-requis du Dofus Ébène" dans le guide `[GP60] ROYAUME DES
-      MARTEGEL` — déjà partiellement utilisé pour `zone-dazak-step32.json`
-      et `zone-dazak-step36.json`. À vérifier avant de continuer : ce
-      prérequis est-il déjà couvert par ces 2 fichiers, ou faut-il une
-      portion supplémentaire de GP60 ? Ne pas deviner, relire le guide.
-      Repères toujours valables pour la suite : Salons Privés de Klime
-      ~95, Trône de la Cour Sombre ~121/128/129 (note de route "S'arreter
-      devant Solar" — à vérifier si "Solar" apparaît dans cette plage ou
-      seulement après 131, déjà couvert par la route 52). Arrêt volontaire
-      à une frontière nette (fin de quête) faute de budget de tours
+- [x] **Route 49 "Fin de l'Arme fatale + Dofus Ébène" — TERMINÉE** (guide
+      `[GP61]`, 83 micro-étapes : Ganymede 35 à 117, fichier
+      `dofus-ebene-step49.json`). Les 8 quêtes attendues sont toutes
+      couvertes, jusqu'à "La vengeance du dernier empereur" (finie à
+      l'étape 117, qui lance aussitôt "L'œuf de Crocabulia" — relais
+      naturel vers la suite, pas un trou).
+      **Dépendance GP60 élucidée (pas un vrai aller-retour nécessaire)** :
+      le texte de l'étape 88 mentionne un "prérequis Dofus Ébène" dans
+      `[GP60] ROYAUME DES MARTEGEL` (étape 24 de ce guide, vérifié :
+      https://ganymede-app.com/guides/2047, même donjon "Brasserie du roi
+      Dazak"), mais l'étape 89 de GP61 refait/confirme ce donjon
+      directement — l'aller-retour GP60 est seulement utile si on suit
+      les deux guides en parallèle, pas une étape distincte à ajouter ici.
+      **"S'arrêter devant Solar" élucidé** : "Tour de Solar" apparaît aux
+      étapes Ganymede 133-134, qui sont DÉJÀ dans `dofus-ebene-step52.json`
+      (131-142) — la note de route.json id=49 ne concerne donc pas cette
+      étape de route précisément, le vrai arrêt naturel de route 49 est
+      l'étape 117 (fin de ses propres 8 quêtes).
+      **Écart de couverture découvert (non comblé)** : les étapes
+      Ganymede 118 à 130 (la quête "L'œuf de Crocabulia" côté farm, avant
+      sa conclusion à l'étape 131 déjà dans `dofus-ebene-step52.json`) ne
+      sont couvertes par AUCUN fichier — à ajouter dans une session future
+      (probablement à `dofus-ebene-step52.json`, en décalant son début de
+      131 à 118, à vérifier avec route.json)
 
 Note usage : contenu Ganymede copié à usage strictement personnel/local
 (pas de republication), avec attribution conservée (auteur + lien source).
