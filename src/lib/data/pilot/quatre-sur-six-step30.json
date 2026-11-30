@@ -1105,6 +1105,69 @@
       "sourceGuideIndex": 0,
       "text": "122\nÉtape 122 [-57,-1]\n\nParlez à Toungousa.\n\nUne fois téléporté, prenez le chemin éclairé en haut à gauche.\n\nEntrez dans le tronc.\n\nParlez au Gardien Polter pour Demander à être conduit devant Terrakourial.\n\nUne fois téléporté, parlez à Terrakourial et Lui annoncer que les racines... pour finir la quête \nLe dragon des forêts\n.\n\nEnsuite allez en [-55,15]\n\nAstuce :\n\n- Depuis le Zaap du Village de la Canopée, mettez l'autopilote en [-55,15].",
       "checklist": []
+    },
+    {
+      "order": 123,
+      "ganymedeStepNumber": 123,
+      "coords": "[-55,15]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "123\nÉtape 123 [-55,15]\n\nEntrez dans la maison.\n\nPrenez la porte à gauche.\n\nParlez à Rosal.\n\nRevenez 1 map en arrière.\n\nPrenez la porte à droite.\n\nParlez à Rosal.\n\nRevenez 1 map en arrière.\n\nParlez à Otomaï et Annoncer votre guérison pour finir la quête \nUn remède draconien\n.\n\nContinuez de lui parler pour lancer la quête \nMississitudes\n.\n\nPrenez le Zaap du Village des Eleveurs et allez dans les Marécages nauséabonds en [-6,-3]",
+      "checklist": []
+    },
+    {
+      "order": 124,
+      "ganymedeStepNumber": 124,
+      "coords": "[-6,-3]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "124\nÉtape 124 [-6,-3]\n\nEntrez dans la maison.\n\nParlez à Mériana.\n\nEnsuite allez en [-6,-2]\n\nRessortez\n\n1 map en bas",
+      "checklist": []
+    },
+    {
+      "order": 125,
+      "ganymedeStepNumber": 125,
+      "coords": "[-6,-2]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "125\nÉtape 125 [-6,-2]\n\nParlez à Incognita.\n\nEnsuite allez en [17,27]\n\nZaap de Sufokia\n\nZaapi vers le Quai du port\n\n1 map à droite\n\n1 map en haut",
+      "checklist": []
+    },
+    {
+      "order": 126,
+      "ganymedeStepNumber": 126,
+      "coords": "[17,27]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "126\nÉtape 126 [17,27]\n\nParlez au Bagarreur clandestin pour lancer un combat seul.\n\nUne fois fini, reparlez lui.\n\nEnsuite allez en [10,24]\n\n1 map en bas\n\n1 map à gauche\n\nZaapi vers le Quai de la bricole\n\n2 maps à droite\n\n1 map en haut",
+      "checklist": []
+    },
+    {
+      "order": 127,
+      "ganymedeStepNumber": 127,
+      "coords": "[10,24]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "127\nÉtape 127 [10,24]\n\nPrenez le passage ci-dessous :\n\nParlez à Lerty Dendure.\n\nEnsuite allez en [19,26] dans les Abysses.\n\nAstuce :\n\n- Accédez aux Abysses depuis le Palais de Sufokia, allez 1 map à gauche quand vous entrez puis descendez.",
+      "checklist": []
+    },
+    {
+      "order": 128,
+      "ganymedeStepNumber": 128,
+      "coords": "[19,26]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "128\nÉtape 128 [19,26]\n\nEffectuez le donjon \nPalais de Dantinéa\n.\n\nAttention ne sortez pas à la fin !\n\nUne fois \nDantinéa\n vaincu, parlez à Lisette la Greuvette pour Répondre que Lerty Denture menace de l'exclure du club...\n\nAstuce :\n\n- Si vous vous trompez de dialogue, un combat se lance qui en cas d'échec vous oblige à refaire le donjon !\n\nVérifiez que vous avez 1 \nPetit Chienchien Noir\n.\n\nEnsuite allez en [2,1] dans la dimension Ecaflipus.\n\nAttention, il faut passer par le portail vers Ecaflipus dans la Tour des Voyageurs !",
+      "checklist": []
+    },
+    {
+      "order": 129,
+      "ganymedeStepNumber": 129,
+      "coords": "[2,1]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "129\nÉtape 129 [2,1]\n\nEquipez le \nPetit Chienchien Noir\n.\n\nParlez à Miss Tique pour lancer un combat faisable à plusieurs.\n\nAstuce :\n\n- Il est conseillé de faire le combat à plusieurs.\n\n- \nMiss Tique\n et \nMiss Teigne\n frappe très fort à 3PO maximum.\n\n-\nMiss Teigne\n peut se téléporter à 5PO et mettre pacifiste à 2PO.\n\n- Mettez là en pesanteur et repoussez là au maximum.\n\n- \nMiss Tique\n retire 10PM et peut debuff de 3 tours.\n\n- Bloquez \nMiss Tique\n sur la case isolée avec le \nChienchien noir\n.\n\nUne fois fini, reparlez lui.\n\nParlez à Miss Teigne pour finir la quête \nMississitudes\n.\n\nContinuez de lui parler pour lancer la quête \nLe destin de Kalisthe\n.\n\nEnsuite allez en [-6,-10]\n\nRessortez de la dimension\n\nZaap de la Montagne des Craqueleurs\n\n1 map en haut\n\n1 map à gauche\n\n1 map en haut",
+      "checklist": []
     }
   ]
 }
