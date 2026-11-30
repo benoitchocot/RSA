@@ -641,13 +641,29 @@ Décision : approche pilote avant généralisation.
       (étape 732) est le même que celui du "Sigil de Jiva" de
       `silvosse-step51.json` (Tour des ordres), cohérent avec le reste des
       chevauchements inter-zones observés cette session
-- [ ] Généraliser aux ~9 guides restants (34/40 faits, Bonta id=3/7/12/24
-      terminés, id=35 commencée (voir ci-dessus) — reste la fin de id=35
-      et id=47,
-      Frigost id=4, Necronyx id=33, Pandala 3, Ivoire, et la fin de route
-      57/58) — par vagues sérialisées, sur plusieurs sessions. Rester
-      attentif aux chevauchements inter-guides (Damadrya, Demeure des
-      Esprits, Korriandre, Tour de Solar, Domaine Ancestral...) et au fait
+- [x] **Alignement Bonta — route id=47 TERMINÉE, zone Alignement Bonta
+      ENTIÈREMENT FINIE pour le Rush** (7/7 étapes de route : 3, 7, 12,
+      21, 24, 35, 47). 24 micro-étapes (Ganymede 733 à 774, la toute
+      dernière étape du guide `[GP9]`, 774/774) : donjon "Belvédère
+      d'Ilyzaelle" (réservé à cette étape, pas un doublon avec celui de
+      la route 35 qui s'arrêtait juste avant), quête "Fée d'hiver" finie
+      ici bien que lancée à la route 35 (chevauchement de quête normal,
+      comme "Le trésor de Totankama" pour Dofus Pourpre), combat contre
+      l'Archevêque Erazal (Ali 100), puis 5e et dernier palier de quête
+      d'ordre (branche Œil Attentif suivie comme à chaque palier
+      précédent → "Apprentissage : Maître des Illusions"), donjon
+      "Aquadôme de Merkator" et ses Abysses (nécessite des personnages
+      des 3 ordres, cohérent avec la note de route "Aide de membres de
+      tous les Ordres"). Dernière étape du guide (774) confirme texte
+      pour texte la note de route : "Vous avez débloqué un prérequis du
+      Dofus Ivoire." Checklists capturées pour les étapes qui en ont.
+      Fait en exécution directe (fork synchrone), pas de délégation
+      supplémentaire
+- [ ] Généraliser aux ~8 guides restants (35/40 faits) — Frigost id=4,
+      Necronyx id=33, Pandala 3, Ivoire, et la fin de route 57/58 — par
+      vagues sérialisées, sur plusieurs sessions. Rester attentif aux
+      chevauchements inter-guides (Damadrya, Demeure des Esprits,
+      Korriandre, Tour de Solar, Domaine Ancestral...) et au fait
       qu'une même quête/zone peut être répartie sur des étapes de route
       non contiguës — **toujours vérifier qu'une quête "manquante"
       n'appartient pas à
