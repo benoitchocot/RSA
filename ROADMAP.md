@@ -842,6 +842,23 @@ Décision : approche pilote avant généralisation.
       guide (GP20 Dofus des Veilleurs, GP24 Otomaï 2, GP8 Dofus Ocre) :
       pas bloquants pour la lecture du texte, juste absents de notre app.
 
+- [x] **Route 46 "Dofus Cauchemar" — TERMINÉE, sans nouvelle extraction**.
+      Découverte en vérifiant les fichiers voisins avant d'extraire quoi
+      que ce soit (comme demandé par la consigne générale) : les 5 quêtes
+      attendues par route.json id=46 étaient déjà intégralement présentes
+      mais mal réparties — "Le poid de son regard" dans
+      `le-poids-de-son-regard-step42.json` (GP79, inchangé) et les 4
+      autres ("La danse de la dissonance", "Descendre aux cendres", "Un
+      héritage tourmenté", "Les totems de Maïmane") dans les 39 premières
+      étapes de `dofus-cauchemar-step50.json` (GP80), qui contenait en
+      réalité la totalité du guide (1-55) sous le seul routeStepId 50.
+      **Fichier scindé en deux** : `dofus-cauchemar-step46.json` (GP80
+      étapes 1-39, s'arrête exactement à la fin de "Les totems de
+      Maïmane", cohérent avec la note "Jusqu'aux totem de Maimane") et
+      `dofus-cauchemar-step50.json` recentré sur les étapes 40-55
+      restantes ("Finir le Dofus"). Aucun scraping supplémentaire
+      nécessaire, juste une réorganisation de données déjà extraites.
+
 Note usage : contenu Ganymede copié à usage strictement personnel/local
 (pas de republication), avec attribution conservée (auteur + lien source).
 

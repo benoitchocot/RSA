@@ -1,57 +1,210 @@
 {
   "routeStepId": 50,
   "sourceGuides": [
-    { "name": "[GP80] Dofus du Cauchemar", "url": "https://ganymede-app.com/guides/2023", "author": "Ganymede" }
+    {
+      "name": "[GP80] Dofus du Cauchemar",
+      "url": "https://ganymede-app.com/guides/2023",
+      "author": "Ganymede"
+    }
   ],
   "microSteps": [
-    { "order": 1, "ganymedeStepNumber": 1, "coords": null, "zone": null, "sourceGuideIndex": 0, "text": "Ce guide couvre l'obtention du \nDofus du Cauchemar\n.\n\nIl est nécessaire d'avoir le métier mineur 10.\n\nIl est nécessaire d'avoir fait les guides suivants :\n\n[GP71] RAVAGES : Etape 1\n\n[GP78] L'AVENIR DU FUTUR : Etape 1\n\n[GP74] CORRUPTION", "checklist": ["[GP71] RAVAGES : Etape 1", "[GP78] L'AVENIR DU FUTUR : Etape 1", "[GP74] CORRUPTION"] },
-    { "order": 2, "ganymedeStepNumber": 8, "coords": "[0,3]", "zone": null, "sourceGuideIndex": 0, "text": "Parlez à Hogion pour Saluer l'Huppermage et parler de votre entrevue avec Rimanda.\n\nParlez à Futhark le Runimancien.\n\nEnsuite allez en [-25,36] dans le Monde des Douze.\n\n1 map en bas\n\nStatue\n\n1 map en bas\n\nZaap de Brâkmar\n\nZaapi vers l'Arène", "checklist": ["1 map en bas", "Statue", "1 map en bas", "Zaap de Brâkmar", "Zaapi vers l'Arène"] },
-    { "order": 3, "ganymedeStepNumber": 9, "coords": "[-25,36]", "zone": null, "sourceGuideIndex": 0, "text": "Prenez le passage ci-dessous :\n\nAchetez à l'Arbitre de Boufbowl une \nBoufballe dédicacée de Brâkmar\n.\n\nEnsuite allez en [-32,-59]\n\nRessortez\n\nZaap de Bonta\n\nZaapi vers l'Arène", "checklist": ["Ressortez", "Zaap de Bonta", "Zaapi vers l'Arène"] },
-    { "order": 4, "ganymedeStepNumber": 10, "coords": "[-32,-59]", "zone": null, "sourceGuideIndex": 0, "text": "Prenez le passage ci-dessous :\n\nAchetez à l'Arbitre de Boufbowl une \nBoufballe dédicacée de Bonta\n.\n\nEnsuite allez en [-29,-59]\n\nRessortez\n\nZaapi vers l'Hôtel de vente des créatures\n\n1 map à droite", "checklist": ["Ressortez", "Zaapi vers l'Hôtel de vente des créatures", "1 map à droite"] },
-    { "order": 5, "ganymedeStepNumber": 11, "coords": "[-29,-59]", "zone": null, "sourceGuideIndex": 0, "text": "Entrez dans la Taverne de la Bagrutte.\n\nParlez à Bagrutta Ventrepierre pour Accepter de payer 10 000 kamas pour une chope de ce breuvage légendaire.\n\nVous obtenez une \nBlanchebière légendaire\n.\n\nAchetez ou fabriquez un \nBlopisier empoisonné\n avec le métier paysan 30 et les ressources suivantes :\n\n10 \nGraine de Scorbute\n\n1 \nBol\n (Huta Wouite en [-33,-57])\n\n5 \nBout de Blop Reinette\n\n3 \nCerise\n\nEnsuite vérifiez que vous avez les ressources suivantes :\n\n1 \nPain de Frostiz\n ou 1 \nPain Tahde\n\n1 \nEau Potable\n ou 1 \nLailait\n\nEnsuite allez en [-36,-60]", "checklist": ["10 \nGraine de Scorbute", "1 \nBol\n (Huta Wouite en [-33,-57])", "5 \nBout de Blop Reinette", "3 \nCerise", "1 \nPain de Frostiz\n ou 1 \nPain Tahde", "1 \nEau Potable\n ou 1 \nLailait"] },
-    { "order": 6, "ganymedeStepNumber": 12, "coords": "[-36,-60]", "zone": null, "sourceGuideIndex": 0, "text": "Entrez dans le Palais de Bonta.\n\nSuivez le chemin ci-dessous :\n\n1 map en haut à gauche\n\n1 map à gauche\n\nPorte en haut à gauche\n\nPorte\n\nMontez les escaliers\n\nPlacez vous comme ci-dessous :\n\nParlez aux Pyramides prismatiques pour Toucher les pyramides.\n\nVous obtenez l'altération \nDissonance passagère\n qui vous retire 100 sagesse et 20% critique.\n\nEnsuite allez en [0,1] dans la zone Cauchemar des Ravageurs.", "checklist": ["1 map en haut à gauche", "1 map à gauche", "Porte en haut à gauche", "Porte", "Montez les escaliers"] },
-    { "order": 7, "ganymedeStepNumber": 13, "coords": "[0,1]", "zone": null, "sourceGuideIndex": 0, "text": "Allez sur la case ci-dessous :\n\nUne fois téléporté, cliquez sur le trône ci-dessous :\n\nRetirez tous les équipements qui vous donne de la sagesse, l'objectif est d'avoir 0 sagesse ou moins.\n\nAstuce :\n\n- L'altération obtenue à l'\nEtape 12 permet aux personnages parchotés d'en avoir 0.\n\nParlez au Roi Grimaçant pour Tenter de percevoir la nature profonde de ce sinistre souverain.\n\nCliquez sur les crânes pour sortir.\n\nAllez 1 map à droite.", "checklist": ["2 maps en bas"] },
-    { "order": 8, "ganymedeStepNumber": 14, "coords": "[1,1]", "zone": null, "sourceGuideIndex": 0, "text": "Cliquez sur le squelette ci-dessous :\n\nPrévoyez 800 de force.\n\nParlez à Julith la Bouchère pour Tenter de percevoir la nature profonde de la légendaire Huppermage.\n\nEnsuite allez en [1,3]\n\n2 maps en bas", "checklist": ["1 map à droite", "1 map en bas"] },
-    { "order": 9, "ganymedeStepNumber": 15, "coords": "[1,3]", "zone": null, "sourceGuideIndex": 0, "text": "Cliquez sur le squelette sur sa chaise ci-dessous :\n\nPrévoyez 2050 vitalité.\n\nParlez au Grand Krakal pour Tenter de percevoir la nature profonde de la bête.\n\nL'objectif de quête Se confronter à des esprits cauchemardesques se valide.\n\nEnsuite allez en [2,4]\n\n1 map à droite\n\n1 map en bas", "checklist": ["2 maps en haut"] },
-    { "order": 10, "ganymedeStepNumber": 16, "coords": "[2,4]", "zone": null, "sourceGuideIndex": 0, "text": "Parlez à l'Orphelin assoiffé pour lui donner du \nLailait\n ou de l'\nEau Potable\n.\n\nParlez à l'Orpheline affamée pour lui donner du \nPain Tahde\n ou du \nPain de Frostiz\n.\n\nEnsuite allez en [2,2]\n\n2 maps en haut", "checklist": ["1 map à droite", "1 map en bas"] },
-    { "order": 11, "ganymedeStepNumber": 17, "coords": "[2,2]", "zone": null, "sourceGuideIndex": 0, "text": "Parlez au Trool démolisseur et S'interposer pour protéger l'ouvrage pour lancer un combat seul.\n\nAstuces :\n\n- Les \nTrooll démolisseur\n gagne 1 PM si vous faites du ret PA et 1 PA si vous faites du ret PM.\n\n- Si vous les poussez ils deviennent indéplaçable.\n\n- Il gagne 1 PM et se soigne si vous les tapez terre ou neutre.\n\n- Ils retirent des PA tout en tapant à 3 PO.\n\n- Ils attirent de 2 cases tout en tapant en ligne à 12 PO.\n\nUne fois fini, parlez au Craqueleur bâtisseur et Mettre un terme aux travaux pour lancer un combat seul.\n\nAstuces :\n\n- Le \nCraqueleur bâtisseur\n invoque une \nTête de pont\n.\n\n- Il peut shield de 1100 boucliers et donner 1 PM à lui et ses alliés tous les 4 tours.\n\n- Il tape puis pousse dans un piège qui retire des PA à 8 PO sans ligne de vue.\n\n- A 5 PO autour de lui, il retire un PM tout en mettant l'état pesanteur.\n\nEnsuite allez en [3,3]\n\n1 map à droite\n\n1 map en bas", "checklist": ["1 map à droite"] },
-    { "order": 12, "ganymedeStepNumber": 18, "coords": "[3,3]", "zone": null, "sourceGuideIndex": 0, "text": "Allez sur la case ci-dessous :\n\nParlez au Nimbos traumatisé pour lui donner la \nBlanchebière légendaire\n.\n\nParlez à Le Roi des rois.\n\nReparlez au Nimbos traumatisé pour lui donner le \nBlopisier empoisonné\n.\n\nParlez à l'Empoisonneur brâkmarien.\n\nParlez à la Bontarienne corrompue.\n\nEnfin parlez au Nimbos traumatisé.\n\nCliquez sur les crânes pour sortir.\n\nEnsuite allez en [4,3]\n\n1 map à droite", "checklist": ["2 maps en haut", "1 map à gauche"] },
-    { "order": 13, "ganymedeStepNumber": 19, "coords": "[4,3]", "zone": null, "sourceGuideIndex": 0, "text": "A l'aide du screen plus bas, parlez au bon PNJ suivant :\n\nParlez au Prisonnier Bontarien (flêche bleu) pour lui donner la \nBoufballe dédicacée de Bonta\n.\n\nParlez au Prisonnier Brâkmarienne (flêche rouge) pour lui donner la \nBoufballe dédicacée de Brâkmar\n.\n\nL'objectif de quête Réveiller des Douziens pris dans le conflit entre les deux cités se valide.\n\nEnsuite allez en [3,1]\n\n2 maps en haut\n\n1 map à gauche", "checklist": [] },
-    { "order": 14, "ganymedeStepNumber": 20, "coords": "[3,1]", "zone": null, "sourceGuideIndex": 0, "text": "Parlez au Trépassé douillet et Tenter d'endiguer la prolifération des chafers pour lancer un combat de 3 vagues faisable à plusieurs.\n\nAstuces :\n\n- Tous les chafers ont un seuil de 41 HP qui les transforme en tas d'os.\n\n- Faites des DO POU pour finir complétement les chafers.\n\n- La \nMorte culottée\n gagne de plus en plus de dommages et PA plus elle est bas en HP.\n\n- Elle intercepte les dégâts subis de ses alliés à 5 PO d'elle.\n\n- La \nMorte bottée\n est intaclable et repousse les joueurs à son CAC à tous ses début de tour.\n\n- Le \nMort squelettique\n est invisible 1 tour sur 2.\n\n- Le \nMort décharné\n tape très fort au CAC tout en mettant 40% d'érosion.\n\nL'objectif de quête Permettre aux défunts de reposer en paix se valide.\n\nAllez drop 30 \nToile du cauchemar\n à 100% sur les monstres de la zone Cauchemar des Ravageurs.\n\nAstuces :\n\n- Lancez la quête \nDémongraphie galopante\n en [0,3] auprès de la Tueuse de démons.\n\n- Cette quête est disponible dans le guide \n[GP79] AURORE POURPRE.\n\nUne fois drop, passez à l'étape suivante.", "checklist": [] },
-    { "order": 15, "ganymedeStepNumber": 21, "coords": null, "zone": null, "sourceGuideIndex": 0, "text": "Double cliquez sur les \nToile du cauchemar\n.\n\nL'objectif de quête Combattre les Ravageurs qui hantent les lieux se valide.\n\nDouble cliquez sur le \nTracé incomplet d'une rune\n.\n\nEnsuite allez en [1,0]", "checklist": ["Ressortez", "3 maps à droite"] },
-    { "order": 16, "ganymedeStepNumber": 22, "coords": "[1,0]", "zone": null, "sourceGuideIndex": 0, "text": "Parlez à l'Horreur de l'Aurore.\n\nAstuces :\n\n- Lancez la quête \nAu bout du rouleau\n en [2,4] auprès d'Ayuto.\n\n- Cette quête est disponible dans le guide \n[GP79] AURORE POURPRE.\n\nEffectuez le donjon \nBataille de l'Aurore Pourpre\n.\n\nAttention ne sortez pas à la fin !\n\nParlez au Cauchemar des Ravageurs pour Essayer d'en savoir plus... puis Brandir la rune...\n\nEnsuite allez en [4,0]\n\nRessortez\n\n3 maps à droite", "checklist": ["[4,1] : 2 \nDémon nourricier\n.", "[2,1] : 3 \nDémon nourricier\n.", "[0,2] : 1 \nDémon nourricier\n.", "[1,4] : 4 \nDémon nourricier\n."] },
-    { "order": 17, "ganymedeStepNumber": 23, "coords": "[4,0]", "zone": null, "sourceGuideIndex": 0, "text": "Cliquez sur le trou géant.\n\nAllez récupérer 12 \nPeur viscérale\n aux positions suivantes :\n\n[4,1] : 2 \nDémon nourricier\n.\n\n[2,1] : 3 \nDémon nourricier\n.\n\n[0,2] : 1 \nDémon nourricier\n.\n\n[1,4] : 4 \nDémon nourricier\n.\n\nAstuce :\n\n- Les \nDémon nourricier\n réapparaissent au bout de 10 minutes.\n\nUne fois fini, retournez en [4,0]", "checklist": ["4 maps en bas", "4 maps à gauche", "Statue", "2 maps en bas", "1 map à gauche", "1 map en bas", "2 maps à droite"] },
-    { "order": 18, "ganymedeStepNumber": 24, "coords": "[4,0]", "zone": null, "sourceGuideIndex": 0, "text": "Cliquez sur le trou géant.\n\nUne fois téléporté, cliquez sur le dofus du chauchemar.\n\nEnsuite allez en [43,-57] dans le Monde des Douze.\n\n4 maps en bas\n\n4 maps à gauche\n\nStatue\n\n2 maps en bas\n\n1 map à gauche\n\n1 map en bas\n\n2 maps à droite", "checklist": [] },
-    { "order": 19, "ganymedeStepNumber": 25, "coords": "[43,-57]", "zone": null, "sourceGuideIndex": 0, "text": "Parlez à Na'Hama pour Exiger d'être conduit devant Kabahal.\n\nParlez à Kabahal et Le prendre au mot... pour finir la quête \nLa danse de la dissonance\n.\n\nContinuez de lui parler pour lancer la quête \nDescendre aux cendres\n.\n\nRessortez du donjon \nRituel de Kabahal\n.\n\nDouble cliquez sur l'\nAmbre gris spirituel\n.\n\nCliquez sur l'œil ci-dessous :\n\nParlez à l'Esprit de Bakujikera.\n\nUne fois téléporté, passez à l'étape suivante.", "checklist": [] },
-    { "order": 20, "ganymedeStepNumber": 26, "coords": null, "zone": null, "sourceGuideIndex": 0, "text": "Parlez à l'Esprit de Bakujikera et Combattre les Lémures pour lancer un combat faisable à plusieurs.\n\nAstuces :\n\n- Vous êtes accompagné de l'\nEsprit de Bakujikera\n qui invoque un glyphe bleu.\n\n- Les \nLémure de poussière\n sont invisibles et tape à 3 PO maximum.\n\n- Ils deviennent visibles dans le glyphe bleu.\n\n- Vous prenez plus de dégâts si vous n'êtes pas dans ce glyphe.\n\nUne fois fini, reparlez lui pour Voguer vers l'archipel des Ravageurs.\n\nUne fois téléporté, passez à l'étape suivante.", "checklist": [] },
-    { "order": 21, "ganymedeStepNumber": 27, "coords": null, "zone": null, "sourceGuideIndex": 0, "text": "Parlez à l'Esprit de Bakujikera pour Remercier la baleine pour son aide.\n\nParlez au Mâne Brutasmodan et Comprendre que parlementer avec ce rustre... pour lancer un combat faisable à plusieurs.\n\nAstuces :\n\n- Il est conseillé de faire le combat à plusieurs.\n\n- Les monstres sont dans l'état lourd et ne prennent pas de dégâts des armes.\n\nUne fois fini, reparlez lui pour Monter sur le bateau.\n\nUne fois téléporté, passez à l'étape suivante.", "checklist": [] },
-    { "order": 22, "ganymedeStepNumber": 28, "coords": null, "zone": null, "sourceGuideIndex": 0, "text": "Parlez au Mâne Ravageur pour Dire que vous êtes ici pour rencontrer leur reine.\n\nAttention ! Lisez bien la suite au risque de devoir refaire le combat de l'étape précédente.\n\nDans les dialogues suivants, chaque Mâne ravageur vous \"montre fièrement une arrête de X centikamètres\".\n\nMémorisez celui avec la plus petite taille.\n\nParlez aux 4 petits Mâne ravageur et suivez les lignes de dialogues suivantes :\n\nSavoir s'il est le timonier de corvée.\n\nRenouveler votre demande, mais méchamment.\n\nAvoir un doute et poser la même question à d'autres démons.\n\nUne fois le bon trouvé, reparlez lui et choisissez à la fin En déduire qu'il est bien celui que vous cherchez.\n\nParlez au Mâne Timonier.\n\nUne fois Helzbeth la Mère des Ravageurs apparue, passez à l'étape suivante.", "checklist": ["Savoir s'il est le timonier de corvée.", "Renouveler votre demande, mais méchamment.", "Avoir un doute et poser la même question à d'autres démons."] },
-    { "order": 23, "ganymedeStepNumber": 29, "coords": null, "zone": null, "sourceGuideIndex": 0, "text": "Parlez à Helzbeth la Mère des Ravageurs et S'incliner devant la démone pour lancer un combat seul.\n\nPrincipes du combat :\n\n- Vous affrontez 4 peurs qui invoquent à leur tour 4 autres peurs. (voir plus bas)\n\n- Ces invocations vont avoir un effet à leur mort.\n\n- Prévoyez environ 4000 d'initiative pour commencer en premier.\n\n- Commencez par focus la \nPeur du confinement\n puis la \nPeur du vide\n.\n\n- Continuez avec la \nPeur du noir\n et enfin la \nPeur de la mort\n.\n\n- Commencez loin de la \nPeur de la mort\n.\n\n- Prenez un stuff avec des dégâts sans négliger les résistances.\n\n- Prévoyez un \nDokoko\n, \nDofus Ivoire\n et/ou \nDorigami\n.\n\nLa peur du confinement :\n\n- La \nPeur du confinement\n invoque la \nPeur des araknes\n.\n\n- La \nPeur du confinement\n fait des DO POU en ligne au début de son tour.\n\n- La \nPeur des araknes\n attire de 7 cases à 7 PO en ligne.\n\n- A sa mort, toutes les peurs sont transformé en \nPeur des araknes\n durant 1 tour.\n\nLa peur du vide :\n\n- La \nPeur du vide\n invoque la \nPeur de l'eau\n.\n\n- La \nPeur du vide\n tape autour d'elle à 6 PO maximum.\n\n- La \nPeur de l'eau\n met un shield et tape à 4 PO maximum.\n\n- A sa mort, elle met un glyphe bleu qui vous tape quand vous passez dedans durant 1 tour.\n\nLa peur du noir :\n\n- La \nPeur du noir\n invoque la \nPeur des chachas\n.\n\n- La \nPeur du noir\n tape à 9 PO et tape fort au CAC.\n\n- La \nPeur des chachas\n soigne plusieurs fois par tour à 3 PO autour d'elle.\n\n- A sa mort, toutes les peurs hors invocation invoqueront une \nPeur des chachas\n.\n\nLa peur de la mort :\n\n- La \nPeur de la mort\n invoque la \nPeur des maladies\n.\n\n- La \nPeur de la mort\n est invulnérable et invoque un glyphe rose qui OS si vous finissez dessus.\n\n- La \nPeur des maladies\n tape à 6 PO maximum tout en retirant des résistances.\n\n- A sa mort, la \nPeur de la mort\n devient vulnérable.\n\nUne fois fini, reparlez lui pour Demander si elle compte encore... puis Accepter en restant sur vos gardes.\n\nUne fois téléporté, passez à l'étape suivante.", "checklist": [] },
-    { "order": 24, "ganymedeStepNumber": 30, "coords": null, "zone": null, "sourceGuideIndex": 0, "text": "Parlez à Helzbeth la Mère des Ravageurs.\n\nParlez 2 fois au Cauchemar des Ravageurs.\n\nEnfin reparlez lui pour Reconnaître le tourment eliocalyptique que vous avez combattu.\n\nParlez à Servitude.\n\nParlez au Cauchemar des Ravageurs pour Percevoir l'empreinte de la pierre tourmentée près du cauchemar.\n\nParlez à Helzbeth la Mère des Ravageurs. (les 2 choix fonctionnent)\n\nEnsuite allez en [21,-33]\n\nZaap du Village de Pandala\n\nSortez\n\n4 maps en haut\n\n1 map à droite", "checklist": ["Zaap du Village de Pandala", "Sortez", "4 maps en haut", "1 map à droite"] },
-    { "order": 25, "ganymedeStepNumber": 31, "coords": "[21,-33]", "zone": null, "sourceGuideIndex": 0, "text": "Entrez dans la cascade.\n\nMontez les escaliers.\n\nParlez à Draconiros et Tenter de résumer la situation pour finir la quête \nDescendre aux cendres\n.\n\nContinuez de lui parler pour lancer la quête \nUn héritage tourmenté\n.\n\nEnsuite allez en [38,-21]\n\nRessortez\n\nZaap du Village d'Amakna\n\n2 maps en haut\n\n2 maps à gauche\n\nPlate-forme Huppermage\n\n2 maps en haut", "checklist": ["Ressortez", "Zaap du Village d'Amakna", "2 maps en haut", "2 maps à gauche", "Plate-forme Huppermage", "2 maps en haut"] },
-    { "order": 26, "ganymedeStepNumber": 32, "coords": "[38,-21]", "zone": null, "sourceGuideIndex": 0, "text": "Entrez dans la maison.\n\nParlez à Rimanda.\n\nEnsuite allez en [3,-21]\n\nZaap de la Cité d'Astrub\n\n1 map à gauche\n\n3 maps en haut\n\n1 map à gauche", "checklist": ["Zaap de la Cité d'Astrub", "1 map à gauche", "3 maps en haut", "1 map à gauche"] },
-    { "order": 27, "ganymedeStepNumber": 33, "coords": "[3,-21]", "zone": null, "sourceGuideIndex": 0, "text": "Entrez dans l'Atelier des alchimistes.\n\nParlez au Mage Ax pour Lui demander de vous guider jusqu'à l'arbre des vagabonds.\n\nUne fois téléporté, parlez 2 fois au Chuchoteur en vadrouille.\n\nVérifiez que vous avez les ressources suivantes :\n\n10 \nArtefact Pandawushu Roc\n\n5 \nArtefact Pandawushu Vent\n\n5 \nArtefact Pandawushu Bois\n\n5 \nArtefact Pandawushu Feu\n\n5 \nArtefact Pandawushu Eau\n\nEnsuite allez en [24,-22]\n\nZaap du Village de Pandala\n\nSortez\n\n4 maps à droite\n\n7 maps en bas", "checklist": ["10 \nArtefact Pandawushu Roc", "5 \nArtefact Pandawushu Vent", "5 \nArtefact Pandawushu Bois", "5 \nArtefact Pandawushu Feu", "5 \nArtefact Pandawushu Eau", "Zaap du Village de Pandala", "Sortez", "4 maps à droite", "7 maps en bas"] },
-    { "order": 28, "ganymedeStepNumber": 34, "coords": "[24,-22]", "zone": null, "sourceGuideIndex": 0, "text": "Entrez dans l'Atelier des mineurs.\n\nFabriquez vous même 5 \nVertu d'harmonie\n avec le métier mineur 10.\n\nEnsuite allez en [15,-31]\n\nZaap du Village de Pandala\n\nSortez\n\n1 map en haut\n\n4 maps à gauche\n\n1 map en haut\n\n1 map à gauche", "checklist": ["Zaap du Village de Pandala", "Sortez", "1 map en haut", "4 maps à gauche", "1 map en haut", "1 map à gauche"] },
-    { "order": 29, "ganymedeStepNumber": 35, "coords": "[15,-31]", "zone": null, "sourceGuideIndex": 0, "text": "Entrez dans la grotte.\n\nAllez 1 map à droite.\n\nEntrez dans le temple.\n\n\nPrenez le passage en bas à gauche.\n\nEnsuite allez en [0,0]\n\n1 map à droite\n\n2 maps en haut\n\n1 map à gauche", "checklist": ["1 map à droite", "2 maps en haut", "1 map à gauche"] },
-    { "order": 30, "ganymedeStepNumber": 36, "coords": "[0,0]", "zone": null, "sourceGuideIndex": 0, "text": "Montez les escaliers.\n\nParlez à Urazawi pour Suivre le chemin des étoiles pour revoir le premier calligraphe.\n\nUne fois téléporté, parlez au Qilin de papier pour Dire que vous êtes à la recherche d'une vertu d'harmonie suprême.\n\nVous obtenez une \nVertu d'harmonie suprême\n.\n\nAchetez ou fabriquez une \nHarmonie\n avec le métier bijoutier 47.\n\nEnsuite allez en [2,4] dans la zone Cauchemar des Ravageurs.", "checklist": [] },
-    { "order": 31, "ganymedeStepNumber": 37, "coords": "[2,4]", "zone": null, "sourceGuideIndex": 0, "text": "Parlez à Maïmane pour lancer la quête \nLes totems de Maïmane\n.\n\nAllez drop les 6 totems sur les boss selon les listes suivantes :\n\nTotem de la joie\n :\n\nSalons privés de Klime\n\nAquadôme de Merkator\n\nMémoire d'Orukam\n\nPalais du roi Nidas\n\nFers de la Tyrannie\n\nTotem de la tristesse\n :\n\nVaisseau du Capitaine Meno\n\nSouvenir d'Imagiro\n\nTransporteur de Sylargh\n\nSanctuaire de Torkélonia\n\nŒil de Vortex\n\nTotem de la peur\n :\n\nManoir des Katrepat\n\nBelvédère d'Ilyzaelle\n\nTemple de Koutoulou\n\nSentence de la Balance\n\nSuite à l'étape suivante.", "checklist": ["Salons privés de Klime", "Aquadôme de Merkator", "Mémoire d'Orukam", "Palais du roi Nidas", "Fers de la Tyrannie", "Vaisseau du Capitaine Meno", "Souvenir d'Imagiro", "Transporteur de Sylargh", "Sanctuaire de Torkélonia", "Œil de Vortex", "Manoir des Katrepat", "Belvédère d'Ilyzaelle", "Temple de Koutoulou", "Sentence de la Balance"] },
-    { "order": 32, "ganymedeStepNumber": 38, "coords": null, "zone": null, "sourceGuideIndex": 0, "text": "Totem de la colère\n :\n\nBrasserie du roi Dazak\n\nTrône de Sang\n\nForgefroide de Missiz Frizz\n\nTour de Solar\n\nChambre de Tal Kasha\n\nTotem du dégoût\n :\n\nTour de Bethel\n\nArbre de Mort\n\nPalais de Dantinéa\n\nLaboratoire de Nileza\n\nVentre de la Baleine\n\nTotem de la surprise\n :\n\nDéfi du Chalœil\n\nDonjon du Comte Harebourg\n\nRituel de Kabahal\n\nTemple du dieu Kao\n\nTrône de la Cour Sombre\n\nUne fois les 6 totems obtenus, retournez en [2,4] dans la zone Cauchemar des Ravageurs.", "checklist": ["Brasserie du roi Dazak", "Trône de Sang", "Forgefroide de Missiz Frizz", "Tour de Solar", "Chambre de Tal Kasha", "Tour de Bethel", "Arbre de Mort", "Palais de Dantinéa", "Laboratoire de Nileza", "Ventre de la Baleine", "Défi du Chalœil", "Donjon du Comte Harebourg", "Rituel de Kabahal", "Temple du dieu Kao", "Trône de la Cour Sombre"] },
-    { "order": 33, "ganymedeStepNumber": 39, "coords": "[2,4]", "zone": null, "sourceGuideIndex": 0, "text": "Parlez à Maïmane pour finir la quête \nLes totems de Maïmane\n.\n\nVous obtenez un \nTotem de l'équilibre\n.\n\nVérifiez que vous avez les ressources suivantes :\n\n200 \nPépite\n\n4 \nMétaria Mage jaune\n\n4 \nMétaria Mage rouge\n\n4 \nMétaria Mage verte\n\n4 \nMétaria Mage bleue\n\n2 \nRune astrale majeure\n\n1 \nVertu d'harmonie suprême\n\n1 \nHarmonie\n\nEnsuite allez en [38,-20] dans le Monde des Douze.\n\n2 maps à gauche\n\nStatue\n\n1 map en bas\n\nZaap du Village d'Amakna\n\n2 maps en haut\n\n2 maps à gauche\n\nPlate-forme Huppermage\n\n1 map en haut", "checklist": ["200 \nPépite", "4 \nMétaria Mage jaune", "4 \nMétaria Mage rouge", "4 \nMétaria Mage verte", "4 \nMétaria Mage bleue", "2 \nRune astrale majeure", "1 \nVertu d'harmonie suprême", "1 \nHarmonie", "2 maps à gauche", "Statue", "1 map en bas", "Zaap du Village d'Amakna", "2 maps en haut", "2 maps à gauche", "Plate-forme Huppermage", "1 map en haut"] },
-    { "order": 34, "ganymedeStepNumber": 40, "coords": "[38,-20]", "zone": null, "sourceGuideIndex": 0, "text": "Entrez dans l'Atelier des forgemages.\n\nEquipez le \nTotem de l'équilibre\n.\n\nUtilisez le Concasseur pour Créer une rune d'harmonie.\n\nFabriquez ensuite une \nRune d'harmonie\n.\n\nEnsuite allez en [-36,-60]\n\nZaap de Bonta\n\nZaapi vers l'Hôtel de vente des cosmétiques\n\n1 map à gauche", "checklist": ["Zaap de Bonta", "Zaapi vers l'Hôtel de vente des cosmétiques", "1 map à gauche"] },
-    { "order": 35, "ganymedeStepNumber": 41, "coords": "[-36,-60]", "zone": null, "sourceGuideIndex": 0, "text": "Entrez dans le Palais de Bonta.\n\nSuivez le chemin ci-dessous :\n\n1 map en haut à gauche\n\n1 map à gauche\n\nPorte en haut à gauche\n\nPorte\n\nMontez les escaliers\n\nPlacez vous comme à l'\nEtape 12.\n\nParlez aux Pyramides prismatiques pour Approcher le symbole de l'harmonie des deux pyramides puis Rester immobile.\n\nEnsuite allez en [-24,39]\n\nZaap de Brâkmar\n\nZaapi vers l'Hôtel de vente des créatures\n\n1 map à droite\n\n1 map en bas", "checklist": ["1 map en haut à gauche", "1 map à gauche", "Porte en haut à gauche", "Porte", "Montez les escaliers", "Zaap de Brâkmar", "Zaapi vers l'Hôtel de vente des créatures", "1 map à droite", "1 map en bas"] },
-    { "order": 36, "ganymedeStepNumber": 42, "coords": "[-24,39]", "zone": null, "sourceGuideIndex": 0, "text": "Entrez dans la Bibliothèque.\n\nMontez 2 fois les escaliers.\n\nParlez à Ilaster Kro'Li pour Penser aux enjeux et accepter.\n\nEnsuite allez en [-20,39]\n\nRessortez\n\n4 maps à droite", "checklist": ["Ressortez", "4 maps à droite"] },
-    { "order": 37, "ganymedeStepNumber": 43, "coords": "[-20,39]", "zone": null, "sourceGuideIndex": 0, "text": "Parlez à la Milicienne zélée pour lancer un combat faisable à plusieurs.\n\nAstuce :\n\n- Il est conseillé de faire le combat à plusieurs.\n\nEnsuite allez en [-22,36]\n\n2 maps à gauche\n\nZaapi vers l'Atelier des chasseurs\n\n1 map en haut", "checklist": ["2 maps à gauche", "Zaapi vers l'Atelier des chasseurs", "1 map en haut"] },
-    { "order": 38, "ganymedeStepNumber": 44, "coords": "[-22,36]", "zone": null, "sourceGuideIndex": 0, "text": "Parlez à la Bretteuse inflexible pour lancer un combat faisable à plusieurs.\n\nAstuce :\n\n- Il est conseillé de faire le combat à plusieurs.\n\nEnsuite allez en [-21,36]\n\n1 map à droite", "checklist": [] },
-    { "order": 39, "ganymedeStepNumber": 45, "coords": "[-21,36]", "zone": null, "sourceGuideIndex": 0, "text": "Prenez l'Entrée des égouts.\n\nAllez 1 map en bas.\n\nParlez au Rat bibliovore.\n\nCliquez sur la chaîne au milieu.\n\nParlez au Grimoire démoniaque et S'approcher du grimoire puis Le convaincre de... pour lancer un combat faisable à plusieurs.\n\nPrincipes du combat :\n\n- Le \nGrimoire démoniaque\n à 99% de résistance dans tous les éléments.\n\n- Il invoque chaque tour un \nPumaléfique\n.\n\n- Le but est de lui faire invoquer 5 glyphes dans l'ordre pour passer de l'état 1 à 5.\n\n- Après avoir jouer son tour dans l'état 5, il perd 200% de résistance.\n\n- Le taper dans un élément invoque un glyphe correspondant à cet élément.\n\n- Tapez le \nGrimoire démoniaque\n dans cet ordre : air, eau, feu, terre et neutre.\n\n- Utilisez les glyphes pour taper le \nPumaléfique\n.\n\n- Vous êtes OS au tour 11 si le \nGrimoire démoniaque\n est en vie.\n\nUne fois fini, vous obtenez une \nPage du grimoire de Rewona\n.\n\nEnsuite allez en [-25,32]\n\nRessortez des égouts\n\n2 maps à gauche\n\nZaapi vers l'Hôtel de vente des ressources\n\n1 map en haut\n\n1 map à droite", "checklist": ["Ressortez des égouts", "2 maps à gauche", "Zaapi vers l'Hôtel de vente des ressources", "1 map en haut", "1 map à droite"] },
-    { "order": 40, "ganymedeStepNumber": 46, "coords": "[-25,32]", "zone": null, "sourceGuideIndex": 0, "text": "Parlez au Soldat rigoriste pour lancer un combat faisable à plusieurs.\n\nAstuces :\n\n- Il est conseillé de faire le combat à plusieurs.\n\n- Tuez tous les bontariens pour que la \nCapitaine bontarienne\n devienne vulnérable.\n\nEnsuite allez en [-27,38]\n\n1 map à gauche\n\n1 map en bas\n\nZaapi vers l'Hôtel de vente des runes\n\n1 map à gauche", "checklist": ["1 map à gauche", "1 map en bas", "Zaapi vers l'Hôtel de vente des runes", "1 map à gauche"] },
-    { "order": 41, "ganymedeStepNumber": 47, "coords": "[-27,38]", "zone": null, "sourceGuideIndex": 0, "text": "Parlez à la Bretteuse inflexible pour lancer un combat faisable à plusieurs.\n\nAstuce :\n\n- Il est conseillé de faire le combat à plusieurs.\n\nEnsuite allez en [-34,-60]\n\nZaap de Bonta\n\nZaapi vers l'Hôtel de vente des cosmétiques\n\n1 map à droite", "checklist": ["Zaap de Bonta", "Zaapi vers l'Hôtel de vente des cosmétiques", "1 map à droite"] },
-    { "order": 42, "ganymedeStepNumber": 48, "coords": "[-34,-60]", "zone": null, "sourceGuideIndex": 0, "text": "Parlez au Capitaine Brâkmarien pour lancer un combat faisable à plusieurs.\n\nAstuces :\n\n- Il est conseillé de faire le combat à plusieurs.\n\n- Tuez tous les brâkmariens pour que le \nCapitaine brâkmarien\n devienne vulnérable.\n\nEnsuite allez en [-33,-58]\n\n1 map à droite\n\n2 maps en bas", "checklist": ["1 map à droite", "2 maps en bas"] },
-    { "order": 43, "ganymedeStepNumber": 49, "coords": "[-33,-58]", "zone": null, "sourceGuideIndex": 0, "text": "Parlez au Soudard sanguinaire pour lancer un combat faisable à plusieurs.\n\nAstuce :\n\n- Il est conseillé de faire le combat à plusieurs.\n\nEnsuite allez en [-28,-55]\n\n1 map en bas\n\n2 maps à droite\n\nZaapi vers l'Atelier des mineurs", "checklist": ["1 map en bas", "2 maps à droite", "Zaapi vers l'Atelier des mineurs"] },
-    { "order": 44, "ganymedeStepNumber": 50, "coords": "[-28,-55]", "zone": null, "sourceGuideIndex": 0, "text": "Parlez à l'Anarchiste cruelle pour lancer un combat faisable à plusieurs.\n\nAstuce :\n\n- Il est conseillé de faire le combat à plusieurs.\n\nEnsuite allez en [-36,-54]\n\nZaapi vers l'Atelier des pêcheurs\n\n2 maps à gauche", "checklist": ["Zaapi vers l'Atelier des pêcheurs", "2 maps à gauche"] },
-    { "order": 45, "ganymedeStepNumber": 51, "coords": "[-36,-54]", "zone": null, "sourceGuideIndex": 0, "text": "Parlez au Piquier brutal pour lancer un combat faisable à plusieurs.\n\nAstuce :\n\n- Il est conseillé de faire le combat à plusieurs.\n\nVérifiez que vous avez les objets de quêtes suivant :\n\n5 \nEmprise exaltante\n \n\n5 \nEmprise destructrice\n \n\n1 \nPage du grimoire de Rewona\n \n\nEnsuite allez en [-24,39]\n\nZaap de Brâkmar\n\nZaapi vers l'Hôtel de vente des créatures\n\n1 map à droite\n\n1 map en bas", "checklist": ["5 \nEmprise exaltante", "5 \nEmprise destructrice", "1 \nPage du grimoire de Rewona", "Zaap de Brâkmar", "Zaapi vers l'Hôtel de vente des créatures", "1 map à droite", "1 map en bas"] },
-    { "order": 46, "ganymedeStepNumber": 52, "coords": "[-24,39]", "zone": null, "sourceGuideIndex": 0, "text": "Entrez dans la Bibliothèque.\n\nMontez 2 fois les escaliers.\n\nParlez à Ilaster Kro'Li.\n\nEnsuite allez en [4,0] dans la zone Cauchemar des Ravageurs.\n\nAstuce :\n\n- Depuis Brâkmar, il y a un Bâteau vers l'Atoll des Possédés en [-22,41].", "checklist": [] },
-    { "order": 47, "ganymedeStepNumber": 53, "coords": "[4,0]", "zone": null, "sourceGuideIndex": 0, "text": "Cliquez sur le trou géant.\n\nParlez 2 fois au Cauchemar des Ravageurs.\n\nUne fois téléporté, parlez à Servitude.\n\nParlez à Entropix.\n\nReparlez lui et Affronter les Cavaliers de l'Eliocalypse pour lancer un combat seul.\n\nAstuces :\n\n- Avancez le guide \n[GP84] LE SECRET DES DOFUS : PROLOGUE : Etape 1 jusqu'à l'étape 14.\n\n- Cela revient à avancer la quête \nEntretemps, une renaissance\n jusqu'au \"même\" combat.\n\n- Utilisez le \nCoffret de la relique\n pour vous téléporter au combat sans refaire le chemin.\n\nPrincipes du combat :\n\n- Le combat est très dur, il nécessite de connaître des mécaniques de délocke précise.\n\n- Je vous conseil cette vidéo youtube sinon vous avez la page DofusPourLesNoobs.\n\nUne fois fini, parlez à Entropix.\n\nUne fois téléporté, passez à l'étape suivante.", "checklist": [] },
-    { "order": 48, "ganymedeStepNumber": 54, "coords": null, "zone": null, "sourceGuideIndex": 0, "text": "Parlez au Cauchemar des Ravageurs.\n\nParlez à Helzbeth la Mère des Ravageurs pour Tenter de briser la barrière avec l'énergie du Dofus.\n\nParlez à Draconiros.\n\nParlez à Helzbeth la Mère des Ravageurs.\n\nReparlez à Draconiros.\n\nReparlez lui pour S'approcher du chronomorphe à contrecœur.\n\nParlez à Entropix.\n\nUne fois téléporté, passez à l'étape suivante.", "checklist": [] },
-    { "order": 49, "ganymedeStepNumber": 55, "coords": null, "zone": null, "sourceGuideIndex": 0, "text": "Parlez à Entropix et Affronter Entropix avant qu'il ne soit trop tard pour lancer un combat seul.\n\nAstuces :\n\n- \nEntropix\n a 90% de résistances dans tous les éléments.\n\n- Il est accompagné de 7 \nChronomorphe Paradoxal\n.\n\n- A chacune de leur mort, \nEntropix\n perd 10% de résistances.\n\n- Cependant les autres \nChronomorphe Paradoxal\n gagnent 1100 vitalité et 100 agilité.\n\n- Prévoyez de quoi taper en zone et/ou en vol de vie.\n\nUne fois fini, parlez à Draconiros pour finir la quête \nUn héritage tourmenté\n.\n\nFélicitations ! Vous venez d'obtenir le \nDofus du Cauchemar\n.", "checklist": [] }
+    {
+      "order": 1,
+      "ganymedeStepNumber": 40,
+      "coords": "[38,-20]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans l'Atelier des forgemages.\n\nEquipez le \nTotem de l'équilibre\n.\n\nUtilisez le Concasseur pour Créer une rune d'harmonie.\n\nFabriquez ensuite une \nRune d'harmonie\n.\n\nEnsuite allez en [-36,-60]\n\nZaap de Bonta\n\nZaapi vers l'Hôtel de vente des cosmétiques\n\n1 map à gauche",
+      "checklist": [
+        "Zaap de Bonta",
+        "Zaapi vers l'Hôtel de vente des cosmétiques",
+        "1 map à gauche"
+      ]
+    },
+    {
+      "order": 2,
+      "ganymedeStepNumber": 41,
+      "coords": "[-36,-60]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans le Palais de Bonta.\n\nSuivez le chemin ci-dessous :\n\n1 map en haut à gauche\n\n1 map à gauche\n\nPorte en haut à gauche\n\nPorte\n\nMontez les escaliers\n\nPlacez vous comme à l'\nEtape 12.\n\nParlez aux Pyramides prismatiques pour Approcher le symbole de l'harmonie des deux pyramides puis Rester immobile.\n\nEnsuite allez en [-24,39]\n\nZaap de Brâkmar\n\nZaapi vers l'Hôtel de vente des créatures\n\n1 map à droite\n\n1 map en bas",
+      "checklist": [
+        "1 map en haut à gauche",
+        "1 map à gauche",
+        "Porte en haut à gauche",
+        "Porte",
+        "Montez les escaliers",
+        "Zaap de Brâkmar",
+        "Zaapi vers l'Hôtel de vente des créatures",
+        "1 map à droite",
+        "1 map en bas"
+      ]
+    },
+    {
+      "order": 3,
+      "ganymedeStepNumber": 42,
+      "coords": "[-24,39]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la Bibliothèque.\n\nMontez 2 fois les escaliers.\n\nParlez à Ilaster Kro'Li pour Penser aux enjeux et accepter.\n\nEnsuite allez en [-20,39]\n\nRessortez\n\n4 maps à droite",
+      "checklist": [
+        "Ressortez",
+        "4 maps à droite"
+      ]
+    },
+    {
+      "order": 4,
+      "ganymedeStepNumber": 43,
+      "coords": "[-20,39]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à la Milicienne zélée pour lancer un combat faisable à plusieurs.\n\nAstuce :\n\n- Il est conseillé de faire le combat à plusieurs.\n\nEnsuite allez en [-22,36]\n\n2 maps à gauche\n\nZaapi vers l'Atelier des chasseurs\n\n1 map en haut",
+      "checklist": [
+        "2 maps à gauche",
+        "Zaapi vers l'Atelier des chasseurs",
+        "1 map en haut"
+      ]
+    },
+    {
+      "order": 5,
+      "ganymedeStepNumber": 44,
+      "coords": "[-22,36]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à la Bretteuse inflexible pour lancer un combat faisable à plusieurs.\n\nAstuce :\n\n- Il est conseillé de faire le combat à plusieurs.\n\nEnsuite allez en [-21,36]\n\n1 map à droite",
+      "checklist": []
+    },
+    {
+      "order": 6,
+      "ganymedeStepNumber": 45,
+      "coords": "[-21,36]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Prenez l'Entrée des égouts.\n\nAllez 1 map en bas.\n\nParlez au Rat bibliovore.\n\nCliquez sur la chaîne au milieu.\n\nParlez au Grimoire démoniaque et S'approcher du grimoire puis Le convaincre de... pour lancer un combat faisable à plusieurs.\n\nPrincipes du combat :\n\n- Le \nGrimoire démoniaque\n à 99% de résistance dans tous les éléments.\n\n- Il invoque chaque tour un \nPumaléfique\n.\n\n- Le but est de lui faire invoquer 5 glyphes dans l'ordre pour passer de l'état 1 à 5.\n\n- Après avoir jouer son tour dans l'état 5, il perd 200% de résistance.\n\n- Le taper dans un élément invoque un glyphe correspondant à cet élément.\n\n- Tapez le \nGrimoire démoniaque\n dans cet ordre : air, eau, feu, terre et neutre.\n\n- Utilisez les glyphes pour taper le \nPumaléfique\n.\n\n- Vous êtes OS au tour 11 si le \nGrimoire démoniaque\n est en vie.\n\nUne fois fini, vous obtenez une \nPage du grimoire de Rewona\n.\n\nEnsuite allez en [-25,32]\n\nRessortez des égouts\n\n2 maps à gauche\n\nZaapi vers l'Hôtel de vente des ressources\n\n1 map en haut\n\n1 map à droite",
+      "checklist": [
+        "Ressortez des égouts",
+        "2 maps à gauche",
+        "Zaapi vers l'Hôtel de vente des ressources",
+        "1 map en haut",
+        "1 map à droite"
+      ]
+    },
+    {
+      "order": 7,
+      "ganymedeStepNumber": 46,
+      "coords": "[-25,32]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez au Soldat rigoriste pour lancer un combat faisable à plusieurs.\n\nAstuces :\n\n- Il est conseillé de faire le combat à plusieurs.\n\n- Tuez tous les bontariens pour que la \nCapitaine bontarienne\n devienne vulnérable.\n\nEnsuite allez en [-27,38]\n\n1 map à gauche\n\n1 map en bas\n\nZaapi vers l'Hôtel de vente des runes\n\n1 map à gauche",
+      "checklist": [
+        "1 map à gauche",
+        "1 map en bas",
+        "Zaapi vers l'Hôtel de vente des runes",
+        "1 map à gauche"
+      ]
+    },
+    {
+      "order": 8,
+      "ganymedeStepNumber": 47,
+      "coords": "[-27,38]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à la Bretteuse inflexible pour lancer un combat faisable à plusieurs.\n\nAstuce :\n\n- Il est conseillé de faire le combat à plusieurs.\n\nEnsuite allez en [-34,-60]\n\nZaap de Bonta\n\nZaapi vers l'Hôtel de vente des cosmétiques\n\n1 map à droite",
+      "checklist": [
+        "Zaap de Bonta",
+        "Zaapi vers l'Hôtel de vente des cosmétiques",
+        "1 map à droite"
+      ]
+    },
+    {
+      "order": 9,
+      "ganymedeStepNumber": 48,
+      "coords": "[-34,-60]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez au Capitaine Brâkmarien pour lancer un combat faisable à plusieurs.\n\nAstuces :\n\n- Il est conseillé de faire le combat à plusieurs.\n\n- Tuez tous les brâkmariens pour que le \nCapitaine brâkmarien\n devienne vulnérable.\n\nEnsuite allez en [-33,-58]\n\n1 map à droite\n\n2 maps en bas",
+      "checklist": [
+        "1 map à droite",
+        "2 maps en bas"
+      ]
+    },
+    {
+      "order": 10,
+      "ganymedeStepNumber": 49,
+      "coords": "[-33,-58]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez au Soudard sanguinaire pour lancer un combat faisable à plusieurs.\n\nAstuce :\n\n- Il est conseillé de faire le combat à plusieurs.\n\nEnsuite allez en [-28,-55]\n\n1 map en bas\n\n2 maps à droite\n\nZaapi vers l'Atelier des mineurs",
+      "checklist": [
+        "1 map en bas",
+        "2 maps à droite",
+        "Zaapi vers l'Atelier des mineurs"
+      ]
+    },
+    {
+      "order": 11,
+      "ganymedeStepNumber": 50,
+      "coords": "[-28,-55]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à l'Anarchiste cruelle pour lancer un combat faisable à plusieurs.\n\nAstuce :\n\n- Il est conseillé de faire le combat à plusieurs.\n\nEnsuite allez en [-36,-54]\n\nZaapi vers l'Atelier des pêcheurs\n\n2 maps à gauche",
+      "checklist": [
+        "Zaapi vers l'Atelier des pêcheurs",
+        "2 maps à gauche"
+      ]
+    },
+    {
+      "order": 12,
+      "ganymedeStepNumber": 51,
+      "coords": "[-36,-54]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez au Piquier brutal pour lancer un combat faisable à plusieurs.\n\nAstuce :\n\n- Il est conseillé de faire le combat à plusieurs.\n\nVérifiez que vous avez les objets de quêtes suivant :\n\n5 \nEmprise exaltante\n \n\n5 \nEmprise destructrice\n \n\n1 \nPage du grimoire de Rewona\n \n\nEnsuite allez en [-24,39]\n\nZaap de Brâkmar\n\nZaapi vers l'Hôtel de vente des créatures\n\n1 map à droite\n\n1 map en bas",
+      "checklist": [
+        "5 \nEmprise exaltante",
+        "5 \nEmprise destructrice",
+        "1 \nPage du grimoire de Rewona",
+        "Zaap de Brâkmar",
+        "Zaapi vers l'Hôtel de vente des créatures",
+        "1 map à droite",
+        "1 map en bas"
+      ]
+    },
+    {
+      "order": 13,
+      "ganymedeStepNumber": 52,
+      "coords": "[-24,39]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la Bibliothèque.\n\nMontez 2 fois les escaliers.\n\nParlez à Ilaster Kro'Li.\n\nEnsuite allez en [4,0] dans la zone Cauchemar des Ravageurs.\n\nAstuce :\n\n- Depuis Brâkmar, il y a un Bâteau vers l'Atoll des Possédés en [-22,41].",
+      "checklist": []
+    },
+    {
+      "order": 14,
+      "ganymedeStepNumber": 53,
+      "coords": "[4,0]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Cliquez sur le trou géant.\n\nParlez 2 fois au Cauchemar des Ravageurs.\n\nUne fois téléporté, parlez à Servitude.\n\nParlez à Entropix.\n\nReparlez lui et Affronter les Cavaliers de l'Eliocalypse pour lancer un combat seul.\n\nAstuces :\n\n- Avancez le guide \n[GP84] LE SECRET DES DOFUS : PROLOGUE : Etape 1 jusqu'à l'étape 14.\n\n- Cela revient à avancer la quête \nEntretemps, une renaissance\n jusqu'au \"même\" combat.\n\n- Utilisez le \nCoffret de la relique\n pour vous téléporter au combat sans refaire le chemin.\n\nPrincipes du combat :\n\n- Le combat est très dur, il nécessite de connaître des mécaniques de délocke précise.\n\n- Je vous conseil cette vidéo youtube sinon vous avez la page DofusPourLesNoobs.\n\nUne fois fini, parlez à Entropix.\n\nUne fois téléporté, passez à l'étape suivante.",
+      "checklist": []
+    },
+    {
+      "order": 15,
+      "ganymedeStepNumber": 54,
+      "coords": null,
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez au Cauchemar des Ravageurs.\n\nParlez à Helzbeth la Mère des Ravageurs pour Tenter de briser la barrière avec l'énergie du Dofus.\n\nParlez à Draconiros.\n\nParlez à Helzbeth la Mère des Ravageurs.\n\nReparlez à Draconiros.\n\nReparlez lui pour S'approcher du chronomorphe à contrecœur.\n\nParlez à Entropix.\n\nUne fois téléporté, passez à l'étape suivante.",
+      "checklist": []
+    },
+    {
+      "order": 16,
+      "ganymedeStepNumber": 55,
+      "coords": null,
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Entropix et Affronter Entropix avant qu'il ne soit trop tard pour lancer un combat seul.\n\nAstuces :\n\n- \nEntropix\n a 90% de résistances dans tous les éléments.\n\n- Il est accompagné de 7 \nChronomorphe Paradoxal\n.\n\n- A chacune de leur mort, \nEntropix\n perd 10% de résistances.\n\n- Cependant les autres \nChronomorphe Paradoxal\n gagnent 1100 vitalité et 100 agilité.\n\n- Prévoyez de quoi taper en zone et/ou en vol de vie.\n\nUne fois fini, parlez à Draconiros pour finir la quête \nUn héritage tourmenté\n.\n\nFélicitations ! Vous venez d'obtenir le \nDofus du Cauchemar\n.",
+      "checklist": []
+    }
   ]
 }
