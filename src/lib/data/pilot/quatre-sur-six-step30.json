@@ -574,6 +574,69 @@
       "sourceGuideIndex": 0,
       "text": "63\nÉtape 63 [-11,-14]\n\nPrenez le passage comme à l'\nEtape 59.\n\nParler à Kokillette pour Montrer le gligli que vous avez dompté.\n\nEnsuite allez en [-19,-23]\n\n1 map en bas\n\nZaap des Routes Rocailleuses\n\n1 map à droite\n\n3 maps en haut",
       "checklist": []
+    },
+    {
+      "order": 64,
+      "ganymedeStepNumber": 64,
+      "coords": "[-19,-23]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "64\nÉtape 64 [-19,-23]\n\nMontez l'échelle.\n\nDescendez l'échelle du milieu.\n\nParlez à Girle Pylote.\n\nUne fois téléporté, allez 1 map à droite.\n\nEntrez dans le temple.\n\nParlez à la Gardienne du Sanctuaire pour lancer un combat seul.\n\nAstuces :\n\n- Si le combat est trop dur pour vous et nécessite un changement de stuff, il est possible de le contourner.\n\n- Achetez ou fabriquez un \nCouteau de Mer\n avec le métier forgeron 124.\n\n- Allez drop une \nPerle d'Âme\n à 24% sur les \nMoumoule\n du Rivage sufokien.\n\n- Ensuite double cliquez sur la \nPerle d'Âme\n pour être transformé en sirène.\n\n- Allez en [21,28] dans les Abysses, parlez à la sirène pour obtenir un \nPeigne en écume de mer\n.\n\n- Enfin retournez en [-19,-23] pour donner le \nPeigne en écume de mer\n à la Gardienne du Sanctuaire.\n\nCliquez sur le bassin d'eau au centre.\n\nParlez à Aguabrial.\n\nEnsuite allez en [36,-3]\n\nRessortez du temple\n\n1 map à gauche",
+      "checklist": []
+    },
+    {
+      "order": 65,
+      "ganymedeStepNumber": 65,
+      "coords": "[36,-3]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "65\nÉtape 65 [36,-3]\n\nParlez à Girle Pylote.\n\nEnsuite allez en [14,-55]\n\nZaap de la Dune des ossements\n\n2 maps en bas\n\n1 map à gauche\n\n1 map en bas",
+      "checklist": []
+    },
+    {
+      "order": 66,
+      "ganymedeStepNumber": 66,
+      "coords": "[14,-55]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "66\nÉtape 66 [14,-55]\n\nParlez à la Capitaine Nérée pour Se renseigner à propos de l'eau sur Saharach.\n\nEnsuite allez en [15,-56]\n\n1 map en haut\n\n1 map à droite",
+      "checklist": []
+    },
+    {
+      "order": 67,
+      "ganymedeStepNumber": 67,
+      "coords": "[15,-56]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "67\nÉtape 67 [15,-56]\n\nParlez à Goblédo pour Dire que vous cherchez de l'eau qui n'existe pas.\n\nEnsuite allez en [16,-57]\n\n1 map en haut\n\n1 map à droite",
+      "checklist": []
+    },
+    {
+      "order": 68,
+      "ganymedeStepNumber": 68,
+      "coords": "[16,-57]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "68\nÉtape 68 [16,-57]\n\nParlez à Gérard Mensoif.\n\nEnsuite allez en [17,-58]\n\n1 map en haut\n\n1 map à droite",
+      "checklist": []
+    },
+    {
+      "order": 69,
+      "ganymedeStepNumber": 69,
+      "coords": "[17,-58]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "69\nÉtape 69 [17,-58]\n\nParlez à Carl Éric pour Dire que vous cherchez de l'eau qui n'existe pas.\n\nEnsuite allez en [18,-60]\n\n2 maps en haut\n\n1 map à droite",
+      "checklist": []
+    },
+    {
+      "order": 70,
+      "ganymedeStepNumber": 70,
+      "coords": "[18,-60]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "70\nÉtape 70 [18,-60]\n\nParlez au Sourcier hagard pour lancer un combat faisable à plusieurs.\n\nUne fois fini, reparlez lui.\n\nMaintenant allez aux positions suivantes pour lancer des combats seul :\n\n[20,-61] : \nRib desséché\n\n[18,-61] : \nRib desséché\n\n[15,-64] : \nVieille Cactiflore\n\n[15,-65] : \nVieux Cactoblongo\n\n[14,-64] : \nVieux Cactana\n\nEnsuite allez aux positions suivantes pour cliquer sur une plante :\n\n[13,-58], [14,-58], [15,-58], [16,-58] et [17,-58].\n\nVérifiez que vous avez les ressources de quête suivantes :\n\n4 \nJus de vieux cacterre\n\n2 \nOs desséché par le soleil\n\n5 \nRose des sables de Saharach\n\nEnsuite allez en [18,-60]\n\n2 maps en haut\n\n1 map à droite",
+      "checklist": []
     }
   ]
 }
