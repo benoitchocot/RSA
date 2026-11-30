@@ -381,6 +381,51 @@
       "sourceGuideIndex": 1,
       "text": "Parlez à Armelle et Tendre l'épée vorpale pour finir la quête \nShyriiwook\n.\n\nEnsuite allez en [-67,31]\n\n4 maps à gauche\n\n1 map en bas",
       "checklist": []
+    },
+    {
+      "order": 42,
+      "ganymedeStepNumber": 41,
+      "coords": "[-67,31]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "Parlez à Chasram.\n\nEnsuite allez en [-66,30]\n\n1 map à droite\n\n1 map en haut",
+      "checklist": []
+    },
+    {
+      "order": 43,
+      "ganymedeStepNumber": 42,
+      "coords": "[-66,30]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "Maintenant allez drop les objets de quêtes suivants :\n\n1 \nContrat de Travail\n : drop à 6% uniquement en [-66,29] et en [-68,29].\n\n1 \nManuel Scolaire\n : drop à 2% sur les monstres de la zone.\n\nAstuce :\n\n- Il est possible que vous ayez déjà eu le \nManuel Scolaire\n plus tôt.\n\nDouble cliquez sur le \nContrat de Travail\n dans vos objets de quête.\n\nEnsuite allez en [-68,29]",
+      "checklist": []
+    },
+    {
+      "order": 44,
+      "ganymedeStepNumber": 43,
+      "coords": "[-68,29]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "Entrez dans la grotte.\n\nParlez à Farma Stik pour Poser des questions sur ce lieu.\n\nEnsuite choisissez ce que vous voulez faire. (cela n'a aucun impact)\n\nEnsuite allez en [-66,31]\n\n2 maps à droite\n\n2 maps en bas",
+      "checklist": []
+    },
+    {
+      "order": 45,
+      "ganymedeStepNumber": 44,
+      "coords": "[-66,31]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "Parlez à Bérénice Corny et Rapporter la découverte du laboratoire pour finir la quête \nNos amies les bêtes\n.\n\nDouble cliquez sur le \nManuel Scolaire\n pour lancer la quête \nLa valse des manuels\n.\n\nEnsuite allez en [-65,33]\n\n1 map à droite\n\n2 maps en bas",
+      "checklist": []
+    },
+    {
+      "order": 46,
+      "ganymedeStepNumber": 45,
+      "coords": "[-65,33]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "Cliquez sur la statue derrière le wabbit.\n\nParlez à Jano Wapin.\n\nEnsuite allez en [-63,29]\n\n4 maps en haut\n\n2 maps à droite",
+      "checklist": []
     }
   ]
 }
