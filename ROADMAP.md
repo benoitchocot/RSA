@@ -424,15 +424,36 @@ Décision : approche pilote avant généralisation.
       sous-titre EXACT de `[GP87] DOFUS SYLVESTRE` dans le catalogue.
       Donc : **GP86 étapes 99-112 + GP87 étapes 1-2 (guide entier, 2
       étapes) = contenu de l'étape de route 58**, la toute dernière de la
-      route Rush Sylvestre. L'étape 57 ("Récupérer le Dom de Pin", donjon
-      Akadémie des Gobs) est séparée, guide `[GP85] Dom de Pin` (4 étapes,
-      prérequis Valonia 3 + Secret des Dofus Prologue — une chaîne de
-      prérequis encore plus en amont, probablement hors scope réaliste du
-      Rush). Pas extrait cette session (hors périmètre du mandat), mais
-      le chemin est maintenant entièrement balisé pour une prochaine
-      session : étape 58 est une extraction courte et autonome (guide
-      GP86 fin + GP87 en entier, ~16 étapes au total), à faire en
-      priorité vu sa valeur symbolique (la fin du Rush)
+      route Rush Sylvestre.
+- [x] **ROUTE TERMINÉE : étapes 57 et 58 (la toute fin du Rush Sylvestre)
+      généralisées.**
+      - Étape 57 "Récupérer le Dom de Pin" : `dom-de-pin-step57.json`,
+        guide `[GP85] Dom de Pin` entier (4 micro-étapes). **Chaîne de
+        prérequis confirmée réellement nécessaire** (vérifié directement
+        sur l'étape 1 du guide, pas supposé) : `[GP84] Le Secret des
+        Dofus: Prologue` → `[GP82] Six sur Six` → Dofus Ivoire/Ébène +
+        `[GP81] Quatre sur Six` (routes 48/53, 42/49/52, 30 — **aucune
+        encore faite**). Le texte de route 57 est prêt, mais un joueur ne
+        peut pas réellement l'atteindre sans avoir fait tout ce qui
+        précède. Chevauchement repéré : le donjon Akadémie des Gobs (coord.
+        `[-5,3]`) est le MÊME que dans `ocre-ambre-step10.json` (PNJ
+        différent : Gobalden ici, Grunob là-bas) — possibilité de combiner
+        les deux visites si les deux quêtes sont actives en même temps.
+      - Étape 58 "Récupérer le Sylvestre" : `dofus-sylvestre-step58.json`,
+        15 micro-étapes = fin de `[GP86]` (étapes 99-112, suite directe de
+        `silvosse-step56.json`) + `[GP87] Dofus Sylvestre` étape 2 (étape 1
+        sautée, Ganymede lui-même indique de passer directement à l'étape
+        2 depuis la fin de GP86). Se termine littéralement sur "Vous
+        obtenez le Dofus Sylvestre." Chevauchement repéré : le donjon
+        Chambre des Maléfices (étape Ganymede 104) est déjà utilisé par
+        `valonia-step37.json` pour une autre quête — pas vérifié si
+        combinable en une seule visite.
+      - **Toutes les étapes de route ont maintenant un fichier de détail,
+        sauf celles où il n'y a rien à produire ou qui restent hors
+        scope de cette session** (voir liste des zones restantes
+        ci-dessous). La route Rush Sylvestre est donc "jouable de bout en
+        bout" dans l'app pour les zones faites, avec des trous documentés
+        précisément là où il en reste.
 - [x] **Étape 50 généralisée** : "Dofus Cauchemar", guide
       `[GP80] Dofus du Cauchemar`, https://ganymede-app.com/guides/2023,
       auteur Ganymede, 49 micro-étapes (Ganymede 1, puis 8 à 55). Les
