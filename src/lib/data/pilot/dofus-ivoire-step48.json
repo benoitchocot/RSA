@@ -606,6 +606,24 @@
       "sourceGuideIndex": 1,
       "text": "Parlez à Rod.\n\nPuis parlez à Rem et retenez le nom du bouchonnois.\n\nAllez ramasser la bouteille de bouchonnois mentionné par Rem :\n\n[-62,31] : Bouchonnois Éventé.\n\n[-68,30] : Bouchonnois Poussiéreuse.\n\n[-63,32] : Bouchonnois Débouchonnées.\n\nPassez à l'étape suivante.",
       "checklist": []
+    },
+    {
+      "order": 67,
+      "ganymedeStepNumber": 66,
+      "coords": null,
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "Allez à l'une des positions suivantes selon la bouteille que vous venez de ramasser (voir astuce) :\n\nPour le Bouchonnois Éventé, allez en [-66,33].\n\nPour le Bouchonnois Poussiéreuse, allez en [-65,32].\n\nPour le Bouchonnois Débouchonné, allez en [-65,33].\n\nParlez à la Boîte libre.\n\nAstuces :\n\n- En cas d'oubli du nom du Bouchonnois, vérifiez les 3 positions.\n\n- Une fois la boite trouvée, parlez lui et mentionné le nom du Bouchonnois correspondant à la position.\n\n- En cas d'erreur, cela lance un combat contre 3 monstres de la zone Nimotopia.\n\nEnsuite allez aux positions suivantes et vérifiez si vous trouvez Xaniel :\n\n[-64,31]\n\n[-63,31]\n\n[-63,30]\n\nUne fois trouvé, parlez à Xaniel.\n\nEnsuite allez en [-62,30]",
+      "checklist": []
+    },
+    {
+      "order": 68,
+      "ganymedeStepNumber": 67,
+      "coords": "[-62,30]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "Parlez à Rod pour finir la quête \nIl a fui, il a tout compris\n.\n\nFélicitation ! Vous avez fini les quêtes de cette zone.\n\nVous avez débloqué un prérequis du \nDofus Ivoire\n.",
+      "checklist": []
     }
   ]
 }
