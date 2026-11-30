@@ -561,6 +561,51 @@
       "sourceGuideIndex": 1,
       "text": "A nouveau essayez de parlez aux pnj Narco Leptik et Chasram.\n\nSinon allez en [-68,31] et parlez au Marin bougon.\n\nUne fois la quête \nIl a fui, il a tout compris\n à jour, allez en [-67,32]",
       "checklist": []
+    },
+    {
+      "order": 62,
+      "ganymedeStepNumber": 61,
+      "coords": "[-67,32]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "Cliquez sur le tronc d'arbre blanc.\n\nEnsuite allez en [-63,29]\n\n4 maps à droite\n\n3 maps en haut",
+      "checklist": []
+    },
+    {
+      "order": 63,
+      "ganymedeStepNumber": 62,
+      "coords": "[-63,29]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "Parlez à Coqueline et Donner les manuels scolaires pour finir la quête \nLa valse des manuels\n.\n\nEnsuite allez en [-62,30]\n\n1 map en bas\n\n1 map à droite",
+      "checklist": []
+    },
+    {
+      "order": 64,
+      "ganymedeStepNumber": 63,
+      "coords": "[-62,30]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "Parlez à Rod.\n\nPuis parlez à Rem et retenez le nom des 2 classes dont il fait mention.\n\nMaintenant allez parler à la classe dont Rem n'a pas fait mention :\n\n[-65,31] : parlez au Crâ.\n\n[-66,31] : parlez au Sram.\n\n[-66,32] : parlez au Pandawa.\n\nEnsuite allez en [-66,32]",
+      "checklist": []
+    },
+    {
+      "order": 65,
+      "ganymedeStepNumber": 64,
+      "coords": "[-66,32]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "Cliquez sur l'immense crotte.\n\nAstuce :\n\n- Si vous avez parlé au Pandawa sur la même map, alors sortez et revenez pour pouvoir cliquer.\n\nEnsuite allez en [-62,30]\n\n2 maps en haut\n\n4 maps à droite",
+      "checklist": []
+    },
+    {
+      "order": 66,
+      "ganymedeStepNumber": 65,
+      "coords": "[-62,30]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "Parlez à Rod.\n\nPuis parlez à Rem et retenez le nom du bouchonnois.\n\nAllez ramasser la bouteille de bouchonnois mentionné par Rem :\n\n[-62,31] : Bouchonnois Éventé.\n\n[-68,30] : Bouchonnois Poussiéreuse.\n\n[-63,32] : Bouchonnois Débouchonnées.\n\nPassez à l'étape suivante.",
+      "checklist": []
     }
   ]
 }
