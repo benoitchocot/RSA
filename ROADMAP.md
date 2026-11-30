@@ -805,6 +805,20 @@ Décision : approche pilote avant généralisation.
       (probablement à `dofus-ebene-step52.json`, en décalant son début de
       131 à 118, à vérifier avec route.json)
 
+- [ ] **Routes 48/53 "Dofus Ivoire" : démarré, pas terminé.** Chaîne de
+      guides découverte en cours de route (pas devinée, vérifiée
+      texte par texte) : route 48 commence en fait par `[GP59] La Fratrie
+      des Oubliés : Etape 9` (https://ganymede-app.com/guides/427, quête
+      "À plus dans l'muldobus"), PUIS `[GP48] Nimotopia`
+      (https://ganymede-app.com/guides/354, 67 étapes), PUIS seulement
+      `[GP51] Dofus Ivoire` (https://ganymede-app.com/guides/658, 118
+      étapes, pour la fin de route 48 et toute la route 53). Écrit dans
+      `dofus-ivoire-step48.json` : l'étape GP59-9 + les étapes 1 à 21 de
+      GP48 (sur 67) — **point de reprise exact : continuer à l'étape
+      Ganymede 22 de GP48** (`sourceGuideIndex: 1` dans le fichier
+      existant), puis enchaîner sur GP51 pour le reste. Pas touché à
+      route.json ni aux autres fichiers.
+
 Note usage : contenu Ganymede copié à usage strictement personnel/local
 (pas de republication), avec attribution conservée (auteur + lien source).
 
