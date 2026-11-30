@@ -708,6 +708,36 @@ Décision : approche pilote avant généralisation.
       distinct, pas d'indice d'une 3e visite nécessaire. Probablement un
       point de passage/rappel dans le guide source plutôt qu'une vraie
       nouvelle action — pas de fichier pilote à créer pour cette étape
+- [ ] **Route id=30 "Quatre sur Six" : EN COURS, pas terminée (26/141
+      étapes Ganymede)**. Guide `[GP81] Quatre sur Six`,
+      https://ganymede-app.com/guides/1755, auteur Ganymede, 141 étapes au
+      total. **Important** : `related_quests` de route.json id=30 n'est
+      PAS fiable ici — ne liste que 2 quêtes ("La dernière pierre", "Les
+      coûts du sort") alors que le badge `quest_count` affiche 11 et que
+      la note dit "Terminer la série de quête" (= guide entier attendu,
+      comme Dofus Emeraude/Turquoise). Prérequis confirmé à l'étape 1 :
+      `[GP8] Dofus Ocre` (pas encore fait dans notre route — à vérifier si
+      nécessaire ou optionnel). Déjà extrait : "La dernière pierre" finie
+      étape 12, "Les coûts du sort" lancée étape 12, temple élémentaire
+      Terre fait étape 25 (il reste probablement Eau/Feu/Air à faire sur
+      le même principe). Fichier `quatre-sur-six-step30.json` écrit avec
+      les étapes 1-26, `checklist: []` partout (texte complet fiable,
+      capturé un par un, zéro troncature). **Reprendre à l'étape Ganymede
+      27** (juste après avoir parlé à Rimanda en [38,-20]).
+- [ ] **Non commencées (hors scope de cette session faute de temps)** :
+      route id=43+49 "Dofus Ébène" (suite de `dofus-ebene-step52.json`,
+      guide `[GP61]`, cherche où il s'arrête pour reprendre juste avant) ;
+      route id=46 "Dofus Cauchemar" (guide à identifier — PAS le même que
+      la route 50 qui utilise `[GP80]`, vérifier `related_achievements`
+      "Eliocalypse Reminiscence" dans route.json id=46 pour trouver le bon
+      guide) ; route id=48+53 "Dofus Ivoire" (`[GP51]`,
+      https://ganymede-app.com/guides/658, 118 étapes) ; route id=55 "Six
+      sur Six" (`[GP82]`, https://ganymede-app.com/guides/1891, 56 étapes,
+      prérequis Ivoire+Ébène+Quatre sur Six). Ces 6 zones (+ la fin de la
+      route 30) sont nécessaires pour que la route 57 "Dom de Pin" soit
+      réellement jouable (voir chaîne de prérequis documentée plus haut).
+      Route id=4 (Frigost, 39 quêtes) et id=33 (Necronyx, guide non
+      identifié) restent aussi hors scope.
 
 Note usage : contenu Ganymede copié à usage strictement personnel/local
 (pas de republication), avec attribution conservée (auteur + lien source).
