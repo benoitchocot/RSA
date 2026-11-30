@@ -10,6 +10,11 @@
       "name": "[GP48] Nimotopia",
       "url": "https://ganymede-app.com/guides/354",
       "author": "Ganymede"
+    },
+    {
+      "name": "[GP51] Dofus Ivoire",
+      "url": "https://ganymede-app.com/guides/658",
+      "author": "Ganymede"
     }
   ],
   "microSteps": [
@@ -623,6 +628,330 @@
       "zone": null,
       "sourceGuideIndex": 1,
       "text": "Parlez à Rod pour finir la quête \nIl a fui, il a tout compris\n.\n\nFélicitation ! Vous avez fini les quêtes de cette zone.\n\nVous avez débloqué un prérequis du \nDofus Ivoire\n.",
+      "checklist": []
+    },
+    {
+      "order": 69,
+      "ganymedeStepNumber": 1,
+      "coords": null,
+      "zone": null,
+      "sourceGuideIndex": 2,
+      "text": "Ce guide permet l'obtention du Dofus Ivoire.\n\nIl faut avoir fait les guides suivants :\n\n[GP4] Mais où sont les dofus ?\n\n[GP48] NIMOTOPIA\n\n[GP54] Enutrosor 3 (voir Etape 37 du guide dofus ivoire pour la liste des quêtes)\n\n[GP30] DDG-FRIGOST 1 (jusqu'à finir la quête Malédiction !)\n\n[GP22] Sidimote 2 : Hurlement de rire (voir Etape 57 du guide dofus ivoire pour la liste des quêtes)\n\nIl faut avoir fait l'un des guides suivants :\n\n[GP9] ALIGNEMENT BONTARIEN\n\n[GP9] ALIGNEMENT BRÂKMARIEN\n\nIl faut avoir fait le guide [GP56] DOFUS ABYSSAL ou au moins le faire jusqu'à l'étape 85.",
+      "checklist": []
+    },
+    {
+      "order": 70,
+      "ganymedeStepNumber": 2,
+      "coords": null,
+      "zone": null,
+      "sourceGuideIndex": 2,
+      "text": "Prévoyez les ressources suivantes :\n\nLe dragon blanc :\n\n50 Graisse Gélatineuse\n\n15 Obsidienne\n\n1 Pic du Nocturlabe\n\n1 Peau de Crocabulia\n\n1 Corde du Fancrôme\n\n5 Moustache de Rilur\n\n15 Perce-Neige\n\n20 Blague de Soufre (Ernest Laye dans Epicerie en [-77,-45])\n\n1 Clef du Défi du Chalœil\n\nExamen de passage :\n\n1 Corde d'escalade\n\nLe bonheur est dans le spray :\n\n1 Baguette Rikiki\n\nLe mort dans l'âme :\n\n50 Frostiz\n\nCasse en Enutrosor :\n\n1 Clef du Palais du roi Nidas\n\nPrenez le Zaap du Village des Eleveurs et allez dans les Marécages nauséabonds en [-6,-3]",
+      "checklist": []
+    },
+    {
+      "order": 71,
+      "ganymedeStepNumber": 3,
+      "coords": "[-6,-3]",
+      "zone": null,
+      "sourceGuideIndex": 2,
+      "text": "Entrez dans la cabane.\n\nParlez à Mériana et Parler du Dofus Ivoire pour lancer la quête Le dragon blanc.\n\nEnsuite allez en [-36,-60]\n\nZaap de Bonta\n\nZaapi vers l'Hôtel de vente des cosmétiques\n\n1 map à gauche",
+      "checklist": []
+    },
+    {
+      "order": 72,
+      "ganymedeStepNumber": 4,
+      "coords": "[-36,-60]",
+      "zone": null,
+      "sourceGuideIndex": 2,
+      "text": "Parlez à Joris pour Annoncer que vous comptez rencontrer Dardonkal.\n\nEnsuite allez en [-25,32]\n\nZaap de Brâkmar\n\nZaapi vers l'Hôtel de vente des ressources\n\n1 map en haut\n\n1 map à droite",
+      "checklist": []
+    },
+    {
+      "order": 73,
+      "ganymedeStepNumber": 5,
+      "coords": "[-25,32]",
+      "zone": null,
+      "sourceGuideIndex": 2,
+      "text": "Parlez au Milicien zélé pour L'interroger à propos du crâne exposé sur la place.\n\nEnsuite allez en [8,2]\n\nZaap du Port de Madrestam\n\n6 maps en bas\n\n1 map à droite",
+      "checklist": []
+    },
+    {
+      "order": 74,
+      "ganymedeStepNumber": 6,
+      "coords": "[8,2]",
+      "zone": null,
+      "sourceGuideIndex": 2,
+      "text": "Entrez dans le Temple Osamodas.\n\nParlez à Zeurg pour Le questionner à propos des bougies draconiques et de leur utilité.\n\nFabriquez vous même les objets de quêtes suivant :\n\nDans un Atelier des tailleurs :\n\n1 Mèche draconique\n\nAvec les ressources suivantes :\n\n1 Corde du Fancrôme\n\n5 Moustache de Rilur\n\n15 Perce-Neige\n\n20 Blague de Soufre\n\nDans un Atelier des alchimistes :\n\n1 Cire draconique\n\nAvec les ressources suivantes :\n\n50 Graisse Gélatineuse\n\n15 Obsidienne\n\n1 Pic du Nocturlabe\n\n1 Peau de Crocabulia\n\nEnsuite allez en [3,-21]\n\nZaap de la Cité d'Astrub\n\n1 map à gauche\n\n3 maps en haut\n\n1 map à gauche",
+      "checklist": []
+    },
+    {
+      "order": 75,
+      "ganymedeStepNumber": 7,
+      "coords": "[3,-21]",
+      "zone": null,
+      "sourceGuideIndex": 2,
+      "text": "Entrez dans l'Atelier des alchimistes.\n\nDescendez les escaliers.\n\nCliquez sur la bougie allumée en bas.\n\nEnsuite allez en [8,2]\n\nZaap du Port de Madrestam\n\n6 maps en bas\n\n1 map à droite",
+      "checklist": []
+    },
+    {
+      "order": 76,
+      "ganymedeStepNumber": 8,
+      "coords": "[8,2]",
+      "zone": null,
+      "sourceGuideIndex": 2,
+      "text": "Entrez dans le Temple Osamodas.\n\nPrenez la porte de droite.\n\nCliquez sur le socle enflammé au milieu.\n\nEnsuite allez en [-25,32]\n\nZaap de Brâkmar\n\nZaapi vers l'Hôtel de vente des ressources\n\n1 map en haut\n\n1 map à droite",
+      "checklist": []
+    },
+    {
+      "order": 77,
+      "ganymedeStepNumber": 9,
+      "coords": "[-25,32]",
+      "zone": null,
+      "sourceGuideIndex": 2,
+      "text": "Parlez au Milicien zélé et Demander à nouveau à prier... puis Insister pour lancer un combat de 3 vagues faisable à plusieurs.\n\nUne fois fini, cliquez sur la statue de crâne de dragon.\n\nEnsuite allez en [3,-17]\n\nZaap de la Cité d'Astrub\n\n2 maps à gauche\n\n1 map en bas",
+      "checklist": []
+    },
+    {
+      "order": 78,
+      "ganymedeStepNumber": 10,
+      "coords": "[3,-17]",
+      "zone": null,
+      "sourceGuideIndex": 2,
+      "text": "Entrez dans la maison.\n\nMontez les escaliers.\n\nParlez à Kérubim Crépin pour Dire que vous comptez vous rendre en Ecaflipus dans le but de rencontrer Dardondakal.\n\nEnsuite allez en [-9,-22] en Ecaflipus.\n\nAttention, passez par le portail vers Ecaflipus dans la Tour des Voyageurs !",
+      "checklist": []
+    },
+    {
+      "order": 79,
+      "ganymedeStepNumber": 11,
+      "coords": "[-9,-22]",
+      "zone": null,
+      "sourceGuideIndex": 2,
+      "text": "ECAFLIPUS\n\nEffectuez le donjon Défi du Chalœil.\n\nAttention ne sortez pas à la fin !\n\nPrenez la porte dans la bouche du chat.\n\nCliquez sur la racine qui porte le dofus ivoire.\n\nParlez à Dardondakal et S'incliner respectueusement... puis Répondre que la quête des Dofus... pour finir la quête Le dragon blanc.\n\nContinuez de lui parler pour lancer la quête Examen de passage.\n\nEnsuite allez en [-36,-60]\n\nZaap de Bonta\n\nZaapi vers l'Hôtel de vente des cosmétiques\n\n1 map à gauche",
+      "checklist": []
+    },
+    {
+      "order": 80,
+      "ganymedeStepNumber": 12,
+      "coords": "[-36,-60]",
+      "zone": null,
+      "sourceGuideIndex": 2,
+      "text": "Entrez dans le Palais de Bonta.\n\nTraversez la première salle.\n\nParlez au Roi Beldarion.\n\nEnsuite allez en [2,-1] en Incarnam.\n\nZaap de la Cité d'Astrub\n\n1 map à droite\n\n1 map en haut\n\nPortail vers Incarnam\n\n2 maps à gauche\n\n2 maps en bas",
+      "checklist": []
+    },
+    {
+      "order": 81,
+      "ganymedeStepNumber": 13,
+      "coords": "[2,-1]",
+      "zone": null,
+      "sourceGuideIndex": 2,
+      "text": "INCARNAM\n\nParlez à Oskar Khas pour Dire que vous avez l'intention de franchir la Blessure d'Erazal pour entrer en Externam.\n\nEnsuite allez en [-15,27]\n\nZaap des Terres Désacrées\n\n2 maps en bas",
+      "checklist": []
+    },
+    {
+      "order": 82,
+      "ganymedeStepNumber": 14,
+      "coords": "[-15,27]",
+      "zone": null,
+      "sourceGuideIndex": 2,
+      "text": "Entrez dans la maison.\n\nParlez à Hellébore Niolle pour Dire que vous êtes à la recherche d'un masque mortuaire.\n\nSelon votre alignement, allez à l'une des positions suivantes :\n\nEn [-22,33] si vous êtes Brâkmarien puis allez à l'Etape 16.\n\nEn [-34,-58] si vous êtes Bontarien puis allez à l'étape suivante.\n\n[Note RSA : notre route suit le chemin Bontarien ; l'étape 16 (chemin Brâkmarien alternatif) n'a donc pas été extraite.]",
+      "checklist": []
+    },
+    {
+      "order": 83,
+      "ganymedeStepNumber": 15,
+      "coords": "[-34,-58]",
+      "zone": null,
+      "sourceGuideIndex": 2,
+      "text": "Entrez dans la Tour des ordres.\n\nPrenez le couloir de droite.\n\nParlez au Concierge de la tour et Dire que vous avez le rang nécessaire.\n\nAllez 1 map en haut.\n\nMontez les escaliers.\n\nCliquez sur le carton au milieu de la pièce.\n\nEnsuite allez en [-15,27] et passez à l'Etape 17.\n\nZaap des Terres Désacrées\n\n2 maps en bas",
+      "checklist": []
+    },
+    {
+      "order": 84,
+      "ganymedeStepNumber": 17,
+      "coords": "[-15,27]",
+      "zone": null,
+      "sourceGuideIndex": 2,
+      "text": "Entrez dans la maison.\n\nParlez à Hellébore Niolle pour Montrer le masque mortuaire.\n\nEnsuite allez en [-10,35]\n\nZaap de la Cité d'Astrub\n\n5 maps à gauche\n\nDiligence vers le Cimetière des Torturés\n\n1 map en haut",
+      "checklist": []
+    },
+    {
+      "order": 85,
+      "ganymedeStepNumber": 18,
+      "coords": "[-10,35]",
+      "zone": null,
+      "sourceGuideIndex": 2,
+      "text": "Entrez dans la crypte.\n\nCliquez sur le tombeau pour lancer un combat seul.\n\nUne fois fini, recliquez sur le tombeau.\n\nEnsuite allez en [-23,21]\n\nRessortez\n\nZaap de la Route des Roulottes\n\n1 map à droite\n\nPrenez 1 fois le Kart de Satanusse\n\n1 map à gauche",
+      "checklist": []
+    },
+    {
+      "order": 86,
+      "ganymedeStepNumber": 19,
+      "coords": "[-23,21]",
+      "zone": null,
+      "sourceGuideIndex": 2,
+      "text": "Entrez dans la mine.\n\nAllez 2 fois à gauche.\n\nPuis entrez dans la fissure dans le mur.\n\nCliquez sur le tonneau à droite.\n\nEnsuite allez en [-54,14]\n\nRessortez\n\nZaap du Village côtier\n\n1 map à gauche\n\n6 maps en haut\n\n7 maps à gauche\n\n2 maps en bas",
+      "checklist": []
+    },
+    {
+      "order": 87,
+      "ganymedeStepNumber": 20,
+      "coords": "[-54,14]",
+      "zone": null,
+      "sourceGuideIndex": 2,
+      "text": "Descendez à l'échelle.\n\nCliquez sur le coussin bleu pour lancer un combat seul.\n\nAstuces :\n\n- Le Fantôme de chacha est invulnérable et OS au CAC.\n\n- Le but du combat est de placer l'Offrande à 1 pm du Fantôme de chacha.\n\nUne fois fini, recliquez sur le coussin bleu.\n\nEnsuite allez en [-1,-4]\n\nRessortez\n\nZaap du Village d'Amakna\n\n4 maps en haut\n\n1 map à droite",
+      "checklist": []
+    },
+    {
+      "order": 88,
+      "ganymedeStepNumber": 21,
+      "coords": "[-1,-4]",
+      "zone": null,
+      "sourceGuideIndex": 2,
+      "text": "Entrez dans le Temple Enutrof.\n\nPrenez 2 fois la porte à gauche.\n\nDescendez l'échelle.\n\nCliquez sur le cercueil pour lancer un combat faisable à plusieurs.\n\nUne fois fini, recliquez sur le cerceuil.\n\nEnsuite allez en [-2,33]\n\nRessortez\n\nZaap de la Plaine des Scarafeuilles\n\n2 maps à droite\n\n9 maps en bas\n\n3 maps à gauche",
+      "checklist": []
+    },
+    {
+      "order": 89,
+      "ganymedeStepNumber": 22,
+      "coords": "[-2,33]",
+      "zone": null,
+      "sourceGuideIndex": 2,
+      "text": "Descendez les escaliers.\n\nCliquez sur l'autel.\n\nEnsuite allez en [25,28]\n\nRessortez\n\nZaap de Sufokia\n\nZaapi vers le Quai de la voie du temple\n\n1 map en bas\n\n1 map à droite\n\nEntrez dans le Palais de Sufokia\n\nPorte à gauche\n\nVers les Abysses\n\n1 map en bas\n\n2 maps à droite\n\n2 maps en bas",
+      "checklist": []
+    },
+    {
+      "order": 90,
+      "ganymedeStepNumber": 23,
+      "coords": "[25,28]",
+      "zone": null,
+      "sourceGuideIndex": 2,
+      "text": "ABYSSES\n\nDescendez dans la crevasse.\n\nCliquez sur la tombe.\n\nEnsuite allez en [29,7]\n\nRessortez\n\nZaap de la Plage de la Tortue\n\n4 maps à gauche\n\n5 maps en haut\n\n2 maps à gauche",
+      "checklist": []
+    },
+    {
+      "order": 91,
+      "ganymedeStepNumber": 24,
+      "coords": "[29,7]",
+      "zone": null,
+      "sourceGuideIndex": 2,
+      "text": "Cliquez sur la case ci-dessous :\n\nCliquez sur la tombe.\n\nEnsuite allez en [21,-13] sur l'Îlot des Tombeaux sur l'Île des Wabbits.",
+      "checklist": []
+    },
+    {
+      "order": 92,
+      "ganymedeStepNumber": 25,
+      "coords": "[21,-13]",
+      "zone": null,
+      "sourceGuideIndex": 2,
+      "text": "Entrée dans la statue wabbit.\n\nCliquez sur la statue wabbit pour lancer un combat à 2 maximum.\n\nUne fois fini, recliquez sur la statue wabbit.\n\nEnsuite allez en [27,-27]\n\nRessortez\n\nZaap du Village de Pandala\n\nRessortez\n\n2 maps en bas\n\n7 maps à droite",
+      "checklist": []
+    },
+    {
+      "order": 93,
+      "ganymedeStepNumber": 26,
+      "coords": "[27,-27]",
+      "zone": null,
+      "sourceGuideIndex": 2,
+      "text": "Parlez au Nocher de Grobe pour S'enquérir d'une autre destination finale puis Embarquer pour le temple.\n\nMontez les escaliers.\n\nAllez 1 map à gauche.\n\nParlez au Fantôme du guerrier pandawa pour lancer un combat seul.\n\nAstuces :\n\n- Le Fantôme de guerrier pandawa fait beaucoup de dégât au CAC.\n\n- Les 4 Esprit tourmenté OS au CAC.\n\nUne fois fini, entrez dans le temple.\n\nCliquez sur la tombe de gauche.\n\nPrévoyez 1 Corde d'escalade.\n\nEnsuite allez en [11,-77] dans la sous zone du donjon Chambre de Tal Kasha.",
+      "checklist": []
+    },
+    {
+      "order": 94,
+      "ganymedeStepNumber": 27,
+      "coords": "[11,-77]",
+      "zone": null,
+      "sourceGuideIndex": 2,
+      "text": "PYRAMIDE\n\nCliquez sur le sarcophage cassé.\n\nPuis cliquez sur le sarcophage.\n\nEnsuite allez en [-20,-61]\n\nRessortez\n\nZaap de la Cité d'Astrub\n\n5 maps à gauche\n\nDiligence vers le Cimetière des Héros\n\n3 maps en haut\n\n1 map à droite",
+      "checklist": []
+    },
+    {
+      "order": 95,
+      "ganymedeStepNumber": 28,
+      "coords": "[-20,-61]",
+      "zone": null,
+      "sourceGuideIndex": 2,
+      "text": "Entrez dans la crypte.\n\nCliquez sur la tombe pour lancer un combat seul.\n\nUne fois fini, recliquez sur la tombe.\n\nEnsuite allez en [-64,-55]\n\nRessortez\n\nZaap de la Bourgade\n\nPaire de skis sombres jetables ou Excavation du Mansot Royal",
+      "checklist": []
+    },
+    {
+      "order": 96,
+      "ganymedeStepNumber": 29,
+      "coords": "[-64,-55]",
+      "zone": null,
+      "sourceGuideIndex": 2,
+      "text": "Parlez à Waldos FieldChester Potcobble et dites Oui.\n\nAllez 1 map à gauche.\n\nEntrez dans la fissure.\n\nCliquez sur le crâne ci-dessous :\n\nEnsuite allez en [-15,27]\n\nRessortez\n\nZaap des Terres Désacrées\n\n2 maps en bas",
+      "checklist": []
+    },
+    {
+      "order": 97,
+      "ganymedeStepNumber": 30,
+      "coords": "[-15,27]",
+      "zone": null,
+      "sourceGuideIndex": 2,
+      "text": "Entrez dans la maison à droite.\n\nParlez à Hellébore Niolle pour Dire que vous avez rempli l'urne funéraire.\n\nEnsuite allez en [-85,-59]\n\nZaap de La Bourgade\n\nZaapi vers l'Atelier des forgemages\n\n1 map à gauche\n\nBateau vers le Roc des Salbatroces\n\n1 map en haut\n\n2 maps à gauche",
+      "checklist": []
+    },
+    {
+      "order": 98,
+      "ganymedeStepNumber": 31,
+      "coords": "[-85,-59]",
+      "zone": null,
+      "sourceGuideIndex": 2,
+      "text": "Effectuez le donjon Ventre de la Baleine.\n\nAttention ne sortez pas à la fin !\n\nParlez à l'Esprit de Kidibom pour Demander à l'esprit de bénir le masque mortuaire.\n\nEnsuite allez en [-74,-83]\n\nRessortez\n\nZaap de l'Entrée du château de Harebourg\n\n4 maps à gauche\n\n1 map en bas",
+      "checklist": []
+    },
+    {
+      "order": 99,
+      "ganymedeStepNumber": 32,
+      "coords": "[-74,-83]",
+      "zone": null,
+      "sourceGuideIndex": 2,
+      "text": "HAREBOURG\n\nEntrez dans la caserne.\n\nPrenez le couloir du milieu au fond.\n\nCliquez sur le bouton à droite du tableau.\n\nPrenez le passage secret.\n\nAllez 1 map à gauche.\n\nParlez au Gardien du Jour sans fin pour Dire que vous avez l'appui du roi Beldarion.\n\nUne fois téléporté, parlez à Ilyzaelle et En savoir plus sur les créature... pour finir la quête Examen de passage.\n\nContinuez de lui parler pour lancer la quête Le Pays Gris.\n\nPassez à l'étape suivante.",
+      "checklist": []
+    },
+    {
+      "order": 100,
+      "ganymedeStepNumber": 33,
+      "coords": "[-72,-77]",
+      "zone": null,
+      "sourceGuideIndex": 2,
+      "text": "Equipez le Masque mortuaire.\n\nCliquez sur le portail vert.\n\nParlez à Krokmor et suivez les lignes de dialogues suivantes :\n\nTendre le bras en espérant que ce ne sera pas trop douloureux\n\nSouffrir en silence\n\nDemander poliment au Krokmor de cesser son examen\n\nLe but est de parler aux PNJs ci-dessous, jusqu'à mettre à jour la quête Le Pays Gris :\n\nSur le pont, parlez au PNJ suivant :\n\nMâne nostalgique\n\nMâne détaché\n\nMâne résigné\n\nEn [12,15], parlez au PNJ suivant :\n\nMâne perdu\n\nMâne ignorant\n\nEn [14,13], parlez au Mâne inquiet.\n\nVérifiez que la quête vous demande d'Entrer dans la Citadelle puis passez à l'étape suivante.",
+      "checklist": []
+    },
+    {
+      "order": 101,
+      "ganymedeStepNumber": 34,
+      "coords": null,
+      "zone": null,
+      "sourceGuideIndex": 2,
+      "text": "Entrez dans le bâtiment.\n\nParlez au Mâne impatient pour Demander où trouver un huissier, car vous devez en voir un de toute urgence.\n\nPuis parlez au Mâne nerveux pour L'interroger à propos de la balance.\n\nParlez à l'Huissier de la Citadelle pour Grommeler et se faire une raison.\n\nAstuce :\n\n- En cas d'erreur sur la ligne de dialogue, vous devez attendre 5 minutes.\n\nEnfin parlez au Mâne curieux pour lancer un combat seul.\n\nAstuce :\n\n- Temporisez jusqu'au tour 6 pour qu'un Faucheur OS la sacrieuse.\n\nUne fois fini, parlez à l'Huissier de la Citadelle pour Hausser les épaules...\n\nMontez les escaliers et passez à l'étape suivante.",
+      "checklist": []
+    },
+    {
+      "order": 102,
+      "ganymedeStepNumber": 35,
+      "coords": null,
+      "zone": null,
+      "sourceGuideIndex": 2,
+      "text": "Parlez à l'Archonte Kebesto pour finir la quête Le Pays Gris.\n\nContinuez de lui parler pour lancer la quête Casse en Enutrosor.\n\nEnsuite allez en [-6,-2] en Enutrosor.",
+      "checklist": []
+    },
+    {
+      "order": 103,
+      "ganymedeStepNumber": 36,
+      "coords": "[-6,-2]",
+      "zone": null,
+      "sourceGuideIndex": 2,
+      "text": "ENUTROSOR\n\nEntrez dans la fabrique.\n\nParlez à Inès Karcel pour Dire que vous cherchez des informations sur les coffrets précieux d'Enutrosor.\n\nEnsuite allez en [-8,-5]\n\nRessortez\n\n1 map en bas\n\n1 map à droite\n\n2 maps en haut\n\n1 map à gauche\n\nEscalier\n\n2 maps en haut\n\n1 map à gauche\n\n1 map en bas",
+      "checklist": []
+    },
+    {
+      "order": 104,
+      "ganymedeStepNumber": 37,
+      "coords": "[-8,-5]",
+      "zone": null,
+      "sourceGuideIndex": 2,
+      "text": "ENUTROSOR\n\nPour cette étape, vous aurez besoin d'avoir fait les quêtes suivantes :\n\nEspionnage industriel\n\nMalladie\n\nTrésorphelinat\n\nKoffrologie\n\nLes grandes galeries\n\nParlez à Pépénible pour Accéder au bâtiment de la Koffrérie.\n\nTraversez les 2 premières salles.\n\nEn arrivant, un combat faisable à plusieurs se lance.\n\nAstuces :\n\n- Pour les multicomptes, faites passer vos personnages un à un pour pas faire X combat à la fois.\n\nUne fois fini, parlez à Barnabarbe.\n\nEnsuite allez en [-5,-5]\n\nRessortez\n\n1 map en haut\n\n1 map à droite\n\n3 maps en bas\n\n2 maps à droite\n\nEscalier",
       "checklist": []
     }
   ]

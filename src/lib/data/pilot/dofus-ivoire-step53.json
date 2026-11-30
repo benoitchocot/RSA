@@ -1,0 +1,741 @@
+{
+  "routeStepId": 53,
+  "sourceGuides": [
+    {
+      "name": "[GP51] Dofus Ivoire",
+      "url": "https://ganymede-app.com/guides/658",
+      "author": "Ganymede"
+    }
+  ],
+  "microSteps": [
+    {
+      "order": 1,
+      "ganymedeStepNumber": 38,
+      "coords": "[-5,-5]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "ENUTROSOR\n\nCliquez sur la serrure.\n\nEffectuez le donjon Palais du roi Nidas.\n\nAttention en sortez pas à la fin !\n\nParlez au Coffret précieux pour lancer un combat faisable à plusieurs.\n\nEnsuite allez en [-74,-83]\n\nRessortez\n\nZaap de l'Entrée du château de Harebourg\n\n4 maps à gauche\n\n1 map en bas",
+      "checklist": []
+    },
+    {
+      "order": 2,
+      "ganymedeStepNumber": 39,
+      "coords": "[-74,-83]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "HAREBOURG\n\nEntrez dans la caserne.\n\nPrenez le couloir du milieu au fond.\n\nCliquez sur le bouton à droite du tableau.\n\nPrenez le passage secret.\n\nAllez 1 map à gauche.\n\nParlez au Gardien du Jour sans fin pour Dire que vous avez l'appui du roi Beldarion.\n\nEquipez votre Masque mortuaire.\n\nPrenez le portail vers l'Externam et passez à l'étape suivante.",
+      "checklist": []
+    },
+    {
+      "order": 3,
+      "ganymedeStepNumber": 40,
+      "coords": null,
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Montez les escaliers.\n\nAllez 1 map à droite.\n\nEntrez dans le bâtiment.\n\nMontez les escaliers.\n\nParlez à l'Archonte Kebesto.\n\nRessortez du bâtiment.\n\nAllez 2 maps à gauche.\n\nParlez à la Reine Thanatena.\n\nCliquez sur le feu au centre.\n\nEnsuite passez à l'étape suivante.",
+      "checklist": []
+    },
+    {
+      "order": 4,
+      "ganymedeStepNumber": 41,
+      "coords": "[-72,-77]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "HAREBOURG\n\nParlez à Ilyzaelle pour Relater votre entrevue avec la reine Thanatena.\n\nEnsuite allez en [-9,-22] en Ecaflipus.",
+      "checklist": []
+    },
+    {
+      "order": 5,
+      "ganymedeStepNumber": 42,
+      "coords": "[-9,-22]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "ECAFLIPUS\n\nParlez à Filouface pour Se laisser guider par la lumière...\n\nPrenez la porte dans la bouche du chat.\n\nParlez à Dardondakal et Résumer votre rencontre avec la reine Thanatena pour finir la quête Casse en Enutrosor.\n\nContinuez de lui parler pour lancer la quête Nordalie.\n\nEnsuite allez en [-76,-80]\n\nZaap de la Bourgade\n\nPaire de skis rustiques jetables\n\nTransporteur frigostien vers la Crevasse Perge\n\n2 maps en bas\n\n2 maps à droite",
+      "checklist": []
+    },
+    {
+      "order": 6,
+      "ganymedeStepNumber": 43,
+      "coords": "[-76,-80]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Pour cette étape, il faut avoir fait la quête Malédiction !.\n\nAstuce :\n\n- Cette quête est présente dans le guide [GP30] DDG-FRIGOST 1 : Etape 1.\n\nParlez au Gardien du Destin pour entrer.\n\nParlez aux 3 PNJ suivant pour Dire que vous êtes ici pour parler du destin de Dardondakal :\n\nAtroskulda\n\nClothurde\n\nLachandi\n\nPuis reparlez à Atroskulda.\n\nEnsuite allez en [-59,-58]\n\nZaap de La Bourgade\n\nPaire de skis sombres jetables\n\n5 maps à droite\n\n3 maps en haut",
+      "checklist": []
+    },
+    {
+      "order": 7,
+      "ganymedeStepNumber": 44,
+      "coords": "[-59,-58]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parler à Aparluk pour Demander si les gens de son peuple le considèrent comme un oracle.\n\nEnsuite allez en [-74,-53]\n\nPaire de skis sombres jetables\n\n2 maps en bas\n\n10 maps à gauche",
+      "checklist": []
+    },
+    {
+      "order": 8,
+      "ganymedeStepNumber": 45,
+      "coords": "[-74,-53]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "En passant sur la map, la quête Nordalie se met à jour.\n\nEnsuite allez en [-72,-79]\n\nZaap de l'Entrée du château de Harebourg\n\n4 maps à gauche\n\n1 map en bas",
+      "checklist": []
+    },
+    {
+      "order": 9,
+      "ganymedeStepNumber": 46,
+      "coords": "[-72,-79]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "HAREBOURG\n\nEntrez dans la caserne.\n\nAllez 2 fois à droite.\n\nDescendez les escaliers.\n\nEnfin prenez l'une des portes à droite.\n\nParlez au Pêcheur du Jour sans fin qui vous donne une Poisskaille fantôme.\n\nAstuces :\n\n- Vous obtenez la Poisskaille fantôme uniquement si vous avez fais la quête La garde meurt mais ne se rend pas.\n\n- Etant une quête hors succès, vous la trouverez de l'Etape 47 à l'Etape 51.\n\nUne fois la Poisskaille fantôme obtenue, allez en [-74,-53] et allez à l'Etape 52.\n\nZaap de la Bourgade\n\nPaire de skis sombres jetables\n\n2 maps en bas\n\n10 maps à gauche",
+      "checklist": []
+    },
+    {
+      "order": 10,
+      "ganymedeStepNumber": 47,
+      "coords": "[-71,-78]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "HAREBOURG\n\nParlez au Pêcheur du Jour sans fin et Accepter pour lancer la quête La garde meurt mais ne se rend pas.\n\nEnsuite allez en [-70,-77]\n\n1 map à gauche\n\n1 map en bas\n\n1 map en bas à droite\n\n1 map en haut à droite",
+      "checklist": []
+    },
+    {
+      "order": 11,
+      "ganymedeStepNumber": 48,
+      "coords": "[-70,-77]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "HAREBOURG\n\nCliquez sur le casque pour lancer un combat faisable à plusieurs.\n\nEnsuite allez en [-70,-75]\n\n1 map en bas à gauche\n\nDescendez les escaliers\n\n1 map à droite",
+      "checklist": []
+    },
+    {
+      "order": 12,
+      "ganymedeStepNumber": 49,
+      "coords": "[-70,-75]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "HAREBOURG\n\nCliquez sur le casque pour lancer un combat faisable à plusieurs.\n\nEnsuite allez en [-76,-81]\n\n1 map à gauche\n\n1 map en haut\n\nSous le tableau\n\n1 map à droite\n\n1 map en haut à gauche",
+      "checklist": []
+    },
+    {
+      "order": 13,
+      "ganymedeStepNumber": 50,
+      "coords": "[-76,-81]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "HAREBOURG\n\nCliquez sur le casque pour lancer un combat faisable à plusieurs.\n\nAllez tuer 10 fois les monstres suivants :\n\nCrâme\n\nEctorche\n\nEsprigné\n\nFeutôme\n\nUne fois fini, retournez en [-72,-79]",
+      "checklist": []
+    },
+    {
+      "order": 14,
+      "ganymedeStepNumber": 51,
+      "coords": "[-72,-79]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "HAREBOURG\n\nParlez au Pêcheur du Jour sans fin et Annoncer que vous avez montré aux Brûlâmes... pour finir la quête La garde meurt mais ne se rend pas.\n\nMaintenant, retournez à l'Etape 46.",
+      "checklist": []
+    },
+    {
+      "order": 15,
+      "ganymedeStepNumber": 52,
+      "coords": "[-74,-53]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Cliquez sur l'échelle.\n\nCliquez sur le Mansot de Galaethiel puis sur Utiliser.\n\nRecliquez sur lui pour Naviguer vers l'ouest.\n\nUne fois arrivé, parlez à Galaethiel.\n\nPuis parlez à Maewin.\n\nParlez à Galaethiel.\n\nEnfin reparlez à Maewin.\n\nEnsuite allez en [-77,-44]\n\nMansot de Galaethiel\n\nMansot de Galaethiel pour Repartir vers la côte\n\nZaap de la Bourgade\n\n3 maps en haut\n\n1 map à droite",
+      "checklist": []
+    },
+    {
+      "order": 16,
+      "ganymedeStepNumber": 53,
+      "coords": "[-77,-44]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la Taverne d'Argent.\n\nParlez à Walter Aygo.\n\nEnsuite allez en [15,-56]\n\nZaap des Dunes des ossements\n\n2 maps en bas",
+      "checklist": []
+    },
+    {
+      "order": 17,
+      "ganymedeStepNumber": 54,
+      "coords": "[15,-56]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Goblédo pour L'interroger pour savoir si Hem le Frigostien est passé par ici.\n\nEnsuite allez en [8,-76]\n\nPassage Vers la Pyramide\n\n2 maps à gauche\n\n1 map en haut",
+      "checklist": []
+    },
+    {
+      "order": 18,
+      "ganymedeStepNumber": 55,
+      "coords": "[8,-76]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "PYRAMIDE\n\nEn arrivant vous avez une chance qu'un combat faisable en groupe se lance.\n\nParlez à Moum-Ra.\n\nEnsuite allez en [12,-77]\n\nDonjon Chambre de Tal Kasha",
+      "checklist": []
+    },
+    {
+      "order": 19,
+      "ganymedeStepNumber": 56,
+      "coords": "[12,-77]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "PYRAMIDE\n\nEffectuez le donjon Chambre de Tal Kasha.\n\nAttention ne sortez pas à la fin !\n\nParlez à Hem le Maudit.\n\nEnsuite allez en [-26,-5]\n\nZaap de la Route des Roulottes\n\n1 map à droite\n\nPrenez 5 fois le Kart de Satanusse\n\n3 maps à gauche\n\n2 maps en bas",
+      "checklist": []
+    },
+    {
+      "order": 20,
+      "ganymedeStepNumber": 57,
+      "coords": "[-26,-5]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Pour cette étape vous aurez besoin d'avoir fait les quêtes suivantes :\n\nAllumer le feu\n\nLa bête intérieure\n\nParlez à Cronan le Mérien.\n\nEnsuite allez en [-27,-3]\n\n2 maps en bas\n\n1 map à gauche",
+      "checklist": []
+    },
+    {
+      "order": 21,
+      "ganymedeStepNumber": 58,
+      "coords": "[-27,-3]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Hyrini.\n\nCliquez sur le Feu sacré des anciens et Examiner.\n\nEnsuite allez en [-76,-80]\n\nZaap de La Bourgade\n\nPaire de skis rustiques jetables\n\nTransporteur frigostien vers la Crevasse Perge\n\n2 maps en bas\n\n2 maps à droite",
+      "checklist": []
+    },
+    {
+      "order": 22,
+      "ganymedeStepNumber": 59,
+      "coords": "[-76,-80]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez au Gardien du Destin.\n\nUne fois téléporté, parlez à Astrokulda pour Dire que vous avez fait ce qu'elle vous a demandé.\n\nContinuez de lui parler pour lancer les quêtes suivantes :\n\nLe mort dans l'âme\n\nLe guerrier noir\n\nPuis parlez à Clothurde et Annoncer que vous êtes disponible... pour lancer la quête Le bonheur est dans le spray.\n\nEnfin parlez à Lachandi et Annoncer que vous êtes disponible... pour lancer la quête Une voix de crystal.\n\nEnsuite allez en [-36,-60]\n\nSortez\n\nZaap de Bonta\n\nZaapi vers l'Hôtel de vente des cosmétiques\n\n1 map à gauche",
+      "checklist": []
+    },
+    {
+      "order": 23,
+      "ganymedeStepNumber": 60,
+      "coords": "[-36,-60]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Joris Jurgen.\n\nEnsuite allez en [-24,39]\n\nZaap de Brâkmar\n\nZaapi vers l'Hôtel de vente des créatures\n\n1 map à droite\n\n1 map en bas",
+      "checklist": []
+    },
+    {
+      "order": 24,
+      "ganymedeStepNumber": 61,
+      "coords": "[-24,39]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la Bibliothèque.\n\nMontez les escaliers.\n\nParlez à Jean-Sol Patre.\n\nVérifiez que vous avez les livres suivants sinon reparlez lui pour les lui acheter :\n\nL'Avènement d'Hyrkul\n\nL'Aurore Pourpre (part. 1) - Fragments retrouvés IX\n\nL'Aurore Pourpre (part. 2) - Fragments retrouvés X\n\nDouble cliquez sur les 3 livres.\n\nEnsuite allez en [-18,16]\n\nZaap de la Route des Roulottes\n\n1 map à droite\n\n1 fois le Kart de Satanusse\n\n4 maps en haut\n\n4 maps à droite\n\n1 map en haut",
+      "checklist": []
+    },
+    {
+      "order": 25,
+      "ganymedeStepNumber": 62,
+      "coords": "[-18,16]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la maison.\n\nCliquez sur livre sous la fenêtre pour lancer un combat faisable à plusieurs.\n\nUne fois fini, recliquez sur le livre.\n\nEnsuite allez en [2,-9]\n\nZaap du Château d'Amakna\n\n3 maps en haut\n\n3 maps à gauche",
+      "checklist": []
+    },
+    {
+      "order": 26,
+      "ganymedeStepNumber": 63,
+      "coords": "[2,-9]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Arpagnagrobis pour Parler de Menalt et d'Hyrkul.\n\nEnsuite allez en [1,-12]\n\n1 map à gauche\n\n3 maps en haut",
+      "checklist": []
+    },
+    {
+      "order": 27,
+      "ganymedeStepNumber": 64,
+      "coords": "[1,-12]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Cliquer sur la tombe ci-dessous :\n\nEnsuite allez en [-34,-58]\n\nZaap de Bonta\n\nZaapi vers l'Hôtel de vente des cosmétiques\n\n2 maps en bas\n\n1 map à droite",
+      "checklist": []
+    },
+    {
+      "order": 28,
+      "ganymedeStepNumber": 65,
+      "coords": "[-34,-58]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la Tour des ordres.\n\nMontez les escaliers.\n\nPrenez le couloir de droite.\n\nParlez à Jerhyn Gholein pour Solliciter son aide contre Hyrkul, le bourreau de Menalt.\n\nAllez drop les objets de quête suivants :\n\n3 Crâne de centoror gelé à 5% sur les monstres de la zone Tannerie Ecarlate à Frigost 3.\n\n3 Crâne de centoror mouillé à 5% sur les monstres de la zone Plateau de R'lyugluglu dans les Abysses.\n\n3 Crâne de centoror volé à 5% sur les monstres de la zone Hauts Ténébreux à Srambad.\n\nUne fois obtenus, retournez en [-34,-58]\n\nZaap de Bonta\n\nZaapi vers l'Hôtel de vente des cosmétiques\n\n2 maps en bas\n\n1 map à droite",
+      "checklist": []
+    },
+    {
+      "order": 29,
+      "ganymedeStepNumber": 66,
+      "coords": "[-34,-58]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "ECAFLIPUS\n\nEntrez dans la Tour des ordres.\n\nMontez les escaliers.\n\nPrenez le couloir de droite.\n\nParlez à Jerhyn Gholein pour Donner les crânes des centorors.\n\nEnsuite allez en [1,-12]\n\nZaap de la Montagne des Craqueleurs\n\n2 maps à droite\n\n4 maps en haut\n\n4 maps à droite",
+      "checklist": []
+    },
+    {
+      "order": 30,
+      "ganymedeStepNumber": 67,
+      "coords": "[1,-12]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Cliquez sur la tombe comme à l'Etape 64.\n\nParlez à l'Esprit de Menalt pour finir la quête Le guerrier noir.\n\nEnsuite allez en [1,16]\n\nZaap du Bord de la forêt maléfique\n\n2 maps à droite\n\n3 maps en bas",
+      "checklist": []
+    },
+    {
+      "order": 31,
+      "ganymedeStepNumber": 68,
+      "coords": "[1,16]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans l'Atelier des alchimistes.\n\nParlez à Polok Ouelo.\n\nEnsuite allez en [-65,29]\n\nZaap de Nimotopia\n\n2 maps à droite",
+      "checklist": []
+    },
+    {
+      "order": 32,
+      "ganymedeStepNumber": 69,
+      "coords": "[-65,29]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Astuce :\n\n- Pour cette étape, il faut avoir fait le guide [GP48] NIMOTOPIA.\n\nCliquez sur la case ci-dessous :\n\nParlez à Rainikrone.\n\nEnsuite allez en [-63,29]\n\nRessortez\n\n2 maps à droite",
+      "checklist": []
+    },
+    {
+      "order": 33,
+      "ganymedeStepNumber": 70,
+      "coords": "[-63,29]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Coqueline pour Evoquer l'état de Rainikrone.\n\nEnsuite allez en [-67,31]\n\n4 maps à gauche\n\n2 maps en bas",
+      "checklist": []
+    },
+    {
+      "order": 34,
+      "ganymedeStepNumber": 71,
+      "coords": "[-67,31]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez au Chasseur bavard.\n\nPuis parlez au Chasseur stupide.\n\nEnfin reparlez au Chasseur bavard pour lancer un combat faisable à plusieurs.\n\nUne fois fini reparlez au Chasseur bavard.\n\nEnsuite allez en [-66,28]\n\n3 maps en haut\n\n1 map à droite",
+      "checklist": []
+    },
+    {
+      "order": 35,
+      "ganymedeStepNumber": 72,
+      "coords": "[-66,28]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la grotte.\n\nParlez au Compère Tifoux et Insister pour lancer un combat faisable à plusieurs.\n\nAstuce :\n\n- Pour les multicomptes, choisissez de S'enfuir... pour mettre à jour la quête avant le combat.\n\nUne fois fini, reparlez lui.\n\nEnsuite allez en [1,16]\n\nSortez\n\nZaap du Bord de la forêt maléfique\n\n2 maps à droite\n\n3 maps en bas",
+      "checklist": []
+    },
+    {
+      "order": 36,
+      "ganymedeStepNumber": 73,
+      "coords": "[1,16]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans l'Atelier des alchimistes.\n\nParlez à Polok Ouelo.\n\nEnsuite allez en [-14,34]\n\nZaap de la Cité d'Astrub\n\n5 maps à gauche\n\nDiligence vers le Cimetière des Torturés\n\n1 map à gauche\n\n2 maps en haut\n\n3 maps à gauche",
+      "checklist": []
+    },
+    {
+      "order": 37,
+      "ganymedeStepNumber": 74,
+      "coords": "[-14,34]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Equipez votre Baguette Rikiki.\n\nCliquez sur le Village Miniature.\n\nEntrez dans la maison de gauche.\n\nCliquez sur la pile de livres à droite de la cheminée.\n\nCliquez sur le pot avec la plante verte pour obtenir la Feuille de salsepareille enchantée.\n\nEnsuite allez en [-10,30]\n\nRessortez\n\n4 maps à droite\n\n4 maps en haut",
+      "checklist": []
+    },
+    {
+      "order": 38,
+      "ganymedeStepNumber": 75,
+      "coords": "[-10,30]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Chazrael pour lancer un combat faisable à plusieurs.\n\nAstuces :\n\n- Chazrael invoque un glyphe jaune et attire de 4 cases en lignes à 5 PO.\n\n- Ce glyphe augmente de 2 cases par tour et tape entre 2700 et 3600 quand vous passez dessus.\n\nEnsuite allez en [-27,5]\n\nZaap de la Route des Roulottes\n\n1 map à droite\n\n4 fois le Kart de Satanusse\n\n1 map en bas",
+      "checklist": []
+    },
+    {
+      "order": 39,
+      "ganymedeStepNumber": 76,
+      "coords": "[-27,5]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Cliquez sur le champignon pour lancer un combat faisable à plusieurs.\n\nEnsuite allez en [7,1]\n\nZaap du Port de Madrestam\n\n5 maps en bas",
+      "checklist": []
+    },
+    {
+      "order": 40,
+      "ganymedeStepNumber": 77,
+      "coords": "[7,1]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans le Temple Eniripsa.\n\nCliquez sur le petit pot rose à l'entrée.\n\nEnsuite allez en [1,16]\n\nZaap du Bord de la forêt maléfique\n\n2 maps à droite\n\n3 maps en bas",
+      "checklist": []
+    },
+    {
+      "order": 41,
+      "ganymedeStepNumber": 78,
+      "coords": "[1,16]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans l'Atelier des alchimistes.\n\nParlez à Polok Ouelo.\n\nEnsuite allez en [-65,29]\n\nZaap de Nimotopia\n\n2 maps à droite",
+      "checklist": []
+    },
+    {
+      "order": 42,
+      "ganymedeStepNumber": 79,
+      "coords": "[-65,29]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Cliquez sur la case comme à l'Etape 68.\n\nParlez à Rainikrone pour lancer un combat tactique seul.\n\nAstuces :\n\n- Vous ne pouvez ni perdre ni mourir.\n\n- Le but est d'aller dans les 4 glyphes roses à chaque coin.\n\n- Vous n'avez qu'1 sort qui est Pirouette majestueuse.\n\n- Il vous permet de bondir sur les glyphes et d'activer leur effet.\n\nEffets des glyphes :\n\n- La glyphe jaune : devient rouge et fais avancer 1 case plus loin.\n\n- La glyphe rouge : devient verte et change la couleur des glyphes adjacentes.\n\n- La glyphe verte : devient jaune et fais revenir 1 case en arrière.\n\n- La glyphe noir : devient rouge et fais revenir à la case sans glyphe de départ.\n\nUne fois fini, reparlez lui.\n\nEnsuite allez en [-76,-71]\n\nSortez\n\nZaap du Village enseveli\n\n2 maps en bas\n\n1 map à droite",
+      "checklist": []
+    },
+    {
+      "order": 43,
+      "ganymedeStepNumber": 80,
+      "coords": "[-76,-71]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Asselo pour Évoquer sa sœur Kallishindri.\n\nEnsuite allez en [-68,-78]\n\nZaap de l'Entrée du château de Harebourg\n\n1 map à gauche",
+      "checklist": []
+    },
+    {
+      "order": 44,
+      "ganymedeStepNumber": 81,
+      "coords": "[-68,-78]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "HAREBOURG\n\nParlez au Baron d'Ouillard pour Savoir si le nom de Kallishindri lui est familier.\n\nEnsuite allez en [-75,-80]\n\n3 maps à gauche\n\n1 map en bas\n\nCaserne\n\n2 maps en haut à droite",
+      "checklist": []
+    },
+    {
+      "order": 45,
+      "ganymedeStepNumber": 82,
+      "coords": "[-75,-80]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "HAREBOURG\n\nSur la map du piano, tuez le groupe de monstre s'il est présent.\n\nUne fois vide, cliquez sur le piano.\n\nParlez au Fantôme mélomane.\n\nEnsuite allez en [-59,-74]\n\nZaap de l'Entrée du château de Harebourg\n\n5 maps à droite",
+      "checklist": []
+    },
+    {
+      "order": 46,
+      "ganymedeStepNumber": 83,
+      "coords": "[-59,-74]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "HAREBOURG\n\nEffectuez le donjon Laboratoire de Nileza.\n\nAttention ne sortez pas à la fin !\n\nParlez à Nileza pour Parler du chant de Kallishindri.\n\nEnsuite allez en [24,27]\n\nZaap de Sufokia\n\nZaapi vers le Quai de la voie du temple\n\n1 map à gauche\n\n1 map en bas\n\n2 maps à droite\n\nVers les Abysses\n\n1 map à droite\n\n1 map en bas",
+      "checklist": []
+    },
+    {
+      "order": 47,
+      "ganymedeStepNumber": 84,
+      "coords": "[24,27]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "ABYSSES\n\nAstuces :\n\n- Si vous avez fini la quête Son nom est Personne dans le guide [GP56] DOFUS ABYSSAL, alors faites le donjon Vaisseau du Capitaine Meno.\n\n- Sinon il faut avoir avancé le guide [GP56] DOFUS ABYSSAL jusqu'à l'étape 85 pour continuer cette étape.\n\n[Note RSA : prérequis GP56 Dofus Abyssal non couvert par notre route — à vérifier si bloquant.]\n\nDans les 2 cas, ne sortez pas à la fin du donjon !\n\nUne le Capitaine Meno vaincu, si vous avez fini la quête Son nom est Personne alors parlez au Capitaine Meno pour Parler de Kallishindri et des crystaux.\n\nSinon parlez au Capitaine Meno pour Dire que son message a été transmis au Steamers.\n\nDans ce second cas, vérifiez que les 2 quêtes se mettent à jour après lui avoir parler.\n\nEnsuite allez en [3,17]\n\nZaap du Bord de la forêt maléfique\n\n4 maps à droite\n\n4 maps en bas",
+      "checklist": []
+    },
+    {
+      "order": 48,
+      "ganymedeStepNumber": 85,
+      "coords": "[3,17]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Cliquez sur l'étoile sur le sol en haut à droite.\n\nEntrez dans la maison.\n\nMontez 2 fois les escaliers.\n\nCliquez sur le piano.\n\nEnsuite allez en [2,-1]\n\nZaap du Village d'Amakna\n\n4 maps à droite\n\n1 map en haut",
+      "checklist": []
+    },
+    {
+      "order": 49,
+      "ganymedeStepNumber": 86,
+      "coords": "[2,-1]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Montez les escaliers à droite.\n\nCliquez sur le piano.\n\nEnsuite allez en [4,-6]\n\nZaap du Château d'Amakna\n\n1 map à droite\n\n1 map en haut",
+      "checklist": []
+    },
+    {
+      "order": 50,
+      "ganymedeStepNumber": 87,
+      "coords": "[4,-6]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans le Château.\n\nTraversez les 3 premières salles.\n\nCliquez sur le piano.\n\nEnsuite allez en [-6,-15]\n\nZaap de la Montagne des Craqueleurs\n\n1 map en haut\n\n1 map à gauche\n\n6 maps en haut",
+      "checklist": []
+    },
+    {
+      "order": 51,
+      "ganymedeStepNumber": 88,
+      "coords": "[-6,-15]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans le donjon Antre de la Reine Nyée.\n\nDans la salle 1, cliquez sur le piano.\n\nEnsuite allez en [0,-3] sur Incarnam.\n\nRessortez\n\nZaap de la Cité d'Astrub\n\n1 map à droite\n\n1 map en haut\n\nPortail vers Incarnam\n\n4 maps à gauche",
+      "checklist": []
+    },
+    {
+      "order": 52,
+      "ganymedeStepNumber": 89,
+      "coords": "[0,-3]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "INCARNAM\n\nEntrez dans la Taverne d'Incarnam.\n\nParlez à André Rieur.\n\nEnsuite allez en [6,-21]\n\nRessortez\n\n4 maps à droite\n\nPortail vers Astrub\n\n1 map en bas\n\n2 maps à gauche\n\n2 maps en haut\n\n2 maps à droite",
+      "checklist": []
+    },
+    {
+      "order": 53,
+      "ganymedeStepNumber": 90,
+      "coords": "[6,-21]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la maison à droite.\n\nCliquez sur le piano.\n\nEnsuite allez en [15,-57]\n\nZaap des Dunes des ossements\n\n1 map en bas",
+      "checklist": []
+    },
+    {
+      "order": 54,
+      "ganymedeStepNumber": 91,
+      "coords": "[15,-57]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans le Sabloon.\n\nCliquez sur le piano.\n\nEnsuite allez en [24,27] dans les Abysses.\n\nZaap de Sufokia\n\nZaapi vers le Quai de la voie du temple\n\n1 map en bas\n\n1 map à droite\n\nVers les Abysses\n\n1 map à droite\n\n1 map en bas",
+      "checklist": []
+    },
+    {
+      "order": 55,
+      "ganymedeStepNumber": 92,
+      "coords": "[24,27]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "ABYSSES\n\nParlez au Pichon kloune de Meno.\n\nParlez au Capitaine Meno pour Donner les partitions demandées.\n\nEnsuite allez en [-16,25]\n\nZaap des Terres Désacrées\n\n1 map à gauche",
+      "checklist": []
+    },
+    {
+      "order": 56,
+      "ganymedeStepNumber": 93,
+      "coords": "[-16,25]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez au Vampire Kontratak pour Dire que vous ne lui voulez aucun mal.\n\nEnsuite allez en [-11,37]\n\nZaap de la Cité d'Astrub\n\n5 maps à gauche\n\nDiligence vers le Cimetière des Torturés\n\n1 map à gauche\n\n1 map en bas",
+      "checklist": []
+    },
+    {
+      "order": 57,
+      "ganymedeStepNumber": 94,
+      "coords": "[-11,37]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la crypte.\n\nCliquez sur le cercueil.\n\nDouble cliquez sur le Parchemin jauni dans vos objets de quête.\n\nEnsuite allez en [-23,22]\n\nZaap de la Route des Roulottes\n\n1 map à droite\n\nKart de Satanusse\n\n1 map en bas\n\n1 map à gauche",
+      "checklist": []
+    },
+    {
+      "order": 58,
+      "ganymedeStepNumber": 95,
+      "coords": "[-23,22]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Funestaro.\n\nEnsuite allez en [-11,37]\n\nZaap de la Cité d'Astrub\n\n5 maps à gauche\n\nDiligence vers le Cimetière des Torturés\n\n1 map en bas\n\n1 map à gauche",
+      "checklist": []
+    },
+    {
+      "order": 59,
+      "ganymedeStepNumber": 96,
+      "coords": "[-11,37]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la crypte.\n\nParlez à Funestaro.\n\nEnsuite allez en [-16,32]\n\n5 maps en haut\n\n5 maps à gauche",
+      "checklist": []
+    },
+    {
+      "order": 60,
+      "ganymedeStepNumber": 97,
+      "coords": "[-16,32]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Vanelle Sings pour Demander si elle connaît un moyen efficace de détruire un vampire.\n\nVérifiez que vous avez 50 Frostiz.\n\nEnsuite allez en [-23,35]\n\nZaap de Brâkmar\n\nZaapi vers l'Atelier des paysans",
+      "checklist": []
+    },
+    {
+      "order": 61,
+      "ganymedeStepNumber": 98,
+      "coords": "[-23,35]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans l'Atelier des paysans.\n\nParlez à Rucar pour Demander s'il n'aurait pas du pain à l'ail.\n\nEnsuite allez en [6,3]\n\nZaap du Coin des Bouftous\n\n4 maps en haut\n\n1 map à droite",
+      "checklist": []
+    },
+    {
+      "order": 62,
+      "ganymedeStepNumber": 99,
+      "coords": "[6,3]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans l'Eglise.\n\nCliquez sur le flacon au fond de la pièce.\n\nEnsuite allez en [-10,-13]\n\nRessortez\n\nZaap de la Montagne des Craqueleurs\n\n1 map en haut\n\n1 map à gauche\n\n3 maps en haut\n\n4 maps à gauche\n\n1 map en haut",
+      "checklist": []
+    },
+    {
+      "order": 63,
+      "ganymedeStepNumber": 100,
+      "coords": "[-10,-13]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Cliquez sur la racine pour lancer un combat seul.\n\nAstuce :\n\n- L'Abraknyde sinistre ne doit pas commencer son tour à votre CAC sinon vous êtes OS.\n\nEnsuite allez en [4,8]\n\nZaap du Coin des Bouftous\n\n1 map à gauche\n\n1 map en bas",
+      "checklist": []
+    },
+    {
+      "order": 64,
+      "ganymedeStepNumber": 101,
+      "coords": "[4,8]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans l'Atelier des bûcherons.\n\nParlez à Agride Shakoku pour Savoir s'il peut fabriquer un pieu en bois sinistre.\n\nEnsuite allez en [-11,37]\n\nZaap de la Cité d'Astrub\n\n5 maps à gauche\n\nDiligence vers le Cimetière des Torturés\n\n1 map en bas\n\n1 map à gauche",
+      "checklist": []
+    },
+    {
+      "order": 65,
+      "ganymedeStepNumber": 102,
+      "coords": "[-11,37]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la crypte.\n\nParlez à Funestaro et essayez les 3 méthodes pour le tuer.\n\nEnsuite allez en [-16,32]\n\n5 maps en haut\n\n5 maps à gauche",
+      "checklist": []
+    },
+    {
+      "order": 66,
+      "ganymedeStepNumber": 103,
+      "coords": "[-16,32]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Vanelle Sings pour Annoncer que les méthodes pour détruire le vieux vampire n'ont pas fonctionné.\n\nEnsuite allez en [-11,37]\n\n5 maps à droite\n\n5 maps en bas",
+      "checklist": []
+    },
+    {
+      "order": 67,
+      "ganymedeStepNumber": 104,
+      "coords": "[-11,37]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la crypte.\n\nParlez à Funestaro.\n\nEnsuite allez en [-14,25]\n\nZaap des Terres Désacrées\n\n1 map en bas\n\n1 map à droite\n\n1 map en haut",
+      "checklist": []
+    },
+    {
+      "order": 68,
+      "ganymedeStepNumber": 105,
+      "coords": "[-14,25]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Effectuez le donjon Manoir des Katrepat.\n\nAttention ne sortez pas à la fin !\n\nParlez à Anerice la Shushess pour Lui présenter Funestaro.\n\nParlez à Funestaro.\n\nEnsuite allez en [-76,-80]\n\nZaap de la Bourgade\n\nPaire de skis rustiques jetables\n\nCrevasse Perge\n\n2 maps en bas\n\n2 maps à droite",
+      "checklist": []
+    },
+    {
+      "order": 69,
+      "ganymedeStepNumber": 106,
+      "coords": "[-76,-80]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez au Gardien du Destin pour entrer.\n\nEt parlez à Lachandi et Donner le crystal pour finir la quête Une voix de crystal.\n\nPuis parlez à Clothurde et Lui donner sa part de bonheur pour finir la quête Le bonheur est dans le spray.\n\nEnfin parlez à Astrokulda et Annoncer la réussite de votre mission pour finir la quête Le mort dans l'âme.\n\nCliquez sur le Métier d'Avenir pour l'utiliser.\n\nEnsuite allez en [-74,-83]\n\nZaap de l'Entrée du château de Harebourg\n\n4 maps à gauche\n\n1 map en bas",
+      "checklist": []
+    },
+    {
+      "order": 70,
+      "ganymedeStepNumber": 107,
+      "coords": "[-74,-83]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "HAREBOURG\n\nEntrez dans la caserne.\n\nPrenez le couloir du milieu au fond.\n\nCliquez sur le tableau.\n\nPrenez le passage secret.\n\nAllez 1 map à gauche.\n\nParlez à Hyrkul pour lancer un combat seul.\n\nAstuces :\n\n- Protégez et boostez les Centoror du Cœur Vaillant au maximum.\n\n- Hyrkul tape très fort au CAC et tape + retire des PM à 10 PO.\n\n- Il peut en plus retirer 10 PM en ligne à 5 PO.\n\n- A partir du tour 2 et tous les 3 tours, Hyrkul pousse de 20 cases tous ceux à 10 PO ou moins de lui tout en se boostant en DO POU (potentiel OS).\n\n- Jouez derrière les murs le plus possible.\n\nUne fois fini, parlez à l'Esprit de Menalt pour finir la quête Nordalie.\n\nContinuez de lui parler pour lancer la quête Il est temps de mourir.\n\nPassez à l'étape suivante.",
+      "checklist": []
+    },
+    {
+      "order": 71,
+      "ganymedeStepNumber": 108,
+      "coords": "[-74,-83]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "HAREBOURG\n\nParlez au Gardien du Jour sans fin pour Dire que vous avez l'appui du roi Beldarion.\n\nEquipez votre Masque mortuaire.\n\nCliquez sur le portail.\n\nUne fois en Externam, montez les escaliers.",
+      "checklist": []
+    },
+    {
+      "order": 72,
+      "ganymedeStepNumber": 109,
+      "coords": null,
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à la Mâne lugubre.\n\nEnsuite allez en [-52,-87]\n\n1 map à gauche\n\nSortez\n\nZaap de l'Entrée du château de Harebourg\n\n3 maps à gauche\n\nTransporteur frigostien vers le Rempart à vent\n\n1 map à droite\n\n1 map en haut\n\n1 map à gauche\n\n1 map en haut à droite",
+      "checklist": []
+    },
+    {
+      "order": 73,
+      "ganymedeStepNumber": 110,
+      "coords": "[-52,-87]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "HAREBOURG\n\nAttention ! Si vous faites le donjon avec la recherche de groupe, sortez et entrez à nouveau pour mettre à jour l'objectif de quête \"Entrer dans le transporteur de Sylargh\".\n\nEffectuez le donjon Transporteur de Sylargh.\n\nAttention ne sortez pas à la fin !\n\nPlacez vous sur la case devant le Nékoléreux instable.\n\nParlez lui pour Détruire le brikoléreux.\n\nEnsuite allez en [-57,-81]\n\n1 map en bas",
+      "checklist": []
+    },
+    {
+      "order": 74,
+      "ganymedeStepNumber": 111,
+      "coords": "[-57,-81]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "HAREBOURG\n\nCliquez sur le phoenix.\n\nEnsuite allez en [-52,-87]\n\nZaap de l'Entrée du château de Harebourg\n\n3 maps à gauche\n\nTransporteur frigostien vers le Rempart à vent\n\n1 map à droite\n\n1 map en haut\n\n1 map à gauche\n\n1 map en haut à droite",
+      "checklist": []
+    },
+    {
+      "order": 75,
+      "ganymedeStepNumber": 112,
+      "coords": "[-52,-87]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "HAREBOURG\n\nParlez à Agonie.\n\nEnsuite allez en [-16,13]\n\nZaap du Village des Eleveurs\n\n1 map à gauche\n\n6 maps en bas\n\nLabyrinthe",
+      "checklist": []
+    },
+    {
+      "order": 76,
+      "ganymedeStepNumber": 113,
+      "coords": "[-16,13]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez au Chevaucheur macabre pour lancer un combat faisable à plusieurs.\n\nAstuce :\n\n- Le Vieux Fauchalak OS au CAC.\n\nEnsuite allez en [-14,21]\n\nZaap du Cimetière primitif\n\n1 map à gauche\n\nGrotte\n\nRessortez\n\n2 maps à gauche\n\n3 maps en bas\n\n2 maps à droite",
+      "checklist": []
+    },
+    {
+      "order": 77,
+      "ganymedeStepNumber": 114,
+      "coords": "[-14,21]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Cliquez sur la tombe en bois à droite.\n\nUne fois fini, double cliquez sur l'Os de Snifalos dans votre inventaire.\n\nEnsuite allez en [-33,38]\n\nZaap de Brâkmar\n\nZaapi vers l'Atelier des bricoleurs\n\n1 map en haut\n\n4 maps à gauche\n\n4 maps en bas",
+      "checklist": []
+    },
+    {
+      "order": 78,
+      "ganymedeStepNumber": 115,
+      "coords": "[-33,38]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la grotte.\n\nParlez à Hyrkul pour lancer un combat tactique seul.\n\nAstuces :\n\n- Hyrkul frappe très fort au CAC et retire 10PM à 4 PO en ligne.\n\n- Le but du combat est de baisser les résistances d'Hyrkul.\n\n- Utilisez des invocations pour forcer Hyrkul à aller où vous voulez.\n\n- Il est conseillé d'avoir 6 PM + Dofus Abyssal + Dokoko.\n\n- Hyrkul possède beaucoup de résistance critique (250) donc évitez de jouer Do Crit.\n\nPrincipes du combat :\n\n- Au début, placez vous au CAC de la tombe et tuez là.\n\n- Tous les murs ont une lumière bleu en direction d'une ligne.\n\n- Certains ont un état bleu au dessus d'eux.\n\n- Hyrkul doit commencer son tour à 3 cases en ligne d'une lumière bleu qui a l'état bleu, pour perdre 10% résistances.\n\n- Tapez un mur vous attire de 3 cases mais éteint la lumière bleu.\n\nEnsuite allez en [-74,-83]\n\nZaap de l'Entrée du château de Harebourg\n\n4 maps à gauche\n\n1 map en bas",
+      "checklist": []
+    },
+    {
+      "order": 79,
+      "ganymedeStepNumber": 116,
+      "coords": "[-74,-83]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "HAREBOURG\n\nEntrez dans la caserne.\n\nPrenez le couloir du milieu au fond.\n\nCliquez sur le tableau.\n\nPrenez le passage secret.\n\nAllez 1 map à gauche.\n\nParlez au Gardien du Jour sans fin pour Dire que vous avec l'appui du roi Beldarion.\n\nEquipez votre Masque mortuaire.\n\nCliquez sur le portail pour allez en Externam.",
+      "checklist": []
+    },
+    {
+      "order": 80,
+      "ganymedeStepNumber": 117,
+      "coords": null,
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à la Reine Thanatena.\n\nEnsuite allez en [-9,-22] en Ecaflipus.",
+      "checklist": []
+    },
+    {
+      "order": 81,
+      "ganymedeStepNumber": 118,
+      "coords": "[-9,-22]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "ECAFLIPUS\n\nParlez à Filouface pour Se laisser guider par la lumière...\n\nPrenez la porte dans la bouche du chat.\n\nParlez à Dardondakal pour Annoncer que vous avez convaincu les Nordes et la reine Thanatena.\n\nPuis reparlez lui.\n\nCliquez sur le socle au centre de la pièce pour finir la quête Il est temps de mourir.\n\nParlez à Dardondakal pour obtenir le titre : De cendre et d'ivoire.\n\nFélicitation ! Vous obtenez le Dofus Ivoire.",
+      "checklist": []
+    }
+  ]
+}

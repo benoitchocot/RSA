@@ -805,19 +805,25 @@ Décision : approche pilote avant généralisation.
       (probablement à `dofus-ebene-step52.json`, en décalant son début de
       131 à 118, à vérifier avec route.json)
 
-- [ ] **Routes 48/53 "Dofus Ivoire" : démarré, pas terminé.** Chaîne de
-      guides découverte en cours de route (pas devinée, vérifiée
-      texte par texte) : route 48 commence en fait par `[GP59] La Fratrie
-      des Oubliés : Etape 9` (https://ganymede-app.com/guides/427, quête
-      "À plus dans l'muldobus"), PUIS `[GP48] Nimotopia`
-      (https://ganymede-app.com/guides/354, 67 étapes), PUIS seulement
-      `[GP51] Dofus Ivoire` (https://ganymede-app.com/guides/658, 118
-      étapes, pour la fin de route 48 et toute la route 53). Écrit dans
-      `dofus-ivoire-step48.json` : l'étape GP59-9 + les étapes 1 à 21 de
-      GP48 (sur 67) — **point de reprise exact : continuer à l'étape
-      Ganymede 22 de GP48** (`sourceGuideIndex: 1` dans le fichier
-      existant), puis enchaîner sur GP51 pour le reste. Pas touché à
-      route.json ni aux autres fichiers.
+- [x] **Routes 48/53 "Dofus Ivoire" : terminées.** Chaîne de guides
+      confirmée texte par texte : `[GP59] La Fratrie des Oubliés : Etape 9`
+      (quête "À plus dans l'muldobus") → `[GP48] Nimotopia` (67 étapes,
+      entier) → `[GP51] Dofus Ivoire` (https://ganymede-app.com/guides/658,
+      118 étapes). Frontière 48/53 trouvée dans GP51 lui-même : la note de
+      route.json id=48 "S'arreter AVANT le Nidas" correspond exactement à
+      l'étape Ganymede 37 (dernière avant l'entrée dans le donjon "Palais
+      du roi Nidas" à l'étape 38) — confirmé par l'étape 37 qui exige
+      textuellement d'avoir fait les 5 dernières quêtes listées par
+      route.json id=48. `dofus-ivoire-step48.json` = GP59-9 + GP48(1-67)
+      + GP51(1-37, 104 micro-étapes au total) ; `dofus-ivoire-step53.json`
+      = GP51(38-118, 81 micro-étapes), se termine sur "Félicitation !
+      Vous obtenez le Dofus Ivoire." Note : l'étape Ganymede 16 de GP51
+      (branche Brâkmarien) a été volontairement sautée, notre route suit
+      systématiquement le chemin Bontarien. Chevauchements notés sans
+      trancher : étape 56 mentionne le donjon "Chambre de Tal Kasha" (lié
+      à la note Necronyx id=33 toujours non résolue) ; étape 84 a un
+      prérequis conditionnel `[GP56] Dofus Abyssal` non vérifié comme
+      bloquant ou non pour notre route.
 
 Note usage : contenu Ganymede copié à usage strictement personnel/local
 (pas de republication), avec attribution conservée (auteur + lien source).
