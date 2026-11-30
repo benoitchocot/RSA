@@ -623,20 +623,24 @@ Décision : approche pilote avant généralisation.
       objet, sans aller jusqu'au bout) pour la quête "Gelé à pierre fendre"
       — ce n'est donc pas une contradiction, juste un niveau de profondeur
       différent dans le même donjon
-- [ ] **Route 35 en cours (pas terminée)** : Alignement Bonta, 81
-      micro-étapes écrites (Ganymede 605 à 685), **8 des 15 quêtes
-      couvertes** (L'ascension de Qu'Tan, Il ne faut pas se fier aux
-      apparences, On se calme, Tout est bien qui finit mal, Ça fait froid
-      dans le dos [donjon Mine de Sakaï fait], Cambriolage à durée
-      déterminée, C'est toujours dur le matin, Je panse donc j'essuie).
-      **Point de reprise exact : étape Ganymede 686**, qui vient de lancer
-      la quête "L'aube des morts-vivants" (9e quête). Restent : L'aube des
-      morts-vivants, Un chemin tout tracé, Enigma, À glacer le sang, À
-      l'ombre des murs, Fée d'hiver, puis le donjon Forgefroide de Missiz
-      Frizz (2e des 2 donjons attendus), puis s'arrêter devant le donjon
-      Ilyzaelle (note de route.json id=35) sans y entrer. Checklists
-      capturées pour la plupart des étapes de ce fichier (pas de `[]`
-      généralisé cette fois)
+- [x] **Route 35 TERMINÉE** : Alignement Bonta, 128 micro-étapes (Ganymede
+      605 à 732), 15/15 quêtes couvertes + les 2 donjons attendus (Mine de
+      Sakaï, Forgefroide de Missiz Frizz). Arrêt exact à l'étape 732
+      (juste après avoir accepté la mission de Jiva à la Tour des ordres) :
+      l'étape 733 ferait entrer dans le donjon **Belvédère d'Ilyzaelle**,
+      mais la note de route.json id=35 est explicite — "S'arrêter devant
+      le Donjon Ilyzaelle. Ne pas rentrer." Ce donjon est donc réservé à
+      une étape de route ultérieure (probablement liée à Valonia, qui
+      s'arrête elle aussi devant un "Belvédère d'Ilyzaelle" dans
+      `valonia-step39.json` mais depuis un guide différent `[GP77]` — à
+      vérifier si c'est vraiment le même donjon physique ou un homonyme
+      avant de considérer ce point résolu). Autres repères notés : le
+      donjon "Forgefroide de Missiz Frizz" (étape 717) est le même nom que
+      celui attendu par la route id=54 (pas encore généralisée) — probable
+      chevauchement à vérifier quand cette étape sera traitée ; NPC "Jiva"
+      (étape 732) est le même que celui du "Sigil de Jiva" de
+      `silvosse-step51.json` (Tour des ordres), cohérent avec le reste des
+      chevauchements inter-zones observés cette session
 - [ ] Généraliser aux ~9 guides restants (34/40 faits, Bonta id=3/7/12/24
       terminés, id=35 commencée (voir ci-dessus) — reste la fin de id=35
       et id=47,

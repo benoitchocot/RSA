@@ -1,89 +1,1367 @@
 {
   "routeStepId": 35,
   "sourceGuides": [
-    { "name": "[GP9] Alignement Bontarien", "url": "https://ganymede-app.com/guides/516", "author": "Ganymede" }
+    {
+      "name": "[GP9] Alignement Bontarien",
+      "url": "https://ganymede-app.com/guides/516",
+      "author": "Ganymede"
+    }
   ],
   "microSteps": [
-    { "order": 1, "ganymedeStepNumber": 605, "coords": "[-25,-36]", "zone": null, "sourceGuideIndex": 0, "text": "Entrez dans la Malle aux Trésors.\n\nTraversez la première salle.\n\nParlez à Tatine pour Discuter de l'entrée scellée...\n\nPuis parlez à Vigotte pour Demander le mode d'emploi...\n\nUtilisez la Table de planification pour lancer la chasse Trésor d'Araknas.\n\nAstuces :\n\n- Prévoyez un maximum d'aide.\n\n- Relancer la chasse au même endroit en cas d'échec.\n\n- Le but est de tuer toutes les araknes en moins de 8 tours.\n\n- En tuant une arakne, celle-ci se divise en 2 plus petites.\n\n- 19 000 > 9 500 > 4 750 > 2 375 HP.\n\nEnsuite allez en [-10,22]\n\nZaap du Cimetière primitif\n\n2 maps en bas\n\n3 maps à droite\n\nDescendez 2 fois les escaliers\n\n1 map à gauche", "checklist": [] },
-    { "order": 2, "ganymedeStepNumber": 606, "coords": "[-10,22]", "zone": null, "sourceGuideIndex": 0, "text": "Double cliquez sur le Coffre d'Araknas dans vos consommables.\n\nDouble cliquez sur le Mode d'emploi des Pierres Sacrées d'Araknas dans vos objets de quête.\n\nCliquez sur le levier.\n\nEntrez dans le temple.\n\nParlez au Briscard Brâkmarien.\n\nAstuces :\n\n- Prévoyez un maximum d'aide pour le mini donjon à suivre.\n\n- Fabriquez la Clef du Temple Maudit pour les personnages n'ayant pas la quête.\n\nParlez à la Disciple d'Araknas.\n\nEffectuez les 2 premières salles.", "checklist": [] },
-    { "order": 3, "ganymedeStepNumber": 607, "coords": "[-10,22]", "zone": null, "sourceGuideIndex": 0, "text": "Astuces :\n\n- Qu'Tan est invulnérable.\n\n- Les mobs partagent les dégâts donc tapez en zone ou poison.\n\n- Seul le premier mob tué est réinvoqué par Qu'Tan.\n\n- Tapez Qu'Tan à moins de 3PO retire 200 puissance.\n\n- Passez sur la glyphe noir OS.\n\n- Il y a plusieurs façon de délocke selon le diablotin invoqué.\n\n1/Délocke le boss :\n\n- Le Diablotin Tamarre lance un buff sur un joueur qui devra allez au CAC de Qu'Tan.\n\n- Qu'Tan doit commencer et terminer son tour au CAC du personnage.\n\n2/Délocke le boss :\n\n- Le Diablotin Tain doit mourir au CAC de Qu'Tan.\n\n3/Délocke le boss :\n\n- Déplacez le Diablotin Beurlaik sur un allié sans le DO POU pour avoir l'état \"sync\".\n\n- L'allié avec l'état \"sync\" doit se mettre au CAC de Qu'Tan et recevoir des dommages d'armes.\n\n- Le Diablotin Beurlaik meurt au bout de 3 tours.\n\n- A sa mort, il OS tous les personnages à 3 PO, cet effet fonctionne aussi si vous le tuez.\n\nUne fois fini, parlez à Qu'Tan.\n\nEnsuite allez en [-32,-57].\n\nZaap de Bonta\n\nZaapi vers la Milice", "checklist": [] },
-    { "order": 4, "ganymedeStepNumber": 608, "coords": "[-32,-57]", "zone": null, "sourceGuideIndex": 0, "text": "Parlez à Amayiro pour finir la quête L'ascension de Qu'Tan.\n\nReparlez lui pour lancer la quête Il ne faut pas se fier aux apparences.\n\nEnsuite allez en [-79,-42]\n\nZaap de La Bourgade\n\n1 map en haut\n\n1 map à gauche", "checklist": [] },
-    { "order": 5, "ganymedeStepNumber": 609, "coords": "[-79,-42]", "zone": null, "sourceGuideIndex": 0, "text": "Entrez dans la Bibliothèque à gauche.\n\nMontez les escaliers.\n\nParlez à Hyppolite Tairmy.\n\nEnsuite allez en [-34,-58]\n\nZaap de Bonta\n\nZaapi vers l'Hôtel de vente des cosmétiques\n\n2 maps en bas\n\n1 map à droite", "checklist": [] },
-    { "order": 6, "ganymedeStepNumber": 610, "coords": "[-34,-58]", "zone": null, "sourceGuideIndex": 0, "text": "Entrez dans la Tour des ordres.\n\nMontez les escaliers.\n\nAllez 1 map à gauche.\n\nRemontez les escaliers.\n\nAllez 1 map à droite.\n\nParlez à Elviana Tirips.\n\nEnsuite allez en [7,-19]\n\nZaap de la Cité d'Astrub\n\n2 maps à droite\n\n1 map en haut", "checklist": [] },
-    { "order": 7, "ganymedeStepNumber": 611, "coords": "[7,-19]", "zone": null, "sourceGuideIndex": 0, "text": "Entrez dans la Bibliothèque.\n\nMontez 2 fois les escaliers.\n\nParlez à Oz Dralett.\n\nDescendez 2 fois les escaliers.\n\nParlez à Prim pour Montrer le livre sur la Forêt Pétrifiée en prenant garde de ne pas se tromper de livre.\n\nEnsuite allez en [1,-2]\n\nZaap du Village d'Amakna\n\n3 maps à droite\n\n2 maps en haut", "checklist": [] },
-    { "order": 8, "ganymedeStepNumber": 612, "coords": "[1,-2]", "zone": null, "sourceGuideIndex": 0, "text": "Entrez dans la maison.\n\nPrenez la porte à droite.\n\nParlez à Henri Tohis.\n\nEnsuite allez en [-32,-57]\n\nZaap de Bonta\n\nZaapi vers la Milice", "checklist": [] },
-    { "order": 9, "ganymedeStepNumber": 613, "coords": "[-32,-57]", "zone": null, "sourceGuideIndex": 0, "text": "Parlez à Amayiro.\n\nEnsuite allez en [2,-1]\n\nZaap du Village d'Amakna\n\n4 maps à droite\n\n1 map en haut", "checklist": [] },
-    { "order": 10, "ganymedeStepNumber": 614, "coords": "[2,-1]", "zone": null, "sourceGuideIndex": 0, "text": "Entrez dans la Taverne d'Amakna par le centre.\n\nPrenez la porte à droite.\n\nParlez à Lars Tord.\n\nPrenez 2 fois la porte à gauche.\n\nParlez à Linda Malibou pour Annoncer le remboursement de l'ardoise de Lars Tord.\n\nEnsuite allez en [4,12]\n\nZaap du Bord de la forêt maléfique\n\n5 maps à droite\n\n1 map en haut", "checklist": [] },
-    { "order": 11, "ganymedeStepNumber": 615, "coords": "[4,12]", "zone": null, "sourceGuideIndex": 0, "text": "Entrez dans la maison.\n\nParlez à Karine.\n\nEnsuite allez en [1,18]\n\n3 maps à gauche\n\n6 maps en bas", "checklist": [] },
-    { "order": 12, "ganymedeStepNumber": 616, "coords": "[1,18]", "zone": null, "sourceGuideIndex": 0, "text": "Parlez à Musa.\n\nEnsuite allez en [2,-1]\n\nZaap du Village d'Amakna\n\n4 maps à droite\n\n1 map en haut", "checklist": [] },
-    { "order": 13, "ganymedeStepNumber": 617, "coords": "[2,-1]", "zone": null, "sourceGuideIndex": 0, "text": "Entrez dans la Taverne d'Amakna par le centre.\n\nPrenez la porte à gauche.\n\nParlez à Linda Malibou pour Expliquer vouloir rencontrer Tati, le Collectionneur.\n\nReparlez lui pour acheter une Bière d'Amakna.\n\nEnsuite allez en [-25,-36]\n\nZaap des Champs de Cania\n\n2 maps à droite", "checklist": [] },
-    { "order": 14, "ganymedeStepNumber": 618, "coords": "[-25,-36]", "zone": null, "sourceGuideIndex": 0, "text": "Entrez dans la Malle aux Trésors.\n\nTraversez la première salle.\n\nParlez à Tatine.\n\nPuis parlez à Vigotte.\n\nEnsuite allez en [-1,2]\n\nZaap du Village d'Amakna\n\n1 map à droite\n\n2 maps en bas", "checklist": [] },
-    { "order": 15, "ganymedeStepNumber": 619, "coords": "[-1,2]", "zone": null, "sourceGuideIndex": 0, "text": "Entrez dans l'Atelier des forgerons à gauche.\n\nParlez à Hanniboul Smisse pour Discuter de l'accord avec la Malle aux Trésors.\n\nEnsuite allez en [-32,-57]\n\nZaap de Bonta\n\nZaapi vers la Milice", "checklist": [] },
-    { "order": 16, "ganymedeStepNumber": 620, "coords": "[-32,-57]", "zone": null, "sourceGuideIndex": 0, "text": "Parlez à Amayiro pour finir la quête Il ne faut pas se fier aux apparences.\n\nReparlez lui pour lancer la quête On se calme.\n\nEnsuite allez en [4,-6]\n\nZaap du Château d'Amakna\n\n1 map à droite\n\n1 map en haut", "checklist": [] },
-    { "order": 17, "ganymedeStepNumber": 621, "coords": "[4,-6]", "zone": null, "sourceGuideIndex": 0, "text": "Entrez dans le Château.\n\nTraversez la première salle.\n\nParlez à Emmie Nansgriz pour Donner la lettre du Grand Conseil.\n\nEnsuite allez en [-2,4]\n\nZaap du Village d'Amakna\n\n4 maps en bas", "checklist": [] },
-    { "order": 18, "ganymedeStepNumber": 622, "coords": "[-2,4]", "zone": null, "sourceGuideIndex": 0, "text": "Parlez à l'Officier Bontarien.\n\nEnsuite allez en [9,4].\n\nZaap du Coin des Bouftous\n\n4 maps à droite\n\n3 maps en haut", "checklist": [] },
-    { "order": 19, "ganymedeStepNumber": 623, "coords": "[9,4]", "zone": null, "sourceGuideIndex": 0, "text": "Parlez à l'Officier Bontarien.\n\nEnsuite allez en [6,16]\n\nZaap du Bord de la forêt maléfique\n\n7 maps à droite\n\n3 maps en bas", "checklist": [] },
-    { "order": 20, "ganymedeStepNumber": 624, "coords": "[6,16]", "zone": null, "sourceGuideIndex": 0, "text": "Parlez à l'Officier Bontarienne.\n\nEnsuite allez en [-2,-1]\n\nZaap du Village d'Amakna\n\n1 map en haut", "checklist": [] },
-    { "order": 21, "ganymedeStepNumber": 625, "coords": "[-2,-1]", "zone": null, "sourceGuideIndex": 0, "text": "Entrez dans la maison.\n\nParlez à Bol Pokuz.\n\nVérifiez que vous avez les ressources suivantes :\n\n7 Millet\n\n5 Aubergine\n\n5 Mesure de Poivre\n\n1 Viande Gâtée\n\n1 Eau Potable\n\n1 Bière d'Amakna\n\n5 Épices\n\nFabriquez une Soupe d'Aubergine Amaknéenne avec le métier chasseur 188.\n\nEnsuite allez en [1,0]\n\nZaap du Village d'Amakna\n\n3 maps à droite", "checklist": ["7 Millet", "5 Aubergine", "5 Mesure de Poivre", "1 Viande Gâtée", "1 Eau Potable", "1 Bière d'Amakna", "5 Épices"] },
-    { "order": 22, "ganymedeStepNumber": 626, "coords": "[1,0]", "zone": null, "sourceGuideIndex": 0, "text": "Parlez au Sergent Gracia pour lui Donner la soupe.\n\nEnsuite allez en [4,-6]\n\nZaap du Château d'Amakna\n\n1 map à droite\n\n1 map en haut", "checklist": [] },
-    { "order": 23, "ganymedeStepNumber": 627, "coords": "[4,-6]", "zone": null, "sourceGuideIndex": 0, "text": "Entrez dans le Château.\n\nTraversez la première salle.\n\nParlez à Emmie Nansgriz pour S'enquérir d'autres moyens de se réconcilier.\n\nDouble cliquez sur le livre L'Invasion d'Uk'Not'Allag'.\n\nAstuces :\n\n- Le livre s'obtient en récompense de la quête L'histoire en mouvement dans la Cité d'Astrub.\n\n- Il peut être acheté en HDV.\n\nEnsuite allez en [4,-19]\n\nZaap de la Cité d'Astrub\n\n1 map en haut\n\n1 map à gauche", "checklist": [] },
-    { "order": 24, "ganymedeStepNumber": 628, "coords": "[4,-19]", "zone": null, "sourceGuideIndex": 0, "text": "Entrez dans la Tour du Conseil.\n\nParlez à la Conseillère Archie.\n\nAstuce :\n\n- Le succès \"Un citoyen modèle\" est nécessaire pour lui parler.\n\nMontez les escaliers.\n\nPuis montez les escaliers de droite.\n\nParlez à Fallanster pour Parler des entraves d'Uk'Not'Allag.\n\nEnsuite allez en [-32,-57]\n\nZaap de Bonta\n\nZaapi vers la Milice", "checklist": [] },
-    { "order": 25, "ganymedeStepNumber": 629, "coords": "[-32,-57]", "zone": null, "sourceGuideIndex": 0, "text": "Parlez à Amayiro pour finir la quête On se calme.\n\nReparlez lui pour lancer la quête Tout est bien qui finit mal.\n\nEnsuite allez en [-34,-58]\n\nZaapi vers l'Hôtel de vente des cosmétiques\n\n2 maps en bas\n\n1 map à droite", "checklist": [] },
-    { "order": 26, "ganymedeStepNumber": 630, "coords": "[-34,-58]", "zone": null, "sourceGuideIndex": 0, "text": "Parlez à Larry Poller.\n\nVérifiez que vous avez les ressources suivantes :\n\n1 Venin d'Éperfide\n\n1 Pince de Lucrane\n\nEnsuite allez en Srambad en [8,3]", "checklist": ["1 Venin d'Éperfide", "1 Pince de Lucrane"] },
-    { "order": 27, "ganymedeStepNumber": 631, "coords": "[8,3]", "zone": "SRAMBAD", "sourceGuideIndex": 0, "text": "Parlez à Madame Loseil pour Demander où trouver un mysténergiomètre.\n\nEnsuite allez en [-34,-58]\n\nZaap de Bonta\n\nZaapi vers l'Hôtel de vente des cosmétiques\n\n2 maps en bas\n\n1 map à droite", "checklist": [] },
-    { "order": 28, "ganymedeStepNumber": 632, "coords": "[-34,-58]", "zone": null, "sourceGuideIndex": 0, "text": "Parlez à Larry Poller.\n\nVérifiez que vous avez les ressources suivantes :\n\n1 Oreille de Blérice\n\n1 Saphir\n\nEnsuite allez en [7,25]\n\nZaap de Sufokia\n\nZaap vers le Quai de la bricole\n\n1 map à gauche", "checklist": ["1 Oreille de Blérice", "1 Saphir"] },
-    { "order": 29, "ganymedeStepNumber": 633, "coords": "[7,25]", "zone": null, "sourceGuideIndex": 0, "text": "Entrez dans l'Atelier des bricoleurs.\n\nParlez à Roukerol de Nerouz pour Montrer le mysténergiomètre.\n\nReparlez lui pour Donner les ressources.\n\nEnsuite allez en [-16,17]\n\nZaap du Cimetière primitif\n\n1 map à gauche\n\nEntrez dans la grotte\n\nSortez par la gauche\n\n2 maps à gauche\n\n2 maps en haut", "checklist": [] },
-    { "order": 30, "ganymedeStepNumber": 634, "coords": "[-16,17]", "zone": null, "sourceGuideIndex": 0, "text": "Entrez dans la Tour de Gisgoul.\n\nDescendez dans la cave en haut.\n\nCliquez sur la statue de squelette.\n\nParlez au Craqueleur Renforcé pour lancer un combat faisable à plusieurs.\n\nAstuces :\n\n- Il est conseillé de le faire à plusieurs.\n\n- Le Craqueleur Renforcé à 75% résistance.\n\n- L'Ouginak Évolué met l'état Markalakulote sur un joueur.\n\n- Ce joueur doit finir au CAC du Craqueleur Renforcé pour lui retirer 50% résistance.\n\n- Le retrait PM et PA boost le Craqueleur Renforcé.\n\nUne fois fini, parlez au Craqueleur Renforcé.\n\nEnsuite allez en [-32,-57].\n\nZaap de Bonta\n\nZaapi vers la Milice", "checklist": [] },
-    { "order": 31, "ganymedeStepNumber": 635, "coords": "[-32,-57]", "zone": null, "sourceGuideIndex": 0, "text": "Parlez à Amayiro pour finir la quête Tout est bien qui finit mal.\n\nReparlez lui pour lancer la quête Ça fait froid dans le dos.\n\nEnsuite allez en [-5,-13]\n\nZaap de la Montagne des Craqueleurs\n\n1 map en haut\n\n1 map à gauche\n\n4 maps en haut\n\n1 map à droite", "checklist": [] },
-    { "order": 32, "ganymedeStepNumber": 636, "coords": "[-5,-13]", "zone": null, "sourceGuideIndex": 0, "text": "Entrez dans la maison.\n\nParlez à Hel Munster pour Poser des questions sur les objets récupérés dans la tour de Gisgoul.\n\nEnsuite allez en [38,-20]\n\nZaap du Village d'Amakna\n\n2 maps en haut\n\n2 maps à gauche\n\nPlate-forme Huppermage\n\n1 map en haut", "checklist": [] },
-    { "order": 33, "ganymedeStepNumber": 637, "coords": "[38,-20]", "zone": null, "sourceGuideIndex": 0, "text": "Entrez dans la maison.\n\nParlez à Maha Shoja.\n\nEnsuite allez en [-36,-10]\n\nZaap du Village des Dopeuls\n\n1 map à gauche\n\n2 maps en haut\n\n1 map à gauche", "checklist": [] },
-    { "order": 34, "ganymedeStepNumber": 638, "coords": "[-36,-10]", "zone": null, "sourceGuideIndex": 0, "text": "Parlez à Nikos Monote pour Demander un aller pour l'îlot Estitch.\n\nAstuce :\n\n- Demander un passe pour l'îlot Estitch pour acheter un Passe pour l'îlot Estitch.\n\nUne fois sur l'îlot Estitch, allez en [-47,-69]\n\n2 maps à gauche\n\n1 map en bas", "checklist": [] },
-    { "order": 35, "ganymedeStepNumber": 639, "coords": "[-47,-69]", "zone": null, "sourceGuideIndex": 0, "text": "Cliquez sur le trèfle.\n\nTraversez la grille.\n\nParlez à Rob Mirbelec.\n\nEnsuite allez en [-32,-57]\n\nZaap de Bonta\n\nZaapi vers la Milice", "checklist": [] },
-    { "order": 36, "ganymedeStepNumber": 640, "coords": "[-32,-57]", "zone": null, "sourceGuideIndex": 0, "text": "Parlez à Amayiro.\n\nEnsuite allez en [-34,-57]\n\nRessortez\n\n2 maps à gauche", "checklist": [] },
-    { "order": 37, "ganymedeStepNumber": 641, "coords": "[-34,-57]", "zone": null, "sourceGuideIndex": 0, "text": "Entrez dans la Tour des ordres.\n\nTraversez la première map.\n\nAllez 1 map à gauche.\n\nParlez à Ebru of El.\n\nVérifiez que vous avez 1 Rossignol (achat ou craft).\n\nEnsuite allez en [7,20]\n\nZaap du Rivage sufokien\n\n3 maps à gauche\n\n2 maps en haut", "checklist": ["1 Rossignol (achat ou craft)"] },
-    { "order": 38, "ganymedeStepNumber": 642, "coords": "[7,20]", "zone": null, "sourceGuideIndex": 0, "text": "Entrez dans la maison.\n\nParlez au Wabbit Garou Errant pour lancer un combat seul.\n\nUne fois fini, parlez à Ale One pour Demander d'où il sort.\n\nEnsuite allez en [6,13]\n\nZaap du Coin des Bouftous\n\n1 map à droite\n\n6 maps en bas", "checklist": [] },
-    { "order": 39, "ganymedeStepNumber": 643, "coords": "[6,13]", "zone": null, "sourceGuideIndex": 0, "text": "Entrez dans la faille.\n\nPrenez le portail.\n\nUne fois dans la Dimension Obscure, combattez un Panterreur pour obtenir un Panterreur en personnage suiveur.\n\nEnsuite allez en [7,20]\n\nZaap du Rivage sufokien\n\n3 maps à gauche\n\n2 maps en haut", "checklist": [] },
-    { "order": 40, "ganymedeStepNumber": 644, "coords": "[7,20]", "zone": null, "sourceGuideIndex": 0, "text": "Entrez dans la maison.\n\nParlez à Ale One.\n\nCliquez sur les toilettes.\n\nUne fois téléporté, cliquez sur le coffre.\n\nEnsuite allez en [-32,-57]\n\nZaap de Bonta\n\nZaapi vers la Milice", "checklist": [] },
-    { "order": 41, "ganymedeStepNumber": 645, "coords": "[-32,-57]", "zone": null, "sourceGuideIndex": 0, "text": "Parlez à Amayiro.\n\nEnsuite allez en [-36,-60]\n\nZaapi vers l'Hôtel de vente des cosmétiques\n\n1 map à gauche", "checklist": [] },
-    { "order": 42, "ganymedeStepNumber": 646, "coords": "[-36,-60]", "zone": null, "sourceGuideIndex": 0, "text": "Entrez dans la Palais de Bonta.\n\nTraversez la première salle.\n\nParlez au Roi Beldarion.\n\nEnsuite allez en [-53,-40]\n\nZaap du Port de Madrestam\n\n1 map en bas\n\n5 maps à droite\n\nBâteau\n\n2 maps à gauche", "checklist": [] },
-    { "order": 43, "ganymedeStepNumber": 647, "coords": "[-53,-40]", "zone": null, "sourceGuideIndex": 0, "text": "Entrez dans la Taverne de Sakaï.\n\nParlez à Ereziah Melkewel.\n\nEnsuite allez en [-52,-45]\n\nRessortez\n\n4 maps en haut\n\n1 map à droite\n\n1 map en haut", "checklist": [] },
-    { "order": 44, "ganymedeStepNumber": 648, "coords": "[-52,-45]", "zone": null, "sourceGuideIndex": 0, "text": "Effectuez le donjon Donjon de la mine de Sakaï.\n\nAttention ne sortez pas à la fin.\n\nParlez à Gobiling pour Lui demander de traduire les propos de Grolloum.\n\nEnsuite allez en [-36,-60]\n\nZaap de Bonta\n\nZaapi vers l'Hôtel de vente des cosmétiques\n\n1 map à gauche", "checklist": [] },
-    { "order": 45, "ganymedeStepNumber": 649, "coords": "[-36,-60]", "zone": null, "sourceGuideIndex": 0, "text": "Entrez dans le Palais de Bonta.\n\nTraversez la première salle.\n\nParlez au Roi Beldarion.\n\nPuis parlez à Ereziah Melkewel.\n\nEnsuite allez en [-32,-57]\n\nRessortez\n\n1 map à droite\n\nZaapi vers la Milice", "checklist": [] },
-    { "order": 46, "ganymedeStepNumber": 650, "coords": "[-32,-57]", "zone": null, "sourceGuideIndex": 0, "text": "Parlez à Amayiro pour finir la quête Ça fait froid dans le dos.\n\nReparlez lui pour lancer la quête Cambriolage à durée déterminée.\n\nEnsuite allez en [-36,-60]\n\nZaapi vers l'Hôtel de vente des cosmétiques\n\n1 map à gauche", "checklist": [] },
-    { "order": 47, "ganymedeStepNumber": 651, "coords": "[-36,-60]", "zone": null, "sourceGuideIndex": 0, "text": "Entrez dans le Palais de Bonta.\n\nTraversez la première salle.\n\nParlez à Jed Reivrepel.\n\nEnsuite allez en [-32,-57]\n\nRessortez\n\n1 map à droite\n\nZaapi vers la Milice", "checklist": [] },
-    { "order": 48, "ganymedeStepNumber": 652, "coords": "[-32,-57]", "zone": null, "sourceGuideIndex": 0, "text": "Montez les escaliers.\n\nPrenez la porte à droite.\n\nParlez à Ture Inge.\n\nEnsuite allez en [-29,-59]\n\nZaapi vers l'Hôtel de vente des créatures\n\n1 map à droite", "checklist": [] },
-    { "order": 49, "ganymedeStepNumber": 653, "coords": "[-29,-59]", "zone": null, "sourceGuideIndex": 0, "text": "Entrez dans la Taverne de la Bagrutte.\n\nParlez à Bagrutta Ventrepierre pour Demander deux bières fraîches.\n\nEnsuite allez en [-32,-57]\n\nZaap de Bonta\n\nZaapi vers la Milice", "checklist": [] },
-    { "order": 50, "ganymedeStepNumber": 654, "coords": "[-32,-57]", "zone": null, "sourceGuideIndex": 0, "text": "Montez les escaliers.\n\nPrenez la porte à droite.\n\nParlez à Ture Inge.\n\nEnsuite allez en [-29,-59]\n\nZaapi vers l'Hôtel de vente des créatures\n\n1 map à droite", "checklist": [] },
-    { "order": 51, "ganymedeStepNumber": 655, "coords": "[-29,-59]", "zone": null, "sourceGuideIndex": 0, "text": "Entrez dans la Taverne de la Bagrutte.\n\nParlez à Suria Bonoli.\n\nEnsuite allez en [-32,-57]\n\nZaap de Bonta\n\nZaapi vers la Milice", "checklist": [] },
-    { "order": 52, "ganymedeStepNumber": 656, "coords": "[-32,-57]", "zone": null, "sourceGuideIndex": 0, "text": "Parlez à Amayiro.\n\nEnsuite allez en [-35,-55]\n\nRessortez\n\n2 maps en bas\n\n3 maps à gauche", "checklist": [] },
-    { "order": 53, "ganymedeStepNumber": 657, "coords": "[-35,-55]", "zone": null, "sourceGuideIndex": 0, "text": "Entrez dans la Taverne de la Tabasse.\n\nParlez à Henri Lovenrut.\n\nEnsuite allez en [-36,-60]\n\nRessortez\n\n1 maps à droite\n\n1 map en bas\n\nZaapi vers l'Hôtel de vente des cosmétiques\n\n1 map à gauche", "checklist": [] },
-    { "order": 54, "ganymedeStepNumber": 658, "coords": "[-36,-60]", "zone": null, "sourceGuideIndex": 0, "text": "Entrez dans le Palais de Bonta.\n\nParlez à Vileudje Pipole.\n\nEnsuite allez en [-35,-55]\n\nRessortez\n\n1 map à droite\n\nZaapi vers l'Atelier des pêcheurs\n\n1 map en haut\n\n1 map à gauche", "checklist": [] },
-    { "order": 55, "ganymedeStepNumber": 659, "coords": "[-35,-55]", "zone": null, "sourceGuideIndex": 0, "text": "Entrez dans la Taverne de la Tabasse.\n\nParlez à Garret Abass.\n\nEnsuite allez en [-32,-56]\n\nZaap de Bonta\n\n1 map à gauche", "checklist": [] },
-    { "order": 56, "ganymedeStepNumber": 660, "coords": "[-32,-56]", "zone": null, "sourceGuideIndex": 0, "text": "Entrez dans l'Hôtel des métiers.\n\nParlez à Tristan Ploa.\n\nEnsuite allez en [-35,-55]\n\nRessortez\n\n1 map à droite\n\nZaapi vers l'Atelier des pêcheurs\n\n1 map en haut\n\n1 map à gauche", "checklist": [] },
-    { "order": 57, "ganymedeStepNumber": 661, "coords": "[-35,-55]", "zone": null, "sourceGuideIndex": 0, "text": "Entrez dans la Taverne de la Tabasse.\n\nParlez à Henri Lovenrut.\n\nEnsuite allez en [-32,-57]\n\nZaap de Bonta\n\nZaapi vers la Milice", "checklist": [] },
-    { "order": 58, "ganymedeStepNumber": 662, "coords": "[-32,-57]", "zone": null, "sourceGuideIndex": 0, "text": "Parlez à Amayiro.\n\nEnsuite allez en [-35,-56]\n\nRessortez\n\n1 map en bas\n\n3 maps à gauche", "checklist": [] },
-    { "order": 59, "ganymedeStepNumber": 663, "coords": "[-35,-56]", "zone": null, "sourceGuideIndex": 0, "text": "Entrez dans la taverne du Feubuk.\n\nParlez à Nek Feubuk.\n\nEnsuite allez en [-30,-56]\n\nZaap de Bonta\n\n1 map à droite", "checklist": [] },
-    { "order": 60, "ganymedeStepNumber": 664, "coords": "[-30,-56]", "zone": null, "sourceGuideIndex": 0, "text": "Parlez à Vileudje Pipole.\n\nEnsuite allez en [-32,-57]\n\nZaapi vers la Milice", "checklist": [] },
-    { "order": 61, "ganymedeStepNumber": 665, "coords": "[-32,-57]", "zone": null, "sourceGuideIndex": 0, "text": "Parlez à Amayiro.\n\nMontez les escaliers.\n\nPrenez la porte de droite.\n\nParlez à Ture Inge.\n\nEnsuite allez en [-34,-55]\n\nZaapi vers l'Atelier des pêcheurs\n\n1 map en haut", "checklist": [] },
-    { "order": 62, "ganymedeStepNumber": 666, "coords": "[-34,-55]", "zone": null, "sourceGuideIndex": 0, "text": "Entrez dans la maison tout en haut.\n\nDescendez à la cave.\n\nParlez à Reuth Rezed.\n\nParlez à Rei Roset.\n\nAstuce :\n\n- Si Rei Roset n'est pas présent, allez au Palais de Bonta et vous le trouverez dans même pièce que Danathor.\n\nEnsuite allez en [-31,-51]\n\nRessortez\n\n1 map en bas\n\nZaapi vers l'Atelier des paysans\n\n1 map en bas", "checklist": [] },
-    { "order": 63, "ganymedeStepNumber": 667, "coords": "[-31,-51]", "zone": null, "sourceGuideIndex": 0, "text": "Parlez au Bontarien Suspicieux.\n\nEnsuite allez en [-32,-57]\n\n1 map en haut\n\nZaapi vers la Milice", "checklist": [] },
-    { "order": 64, "ganymedeStepNumber": 668, "coords": "[-32,-57]", "zone": null, "sourceGuideIndex": 0, "text": "Parlez à Amayiro pour finir la quête Cambriolage à durée déterminée.\n\nReparlez lui pour lancer la quête C'est toujours dur le matin.\n\nEnsuite allez en [-32,-58]\n\nRessortez\n\n1 map en haut", "checklist": [] },
-    { "order": 65, "ganymedeStepNumber": 669, "coords": "[-32,-58]", "zone": null, "sourceGuideIndex": 0, "text": "Prenez l'Entrée des égouts.\n\nVisitez l'une des 2 maps suivantes pour trouver le PNJ Profaigri :\n\n[-31,-55]\n\n[-32,-54]\n\nParlez à Profaigri.\n\nEnsuite passez par les 3 positions suivantes :\n\n[-33,-56]\n\n[-33,-57]\n\n[-33,-58]\n\nParlez à Profaigri pour lancer un combat faisable à plusieurs.\n\nUne fois fini, vous obtenez Skav en personnage suiveur.\n\nEnsuite allez en [-32,-57]\n\nZaap de Bonta\n\nZaapi vers la Milice", "checklist": [] },
-    { "order": 66, "ganymedeStepNumber": 670, "coords": "[-32,-57]", "zone": null, "sourceGuideIndex": 0, "text": "Descendez les escaliers.\n\nLe personnage ne vous suit plus.\n\nRemontez 2 fois les escaliers.\n\nPrenez la porte à droite.\n\nParlez à Ture Inge.\n\nEnsuite allez en [-0,-19]\n\nZaap de la Cité d'Astrub\n\n5 maps à gauche\n\n1 map en haut", "checklist": [] },
-    { "order": 67, "ganymedeStepNumber": 671, "coords": "[0,-19]", "zone": null, "sourceGuideIndex": 0, "text": "Parlez à Erty Trapchet et Montrer la plante en pot.\n\nEnsuite allez en [-32,-57]\n\nZaap de Bonta\n\nZaapi vers la Milice", "checklist": [] },
-    { "order": 68, "ganymedeStepNumber": 672, "coords": "[-32,-57]", "zone": null, "sourceGuideIndex": 0, "text": "Montez les escaliers.\n\nPrenez la porte à droite.\n\nParlez à Ture Inge.\n\nPuis parlez à Kaleb Ouze.\n\nSortez de la pièce.\n\nDescendez les escaliers.\n\nEnsuite allez en [-31,-51]\n\nZaapi vers l'Atelier des paysans\n\n1 map en bas", "checklist": [] },
-    { "order": 69, "ganymedeStepNumber": 673, "coords": "[-31,-51]", "zone": null, "sourceGuideIndex": 0, "text": "Parlez à Alex Créman pour Prendre Alex Créman en filature tandis qu'il se dirige hors de la cité.\n\nUne fois téléporté, cliquez sur le rocher.\n\nPuis cliquez sur la porte.\n\nEnfin cliquez sur le sac de graine.\n\nEnsuite allez en [8,-4]\n\nZaap du Port de Madrestam\n\n1 map à droite", "checklist": [] },
-    { "order": 70, "ganymedeStepNumber": 674, "coords": "[8,-4]", "zone": null, "sourceGuideIndex": 0, "text": "Parlez à Verumacha.\n\nEnsuite allez en [8,-2]\n\n2 maps en bas", "checklist": [] },
-    { "order": 71, "ganymedeStepNumber": 675, "coords": "[8,-2]", "zone": null, "sourceGuideIndex": 0, "text": "Parlez à Heûl Leise.\n\nPuis parlez à Oumou Skaille.\n\nEnsuite allez en [11,2]\n\n1 map en bas\n\n3 maps à droite\n\n3 maps en bas", "checklist": [] },
-    { "order": 72, "ganymedeStepNumber": 676, "coords": "[11,2]", "zone": null, "sourceGuideIndex": 0, "text": "Parlez à Oumou Skaille.\n\nUne fois sur l'Île de Moon, reparlez lui.\n\nEnsuite allez en [29,8]\n\n3 maps en bas\n\n1 map à gauche", "checklist": [] },
-    { "order": 73, "ganymedeStepNumber": 677, "coords": "[29,8]", "zone": null, "sourceGuideIndex": 0, "text": "Cliquez sur la pastèque.\n\nParlez à Huguette Rhon.\n\nCliquez sur le totem vert à gauche.\n\nPrenez le passage secret.\n\nParlez à Adagra Fiste.\n\nPuis parlez à Oumou Skaille pour lancer un combat faisable à plusieurs.\n\nAstuce:\n\n- Il est conseillé de le faire à plusieurs.\n\nUne fois fini, parlez à Adagra Fiste.\n\nParlez à Oumou Skaille.\n\nEnsuite allez en [-32,-57]\n\nZaap de Bonta\n\nZaapi vers la Milice", "checklist": [] },
-    { "order": 74, "ganymedeStepNumber": 678, "coords": "[-32,-57]", "zone": null, "sourceGuideIndex": 0, "text": "Parlez à Amayiro pour finir la quête C'est toujours dur le matin.\n\nReparlez lui pour lancer la quête Je panse donc j'essuie.\n\nVérifiez que vous avez les ressource suivantes :\n\n5 Œil de Verminocule\n\n5 Antenne de Bacterrib\n\n3 Perce-Neige\n\n3 Écume de mer\n\n1 Sel de Baleine\n\nEnsuite allez en [-84,-60]\n\nZaap de La Bourgade\n\nZaapi vers l'Atelier des forgemages\n\n1 map à gauche\n\n1 map en bas\n\nBateau vers le Roc des Salbatroces\n\n1 map à gauche\n\n2 maps en haut", "checklist": ["5 Œil de Verminocule", "5 Antenne de Bacterrib", "3 Perce-Neige", "3 Écume de mer", "1 Sel de Baleine"] },
-    { "order": 75, "ganymedeStepNumber": 679, "coords": "[-84,-60]", "zone": null, "sourceGuideIndex": 0, "text": "Parlez à Ninae Charpe pour Expliquer le début d'épidémie...\n\nReparlez lui pour Donner les prélèvements de Krobes.\n\nEnsuite allez en [1,31]\n\nZaap de la Plaine des Scarafeuilles\n\n2 maps à droite\n\n7 maps en bas", "checklist": [] },
-    { "order": 76, "ganymedeStepNumber": 680, "coords": "[1,31]", "zone": null, "sourceGuideIndex": 0, "text": "Parlez à Ben Zin pour lui donner les 3 Perce-Neige.\n\nEnsuite allez en [7,25]\n\nZaap de Sufokia\n\nZaapi vers le Quai de la bricole\n\n1 map à gauche", "checklist": [] },
-    { "order": 77, "ganymedeStepNumber": 681, "coords": "[7,25]", "zone": null, "sourceGuideIndex": 0, "text": "Entrez dans l'Atelier des bricoleurs.\n\nParlez à Roukerol de Nerouz pour donner les 3 Écume de mer.\n\nEnsuite allez en [-84,-60]\n\nZaap de La Bourgade\n\nZaapi vers l'Atelier des forgemages\n\n1 map à gauche\n\nBateau vers le Roc des Salbatroces\n\n1 map à gauche\n\n2 maps en haut", "checklist": [] },
-    { "order": 78, "ganymedeStepNumber": 682, "coords": "[-84,-60]", "zone": null, "sourceGuideIndex": 0, "text": "Parlez à Ninae Charpe et Donner la solution et l'oscillateur.\n\nEnsuite allez en [-82,-59]\n\n1 map en bas\n\n2 maps à droite", "checklist": [] },
-    { "order": 79, "ganymedeStepNumber": 683, "coords": "[-82,-59]", "zone": null, "sourceGuideIndex": 0, "text": "Parlez au krobes altérés pour lancer un combat faisable à plusieurs.\n\nAstuces:\n\n- Il est conseillé de faire le combat à plusieurs.\n\n- La Malamibe intercepte les dégâts.\n\n- Elle doit être tuer avant son 3eme tour de jeu.\n\n- Pour tuer les monstres, il faut faire ou pas faire 5 fois une action.\n\n- La Bacterrib ne doit pas avoir d'ennemis à 5 po ou moins.\n\n- Le Pataugerme doit être frapper dans les 4 éléments chaque tour.\n\n- La Virustine ne doit pas être déplacé et ne pas subir de retrait PM.\n\nEnsuite allez en [-84,-60]\n\n2 maps à gauche\n\n1 map en haut", "checklist": [] },
-    { "order": 80, "ganymedeStepNumber": 684, "coords": "[-84,-60]", "zone": null, "sourceGuideIndex": 0, "text": "Parlez à Ninae Charpe pour Donner les cellules souches.\n\nReparlez lui pour lui donner le Sel de Baleine.\n\nEnsuite allez en [-32,-57]\n\nZaap de Bonta\n\nZaapi vers la Milice", "checklist": [] },
-    { "order": 81, "ganymedeStepNumber": 685, "coords": "[-32,-57]", "zone": null, "sourceGuideIndex": 0, "text": "Parlez à Amayiro pour finir la quête Je panse donc j'essuie.\n\nReparlez lui pour lancer la quête L'aube des morts-vivants.\n\nEnsuite allez en [-21,-58]\n\nZaapi vers l'Atelier des bûcherons\n\nPéniche vers le cimetière\n\n3 maps à droite\n\n1 map en haut", "checklist": [] }
+    {
+      "order": 1,
+      "ganymedeStepNumber": 605,
+      "coords": "[-25,-36]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la Malle aux Trésors.\n\nTraversez la première salle.\n\nParlez à Tatine pour Discuter de l'entrée scellée...\n\nPuis parlez à Vigotte pour Demander le mode d'emploi...\n\nUtilisez la Table de planification pour lancer la chasse Trésor d'Araknas.\n\nAstuces :\n\n- Prévoyez un maximum d'aide.\n\n- Relancer la chasse au même endroit en cas d'échec.\n\n- Le but est de tuer toutes les araknes en moins de 8 tours.\n\n- En tuant une arakne, celle-ci se divise en 2 plus petites.\n\n- 19 000 > 9 500 > 4 750 > 2 375 HP.\n\nEnsuite allez en [-10,22]\n\nZaap du Cimetière primitif\n\n2 maps en bas\n\n3 maps à droite\n\nDescendez 2 fois les escaliers\n\n1 map à gauche",
+      "checklist": []
+    },
+    {
+      "order": 2,
+      "ganymedeStepNumber": 606,
+      "coords": "[-10,22]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Double cliquez sur le Coffre d'Araknas dans vos consommables.\n\nDouble cliquez sur le Mode d'emploi des Pierres Sacrées d'Araknas dans vos objets de quête.\n\nCliquez sur le levier.\n\nEntrez dans le temple.\n\nParlez au Briscard Brâkmarien.\n\nAstuces :\n\n- Prévoyez un maximum d'aide pour le mini donjon à suivre.\n\n- Fabriquez la Clef du Temple Maudit pour les personnages n'ayant pas la quête.\n\nParlez à la Disciple d'Araknas.\n\nEffectuez les 2 premières salles.",
+      "checklist": []
+    },
+    {
+      "order": 3,
+      "ganymedeStepNumber": 607,
+      "coords": "[-10,22]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Astuces :\n\n- Qu'Tan est invulnérable.\n\n- Les mobs partagent les dégâts donc tapez en zone ou poison.\n\n- Seul le premier mob tué est réinvoqué par Qu'Tan.\n\n- Tapez Qu'Tan à moins de 3PO retire 200 puissance.\n\n- Passez sur la glyphe noir OS.\n\n- Il y a plusieurs façon de délocke selon le diablotin invoqué.\n\n1/Délocke le boss :\n\n- Le Diablotin Tamarre lance un buff sur un joueur qui devra allez au CAC de Qu'Tan.\n\n- Qu'Tan doit commencer et terminer son tour au CAC du personnage.\n\n2/Délocke le boss :\n\n- Le Diablotin Tain doit mourir au CAC de Qu'Tan.\n\n3/Délocke le boss :\n\n- Déplacez le Diablotin Beurlaik sur un allié sans le DO POU pour avoir l'état \"sync\".\n\n- L'allié avec l'état \"sync\" doit se mettre au CAC de Qu'Tan et recevoir des dommages d'armes.\n\n- Le Diablotin Beurlaik meurt au bout de 3 tours.\n\n- A sa mort, il OS tous les personnages à 3 PO, cet effet fonctionne aussi si vous le tuez.\n\nUne fois fini, parlez à Qu'Tan.\n\nEnsuite allez en [-32,-57].\n\nZaap de Bonta\n\nZaapi vers la Milice",
+      "checklist": []
+    },
+    {
+      "order": 4,
+      "ganymedeStepNumber": 608,
+      "coords": "[-32,-57]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Amayiro pour finir la quête L'ascension de Qu'Tan.\n\nReparlez lui pour lancer la quête Il ne faut pas se fier aux apparences.\n\nEnsuite allez en [-79,-42]\n\nZaap de La Bourgade\n\n1 map en haut\n\n1 map à gauche",
+      "checklist": []
+    },
+    {
+      "order": 5,
+      "ganymedeStepNumber": 609,
+      "coords": "[-79,-42]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la Bibliothèque à gauche.\n\nMontez les escaliers.\n\nParlez à Hyppolite Tairmy.\n\nEnsuite allez en [-34,-58]\n\nZaap de Bonta\n\nZaapi vers l'Hôtel de vente des cosmétiques\n\n2 maps en bas\n\n1 map à droite",
+      "checklist": []
+    },
+    {
+      "order": 6,
+      "ganymedeStepNumber": 610,
+      "coords": "[-34,-58]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la Tour des ordres.\n\nMontez les escaliers.\n\nAllez 1 map à gauche.\n\nRemontez les escaliers.\n\nAllez 1 map à droite.\n\nParlez à Elviana Tirips.\n\nEnsuite allez en [7,-19]\n\nZaap de la Cité d'Astrub\n\n2 maps à droite\n\n1 map en haut",
+      "checklist": []
+    },
+    {
+      "order": 7,
+      "ganymedeStepNumber": 611,
+      "coords": "[7,-19]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la Bibliothèque.\n\nMontez 2 fois les escaliers.\n\nParlez à Oz Dralett.\n\nDescendez 2 fois les escaliers.\n\nParlez à Prim pour Montrer le livre sur la Forêt Pétrifiée en prenant garde de ne pas se tromper de livre.\n\nEnsuite allez en [1,-2]\n\nZaap du Village d'Amakna\n\n3 maps à droite\n\n2 maps en haut",
+      "checklist": []
+    },
+    {
+      "order": 8,
+      "ganymedeStepNumber": 612,
+      "coords": "[1,-2]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la maison.\n\nPrenez la porte à droite.\n\nParlez à Henri Tohis.\n\nEnsuite allez en [-32,-57]\n\nZaap de Bonta\n\nZaapi vers la Milice",
+      "checklist": []
+    },
+    {
+      "order": 9,
+      "ganymedeStepNumber": 613,
+      "coords": "[-32,-57]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Amayiro.\n\nEnsuite allez en [2,-1]\n\nZaap du Village d'Amakna\n\n4 maps à droite\n\n1 map en haut",
+      "checklist": []
+    },
+    {
+      "order": 10,
+      "ganymedeStepNumber": 614,
+      "coords": "[2,-1]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la Taverne d'Amakna par le centre.\n\nPrenez la porte à droite.\n\nParlez à Lars Tord.\n\nPrenez 2 fois la porte à gauche.\n\nParlez à Linda Malibou pour Annoncer le remboursement de l'ardoise de Lars Tord.\n\nEnsuite allez en [4,12]\n\nZaap du Bord de la forêt maléfique\n\n5 maps à droite\n\n1 map en haut",
+      "checklist": []
+    },
+    {
+      "order": 11,
+      "ganymedeStepNumber": 615,
+      "coords": "[4,12]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la maison.\n\nParlez à Karine.\n\nEnsuite allez en [1,18]\n\n3 maps à gauche\n\n6 maps en bas",
+      "checklist": []
+    },
+    {
+      "order": 12,
+      "ganymedeStepNumber": 616,
+      "coords": "[1,18]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Musa.\n\nEnsuite allez en [2,-1]\n\nZaap du Village d'Amakna\n\n4 maps à droite\n\n1 map en haut",
+      "checklist": []
+    },
+    {
+      "order": 13,
+      "ganymedeStepNumber": 617,
+      "coords": "[2,-1]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la Taverne d'Amakna par le centre.\n\nPrenez la porte à gauche.\n\nParlez à Linda Malibou pour Expliquer vouloir rencontrer Tati, le Collectionneur.\n\nReparlez lui pour acheter une Bière d'Amakna.\n\nEnsuite allez en [-25,-36]\n\nZaap des Champs de Cania\n\n2 maps à droite",
+      "checklist": []
+    },
+    {
+      "order": 14,
+      "ganymedeStepNumber": 618,
+      "coords": "[-25,-36]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la Malle aux Trésors.\n\nTraversez la première salle.\n\nParlez à Tatine.\n\nPuis parlez à Vigotte.\n\nEnsuite allez en [-1,2]\n\nZaap du Village d'Amakna\n\n1 map à droite\n\n2 maps en bas",
+      "checklist": []
+    },
+    {
+      "order": 15,
+      "ganymedeStepNumber": 619,
+      "coords": "[-1,2]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans l'Atelier des forgerons à gauche.\n\nParlez à Hanniboul Smisse pour Discuter de l'accord avec la Malle aux Trésors.\n\nEnsuite allez en [-32,-57]\n\nZaap de Bonta\n\nZaapi vers la Milice",
+      "checklist": []
+    },
+    {
+      "order": 16,
+      "ganymedeStepNumber": 620,
+      "coords": "[-32,-57]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Amayiro pour finir la quête Il ne faut pas se fier aux apparences.\n\nReparlez lui pour lancer la quête On se calme.\n\nEnsuite allez en [4,-6]\n\nZaap du Château d'Amakna\n\n1 map à droite\n\n1 map en haut",
+      "checklist": []
+    },
+    {
+      "order": 17,
+      "ganymedeStepNumber": 621,
+      "coords": "[4,-6]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans le Château.\n\nTraversez la première salle.\n\nParlez à Emmie Nansgriz pour Donner la lettre du Grand Conseil.\n\nEnsuite allez en [-2,4]\n\nZaap du Village d'Amakna\n\n4 maps en bas",
+      "checklist": []
+    },
+    {
+      "order": 18,
+      "ganymedeStepNumber": 622,
+      "coords": "[-2,4]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à l'Officier Bontarien.\n\nEnsuite allez en [9,4].\n\nZaap du Coin des Bouftous\n\n4 maps à droite\n\n3 maps en haut",
+      "checklist": []
+    },
+    {
+      "order": 19,
+      "ganymedeStepNumber": 623,
+      "coords": "[9,4]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à l'Officier Bontarien.\n\nEnsuite allez en [6,16]\n\nZaap du Bord de la forêt maléfique\n\n7 maps à droite\n\n3 maps en bas",
+      "checklist": []
+    },
+    {
+      "order": 20,
+      "ganymedeStepNumber": 624,
+      "coords": "[6,16]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à l'Officier Bontarienne.\n\nEnsuite allez en [-2,-1]\n\nZaap du Village d'Amakna\n\n1 map en haut",
+      "checklist": []
+    },
+    {
+      "order": 21,
+      "ganymedeStepNumber": 625,
+      "coords": "[-2,-1]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la maison.\n\nParlez à Bol Pokuz.\n\nVérifiez que vous avez les ressources suivantes :\n\n7 Millet\n\n5 Aubergine\n\n5 Mesure de Poivre\n\n1 Viande Gâtée\n\n1 Eau Potable\n\n1 Bière d'Amakna\n\n5 Épices\n\nFabriquez une Soupe d'Aubergine Amaknéenne avec le métier chasseur 188.\n\nEnsuite allez en [1,0]\n\nZaap du Village d'Amakna\n\n3 maps à droite",
+      "checklist": [
+        "7 Millet",
+        "5 Aubergine",
+        "5 Mesure de Poivre",
+        "1 Viande Gâtée",
+        "1 Eau Potable",
+        "1 Bière d'Amakna",
+        "5 Épices"
+      ]
+    },
+    {
+      "order": 22,
+      "ganymedeStepNumber": 626,
+      "coords": "[1,0]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez au Sergent Gracia pour lui Donner la soupe.\n\nEnsuite allez en [4,-6]\n\nZaap du Château d'Amakna\n\n1 map à droite\n\n1 map en haut",
+      "checklist": []
+    },
+    {
+      "order": 23,
+      "ganymedeStepNumber": 627,
+      "coords": "[4,-6]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans le Château.\n\nTraversez la première salle.\n\nParlez à Emmie Nansgriz pour S'enquérir d'autres moyens de se réconcilier.\n\nDouble cliquez sur le livre L'Invasion d'Uk'Not'Allag'.\n\nAstuces :\n\n- Le livre s'obtient en récompense de la quête L'histoire en mouvement dans la Cité d'Astrub.\n\n- Il peut être acheté en HDV.\n\nEnsuite allez en [4,-19]\n\nZaap de la Cité d'Astrub\n\n1 map en haut\n\n1 map à gauche",
+      "checklist": []
+    },
+    {
+      "order": 24,
+      "ganymedeStepNumber": 628,
+      "coords": "[4,-19]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la Tour du Conseil.\n\nParlez à la Conseillère Archie.\n\nAstuce :\n\n- Le succès \"Un citoyen modèle\" est nécessaire pour lui parler.\n\nMontez les escaliers.\n\nPuis montez les escaliers de droite.\n\nParlez à Fallanster pour Parler des entraves d'Uk'Not'Allag.\n\nEnsuite allez en [-32,-57]\n\nZaap de Bonta\n\nZaapi vers la Milice",
+      "checklist": []
+    },
+    {
+      "order": 25,
+      "ganymedeStepNumber": 629,
+      "coords": "[-32,-57]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Amayiro pour finir la quête On se calme.\n\nReparlez lui pour lancer la quête Tout est bien qui finit mal.\n\nEnsuite allez en [-34,-58]\n\nZaapi vers l'Hôtel de vente des cosmétiques\n\n2 maps en bas\n\n1 map à droite",
+      "checklist": []
+    },
+    {
+      "order": 26,
+      "ganymedeStepNumber": 630,
+      "coords": "[-34,-58]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Larry Poller.\n\nVérifiez que vous avez les ressources suivantes :\n\n1 Venin d'Éperfide\n\n1 Pince de Lucrane\n\nEnsuite allez en Srambad en [8,3]",
+      "checklist": [
+        "1 Venin d'Éperfide",
+        "1 Pince de Lucrane"
+      ]
+    },
+    {
+      "order": 27,
+      "ganymedeStepNumber": 631,
+      "coords": "[8,3]",
+      "zone": "SRAMBAD",
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Madame Loseil pour Demander où trouver un mysténergiomètre.\n\nEnsuite allez en [-34,-58]\n\nZaap de Bonta\n\nZaapi vers l'Hôtel de vente des cosmétiques\n\n2 maps en bas\n\n1 map à droite",
+      "checklist": []
+    },
+    {
+      "order": 28,
+      "ganymedeStepNumber": 632,
+      "coords": "[-34,-58]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Larry Poller.\n\nVérifiez que vous avez les ressources suivantes :\n\n1 Oreille de Blérice\n\n1 Saphir\n\nEnsuite allez en [7,25]\n\nZaap de Sufokia\n\nZaap vers le Quai de la bricole\n\n1 map à gauche",
+      "checklist": [
+        "1 Oreille de Blérice",
+        "1 Saphir"
+      ]
+    },
+    {
+      "order": 29,
+      "ganymedeStepNumber": 633,
+      "coords": "[7,25]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans l'Atelier des bricoleurs.\n\nParlez à Roukerol de Nerouz pour Montrer le mysténergiomètre.\n\nReparlez lui pour Donner les ressources.\n\nEnsuite allez en [-16,17]\n\nZaap du Cimetière primitif\n\n1 map à gauche\n\nEntrez dans la grotte\n\nSortez par la gauche\n\n2 maps à gauche\n\n2 maps en haut",
+      "checklist": []
+    },
+    {
+      "order": 30,
+      "ganymedeStepNumber": 634,
+      "coords": "[-16,17]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la Tour de Gisgoul.\n\nDescendez dans la cave en haut.\n\nCliquez sur la statue de squelette.\n\nParlez au Craqueleur Renforcé pour lancer un combat faisable à plusieurs.\n\nAstuces :\n\n- Il est conseillé de le faire à plusieurs.\n\n- Le Craqueleur Renforcé à 75% résistance.\n\n- L'Ouginak Évolué met l'état Markalakulote sur un joueur.\n\n- Ce joueur doit finir au CAC du Craqueleur Renforcé pour lui retirer 50% résistance.\n\n- Le retrait PM et PA boost le Craqueleur Renforcé.\n\nUne fois fini, parlez au Craqueleur Renforcé.\n\nEnsuite allez en [-32,-57].\n\nZaap de Bonta\n\nZaapi vers la Milice",
+      "checklist": []
+    },
+    {
+      "order": 31,
+      "ganymedeStepNumber": 635,
+      "coords": "[-32,-57]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Amayiro pour finir la quête Tout est bien qui finit mal.\n\nReparlez lui pour lancer la quête Ça fait froid dans le dos.\n\nEnsuite allez en [-5,-13]\n\nZaap de la Montagne des Craqueleurs\n\n1 map en haut\n\n1 map à gauche\n\n4 maps en haut\n\n1 map à droite",
+      "checklist": []
+    },
+    {
+      "order": 32,
+      "ganymedeStepNumber": 636,
+      "coords": "[-5,-13]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la maison.\n\nParlez à Hel Munster pour Poser des questions sur les objets récupérés dans la tour de Gisgoul.\n\nEnsuite allez en [38,-20]\n\nZaap du Village d'Amakna\n\n2 maps en haut\n\n2 maps à gauche\n\nPlate-forme Huppermage\n\n1 map en haut",
+      "checklist": []
+    },
+    {
+      "order": 33,
+      "ganymedeStepNumber": 637,
+      "coords": "[38,-20]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la maison.\n\nParlez à Maha Shoja.\n\nEnsuite allez en [-36,-10]\n\nZaap du Village des Dopeuls\n\n1 map à gauche\n\n2 maps en haut\n\n1 map à gauche",
+      "checklist": []
+    },
+    {
+      "order": 34,
+      "ganymedeStepNumber": 638,
+      "coords": "[-36,-10]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Nikos Monote pour Demander un aller pour l'îlot Estitch.\n\nAstuce :\n\n- Demander un passe pour l'îlot Estitch pour acheter un Passe pour l'îlot Estitch.\n\nUne fois sur l'îlot Estitch, allez en [-47,-69]\n\n2 maps à gauche\n\n1 map en bas",
+      "checklist": []
+    },
+    {
+      "order": 35,
+      "ganymedeStepNumber": 639,
+      "coords": "[-47,-69]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Cliquez sur le trèfle.\n\nTraversez la grille.\n\nParlez à Rob Mirbelec.\n\nEnsuite allez en [-32,-57]\n\nZaap de Bonta\n\nZaapi vers la Milice",
+      "checklist": []
+    },
+    {
+      "order": 36,
+      "ganymedeStepNumber": 640,
+      "coords": "[-32,-57]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Amayiro.\n\nEnsuite allez en [-34,-57]\n\nRessortez\n\n2 maps à gauche",
+      "checklist": []
+    },
+    {
+      "order": 37,
+      "ganymedeStepNumber": 641,
+      "coords": "[-34,-57]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la Tour des ordres.\n\nTraversez la première map.\n\nAllez 1 map à gauche.\n\nParlez à Ebru of El.\n\nVérifiez que vous avez 1 Rossignol (achat ou craft).\n\nEnsuite allez en [7,20]\n\nZaap du Rivage sufokien\n\n3 maps à gauche\n\n2 maps en haut",
+      "checklist": [
+        "1 Rossignol (achat ou craft)"
+      ]
+    },
+    {
+      "order": 38,
+      "ganymedeStepNumber": 642,
+      "coords": "[7,20]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la maison.\n\nParlez au Wabbit Garou Errant pour lancer un combat seul.\n\nUne fois fini, parlez à Ale One pour Demander d'où il sort.\n\nEnsuite allez en [6,13]\n\nZaap du Coin des Bouftous\n\n1 map à droite\n\n6 maps en bas",
+      "checklist": []
+    },
+    {
+      "order": 39,
+      "ganymedeStepNumber": 643,
+      "coords": "[6,13]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la faille.\n\nPrenez le portail.\n\nUne fois dans la Dimension Obscure, combattez un Panterreur pour obtenir un Panterreur en personnage suiveur.\n\nEnsuite allez en [7,20]\n\nZaap du Rivage sufokien\n\n3 maps à gauche\n\n2 maps en haut",
+      "checklist": []
+    },
+    {
+      "order": 40,
+      "ganymedeStepNumber": 644,
+      "coords": "[7,20]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la maison.\n\nParlez à Ale One.\n\nCliquez sur les toilettes.\n\nUne fois téléporté, cliquez sur le coffre.\n\nEnsuite allez en [-32,-57]\n\nZaap de Bonta\n\nZaapi vers la Milice",
+      "checklist": []
+    },
+    {
+      "order": 41,
+      "ganymedeStepNumber": 645,
+      "coords": "[-32,-57]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Amayiro.\n\nEnsuite allez en [-36,-60]\n\nZaapi vers l'Hôtel de vente des cosmétiques\n\n1 map à gauche",
+      "checklist": []
+    },
+    {
+      "order": 42,
+      "ganymedeStepNumber": 646,
+      "coords": "[-36,-60]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la Palais de Bonta.\n\nTraversez la première salle.\n\nParlez au Roi Beldarion.\n\nEnsuite allez en [-53,-40]\n\nZaap du Port de Madrestam\n\n1 map en bas\n\n5 maps à droite\n\nBâteau\n\n2 maps à gauche",
+      "checklist": []
+    },
+    {
+      "order": 43,
+      "ganymedeStepNumber": 647,
+      "coords": "[-53,-40]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la Taverne de Sakaï.\n\nParlez à Ereziah Melkewel.\n\nEnsuite allez en [-52,-45]\n\nRessortez\n\n4 maps en haut\n\n1 map à droite\n\n1 map en haut",
+      "checklist": []
+    },
+    {
+      "order": 44,
+      "ganymedeStepNumber": 648,
+      "coords": "[-52,-45]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Effectuez le donjon Donjon de la mine de Sakaï.\n\nAttention ne sortez pas à la fin.\n\nParlez à Gobiling pour Lui demander de traduire les propos de Grolloum.\n\nEnsuite allez en [-36,-60]\n\nZaap de Bonta\n\nZaapi vers l'Hôtel de vente des cosmétiques\n\n1 map à gauche",
+      "checklist": []
+    },
+    {
+      "order": 45,
+      "ganymedeStepNumber": 649,
+      "coords": "[-36,-60]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans le Palais de Bonta.\n\nTraversez la première salle.\n\nParlez au Roi Beldarion.\n\nPuis parlez à Ereziah Melkewel.\n\nEnsuite allez en [-32,-57]\n\nRessortez\n\n1 map à droite\n\nZaapi vers la Milice",
+      "checklist": []
+    },
+    {
+      "order": 46,
+      "ganymedeStepNumber": 650,
+      "coords": "[-32,-57]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Amayiro pour finir la quête Ça fait froid dans le dos.\n\nReparlez lui pour lancer la quête Cambriolage à durée déterminée.\n\nEnsuite allez en [-36,-60]\n\nZaapi vers l'Hôtel de vente des cosmétiques\n\n1 map à gauche",
+      "checklist": []
+    },
+    {
+      "order": 47,
+      "ganymedeStepNumber": 651,
+      "coords": "[-36,-60]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans le Palais de Bonta.\n\nTraversez la première salle.\n\nParlez à Jed Reivrepel.\n\nEnsuite allez en [-32,-57]\n\nRessortez\n\n1 map à droite\n\nZaapi vers la Milice",
+      "checklist": []
+    },
+    {
+      "order": 48,
+      "ganymedeStepNumber": 652,
+      "coords": "[-32,-57]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Montez les escaliers.\n\nPrenez la porte à droite.\n\nParlez à Ture Inge.\n\nEnsuite allez en [-29,-59]\n\nZaapi vers l'Hôtel de vente des créatures\n\n1 map à droite",
+      "checklist": []
+    },
+    {
+      "order": 49,
+      "ganymedeStepNumber": 653,
+      "coords": "[-29,-59]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la Taverne de la Bagrutte.\n\nParlez à Bagrutta Ventrepierre pour Demander deux bières fraîches.\n\nEnsuite allez en [-32,-57]\n\nZaap de Bonta\n\nZaapi vers la Milice",
+      "checklist": []
+    },
+    {
+      "order": 50,
+      "ganymedeStepNumber": 654,
+      "coords": "[-32,-57]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Montez les escaliers.\n\nPrenez la porte à droite.\n\nParlez à Ture Inge.\n\nEnsuite allez en [-29,-59]\n\nZaapi vers l'Hôtel de vente des créatures\n\n1 map à droite",
+      "checklist": []
+    },
+    {
+      "order": 51,
+      "ganymedeStepNumber": 655,
+      "coords": "[-29,-59]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la Taverne de la Bagrutte.\n\nParlez à Suria Bonoli.\n\nEnsuite allez en [-32,-57]\n\nZaap de Bonta\n\nZaapi vers la Milice",
+      "checklist": []
+    },
+    {
+      "order": 52,
+      "ganymedeStepNumber": 656,
+      "coords": "[-32,-57]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Amayiro.\n\nEnsuite allez en [-35,-55]\n\nRessortez\n\n2 maps en bas\n\n3 maps à gauche",
+      "checklist": []
+    },
+    {
+      "order": 53,
+      "ganymedeStepNumber": 657,
+      "coords": "[-35,-55]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la Taverne de la Tabasse.\n\nParlez à Henri Lovenrut.\n\nEnsuite allez en [-36,-60]\n\nRessortez\n\n1 maps à droite\n\n1 map en bas\n\nZaapi vers l'Hôtel de vente des cosmétiques\n\n1 map à gauche",
+      "checklist": []
+    },
+    {
+      "order": 54,
+      "ganymedeStepNumber": 658,
+      "coords": "[-36,-60]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans le Palais de Bonta.\n\nParlez à Vileudje Pipole.\n\nEnsuite allez en [-35,-55]\n\nRessortez\n\n1 map à droite\n\nZaapi vers l'Atelier des pêcheurs\n\n1 map en haut\n\n1 map à gauche",
+      "checklist": []
+    },
+    {
+      "order": 55,
+      "ganymedeStepNumber": 659,
+      "coords": "[-35,-55]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la Taverne de la Tabasse.\n\nParlez à Garret Abass.\n\nEnsuite allez en [-32,-56]\n\nZaap de Bonta\n\n1 map à gauche",
+      "checklist": []
+    },
+    {
+      "order": 56,
+      "ganymedeStepNumber": 660,
+      "coords": "[-32,-56]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans l'Hôtel des métiers.\n\nParlez à Tristan Ploa.\n\nEnsuite allez en [-35,-55]\n\nRessortez\n\n1 map à droite\n\nZaapi vers l'Atelier des pêcheurs\n\n1 map en haut\n\n1 map à gauche",
+      "checklist": []
+    },
+    {
+      "order": 57,
+      "ganymedeStepNumber": 661,
+      "coords": "[-35,-55]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la Taverne de la Tabasse.\n\nParlez à Henri Lovenrut.\n\nEnsuite allez en [-32,-57]\n\nZaap de Bonta\n\nZaapi vers la Milice",
+      "checklist": []
+    },
+    {
+      "order": 58,
+      "ganymedeStepNumber": 662,
+      "coords": "[-32,-57]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Amayiro.\n\nEnsuite allez en [-35,-56]\n\nRessortez\n\n1 map en bas\n\n3 maps à gauche",
+      "checklist": []
+    },
+    {
+      "order": 59,
+      "ganymedeStepNumber": 663,
+      "coords": "[-35,-56]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la taverne du Feubuk.\n\nParlez à Nek Feubuk.\n\nEnsuite allez en [-30,-56]\n\nZaap de Bonta\n\n1 map à droite",
+      "checklist": []
+    },
+    {
+      "order": 60,
+      "ganymedeStepNumber": 664,
+      "coords": "[-30,-56]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Vileudje Pipole.\n\nEnsuite allez en [-32,-57]\n\nZaapi vers la Milice",
+      "checklist": []
+    },
+    {
+      "order": 61,
+      "ganymedeStepNumber": 665,
+      "coords": "[-32,-57]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Amayiro.\n\nMontez les escaliers.\n\nPrenez la porte de droite.\n\nParlez à Ture Inge.\n\nEnsuite allez en [-34,-55]\n\nZaapi vers l'Atelier des pêcheurs\n\n1 map en haut",
+      "checklist": []
+    },
+    {
+      "order": 62,
+      "ganymedeStepNumber": 666,
+      "coords": "[-34,-55]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la maison tout en haut.\n\nDescendez à la cave.\n\nParlez à Reuth Rezed.\n\nParlez à Rei Roset.\n\nAstuce :\n\n- Si Rei Roset n'est pas présent, allez au Palais de Bonta et vous le trouverez dans même pièce que Danathor.\n\nEnsuite allez en [-31,-51]\n\nRessortez\n\n1 map en bas\n\nZaapi vers l'Atelier des paysans\n\n1 map en bas",
+      "checklist": []
+    },
+    {
+      "order": 63,
+      "ganymedeStepNumber": 667,
+      "coords": "[-31,-51]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez au Bontarien Suspicieux.\n\nEnsuite allez en [-32,-57]\n\n1 map en haut\n\nZaapi vers la Milice",
+      "checklist": []
+    },
+    {
+      "order": 64,
+      "ganymedeStepNumber": 668,
+      "coords": "[-32,-57]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Amayiro pour finir la quête Cambriolage à durée déterminée.\n\nReparlez lui pour lancer la quête C'est toujours dur le matin.\n\nEnsuite allez en [-32,-58]\n\nRessortez\n\n1 map en haut",
+      "checklist": []
+    },
+    {
+      "order": 65,
+      "ganymedeStepNumber": 669,
+      "coords": "[-32,-58]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Prenez l'Entrée des égouts.\n\nVisitez l'une des 2 maps suivantes pour trouver le PNJ Profaigri :\n\n[-31,-55]\n\n[-32,-54]\n\nParlez à Profaigri.\n\nEnsuite passez par les 3 positions suivantes :\n\n[-33,-56]\n\n[-33,-57]\n\n[-33,-58]\n\nParlez à Profaigri pour lancer un combat faisable à plusieurs.\n\nUne fois fini, vous obtenez Skav en personnage suiveur.\n\nEnsuite allez en [-32,-57]\n\nZaap de Bonta\n\nZaapi vers la Milice",
+      "checklist": []
+    },
+    {
+      "order": 66,
+      "ganymedeStepNumber": 670,
+      "coords": "[-32,-57]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Descendez les escaliers.\n\nLe personnage ne vous suit plus.\n\nRemontez 2 fois les escaliers.\n\nPrenez la porte à droite.\n\nParlez à Ture Inge.\n\nEnsuite allez en [-0,-19]\n\nZaap de la Cité d'Astrub\n\n5 maps à gauche\n\n1 map en haut",
+      "checklist": []
+    },
+    {
+      "order": 67,
+      "ganymedeStepNumber": 671,
+      "coords": "[0,-19]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Erty Trapchet et Montrer la plante en pot.\n\nEnsuite allez en [-32,-57]\n\nZaap de Bonta\n\nZaapi vers la Milice",
+      "checklist": []
+    },
+    {
+      "order": 68,
+      "ganymedeStepNumber": 672,
+      "coords": "[-32,-57]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Montez les escaliers.\n\nPrenez la porte à droite.\n\nParlez à Ture Inge.\n\nPuis parlez à Kaleb Ouze.\n\nSortez de la pièce.\n\nDescendez les escaliers.\n\nEnsuite allez en [-31,-51]\n\nZaapi vers l'Atelier des paysans\n\n1 map en bas",
+      "checklist": []
+    },
+    {
+      "order": 69,
+      "ganymedeStepNumber": 673,
+      "coords": "[-31,-51]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Alex Créman pour Prendre Alex Créman en filature tandis qu'il se dirige hors de la cité.\n\nUne fois téléporté, cliquez sur le rocher.\n\nPuis cliquez sur la porte.\n\nEnfin cliquez sur le sac de graine.\n\nEnsuite allez en [8,-4]\n\nZaap du Port de Madrestam\n\n1 map à droite",
+      "checklist": []
+    },
+    {
+      "order": 70,
+      "ganymedeStepNumber": 674,
+      "coords": "[8,-4]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Verumacha.\n\nEnsuite allez en [8,-2]\n\n2 maps en bas",
+      "checklist": []
+    },
+    {
+      "order": 71,
+      "ganymedeStepNumber": 675,
+      "coords": "[8,-2]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Heûl Leise.\n\nPuis parlez à Oumou Skaille.\n\nEnsuite allez en [11,2]\n\n1 map en bas\n\n3 maps à droite\n\n3 maps en bas",
+      "checklist": []
+    },
+    {
+      "order": 72,
+      "ganymedeStepNumber": 676,
+      "coords": "[11,2]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Oumou Skaille.\n\nUne fois sur l'Île de Moon, reparlez lui.\n\nEnsuite allez en [29,8]\n\n3 maps en bas\n\n1 map à gauche",
+      "checklist": []
+    },
+    {
+      "order": 73,
+      "ganymedeStepNumber": 677,
+      "coords": "[29,8]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Cliquez sur la pastèque.\n\nParlez à Huguette Rhon.\n\nCliquez sur le totem vert à gauche.\n\nPrenez le passage secret.\n\nParlez à Adagra Fiste.\n\nPuis parlez à Oumou Skaille pour lancer un combat faisable à plusieurs.\n\nAstuce:\n\n- Il est conseillé de le faire à plusieurs.\n\nUne fois fini, parlez à Adagra Fiste.\n\nParlez à Oumou Skaille.\n\nEnsuite allez en [-32,-57]\n\nZaap de Bonta\n\nZaapi vers la Milice",
+      "checklist": []
+    },
+    {
+      "order": 74,
+      "ganymedeStepNumber": 678,
+      "coords": "[-32,-57]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Amayiro pour finir la quête C'est toujours dur le matin.\n\nReparlez lui pour lancer la quête Je panse donc j'essuie.\n\nVérifiez que vous avez les ressource suivantes :\n\n5 Œil de Verminocule\n\n5 Antenne de Bacterrib\n\n3 Perce-Neige\n\n3 Écume de mer\n\n1 Sel de Baleine\n\nEnsuite allez en [-84,-60]\n\nZaap de La Bourgade\n\nZaapi vers l'Atelier des forgemages\n\n1 map à gauche\n\n1 map en bas\n\nBateau vers le Roc des Salbatroces\n\n1 map à gauche\n\n2 maps en haut",
+      "checklist": [
+        "5 Œil de Verminocule",
+        "5 Antenne de Bacterrib",
+        "3 Perce-Neige",
+        "3 Écume de mer",
+        "1 Sel de Baleine"
+      ]
+    },
+    {
+      "order": 75,
+      "ganymedeStepNumber": 679,
+      "coords": "[-84,-60]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Ninae Charpe pour Expliquer le début d'épidémie...\n\nReparlez lui pour Donner les prélèvements de Krobes.\n\nEnsuite allez en [1,31]\n\nZaap de la Plaine des Scarafeuilles\n\n2 maps à droite\n\n7 maps en bas",
+      "checklist": []
+    },
+    {
+      "order": 76,
+      "ganymedeStepNumber": 680,
+      "coords": "[1,31]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Ben Zin pour lui donner les 3 Perce-Neige.\n\nEnsuite allez en [7,25]\n\nZaap de Sufokia\n\nZaapi vers le Quai de la bricole\n\n1 map à gauche",
+      "checklist": []
+    },
+    {
+      "order": 77,
+      "ganymedeStepNumber": 681,
+      "coords": "[7,25]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans l'Atelier des bricoleurs.\n\nParlez à Roukerol de Nerouz pour donner les 3 Écume de mer.\n\nEnsuite allez en [-84,-60]\n\nZaap de La Bourgade\n\nZaapi vers l'Atelier des forgemages\n\n1 map à gauche\n\nBateau vers le Roc des Salbatroces\n\n1 map à gauche\n\n2 maps en haut",
+      "checklist": []
+    },
+    {
+      "order": 78,
+      "ganymedeStepNumber": 682,
+      "coords": "[-84,-60]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Ninae Charpe et Donner la solution et l'oscillateur.\n\nEnsuite allez en [-82,-59]\n\n1 map en bas\n\n2 maps à droite",
+      "checklist": []
+    },
+    {
+      "order": 79,
+      "ganymedeStepNumber": 683,
+      "coords": "[-82,-59]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez au krobes altérés pour lancer un combat faisable à plusieurs.\n\nAstuces:\n\n- Il est conseillé de faire le combat à plusieurs.\n\n- La Malamibe intercepte les dégâts.\n\n- Elle doit être tuer avant son 3eme tour de jeu.\n\n- Pour tuer les monstres, il faut faire ou pas faire 5 fois une action.\n\n- La Bacterrib ne doit pas avoir d'ennemis à 5 po ou moins.\n\n- Le Pataugerme doit être frapper dans les 4 éléments chaque tour.\n\n- La Virustine ne doit pas être déplacé et ne pas subir de retrait PM.\n\nEnsuite allez en [-84,-60]\n\n2 maps à gauche\n\n1 map en haut",
+      "checklist": []
+    },
+    {
+      "order": 80,
+      "ganymedeStepNumber": 684,
+      "coords": "[-84,-60]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Ninae Charpe pour Donner les cellules souches.\n\nReparlez lui pour lui donner le Sel de Baleine.\n\nEnsuite allez en [-32,-57]\n\nZaap de Bonta\n\nZaapi vers la Milice",
+      "checklist": []
+    },
+    {
+      "order": 81,
+      "ganymedeStepNumber": 685,
+      "coords": "[-32,-57]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Amayiro pour finir la quête Je panse donc j'essuie.\n\nReparlez lui pour lancer la quête L'aube des morts-vivants.\n\nEnsuite allez en [-21,-58]\n\nZaapi vers l'Atelier des bûcherons\n\nPéniche vers le cimetière\n\n3 maps à droite\n\n1 map en haut",
+      "checklist": []
+    },
+    {
+      "order": 82,
+      "ganymedeStepNumber": 686,
+      "coords": "[-21,-58]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Sellia Renuf.\n\nPassez par les maps suivantes dans l'ordre :\n\n[-21,-60]\n\n[-21,-61]\n\n[-19,-61]\n\nEntrez dans le tombeau en bas à droite.",
+      "checklist": [
+        "[-21,-60]",
+        "[-21,-61]",
+        "[-19,-61]"
+      ]
+    },
+    {
+      "order": 83,
+      "ganymedeStepNumber": 687,
+      "coords": "[-19,-61]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Kaleb Ouze pour lancer un combat faisable à plusieurs.\n\nUne fois fini, reparlez lui.\n\nPassez par les maps suivantes dans l'ordre :\n\n[-16,-61]\n\n[-16,-57]\n\n[-18,-57]",
+      "checklist": [
+        "[-16,-61]",
+        "[-16,-57]",
+        "[-18,-57]"
+      ]
+    },
+    {
+      "order": 84,
+      "ganymedeStepNumber": 688,
+      "coords": "[-18,-57]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à l'Individu Encapuchonné pour lancer un combat à vague faisable à plusieurs.\n\nAstuces :\n\n- L'Individu Encapuchonné est invulnérable.\n\n- Le but du combat est de tuer tous les monstres.\n\n- Ceci fait l'Individu Encapuchonné devient alors vulnérable.\n\nUne fois fini, reparlez lui.\n\nEnsuite allez en [-35,-57]\n\nZaap de Bonta\n\n1 map en haut\n\n4 maps à gauche",
+      "checklist": [
+        "Zaap de Bonta",
+        "1 map en haut",
+        "4 maps à gauche"
+      ]
+    },
+    {
+      "order": 85,
+      "ganymedeStepNumber": 689,
+      "coords": "[-35,-57]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la Bibliothèque.\n\nCliquez sur la pile de livre pour lire Héros méconnus de la campagne militaire du roi Léorictus.\n\nEnsuite allez en [-32,-57]\n\nRessortez\n\n3 maps à droite",
+      "checklist": [
+        "Ressortez",
+        "3 maps à droite"
+      ]
+    },
+    {
+      "order": 86,
+      "ganymedeStepNumber": 690,
+      "coords": "[-32,-57]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la Milice.\n\nParlez à Amayiro pour finir la quête \nL'aube des morts-vivants\n.\n\nReparlez lui pour lancer la quête \nUn chemin tout tracé\n.\n\nEnsuite allez en [5,1]\n\nZaap du Coin des Bouftous\n\n6 maps en haut",
+      "checklist": [
+        "Zaap du Coin des Bouftous",
+        "6 maps en haut"
+      ]
+    },
+    {
+      "order": 87,
+      "ganymedeStepNumber": 691,
+      "coords": "[5,1]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans l'Atelier des cordonniers.\n\nParlez à Bowisse pour Discuter des problèmes au cimetière.\n\nEnsuite allez en [-29,33]\n\nZaap de Brâkmar\n\nZaapi vers l'Atelier des cordonniers",
+      "checklist": [
+        "Zaap de Brâkmar",
+        "Zaapi vers l'Atelier des cordonniers"
+      ]
+    },
+    {
+      "order": 88,
+      "ganymedeStepNumber": 692,
+      "coords": "[-29,33]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans l'Atelier des cordonniers.\n\nParlez à Artok et Proposer 5000 kamas.\n\nEnsuite allez en [-27,33]\n\nRessortez\n\n2 maps à droite",
+      "checklist": [
+        "Ressortez",
+        "2 maps à droite"
+      ]
+    },
+    {
+      "order": 89,
+      "ganymedeStepNumber": 693,
+      "coords": "[-27,33]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la Taverne Atolmond.\n\nParlez à Aldir Atolmond.\n\nPuis parlez à Nestor Sionair.\n\nEnsuite allez en [-24,39]\n\nRessortez\n\n1 map à droite\n\nZaapi vers l'Hôtel de vente des créatures\n\n1 map en bas\n\n1 map à droite",
+      "checklist": [
+        "Ressortez",
+        "1 map à droite",
+        "Zaapi vers l'Hôtel de vente des créatures",
+        "1 map en bas",
+        "1 map à droite"
+      ]
+    },
+    {
+      "order": 90,
+      "ganymedeStepNumber": 694,
+      "coords": "[-24,39]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la Bibliothèque.\n\nMontez les escaliers.\n\nParlez à Jean-Sol Patre.\n\nEnsuite allez en [-20,22]\n\nZaap de la Route des Roulottes\n\n1 map à droite\n\nKart de Satanusse\n\n2 maps à droite\n\n1 map en bas",
+      "checklist": [
+        "Zaap de la Route des Roulottes",
+        "1 map à droite",
+        "Kart de Satanusse",
+        "2 maps à droite",
+        "1 map en bas"
+      ]
+    },
+    {
+      "order": 91,
+      "ganymedeStepNumber": 695,
+      "coords": "[-20,22]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Descendez les escaliers.\n\nTraversez les 3 maps.\n\nParlez à Raaga.\n\nEnsuite allez en [-16,33]\n\nZaap de Brâkmar\n\nZaapi vers l'Atelier des alchimistes\n\n1 map en bas\n\n3 maps à droite\n\n3 maps en haut\n\n1 map à droite\n\n2 maps en haut\n\n1 map à droite\n\n1 map en bas",
+      "checklist": [
+        "Zaap de Brâkmar",
+        "Zaapi vers l'Atelier des alchimistes",
+        "1 map en bas",
+        "3 maps à droite",
+        "3 maps en haut",
+        "1 map à droite",
+        "2 maps en haut",
+        "1 map à droite",
+        "1 map en bas"
+      ]
+    },
+    {
+      "order": 92,
+      "ganymedeStepNumber": 696,
+      "coords": "[-16,33]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez au Chasseur de goules pour Poser des questions sur le passage d'Helster Dienicht.\n\nEnsuite allez en [-14,35]\n\n1 map en haut\n\n1 map à gauche\n\n2 maps en bas\n\n1 map à droite\n\n1 map en bas\n\n2 maps à droite",
+      "checklist": [
+        "1 map en haut",
+        "1 map à gauche",
+        "2 maps en bas",
+        "1 map à droite",
+        "1 map en bas",
+        "2 maps à droite"
+      ]
+    },
+    {
+      "order": 93,
+      "ganymedeStepNumber": 697,
+      "coords": "[-14,35]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la crypte.\n\nCliquez sur l'étagère du milieu.\n\nParlez à Lacame Arilla pour lancer un combat seul.\n\nAstuces :\n\n- Lacame Arilla possède 95% résistances.\n\n- Pour baisser ses résistances, faites vous toucher une première fois.\n\n- Ensuite frappez le 1 seul fois pour gagner l'état Imbibé de Sang.\n\n- Une fois obtenu, il ne faut plus le frapper ni vous faire toucher pendant 2 tours.\n\n- Au troisième tour votre personnage gagne l'état Gorgé de Sang.\n\n- Toujours sans le frapper, laissez le vous frappez pour qu'il perde 80% résistance durant 2 tours.\n\nUne fois fini, reparlez lui.\n\nVérifiez que vous avez un \nBreuvage d'Erazal\n.\n\nEnsuite allez en [-14,37]\n\nRessortez\n\n1 map en bas\n\n2 maps à droite\n\n1 map en bas\n\n2 maps à gauche",
+      "checklist": [
+        "Ressortez",
+        "1 map en bas",
+        "2 maps à droite",
+        "1 map en bas",
+        "2 maps à gauche"
+      ]
+    },
+    {
+      "order": 94,
+      "ganymedeStepNumber": 698,
+      "coords": "[-14,37]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la Cathédrale.\n\nAstuce :\n\n- Il faut avoir fait la quête \nFaire le mort\n pour entrer.\n\nDouble cliquez sur le \nBreuvage d'Erazal\n.\n\nPrenez la porte du fond.\n\nCliquez sur le livre au centre.\n\nEnsuite allez en [-32,-57]\n\nZaap de Bonta\n\nZaapi vers la Milice",
+      "checklist": [
+        "Zaap de Bonta",
+        "Zaapi vers la Milice"
+      ]
+    },
+    {
+      "order": 95,
+      "ganymedeStepNumber": 699,
+      "coords": "[-32,-57]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Amayiro pour finir la quête \nUn chemin tout tracé\n.\n\nReparlez lui pour lancer la quête \nEnigma\n.\n\nEnsuite allez en [5,1]\n\nZaap du Coin des Bouftous\n\n6 maps en haut",
+      "checklist": [
+        "Zaap du Coin des Bouftous",
+        "6 maps en haut"
+      ]
+    },
+    {
+      "order": 96,
+      "ganymedeStepNumber": 700,
+      "coords": "[5,1]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans l'Atelier des cordonniers.\n\nParlez à Bowisse pour Raconter les découvertes...\n\nEnsuite allez en [21,-28]\n\nZaap du Village de Pandala\n\nRessortez\n\n1 map en bas\n\n1 map à droite",
+      "checklist": [
+        "Zaap du Village de Pandala",
+        "Ressortez",
+        "1 map en bas",
+        "1 map à droite"
+      ]
+    },
+    {
+      "order": 97,
+      "ganymedeStepNumber": 701,
+      "coords": "[21,-28]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Aylettawa Lepay.\n\nVérifiez que vous avez les ressources suivantes :\n\n1 Artefact Pandawushu Vent\n\n1 Artefact Pandawushu Eau\n\n1 Artefact Pandawushu Feu\n\n1 Artefact Pandawushu Roc\n\nEnsuite allez en [38,-20]\n\nZaap du Village d'Amakna\n\n2 maps en haut\n\n2 maps à gauche\n\nPlate-forme Huppermage\n\n1 map en haut",
+      "checklist": [
+        "1 Artefact Pandawushu Vent",
+        "1 Artefact Pandawushu Eau",
+        "1 Artefact Pandawushu Feu",
+        "1 Artefact Pandawushu Roc",
+        "Zaap du Village d'Amakna",
+        "2 maps en haut",
+        "2 maps à gauche",
+        "Plate-forme Huppermage",
+        "1 map en haut"
+      ]
+    },
+    {
+      "order": 98,
+      "ganymedeStepNumber": 702,
+      "coords": "[38,-20]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la maison.\n\nParlez à Maha Shoja et Expliquer avoir été guidé par la déesse Pandawa...\n\nEnsuite allez en [-18,-5]\n\nZaap du Village des Eleveurs\n\n6 maps en haut\n\n2 maps à gauche",
+      "checklist": [
+        "Zaap du Village des Eleveurs",
+        "6 maps en haut",
+        "2 maps à gauche"
+      ]
+    },
+    {
+      "order": 99,
+      "ganymedeStepNumber": 703,
+      "coords": "[-18,-5]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Cliquez sur les roseaux.\n\nEnsuite allez en [-22,-27]\n\nZaap des Routes Rocailleuses\n\n7 maps en haut\n\n2 maps à gauche",
+      "checklist": [
+        "Zaap des Routes Rocailleuses",
+        "7 maps en haut",
+        "2 maps à gauche"
+      ]
+    },
+    {
+      "order": 100,
+      "ganymedeStepNumber": 704,
+      "coords": "[-22,-27]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la grotte.\n\nUne fois ressorti, placez vous sur la marque verte ci-dessous :\n\nAllez 1 map à gauche.",
+      "checklist": []
+    },
+    {
+      "order": 101,
+      "ganymedeStepNumber": 705,
+      "coords": "[-25,-27]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Cliquez sur la tyrolienne.\n\nPlacez vous sur la marque verte ci-dessous :\n\nEnsuite allez en [12,-76]\n\nAstuces :\n\n- La position est dans la dernière zone de la pyramide, faites vous téléporter ou alors lisez la suite.\n\n- Pour accéder à cette salle, entrez dans la Pyramide Maudite en [9,-72].\n\n- Avec 4 personnages au total, faites 2 groupes de 2 et allez chacun dans l'une des salles en [14,-72] ou en [8,-78].\n\n- Ensuite prenez la porte la plus proche soit en [14,-73] soit en [9,-77].\n\n- Retrouvez vous dans la salle en [14,-75].\n\n- Lancez le combat contre le monstre unique Tabasma.\n\n- Enfin prenez la porte en [11,-74].",
+      "checklist": []
+    },
+    {
+      "order": 102,
+      "ganymedeStepNumber": 706,
+      "coords": "[12,-76]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Cliquez sur le socle de flammes à gauche.\n\nEnsuite allez en [20,-28]\n\nZaap du Village de Pandala\n\nRessortez\n\n1 map en bas",
+      "checklist": [
+        "Zaap du Village de Pandala",
+        "Ressortez",
+        "1 map en bas"
+      ]
+    },
+    {
+      "order": 103,
+      "ganymedeStepNumber": 707,
+      "coords": "[20,-28]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Camelotawa le Marchand pour Demander une bouteille de Bojawa.\n\nEnsuite allez en [35,-43]\n\nZaap du Mont des Tombeaux\n\n1 map en haut\n\n5 maps à gauche\n\n2 maps en bas",
+      "checklist": [
+        "Zaap du Mont des Tombeaux",
+        "1 map en haut",
+        "5 maps à gauche",
+        "2 maps en bas"
+      ]
+    },
+    {
+      "order": 104,
+      "ganymedeStepNumber": 708,
+      "coords": "[35,-43]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Cliquez sur la tombe à droite.\n\nDouble cliquez sur la Bouteille de Bojawa.\n\nParlez à Vouzettawa Lepay.\n\nEnsuite allez en [21,-28]\n\nZaap du Village de Pandala\n\nRessortez\n\n1 map en bas\n\n1 map à droite",
+      "checklist": [
+        "Zaap du Village de Pandala",
+        "Ressortez",
+        "1 map en bas",
+        "1 map à droite"
+      ]
+    },
+    {
+      "order": 105,
+      "ganymedeStepNumber": 709,
+      "coords": "[21,-28]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Aylettawa Lepay.\n\nEnsuite allez en [5,1]\n\nZaap du Coin des Bouftous\n\n6 maps en haut",
+      "checklist": [
+        "Zaap du Coin des Bouftous",
+        "6 maps en haut"
+      ]
+    },
+    {
+      "order": 106,
+      "ganymedeStepNumber": 710,
+      "coords": "[5,1]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans l'Atelier des cordonniers.\n\nParlez à Bowisse pour Montrer le jus sacré.\n\nPrenez la porte à droite.\n\nDescendez à la cave.\n\nCliquez sur la fleur de Sutol.\n\nDouble cliquez sur la Fleur de Sutol.\n\nPrévoyez l'aide de 4 personnages.\n\nEnsuite allez en [-6,5]\n\nZaap du Bord de la forêt maléfique\n\n5 maps en haut\n\nPortail des Bworks\n\n4 maps à gauche\n\n3 maps en haut",
+      "checklist": [
+        "Zaap du Bord de la forêt maléfique",
+        "5 maps en haut",
+        "Portail des Bworks",
+        "4 maps à gauche",
+        "3 maps en haut"
+      ]
+    },
+    {
+      "order": 107,
+      "ganymedeStepNumber": 711,
+      "coords": "[-6,5]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la grotte.\n\nPlacez vous comme ci-dessous :\n\nPuis dans la seconde salle, placez vous comme ci-dessous :",
+      "checklist": []
+    },
+    {
+      "order": 108,
+      "ganymedeStepNumber": 712,
+      "coords": "[-6,5]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Double cliquez sur le Jus de Céréale altéré.\n\nCliquez sur le totem.\n\nParlez à Lézoh Surlapo pour lancer un combat faisable à 4 maximum.\n\nAstuces :\n\n- Chaque mobs est ressuscité à sa mort.\n\n- Le but est de tuer 1 fois chaque mob.\n\nUne fois fini, cliquez sur le totem pour lire Connaissances d'Hogmeiser.\n\nEnsuite allez en [-32,-57]\n\nZaap de Bonta\n\nZaapi vers la Milice",
+      "checklist": [
+        "Zaap de Bonta",
+        "Zaapi vers la Milice"
+      ]
+    },
+    {
+      "order": 109,
+      "ganymedeStepNumber": 713,
+      "coords": "[-32,-57]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Amayiro pour finir la quête \nEnigma\n.\n\nReparlez lui pour lancer la quête \nÀ glacer le sang\n.\n\nEnsuite allez en [-81,-41]\n\nZaap de la Bourgade\n\n3 maps à gauche",
+      "checklist": [
+        "Zaap de la Bourgade",
+        "3 maps à gauche"
+      ]
+    },
+    {
+      "order": 110,
+      "ganymedeStepNumber": 714,
+      "coords": "[-81,-41]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la Taverne de Lisa Kaya.\n\nParlez à Firmin Tassion.\n\nEnsuite allez en [-68,-34]\n\nPaire de skis rustiques jetables",
+      "checklist": [
+        "Paire de skis rustiques jetables"
+      ]
+    },
+    {
+      "order": 111,
+      "ganymedeStepNumber": 715,
+      "coords": "[-68,-34]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à l'Agent de la compagnie Asfog et fils pour Discuter du transport d'Erazal.\n\nEnsuite allez en [-67,-77]\n\nZaap de l'Entrée du Château de Harebourg",
+      "checklist": [
+        "Zaap de l'Entrée du Château de Harebourg"
+      ]
+    },
+    {
+      "order": 112,
+      "ganymedeStepNumber": 716,
+      "coords": "[-67,-77]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Ness Gessé pour Discuter du passage d'Erazal.\n\nEnsuite allez en [-71,-88]\n\n4 maps à gauche\n\n2 maps à droite",
+      "checklist": [
+        "4 maps à gauche",
+        "2 maps à droite"
+      ]
+    },
+    {
+      "order": 113,
+      "ganymedeStepNumber": 717,
+      "coords": "[-71,-88]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Noo pour Discuter du passage d'Erazal.\n\nEffectuez le donjon \nForgefroide de Missiz Frizz\n.\n\nAttention ne sortez pas à la fin.\n\nParlez à Missiz Frizz pour En savoir plus au sujet d'Erazal.\n\nEnsuite allez en [-32,-57]\n\nZaap de Bonta\n\nZaapi vers la Milice",
+      "checklist": [
+        "Zaap de Bonta",
+        "Zaapi vers la Milice"
+      ]
+    },
+    {
+      "order": 114,
+      "ganymedeStepNumber": 718,
+      "coords": "[-32,-57]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Amayiro pour finir la quête \nÀ glacer le sang\n.\n\nReparlez lui pour lancer la quête \nÀ l'ombre des murs\n.\n\nEnsuite allez en [2,2] dans la dimension Srambad.",
+      "checklist": []
+    },
+    {
+      "order": 115,
+      "ganymedeStepNumber": 719,
+      "coords": "[2,2]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "SRAMBAD\n\nEntrez dans l'Avant-poste des Voyageurs.\n\nParlez aux 3 pnj suivant :\n\nVolron Dumhaz\n\nKathy Brennan\n\nSergent Raskzac\n\nEnsuite allez en [5,2]\n\n1 map en bas\n\n2 maps à droite",
+      "checklist": [
+        "1 map en bas",
+        "2 maps à droite"
+      ]
+    },
+    {
+      "order": 116,
+      "ganymedeStepNumber": 720,
+      "coords": "[5,2]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "SRAMBAD\n\nEntrez dans la Taverne du Bourreau.\n\nParlez à Sévériant le Bourreau et Se renseigner sur l'archevêque Erazal.\n\nEnsuite allez en [7,3]\n\nRessortez\n\n2 maps en bas\n\nMontez les escaliers\n\n1 map à droite\n\nDescendez les escaliers",
+      "checklist": [
+        "Ressortez",
+        "2 maps en bas",
+        "Montez les escaliers",
+        "1 map à droite",
+        "Descendez les escaliers"
+      ]
+    },
+    {
+      "order": 117,
+      "ganymedeStepNumber": 721,
+      "coords": "[7,3]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "SRAMBAD\n\nParlez à Didier Cashs pour Demander s'il a vu passer les disciples d'Erazal.\n\nAstuce :\n\n- L'objectif \"Défendre l'Agent Gklung puis lui parler à nouveau\" de la quête Fanfouille vous empêche de parler à Didier Cashs.\n\nEnsuite allez en [8,4]\n\n1 map en bas\n\n1 map à droite",
+      "checklist": [
+        "1 map en bas",
+        "1 map à droite"
+      ]
+    },
+    {
+      "order": 118,
+      "ganymedeStepNumber": 722,
+      "coords": "[8,4]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "SRAMBAD\n\nParlez à Fenmorte et payez là.\n\nEnsuite allez en [5,0]\n\n1 map à gauche\n\n1 map en haut\n\nMontez les escaliers\n\nMontez 2 fois les échelles\n\n1 map à droite\n\nMontez à l'échelle\n\n3 maps à gauche\n\nDescendez les escaliers\n\n1 map à droite",
+      "checklist": [
+        "1 map à gauche",
+        "1 map en haut",
+        "Montez les escaliers",
+        "Montez 2 fois les échelles",
+        "1 map à droite",
+        "Montez à l'échelle",
+        "3 maps à gauche",
+        "Descendez les escaliers",
+        "1 map à droite"
+      ]
+    },
+    {
+      "order": 119,
+      "ganymedeStepNumber": 723,
+      "coords": "[5,0]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "SRAMBAD\n\nParlez à Mama Phia.\n\nEnsuite allez en [4,0]\n\nEn arrivant, un combat faisable à plusieurs se lance.\n\n1 map à gauche",
+      "checklist": [
+        "1 map à gauche"
+      ]
+    },
+    {
+      "order": 120,
+      "ganymedeStepNumber": 724,
+      "coords": "[4,0]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "SRAMBAD\n\nEn arrivant, un combat faisable à plusieurs se lance.\n\nAstuce :\n\n- Vous êtes pas obligé de gagner le combat.\n\nEnsuite allez en [5,0]\n\n1 map à droite",
+      "checklist": [
+        "1 map à droite"
+      ]
+    },
+    {
+      "order": 121,
+      "ganymedeStepNumber": 725,
+      "coords": "[5,0]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "SRAMBAD\n\nParlez à Mama Phia.\n\nEnsuite allez en [4,8]",
+      "checklist": []
+    },
+    {
+      "order": 122,
+      "ganymedeStepNumber": 726,
+      "coords": "[4,8]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "SRAMBAD\n\nDescendez dans les égouts.\n\nCliquez sur la caisse de bombe à droite.\n\nPuis entrez dans le passage secret.\n\nParlez à Euph le Nécromant.\n\nEnsuite allez en [6,6]\n\nRessortez des égouts\n\n2 maps à droite\n\n1 map en haut\n\n1 map à droite\n\nMontez les escaliers",
+      "checklist": [
+        "Ressortez des égouts",
+        "2 maps à droite",
+        "1 map en haut",
+        "1 map à droite",
+        "Montez les escaliers"
+      ]
+    },
+    {
+      "order": 123,
+      "ganymedeStepNumber": 727,
+      "coords": "[6,6]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "SRAMBAD\n\nParlez à Nicole Ombine.\n\nEnsuite allez en [-32,-57]\n\nZaap de Bonta\n\nZaapi vers la Milice",
+      "checklist": [
+        "Zaap de Bonta",
+        "Zaapi vers la Milice"
+      ]
+    },
+    {
+      "order": 124,
+      "ganymedeStepNumber": 728,
+      "coords": "[-32,-57]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Amayiro pour finir la quête \nÀ l'ombre des murs\n.\n\nReparlez lui pour lancer la quête \nFée d'hiver\n.\n\nEnsuite allez en [-36,-10]\n\nZaap du Village des Dopeuls\n\n1 map à gauche\n\n2 maps en haut\n\n1 map à gauche",
+      "checklist": [
+        "Zaap du Village des Dopeuls",
+        "1 map à gauche",
+        "2 maps en haut",
+        "1 map à gauche"
+      ]
+    },
+    {
+      "order": 125,
+      "ganymedeStepNumber": 729,
+      "coords": "[-36,-10]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Nikos Monote pour Demander un aller pour l'îlot Estitch.\n\nAstuce :\n\n- Demander un passe pour l'îlot Estitch pour acheter un Passe pour l'îlot Estitch.\n\nUne fois sur l'îlot Estitch, allez en [-47,-69]\n\n2 maps à gauche\n\n1 map en bas",
+      "checklist": [
+        "2 maps à gauche",
+        "1 map en bas"
+      ]
+    },
+    {
+      "order": 126,
+      "ganymedeStepNumber": 730,
+      "coords": "[-47,-69]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Cliquez sur le trèfle.\n\nTraversez la grille.\n\nParlez à Rob Mirbelec.\n\nEnsuite allez en [-32,-57]\n\nZaap de Bonta\n\nZaapi vers la Milice",
+      "checklist": [
+        "Zaap de Bonta",
+        "Zaapi vers la Milice"
+      ]
+    },
+    {
+      "order": 127,
+      "ganymedeStepNumber": 731,
+      "coords": "[-32,-57]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Amayiro.\n\nEnsuite allez en [-34,-58]\n\nZaapi vers l'Hôtel de vente des cosmétiques\n\n2 maps en bas\n\n1 map à droite",
+      "checklist": [
+        "Zaapi vers l'Hôtel de vente des cosmétiques",
+        "2 maps en bas",
+        "1 map à droite"
+      ]
+    },
+    {
+      "order": 128,
+      "ganymedeStepNumber": 732,
+      "coords": "[-34,-58]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrée dans la Tour des ordres.\n\nAllez 1 map à droite.\n\nParlez à Jiva.\n\nEnsuite allez en [-72,-77]\n\nZaap de l'Entrée du Château de Harebourg\n\n4 maps à gauche\n\n1 map en bas\n\n[Note RSA : l'étape suivante (733) ferait entrer dans le donjon Belvédère d'Ilyzaelle, mais la note de route.json pour cette étape est explicite : « S'arrêter devant le Donjon Ilyzaelle. Ne pas rentrer. » On s'arrête donc ici, juste après avoir accepté la mission de Jiva.]",
+      "checklist": [
+        "Zaap de l'Entrée du Château de Harebourg",
+        "4 maps à gauche",
+        "1 map en bas"
+      ]
+    }
   ]
 }
