@@ -708,7 +708,7 @@ Décision : approche pilote avant généralisation.
       distinct, pas d'indice d'une 3e visite nécessaire. Probablement un
       point de passage/rappel dans le guide source plutôt qu'une vraie
       nouvelle action — pas de fichier pilote à créer pour cette étape
-- [ ] **Route id=30 "Quatre sur Six" : EN COURS, pas terminée (26/141
+- [ ] **Route id=30 "Quatre sur Six" : EN COURS, pas terminée (40/141
       étapes Ganymede)**. Guide `[GP81] Quatre sur Six`,
       https://ganymede-app.com/guides/1755, auteur Ganymede, 141 étapes au
       total. **Important** : `related_quests` de route.json id=30 n'est
@@ -717,13 +717,24 @@ Décision : approche pilote avant généralisation.
       la note dit "Terminer la série de quête" (= guide entier attendu,
       comme Dofus Emeraude/Turquoise). Prérequis confirmé à l'étape 1 :
       `[GP8] Dofus Ocre` (pas encore fait dans notre route — à vérifier si
-      nécessaire ou optionnel). Déjà extrait : "La dernière pierre" finie
-      étape 12, "Les coûts du sort" lancée étape 12, temple élémentaire
-      Terre fait étape 25 (il reste probablement Eau/Feu/Air à faire sur
-      le même principe). Fichier `quatre-sur-six-step30.json` écrit avec
-      les étapes 1-26, `checklist: []` partout (texte complet fiable,
-      capturé un par un, zéro troncature). **Reprendre à l'étape Ganymede
-      27** (juste après avoir parlé à Rimanda en [38,-20]).
+      nécessaire ou optionnel).
+      **Découverte importante** : à l'étape 30, le guide propose un
+      raccourci vers l'étape 41 si la quête "L'ombre et la proie" est déjà
+      faite. Cette quête est nommée dans le TITRE de l'étape de route 15
+      ("Dofus Turquoise + L'Ombre et la proie") mais n'a en fait jamais été
+      réellement extraite (vérifié : absente de `dofus-turquoise-step15.json`
+      et de tout autre fichier pilote). Le raccourci n'a donc PAS été
+      appliqué : les étapes 31-40 ont été extraites normalement et couvrent
+      cette quête en entier (elle se termine proprement à l'étape 40). Une
+      note `[Note RSA : ...]` documente ce choix directement dans le fichier
+      à l'étape 30. **Ce trou de contenu pour route 15 est donc maintenant
+      comblé, mais physiquement rangé dans `quatre-sur-six-step30.json`
+      (routeStepId 30) plutôt que dans le fichier de la route 15** — à
+      garder en tête si l'UI doit un jour refléter cette quête sous la
+      route 15 plutôt que 30.
+      Fichier `quatre-sur-six-step30.json` écrit avec les étapes 1-40,
+      `checklist: []` partout (texte complet fiable, capturé un par un,
+      zéro troncature). **Reprendre à l'étape Ganymede 41**.
 - [ ] **Non commencées (hors scope de cette session faute de temps)** :
       route id=43+49 "Dofus Ébène" (suite de `dofus-ebene-step52.json`,
       guide `[GP61]`, cherche où il s'arrête pour reprendre juste avant) ;

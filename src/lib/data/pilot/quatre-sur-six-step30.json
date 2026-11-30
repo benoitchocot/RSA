@@ -1,34 +1,372 @@
 {
   "routeStepId": 30,
   "sourceGuides": [
-    { "name": "[GP81] Quatre sur Six", "url": "https://ganymede-app.com/guides/1755", "author": "Ganymede" }
+    {
+      "name": "[GP81] Quatre sur Six",
+      "url": "https://ganymede-app.com/guides/1755",
+      "author": "Ganymede"
+    }
   ],
   "microSteps": [
-    { "order": 1, "ganymedeStepNumber": 1, "coords": null, "zone": null, "sourceGuideIndex": 0, "text": "Ce guide couvre l'obtention du succès Quatre sur Six.\n\nIl faut avoir le métier mineur 20.\n\nVous aurez besoin d'avoir accès à la zone Mont Torrideau.\n\nIl est nécessaire d'avoir fait les guides suivants :\n\n[GP8] DOFUS OCRE\n\n[GP19] DOFUS EMERAUDE\n\n[GP28] DOFUS POURPRE\n\n[GP33] DOFUS TURQUOISE\n\n[GP7] Ocre d'Ambre", "checklist": [] },
-    { "order": 2, "ganymedeStepNumber": 2, "coords": null, "zone": null, "sourceGuideIndex": 0, "text": "Prévoyez les ressources suivantes :\n\nLa dernière pierre :\n\n25 Éklâme majestueuse\n\n5 Potion minérale\n\n5 Potion d'altération\n\nLes coûts du sort :\n\nDofus Pourpre\n\nDofus Émeraude\n\nDofus Turquoise\n\nDofus Ocre\n\nUn remède draconien :\n\n1 Cuir de Bouftou Royal\n\nMississitudes :\n\n1 Petit Chienchien Noir\n\nPrenez le Zaap du Village des Eleveurs et allez dans les Marécages nauséabonds en [-6,-3]", "checklist": [] },
-    { "order": 3, "ganymedeStepNumber": 3, "coords": "[-6,-3]", "zone": null, "sourceGuideIndex": 0, "text": "Entrez dans la maison.\n\nParlez à Mériana et Annoncer que vous avez... puis Répondre que vous êtes prêt à faire... pour lancer la quête La dernière pierre.\n\nEnsuite allez en [-55,15]\n\nAstuce :\n\n- Depuis le Zaap du Village de la Canopée, mettez l'autopilote en [-55,15].", "checklist": [] },
-    { "order": 4, "ganymedeStepNumber": 4, "coords": "[-55,15]", "zone": null, "sourceGuideIndex": 0, "text": "Entrez dans la maison.\n\nParlez à Otomaï pour Dire que vous êtes envoyé par Mériana.\n\nPrenez la porte à gauche.\n\nParlez à Rimanda.\n\nParlez à Otomaï pour Parler de la pierre qui doit contenir l'âme d'Ombre.\n\nEnsuite allez en [-17,-51]\n\nRessortez\n\nZaap des Plaines Rocheuses\n\n4 maps en haut", "checklist": [] },
-    { "order": 5, "ganymedeStepNumber": 5, "coords": "[-17,-51]", "zone": null, "sourceGuideIndex": 0, "text": "Parlez au Grand Craquelourd pour lancer un combat faisable à plusieurs.\n\nEnsuite allez en [-20,-36]\n\nZaap des Champs de Cania\n\n7 maps à droite", "checklist": [] },
-    { "order": 6, "ganymedeStepNumber": 6, "coords": "[-20,-36]", "zone": null, "sourceGuideIndex": 0, "text": "Parlez à Azogzog pour lancer un combat seul.\n\nUne fois fini, reparlez lui pour lancer un second combat seul.\n\nPuis, reparlez lui pour lancer un troisième combat seul.\n\nEnfin, reparlez lui.\n\nEnsuite allez en [-20,-43]\n\n7 maps en haut", "checklist": [] },
-    { "order": 7, "ganymedeStepNumber": 7, "coords": "[-20,-43]", "zone": null, "sourceGuideIndex": 0, "text": "Parlez à HUSKUL.\n\nParlez à Miss Tique.\n\nParlez à Miss Teigne.\n\nReparlez à HUSKUL.\n\nEnsuite allez en [-15,14]\n\nZaap du Cimetière primitif\n\n1 map à gauche\n\nEntrez dans la grotte\n\nRessortez par la gauche\n\n3 maps en haut\n\n1 map à gauche\n\n2 maps en haut", "checklist": [] },
-    { "order": 8, "ganymedeStepNumber": 8, "coords": "[-15,14]", "zone": null, "sourceGuideIndex": 0, "text": "Avant de faire le donjon, tuez les monstres suivant pour drop :\n\n5 Artefact élémental d'Air : 12% sur les Bwork Élémental d'Air.\n\n5 Artefact élémental d'Eau : 12% sur les Bwork Élémental d'Eau.\n\n5 Artefact élémental du Feu : 12% sur les Bwork Élémental de Feu.\n\n5 Artefact élémental de Terre : 12% sur les Bwork Élémental de Terre.\n\nAstuces :\n\n- Equipez un Dofus Ocre, un Dofus Turquoise, un Dofus Pourpre et un Dofus Émeraude pour boost le drop de 12% à 24%.\n\n- Le drop ne marche pas dans le donjon Grotte du Bworker.\n\nUne fois drop, effectuez le donjon Grotte du Bworker.\n\nVous obtenez un Jeton prismatique du Bworker sur le Bworker.\n\nEnsuite allez en [-13,-40]\n\nZaap de la Foire du Trool\n\n4 maps en haut\n\n2 maps à gauche", "checklist": [] },
-    { "order": 9, "ganymedeStepNumber": 9, "coords": "[-13,-40]", "zone": null, "sourceGuideIndex": 0, "text": "Parlez à Krowbe Jondon pour Montrer le jeton prismatique.\n\nEnsuite allez en [-10,-40]\n\n3 maps à droite", "checklist": [] },
-    { "order": 10, "ganymedeStepNumber": 10, "coords": "[-10,-40]", "zone": null, "sourceGuideIndex": 0, "text": "Parlez à Gobrikol.\n\nVérifiez que vous avez plus de 600 de forces.\n\nCliquez sur le champignon jaune du jeu.\n\nAstuce :\n\n- S'il n'est pas visible, sortez et revenez sur la map.\n\nReparlez à Gobrikol.\n\nEnsuite allez en [-13,-40]\n\n3 maps à gauche", "checklist": [] },
-    { "order": 11, "ganymedeStepNumber": 11, "coords": "[-13,-40]", "zone": null, "sourceGuideIndex": 0, "text": "Parlez à Gobrikol pour Tenir fermement le levier.\n\nParlez à Krowbe Jondon pour Lui dire que la machine est réparée.\n\nVérifiez que vous avez les ressources suivantes :\n\n25 Éklâme majestueuse\n\n5 Potion minérale\n\n5 Potion d'altération\n\nEnsuite allez en [-55,15]\n\nAstuce :\n\n- Depuis le Zaap du Village de la Canopée, mettez l'autopilote en [-55,15]", "checklist": [] },
-    { "order": 12, "ganymedeStepNumber": 12, "coords": "[-55,15]", "zone": null, "sourceGuideIndex": 0, "text": "Entrez dans la maison.\n\nParlez à Otomaï pour Montrer ce que vous avez trouvé.\n\nPrenez la porte à droite.\n\nCliquez sur la meule enchantée en haut à gauche.\n\nAstuce :\n\n- Il faut avoir le métier mineur 20.\n\nRetournez 1 map en arrière.\n\nParlez à Otomaï et Montrer fièrement... pour finir la quête La dernière pierre.\n\nContinuez de lui parler pour lancer la quête Les coûts du sort.\n\nEnsuite allez en [20,-27]\n\nRessortez\n\nZaap du Village de Pandala\n\nSortez\n\n2 maps en bas", "checklist": [] },
-    { "order": 13, "ganymedeStepNumber": 13, "coords": "[20,-27]", "zone": null, "sourceGuideIndex": 0, "text": "Entrez dans la maison à droite.\n\nParlez à Surivitna pour Lui parler de Tonam Etamwa.\n\nEnsuite allez en [21,-27]\n\nRessortez\n\n1 map à droite", "checklist": [] },
-    { "order": 14, "ganymedeStepNumber": 14, "coords": "[21,-27]", "zone": null, "sourceGuideIndex": 0, "text": "Entrez dans la Bibliothèque.\n\nParlez à Narber Rihen Levihawa.\n\nEnsuite allez en [20,-27]\n\nRessortez\n\n1 map à gauche", "checklist": [] },
-    { "order": 15, "ganymedeStepNumber": 15, "coords": "[20,-27]", "zone": null, "sourceGuideIndex": 0, "text": "Entrez dans la maison à droite.\n\nParlez à Surivitna pour Parler de ce que vous avez appris...\n\nEnsuite allez en [-8,5]\n\nZaap du Village des Eleveurs\n\n3 maps en bas\n\n8 maps à droite\n\n1 map en bas", "checklist": [] },
-    { "order": 16, "ganymedeStepNumber": 16, "coords": "[-8,5]", "zone": null, "sourceGuideIndex": 0, "text": "Parlez à Bivoak.\n\nEnsuite allez en [-10,3]\n\n2 maps à gauche\n\n2 maps en haut", "checklist": [] },
-    { "order": 17, "ganymedeStepNumber": 17, "coords": "[-10,3]", "zone": null, "sourceGuideIndex": 0, "text": "Parlez au Crocodaille ronchon pour lancer un combat faisable à plusieurs.\n\nEnsuite allez en [-8,5]\n\n2 maps en bas\n\n2 maps à droite", "checklist": [] },
-    { "order": 18, "ganymedeStepNumber": 18, "coords": "[-8,5]", "zone": null, "sourceGuideIndex": 0, "text": "Parlez à Bivoak.\n\nEnsuite allez en [-9,8]\n\n1 map à gauche\n\n3 maps en bas", "checklist": [] },
-    { "order": 19, "ganymedeStepNumber": 19, "coords": "[-9,8]", "zone": null, "sourceGuideIndex": 0, "text": "Parlez à Maître Yado pour Dire que vous venez de la part de Surivitna.\n\nCliquez sur les plantes aux positions suivantes :\n\n[-9,7]\n\n[-8,7]\n\n[-8,8]\n\n[-8,9]\n\nEnsuite allez en [-9,8]", "checklist": [] },
-    { "order": 20, "ganymedeStepNumber": 20, "coords": "[-9,8]", "zone": null, "sourceGuideIndex": 0, "text": "Parlez à Maître Yado pour Montrer les racines marécageuses.\n\nCliquez sur la marmite.\n\nParlez à Bivoak pour Donner un bol de soupe à Bivoak.\n\nParlez 2 fois à Maître Yado pour Donner un bol de soupe au maître Yado et Dire que la soupe était délicieuse.\n\nReparlez lui pour vous transformer en crocodaille.\n\nEnsuite allez en [-10,10]\n\n1 map à gauche\n\n2 maps en bas", "checklist": [] },
-    { "order": 21, "ganymedeStepNumber": 21, "coords": "[-10,10]", "zone": null, "sourceGuideIndex": 0, "text": "Cliquez sur le tronc d'arbre.\n\nUn combat faisable à plusieurs peut se lancer.\n\nAstuces :\n\n- Si un combat se lance recliquez sur le tronc d'arbre à la fin.\n\nEnsuite allez en [-6,13]\n\n1 map à droite\n\n3 maps en bas\n\n3 maps à droite", "checklist": [] },
-    { "order": 22, "ganymedeStepNumber": 22, "coords": "[-6,13]", "zone": null, "sourceGuideIndex": 0, "text": "Cliquez sur le tronc d'arbre.\n\nUn combat faisable à plusieurs peut se lancer.\n\nEnsuite allez en [-9,29]\n\nZaap de la Cité d'Astrub\n\n5 maps à gauche\n\nDiligence vers le Cimetière des Torturés\n\n1 map à gauche\n\n5 maps en haut\n\n2 maps à droite\n\n1 map en bas\n\n1 map à gauche\n\n2 maps en haut", "checklist": [] },
-    { "order": 23, "ganymedeStepNumber": 23, "coords": "[-9,29]", "zone": null, "sourceGuideIndex": 0, "text": "Effectuez le donjon Temple du Grand Ougah.\n\nEnsuite allez en [20,-27]\n\nRessortez\n\nZaap du Village de Pandala\n\nSortez\n\n2 maps en bas", "checklist": [] },
-    { "order": 24, "ganymedeStepNumber": 24, "coords": "[20,-27]", "zone": null, "sourceGuideIndex": 0, "text": "Entrez dans la maison à droite.\n\nParlez à Surivitna pour Donner les fleurs et le champignon.\n\nEnsuite allez en [21,-33]\n\nRessortez\n\n6 maps en haut\n\n1 map à droite", "checklist": [] },
-    { "order": 25, "ganymedeStepNumber": 25, "coords": "[21,-33]", "zone": null, "sourceGuideIndex": 0, "text": "Cliquez sur les escaliers derrière la cascade.\n\nMontez les escaliers.\n\nCliquez sur l'encens au milieu de la pièce.\n\nEquipez les dofus ci-dessous :\n\nDofus Ocre\n\nDofus Émeraude\n\nDofus Pourpre\n\nDofus Turquoise\n\nPlacez vous comme ci-dessous :\n\nCliquez sur la statue de dragon.\n\nParlez à l'Elémentaire de la terre pour Se présenter et Lui dire que vous venez en paix.\n\nEnsuite allez en [38,-21]\n\nRessortez\n\nZaap du Village d'Amakna\n\n2 maps en haut\n\n2 maps à gauche\n\nPlate-forme Huppermage\n\n2 maps en haut", "checklist": [] },
-    { "order": 26, "ganymedeStepNumber": 26, "coords": "[38,-21]", "zone": null, "sourceGuideIndex": 0, "text": "Entrez dans la maison.\n\nParlez à Rimanda.\n\nEnsuite allez en [38,-20]\n\nRessortez\n\n1 map en bas", "checklist": [] }
+    {
+      "order": 1,
+      "ganymedeStepNumber": 1,
+      "coords": null,
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Ce guide couvre l'obtention du succès Quatre sur Six.\n\nIl faut avoir le métier mineur 20.\n\nVous aurez besoin d'avoir accès à la zone Mont Torrideau.\n\nIl est nécessaire d'avoir fait les guides suivants :\n\n[GP8] DOFUS OCRE\n\n[GP19] DOFUS EMERAUDE\n\n[GP28] DOFUS POURPRE\n\n[GP33] DOFUS TURQUOISE\n\n[GP7] Ocre d'Ambre",
+      "checklist": []
+    },
+    {
+      "order": 2,
+      "ganymedeStepNumber": 2,
+      "coords": null,
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Prévoyez les ressources suivantes :\n\nLa dernière pierre :\n\n25 Éklâme majestueuse\n\n5 Potion minérale\n\n5 Potion d'altération\n\nLes coûts du sort :\n\nDofus Pourpre\n\nDofus Émeraude\n\nDofus Turquoise\n\nDofus Ocre\n\nUn remède draconien :\n\n1 Cuir de Bouftou Royal\n\nMississitudes :\n\n1 Petit Chienchien Noir\n\nPrenez le Zaap du Village des Eleveurs et allez dans les Marécages nauséabonds en [-6,-3]",
+      "checklist": []
+    },
+    {
+      "order": 3,
+      "ganymedeStepNumber": 3,
+      "coords": "[-6,-3]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la maison.\n\nParlez à Mériana et Annoncer que vous avez... puis Répondre que vous êtes prêt à faire... pour lancer la quête La dernière pierre.\n\nEnsuite allez en [-55,15]\n\nAstuce :\n\n- Depuis le Zaap du Village de la Canopée, mettez l'autopilote en [-55,15].",
+      "checklist": []
+    },
+    {
+      "order": 4,
+      "ganymedeStepNumber": 4,
+      "coords": "[-55,15]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la maison.\n\nParlez à Otomaï pour Dire que vous êtes envoyé par Mériana.\n\nPrenez la porte à gauche.\n\nParlez à Rimanda.\n\nParlez à Otomaï pour Parler de la pierre qui doit contenir l'âme d'Ombre.\n\nEnsuite allez en [-17,-51]\n\nRessortez\n\nZaap des Plaines Rocheuses\n\n4 maps en haut",
+      "checklist": []
+    },
+    {
+      "order": 5,
+      "ganymedeStepNumber": 5,
+      "coords": "[-17,-51]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez au Grand Craquelourd pour lancer un combat faisable à plusieurs.\n\nEnsuite allez en [-20,-36]\n\nZaap des Champs de Cania\n\n7 maps à droite",
+      "checklist": []
+    },
+    {
+      "order": 6,
+      "ganymedeStepNumber": 6,
+      "coords": "[-20,-36]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Azogzog pour lancer un combat seul.\n\nUne fois fini, reparlez lui pour lancer un second combat seul.\n\nPuis, reparlez lui pour lancer un troisième combat seul.\n\nEnfin, reparlez lui.\n\nEnsuite allez en [-20,-43]\n\n7 maps en haut",
+      "checklist": []
+    },
+    {
+      "order": 7,
+      "ganymedeStepNumber": 7,
+      "coords": "[-20,-43]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à HUSKUL.\n\nParlez à Miss Tique.\n\nParlez à Miss Teigne.\n\nReparlez à HUSKUL.\n\nEnsuite allez en [-15,14]\n\nZaap du Cimetière primitif\n\n1 map à gauche\n\nEntrez dans la grotte\n\nRessortez par la gauche\n\n3 maps en haut\n\n1 map à gauche\n\n2 maps en haut",
+      "checklist": []
+    },
+    {
+      "order": 8,
+      "ganymedeStepNumber": 8,
+      "coords": "[-15,14]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Avant de faire le donjon, tuez les monstres suivant pour drop :\n\n5 Artefact élémental d'Air : 12% sur les Bwork Élémental d'Air.\n\n5 Artefact élémental d'Eau : 12% sur les Bwork Élémental d'Eau.\n\n5 Artefact élémental du Feu : 12% sur les Bwork Élémental de Feu.\n\n5 Artefact élémental de Terre : 12% sur les Bwork Élémental de Terre.\n\nAstuces :\n\n- Equipez un Dofus Ocre, un Dofus Turquoise, un Dofus Pourpre et un Dofus Émeraude pour boost le drop de 12% à 24%.\n\n- Le drop ne marche pas dans le donjon Grotte du Bworker.\n\nUne fois drop, effectuez le donjon Grotte du Bworker.\n\nVous obtenez un Jeton prismatique du Bworker sur le Bworker.\n\nEnsuite allez en [-13,-40]\n\nZaap de la Foire du Trool\n\n4 maps en haut\n\n2 maps à gauche",
+      "checklist": []
+    },
+    {
+      "order": 9,
+      "ganymedeStepNumber": 9,
+      "coords": "[-13,-40]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Krowbe Jondon pour Montrer le jeton prismatique.\n\nEnsuite allez en [-10,-40]\n\n3 maps à droite",
+      "checklist": []
+    },
+    {
+      "order": 10,
+      "ganymedeStepNumber": 10,
+      "coords": "[-10,-40]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Gobrikol.\n\nVérifiez que vous avez plus de 600 de forces.\n\nCliquez sur le champignon jaune du jeu.\n\nAstuce :\n\n- S'il n'est pas visible, sortez et revenez sur la map.\n\nReparlez à Gobrikol.\n\nEnsuite allez en [-13,-40]\n\n3 maps à gauche",
+      "checklist": []
+    },
+    {
+      "order": 11,
+      "ganymedeStepNumber": 11,
+      "coords": "[-13,-40]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Gobrikol pour Tenir fermement le levier.\n\nParlez à Krowbe Jondon pour Lui dire que la machine est réparée.\n\nVérifiez que vous avez les ressources suivantes :\n\n25 Éklâme majestueuse\n\n5 Potion minérale\n\n5 Potion d'altération\n\nEnsuite allez en [-55,15]\n\nAstuce :\n\n- Depuis le Zaap du Village de la Canopée, mettez l'autopilote en [-55,15]",
+      "checklist": []
+    },
+    {
+      "order": 12,
+      "ganymedeStepNumber": 12,
+      "coords": "[-55,15]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la maison.\n\nParlez à Otomaï pour Montrer ce que vous avez trouvé.\n\nPrenez la porte à droite.\n\nCliquez sur la meule enchantée en haut à gauche.\n\nAstuce :\n\n- Il faut avoir le métier mineur 20.\n\nRetournez 1 map en arrière.\n\nParlez à Otomaï et Montrer fièrement... pour finir la quête La dernière pierre.\n\nContinuez de lui parler pour lancer la quête Les coûts du sort.\n\nEnsuite allez en [20,-27]\n\nRessortez\n\nZaap du Village de Pandala\n\nSortez\n\n2 maps en bas",
+      "checklist": []
+    },
+    {
+      "order": 13,
+      "ganymedeStepNumber": 13,
+      "coords": "[20,-27]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la maison à droite.\n\nParlez à Surivitna pour Lui parler de Tonam Etamwa.\n\nEnsuite allez en [21,-27]\n\nRessortez\n\n1 map à droite",
+      "checklist": []
+    },
+    {
+      "order": 14,
+      "ganymedeStepNumber": 14,
+      "coords": "[21,-27]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la Bibliothèque.\n\nParlez à Narber Rihen Levihawa.\n\nEnsuite allez en [20,-27]\n\nRessortez\n\n1 map à gauche",
+      "checklist": []
+    },
+    {
+      "order": 15,
+      "ganymedeStepNumber": 15,
+      "coords": "[20,-27]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la maison à droite.\n\nParlez à Surivitna pour Parler de ce que vous avez appris...\n\nEnsuite allez en [-8,5]\n\nZaap du Village des Eleveurs\n\n3 maps en bas\n\n8 maps à droite\n\n1 map en bas",
+      "checklist": []
+    },
+    {
+      "order": 16,
+      "ganymedeStepNumber": 16,
+      "coords": "[-8,5]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Bivoak.\n\nEnsuite allez en [-10,3]\n\n2 maps à gauche\n\n2 maps en haut",
+      "checklist": []
+    },
+    {
+      "order": 17,
+      "ganymedeStepNumber": 17,
+      "coords": "[-10,3]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez au Crocodaille ronchon pour lancer un combat faisable à plusieurs.\n\nEnsuite allez en [-8,5]\n\n2 maps en bas\n\n2 maps à droite",
+      "checklist": []
+    },
+    {
+      "order": 18,
+      "ganymedeStepNumber": 18,
+      "coords": "[-8,5]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Bivoak.\n\nEnsuite allez en [-9,8]\n\n1 map à gauche\n\n3 maps en bas",
+      "checklist": []
+    },
+    {
+      "order": 19,
+      "ganymedeStepNumber": 19,
+      "coords": "[-9,8]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Maître Yado pour Dire que vous venez de la part de Surivitna.\n\nCliquez sur les plantes aux positions suivantes :\n\n[-9,7]\n\n[-8,7]\n\n[-8,8]\n\n[-8,9]\n\nEnsuite allez en [-9,8]",
+      "checklist": []
+    },
+    {
+      "order": 20,
+      "ganymedeStepNumber": 20,
+      "coords": "[-9,8]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Maître Yado pour Montrer les racines marécageuses.\n\nCliquez sur la marmite.\n\nParlez à Bivoak pour Donner un bol de soupe à Bivoak.\n\nParlez 2 fois à Maître Yado pour Donner un bol de soupe au maître Yado et Dire que la soupe était délicieuse.\n\nReparlez lui pour vous transformer en crocodaille.\n\nEnsuite allez en [-10,10]\n\n1 map à gauche\n\n2 maps en bas",
+      "checklist": []
+    },
+    {
+      "order": 21,
+      "ganymedeStepNumber": 21,
+      "coords": "[-10,10]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Cliquez sur le tronc d'arbre.\n\nUn combat faisable à plusieurs peut se lancer.\n\nAstuces :\n\n- Si un combat se lance recliquez sur le tronc d'arbre à la fin.\n\nEnsuite allez en [-6,13]\n\n1 map à droite\n\n3 maps en bas\n\n3 maps à droite",
+      "checklist": []
+    },
+    {
+      "order": 22,
+      "ganymedeStepNumber": 22,
+      "coords": "[-6,13]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Cliquez sur le tronc d'arbre.\n\nUn combat faisable à plusieurs peut se lancer.\n\nEnsuite allez en [-9,29]\n\nZaap de la Cité d'Astrub\n\n5 maps à gauche\n\nDiligence vers le Cimetière des Torturés\n\n1 map à gauche\n\n5 maps en haut\n\n2 maps à droite\n\n1 map en bas\n\n1 map à gauche\n\n2 maps en haut",
+      "checklist": []
+    },
+    {
+      "order": 23,
+      "ganymedeStepNumber": 23,
+      "coords": "[-9,29]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Effectuez le donjon Temple du Grand Ougah.\n\nEnsuite allez en [20,-27]\n\nRessortez\n\nZaap du Village de Pandala\n\nSortez\n\n2 maps en bas",
+      "checklist": []
+    },
+    {
+      "order": 24,
+      "ganymedeStepNumber": 24,
+      "coords": "[20,-27]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la maison à droite.\n\nParlez à Surivitna pour Donner les fleurs et le champignon.\n\nEnsuite allez en [21,-33]\n\nRessortez\n\n6 maps en haut\n\n1 map à droite",
+      "checklist": []
+    },
+    {
+      "order": 25,
+      "ganymedeStepNumber": 25,
+      "coords": "[21,-33]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Cliquez sur les escaliers derrière la cascade.\n\nMontez les escaliers.\n\nCliquez sur l'encens au milieu de la pièce.\n\nEquipez les dofus ci-dessous :\n\nDofus Ocre\n\nDofus Émeraude\n\nDofus Pourpre\n\nDofus Turquoise\n\nPlacez vous comme ci-dessous :\n\nCliquez sur la statue de dragon.\n\nParlez à l'Elémentaire de la terre pour Se présenter et Lui dire que vous venez en paix.\n\nEnsuite allez en [38,-21]\n\nRessortez\n\nZaap du Village d'Amakna\n\n2 maps en haut\n\n2 maps à gauche\n\nPlate-forme Huppermage\n\n2 maps en haut",
+      "checklist": []
+    },
+    {
+      "order": 26,
+      "ganymedeStepNumber": 26,
+      "coords": "[38,-21]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la maison.\n\nParlez à Rimanda.\n\nEnsuite allez en [38,-20]\n\nRessortez\n\n1 map en bas",
+      "checklist": []
+    },
+    {
+      "order": 27,
+      "ganymedeStepNumber": 27,
+      "coords": "[38,-20]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "27\nÉtape 27 [38,-20]\n\nEntrez dans la maison.\n\nParlez à Maha Shoja pour Dire que Rimanda vous envoie chercher 4 orbres élémentaires neutres.\n\nEnsuite allez en [39,-21]\n\nRessortez\n\n1 map à droite\n\n1 map en haut",
+      "checklist": []
+    },
+    {
+      "order": 28,
+      "ganymedeStepNumber": 28,
+      "coords": "[39,-21]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "28\nÉtape 28 [39,-21]\n\nParlez à Rincedent pour Demander poliment 4 orbres élémentaires neutres.\n\nPlacez vous derrière le coffre comme ci-dessous :\n\nParlez à Lebagag pour Se placer derrière le coffre et crier \"BOUH !\".\n\nEnsuite allez en [21,-33]\n\nZaap du Village de Pandala\n\nSortez\n\n4 maps en haut\n\n1 map à droite",
+      "checklist": []
+    },
+    {
+      "order": 29,
+      "ganymedeStepNumber": 29,
+      "coords": "[21,-33]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "29\nÉtape 29 [21,-33]\n\nCliquez sur les escaliers derrière la cascade.\n\nMontez les escaliers.\n\nCliquez sur la statue de dragon.\n\nParlez à chaque Elémentaire pour Brandir un orbe neutre devant l'esprit.\n\nCliquez sur le feu.\n\nParlez au Gardien prismatique pour lancer un combat seul.\n\nEnsuite allez en [38,-21]\n\nRessortez\n\nZaap du Village d'Amakna\n\n2 maps en haut\n\n2 maps à gauche\n\nPlate-forme Huppermage\n\n2 maps en haut",
+      "checklist": []
+    },
+    {
+      "order": 30,
+      "ganymedeStepNumber": 30,
+      "coords": "[38,-21]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "30\nÉtape 30 [38,-21]\n\nEntrez dans la maison.\n\nParlez à Rimanda et suivez les dialogues ci-dessous :\n\nMontrer l'essence prismatique.\n\nLes nuances de la Quintessence.\n\nPenser à la capture d'une âme puissante.\n\nRépondre que vous parvenez à distinguer une suite de signes ésotériques.\n\nCe qui termine la quête \nLes coûts du sort\n.\n\n[Note RSA : le guide propose ici un raccourci vers l'étape 41 si la quête \"L'ombre et la proie\" est déjà faite. Vérifié : cette quête, bien que nommée dans le titre de l'étape de route 15 (\"Dofus Turquoise + L'Ombre et la proie\"), n'a en fait jamais été extraite ni couverte par dofus-turquoise-step15.json. Le raccourci n'est donc PAS appliqué ici : les étapes 31-40 ci-dessous couvrent réellement cette quête, pour éviter un vrai trou de contenu.]\n\nEnsuite allez en [-36,-60]\n\nZaap de Bonta\n\nZaapi vers l'Hôtel de vente des cosmétiques\n\n1 map à gauche",
+      "checklist": []
+    },
+    {
+      "order": 31,
+      "ganymedeStepNumber": 31,
+      "coords": "[-36,-60]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "31\nÉtape 31 [-36,-60]\n\nParlez à Joris Jurgen et Demander si vous pouvez... puis Accepter de... pour lancer la quête \nL'ombre et la proie\n.\n\nEntrez dans le Palais de Bonta.\n\nTraversez la première salle.\n\nParlez à Jed Reivrepel.\n\nEnsuite allez en [-35,-54]\n\nRessortez\n\n1 map à droite\n\nZaapi vers l'Atelier des pêcheurs\n\n1 map à gauche",
+      "checklist": []
+    },
+    {
+      "order": 32,
+      "ganymedeStepNumber": 32,
+      "coords": "[-35,-54]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "32\nÉtape 32 [-35,-54]\n\nParlez à Tante Zilda.\n\nParlez à Chalem pour Demander au chacha s'il peut...\n\nEnsuite allez en [-36,-60]\n\n1 map à droite\n\nZaapi vers l'Hôtel de vente des cosmétiques\n\n1 map à gauche",
+      "checklist": []
+    },
+    {
+      "order": 33,
+      "ganymedeStepNumber": 33,
+      "coords": "[-36,-60]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "33\nÉtape 33 [-36,-60]\n\nEntrez dans le Palais de Bonta.\n\nTraversez la première salle.\n\nParlez à Jed Reivrepel.\n\nEnsuite allez en [34,12]\n\nZaap de la Plage de la Tortue\n\n1 map à gauche",
+      "checklist": []
+    },
+    {
+      "order": 34,
+      "ganymedeStepNumber": 34,
+      "coords": "[34,12]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "34\nÉtape 34 [34,12]\n\nParlez à l'Employée de l'agence Touriste pour Demander si elle sait où trouver Nabrisa l'apprentie.\n\nEnsuite allez en [33,12]\n\n1 map à gauche",
+      "checklist": []
+    },
+    {
+      "order": 35,
+      "ganymedeStepNumber": 35,
+      "coords": "[33,12]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "35\nÉtape 35 [33,12]\n\nParlez à Gropinson Cruaulé pour Demander si elle sait où trouver Nabrisa l'apprentie.\n\nEnsuite allez en [29,9]\n\n2 maps à gauche\n\n3 maps en haut\n\n2 maps à gauche",
+      "checklist": []
+    },
+    {
+      "order": 36,
+      "ganymedeStepNumber": 36,
+      "coords": "[29,9]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "36\nÉtape 36 [29,9]\n\nParlez au Gentil Organisateur Kanniboul pour Demander si elle sait où trouver Nabrisa l'apprentie.\n\nEnsuite allez en [33,3]\n\n2 maps à droite\n\n5 maps en haut\n\n2 maps à droite\n\nMontez les escaliers\n\nAllez jusqu'au donjon \nBateau du Chouque\n.",
+      "checklist": []
+    },
+    {
+      "order": 37,
+      "ganymedeStepNumber": 37,
+      "coords": "[33,3]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "37\nÉtape 37 [33,3]\n\nParlez à Jack Martel pour Demander si elle sait où trouver Nabrisa l'apprentie.\n\nEnsuite allez en [29,6]\n\nRessortez en haut du crâne\n\n2 maps en bas\n\n3 maps à gauche\n\n1 map en bas\n\n1 map à gauche",
+      "checklist": []
+    },
+    {
+      "order": 38,
+      "ganymedeStepNumber": 38,
+      "coords": "[29,6]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "38\nÉtape 38 [29,6]\n\nParlez à la Servante de Moon pour Demander si elle sait où trouver Nabrisa l'apprentie.\n\nEnsuite allez en [31,6]\n\n2 maps à droite",
+      "checklist": []
+    },
+    {
+      "order": 39,
+      "ganymedeStepNumber": 39,
+      "coords": "[31,6]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "39\nÉtape 39 [31,6]\n\nAllez sur la case ci-dessous :\n\nParlez au Gloutovore Obscur pour lancer un combat faisable à plusieurs.\n\nAstuces :\n\n- N'essayez pas de lui retirer des PA ou PM.\n\n- Il attire de 3 cases en ligne à PO infini.\n\n- Il OS au CAC.\n\n- Il gagne 1 PM et récupère tous ses HP s'il OS quelqu'un.\n\nUne fois fini, parlez à Nabrisa l'apprentie.\n\nVous obtenez \nNabrisa\n en personnage suiveur.\n\nEnsuite allez en [-36,-60]\n\nZaap de Bonta\n\nZaapi vers l'Hôtel de vente des cosmétiques\n\n1 map à gauche",
+      "checklist": []
+    },
+    {
+      "order": 40,
+      "ganymedeStepNumber": 40,
+      "coords": "[-36,-60]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "40\nÉtape 40 [-36,-60]\n\nEntrez dans le Palais de Bonta.\n\nTraversez la première salle.\n\nParlez à Jed Reivrepel.\n\nUne fois téléporté, placez vous sur la case devant Jed Reivrepel.\n\nReparlez lui et Attendre ses instructions pour lancer un combat seul.\n\nAstuces :\n\n- Vous êtes accompagné de \nNabrisa\n.\n\n- L'\nOmbre Funeste\n retire 4 PM et met 15% d'érosion de 2 à 5 PO.\n\n- Il tape en fonction de vos HP érodés.\n\nUne fois fini, reparlez lui et Constater que l'Ombre Funeste a disparu pour finir la quête \nL'ombre et la proie\n.\n\nEnsuite allez en [38,-21]\n\nZaap du Village d'Amakna\n\n2 maps en haut\n\n2 maps à gauche\n\nPlate-forme Huppermage\n\n2 maps en haut",
+      "checklist": []
+    }
   ]
 }
