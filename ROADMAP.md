@@ -769,6 +769,26 @@ Décision : approche pilote avant généralisation.
       prérequis documentée plus haut). Route id=4 (Frigost, 39 quêtes) et
       id=33 (Necronyx, guide non identifié) restent aussi hors scope.
 
+- [x] **Route 43 "Dofus Ébène" généralisée** (34 micro-étapes, guide
+      `[GP61] Dofus Ébène` étapes 1-34, début du guide — même guide déjà
+      utilisé pour la route 52 qui commence à l'étape 131). Coupure avec
+      la route 49 déterminée par repérage de mots-clés sur l'ensemble du
+      guide (dungeons attendus, nom des quêtes) avant extraction séquentielle,
+      plus rapide que lire étape par étape à l'aveugle. Frontière confirmée
+      textuellement : l'étape 34 finit le farm des "12 songes de Crocobur"
+      (note de route "S'arreter après les songes") ; l'étape 35 (route 49)
+      reprend avec la fin de la quête partagée "Jusqu'au bout du rêve".
+      Checklist laissée à `[]` (texte complet fiable, repérage par mots-clés
+      en amont plutôt que capture de checklist détaillée, pour ce fichier)
+- [ ] **Route 49 "Fin de l'Arme fatale + Dofus Ébène" — pas encore extraite**
+      (même guide `[GP61]`, étapes 35 à 130, ~96 étapes). Repérage déjà fait :
+      donjon Tour de Bethel à l'étape ~37, Temple de Koutoulou ~59-60,
+      Brasserie du Roi Dazak réapparaît ~89 (déjà un prérequis mentionné à
+      l'étape 1 du guide, 2e passage probable), Salons Privés de Klime ~95,
+      Trône de la Cour Sombre ~121/128/129 (note de route "S'arreter devant
+      Solar" — à vérifier si "Solar" apparaît dans cette plage ou seulement
+      après 131, déjà couvert par la route 52)
+
 Note usage : contenu Ganymede copié à usage strictement personnel/local
 (pas de republication), avec attribution conservée (auteur + lien source).
 
