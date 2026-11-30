@@ -552,6 +552,52 @@
         "4 maps à droite",
         "10 maps en haut"
       ]
+    },
+    {
+      "order": 45,
+      "ganymedeStepNumber": 79,
+      "coords": "[-18,27]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Cliquez sur la case derrière le sapin ci-dessous pour entrer sur une carte cachée :",
+      "checklist": []
+    },
+    {
+      "order": 46,
+      "ganymedeStepNumber": 80,
+      "coords": "[-18,27]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à la Mycologue sombre.\n\nParlez à l'Arbre noueux et suivez les lignes de dialogues suivantes :\n\nTendre la main et cueillir un fruit.\n\nCroquer le fruit avec une certaine appréhension.\n\nContinuer à manger le fruit.\n\nVous raccrocher à un souvenir réconfortant afin d'oublier la souffrance.\n\nEntrez dans la maison.\n\nParlez à l'Alchimiste solitaire pour Accepter non sans une certaine inquiétude...\n\nPrenez le Zaap du Village des Eleveurs et allez dans les Marécages nauséabonds en [-6,-3]",
+      "checklist": [
+        "Tendre la main et cueillir un fruit.",
+        "Croquer le fruit avec une certaine appréhension.",
+        "Continuer à manger le fruit.",
+        "Vous raccrocher à un souvenir réconfortant afin d'oublier la souffrance."
+      ]
+    },
+    {
+      "order": 47,
+      "ganymedeStepNumber": 81,
+      "coords": "[-6,-3]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la maison.\n\nParlez à Mériana pour Montrer tout ou partie des composants.\n\nCliquez sur la trappe.\n\nParlez au Creuset alchimique et suivez les lignes de dialogues suivantes :\n\nTrier les composants pour pouvoir les placer un par un dans le creuset.\n\nPlacer l'eau vive.\n\nPlacer l'arbre fondateur.\n\nPlacer l'huile immiscible.\n\nPlacer la pierre alchimique.\n\nPlacer l'alliage abyssal.\n\nPlacer les brins des possibles.\n\nPlacer les restes en paix.\n\nMontez l'échelle.\n\nParlez à Mériana pour finir la quête\nLe creuset de Mériana\n.\n\nContinuez de lui parler pour lancer la quête \nUne douloureuse séparation\n.\n\nVérifiez que vous avez une \nCorde d'escalade\n.\n\nEnsuite allez en [-25,-52]\n\nZaap de Bonta\n\nZaapi vers l'Atelier des Bûcherons\n\nPéniche vers le cimetière\n\n5 maps en bas\n\n1 map à gauche",
+      "checklist": [
+        "Trier les composants pour pouvoir les placer un par un dans le creuset.",
+        "Placer l'eau vive.",
+        "Placer l'arbre fondateur.",
+        "Placer l'huile immiscible.",
+        "Placer la pierre alchimique.",
+        "Placer l'alliage abyssal.",
+        "Placer les brins des possibles.",
+        "Placer les restes en paix.",
+        "Zaap de Bonta",
+        "Zaapi vers l'Atelier des Bûcherons",
+        "Péniche vers le cimetière",
+        "5 maps en bas",
+        "1 map à gauche"
+      ]
     }
   ]
 }
