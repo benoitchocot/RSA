@@ -502,6 +502,78 @@
       "sourceGuideIndex": 0,
       "text": "55\nÉtape 55 [27,-11]\n\nParlez au Wabbit du Matin Pewlant pour Montrer le gâteau aux cawottes.\n\nEnsuite allez en [-27,-34]\n\nZaap des Champs de Cania\n\n2 maps en bas",
       "checklist": []
+    },
+    {
+      "order": 56,
+      "ganymedeStepNumber": 56,
+      "coords": "[-27,-34]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "56\nÉtape 56 [-27,-34]\n\nParlez à Silouate.\n\nParlez à Rosal.\n\nCe qui lance les quêtes suivantes :\n\nLe dragon des eaux\n :\nEtape 64 à \nEtape 74.\n\nLe dragon des vents\n :\nEtape 75 à \nEtape 93.\n\nLe dragon des flammes\n :\nEtape 94 à \nEtape 109.\n\nLe dragon des forêts\n :\nEtape 110 à \nEtape 122.\n\nEnsuite allez en [-63,-75]\n\nZaap de La Bourgade\n\nPaire de skis rustiques\n\nTransporteur frigostien vers le Mont Torrideau\n\n1 map à gauche\n\n1 map en haut\n\n2 maps à gauche\n\n1 map en haut\n\n3 maps à droite\n\n1 map en haut",
+      "checklist": []
+    },
+    {
+      "order": 57,
+      "ganymedeStepNumber": 57,
+      "coords": "[-63,-75]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "57\nÉtape 57 [-63,-75]\n\nEntrez dans la ruche.\n\nSuivez le chemin jusqu'au donjon \nAntichambre des Gloursons\n.\n\nRegardez les images ci-dessous pour savoir où aller :\n\nEffectuez le donjon \nAntichambre des Gloursons\n.\n\nVous obtenez un \nNectar céleste\n sur le \nGlourséleste\n.\n\nEnsuite allez en [0,3]\n\nZaap du Village d'Amakna\n\n2 maps à droite\n\n3 maps en bas",
+      "checklist": []
+    },
+    {
+      "order": 58,
+      "ganymedeStepNumber": 58,
+      "coords": "[0,3]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "58\nÉtape 58 [0,3]\n\nEntrez dans le Temple Crâ.\n\nParlez à Edrige Valling pour Demander un pépin de pomme d'or, au cas où.\n\nEnsuite allez en [-11,-14]\n\nZaap de la Montagne des Craqueleurs\n\n1 map en haut\n\n1 map à gauche\n\n3 maps en haut\n\n5 maps à gauche\n\n2 maps en haut",
+      "checklist": []
+    },
+    {
+      "order": 59,
+      "ganymedeStepNumber": 59,
+      "coords": "[-11,-14]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "59\nÉtape 59 [-11,-14]\n\nPrenez le passage ci-dessous :\n\nParler à Kokillette pour Se présenter et solliciter humblement son aide.\n\nEnsuite allez en [-27,-40]\n\n1 map en bas\n\nZaap des Champs de Cania\n\n4 maps en haut",
+      "checklist": []
+    },
+    {
+      "order": 60,
+      "ganymedeStepNumber": 60,
+      "coords": "[-27,-40]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "60\nÉtape 60 [-27,-40]\n\nLa quête \nUn remède draconien\n se met à jour en passant sur la map.\n\nMaintenant allez aux positions suivantes dans l'ordre pour continuer à la mettre à jour :\n\n[-31,-40] : 4 maps à gauche.\n\n[-28,-37] : 3 maps à droite et 3 maps en bas.\n\nVérifiez que vous avez 1 \nCuir de Bouftou Royal\n.\n\nEnsuite allez en [-3,-30]\n\nZaap de Tainéla\n\n3 maps à gauche\n\n3 maps en bas\n\n1 map à gauche\n\n1 map en haut",
+      "checklist": []
+    },
+    {
+      "order": 61,
+      "ganymedeStepNumber": 61,
+      "coords": "[-3,-30]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "61\nÉtape 61 [-3,-30]\n\nParlez au Dresseur porkass pour Lui proposer du cuir de bouftou royal.\n\nEnsuite allez en [-28,-37]\n\nZaap des Champs de Cania\n\n1 map à gauche\n\n1 map en haut",
+      "checklist": []
+    },
+    {
+      "order": 62,
+      "ganymedeStepNumber": 62,
+      "coords": "[-28,-37]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "62\nÉtape 62 [-28,-37]\n\nDouble cliquez sur l'\nAppeau à sanglier\n.\n\nParlez à Razarbok pour lancer un combat seul.\n\nUne fois fini, vous obtenez \nRazarbok\n en personnage suiveur.\n\nEnsuite allez en [-11,-14]\n\nZaap de la Montagne des Craqueleurs\n\n1 map en haut\n\n1 map à gauche\n\n3 maps en haut\n\n5 maps à gauche\n\n2 maps en haut",
+      "checklist": []
+    },
+    {
+      "order": 63,
+      "ganymedeStepNumber": 63,
+      "coords": "[-11,-14]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "63\nÉtape 63 [-11,-14]\n\nPrenez le passage comme à l'\nEtape 59.\n\nParler à Kokillette pour Montrer le gligli que vous avez dompté.\n\nEnsuite allez en [-19,-23]\n\n1 map en bas\n\nZaap des Routes Rocailleuses\n\n1 map à droite\n\n3 maps en haut",
+      "checklist": []
     }
   ]
 }
