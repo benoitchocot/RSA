@@ -1211,6 +1211,113 @@ Décision : approche pilote avant généralisation.
       `npm run check` et `npm run build` passent sans erreur après ajout
       de ce fichier.
 
+- [x] **Étape 2 "Quêtes Incarnam, Astrub et Pandala" généralisée** (248
+      micro-étapes, chaîne à 3 guides) : cette étape avait été volontairement
+      laissée sans détail pas-à-pas ("tutoriel de base hors scope") lors
+      d'une session précédente — l'utilisateur a demandé de la traiter comme
+      toutes les autres, avec la même exigence de granularité (position de
+      chaque PNJ, rien à deviner).
+      **Investigation préalable** : le menu "TUTORIEL" de ganymede-app.com
+      (visible sur toutes les pages) ne couvre QUE l'usage de l'application
+      Ganymède elle-même (overlay, création de guide...), pas de contenu de
+      jeu — piste explorée et éliminée. Le vrai contenu Incarnam/Astrub est
+      en fait un guide `[GP]` numéroté comme les autres, mal nommé dans
+      `ganymede-catalog.json` : `GP1`, catalogué sous le titre "Dofus
+      Argenté" (son `subtitle`, "Entrer dans les pas des plus grands", est
+      le nom de l'achievement de fin), mais son titre affiché réel sur le
+      site est **"[GP1] Incarnam Astrub"** — correspond exactement à notre
+      étape. Un guide communautaire non-GP "Incarnam guide" (id 747, auteur
+      Phuxen, 115 étapes) a aussi été exploré en profondeur avant d'être
+      écarté : c'est un guide de farm multi-compte (listes de ressources
+      par compte, détours Brakmar/alignement/Otomaï, renvoi vers
+      `[GP11] Valonia 1` en cours de route) qui mélange beaucoup de contenu
+      hors-scope ; `[GP1] Incarnam Astrub` seul couvre proprement et
+      dans l'ordre la quasi-totalité des 24 quêtes attendues, sans aucun de
+      ces détours.
+      **3 guides utilisés, dans cet ordre** :
+      1. `[GP1] Incarnam Astrub` (https://ganymede-app.com/guides/2, auteur
+         Pynx, 237 étapes au total) — étapes 1 à 221 extraites (221
+         micro-étapes). Couvre Incarnam en entier (étapes 1-58) puis Astrub
+         (59-221), y compris le succès "Mais où sont les Dofus" amorcé
+         (quête "Le réceptacle des Dofus" lancée à l'étape 127).
+         **Frontière de fin trouvée texte pour texte, pas devinée** :
+         l'étape 127 dit littéralement "Dès maintenant, si vous ne voulez
+         pas continuer le guide du Dofus Argenté vous pouvez passer au
+         guide [GP4] Mais où sont les dofus ?" — cohérent avec la note de
+         route "L'argenté n'est PAS nécessaire". Les étapes 128 à 221 ont
+         malgré tout été extraites en plus (pas sautées) car 4 quêtes
+         attendues par la route ("Restauration rapide", "De vrais rats de
+         bibliothèque", "Légende d'automne", "Bûcherons en détresse") ne se
+         terminent que dans cette plage (la dernière, "Bûcherons en
+         détresse", finit exactement à l'étape 221). Les étapes 222 à 237
+         (donjon final + obtention effective du Dofus Argenté) ne sont PAS
+         extraites : confirmé par l'étape 237 elle-même ("Vous obtenez le
+         Dofus Argenté"), hors scope d'après la note de route.
+      2. `[GP2] Krosmoz` (https://ganymede-app.com/guides/374, auteur
+         Mazette) — seulement 2 micro-étapes (étapes 15 et 34 du guide,
+         pas la plage complète). La quête "Mieux vaut ne pas se fier à la
+         première impression" (listée dans route.json id=2, déjà repérée
+         comme venant de ce guide via les notes de prérequis de
+         `dofus-ebene-step43.json` et `fratrie-oublies-step31.json`) se
+         lance à l'étape 15 (PNJ Prim, Bibliothèque d'Astrub [7,-19]) et se
+         termine à l'étape 34 (même PNJ, même lieu). Les étapes 16 à 33
+         entre les deux sont consacrées à une tout autre série de quêtes de
+         ce guide (le PNJ Kerubim Crépin, combats de Xélors) sans aucun
+         rapport avec notre quête ni avec le Rush Sylvestre — vérifié qu'il
+         n'y a aucune action intermédiaire requise pour notre quête dans
+         cette plage avant de la sauter (documenté par un `[Note RSA : ...]`
+         explicite dans le fichier plutôt que par une coupure silencieuse).
+      3. `[GP4] Mais où sont les dofus ?` (https://ganymede-app.com/guides/3,
+         auteur Pynx, 27 étapes) — guide entier moins les étapes 1 et 3,
+         sautées sur l'indication explicite de l'étape 1 elle-même : "Si
+         vous avez déjà lancé la quête Le réceptacle des Dofus dans le
+         guide [GP1] Incarnam Astrub : Etape 127 alors prenez les
+         ressources de l'Etape 2 puis allez à l'Etape 4" — exactement notre
+         cas. Couvre l'accès à Pandala (Pont de Pandala, quête "Le réveil
+         de Pandala"), puis "Un sage parmi les sages", "Protection divine",
+         "Voir le Dark Vlad et mourir... ou pas" et "La magicienne des
+         marécages" (PNJ Mériana — confirme le sous-titre du guide GP4 dans
+         le catalogue, "À la rencontre de Meriana"), qui débloque
+         littéralement le succès "Mais où sont les Dofus ?" à la toute
+         dernière étape (27).
+      **Couverture finale des 24 `related_quests` et 4
+      `related_achievements` de route.json id=2** :
+      - 23/24 quêtes couvertes directement dans ce fichier (la 24e,
+        différences mineures singulier/pluriel ou accent près — toutes
+        vérifiées texte pour texte, aucune devinée).
+      - **"Aventure Miniature" (1 quête) n'est PAS dans ce fichier, par
+        choix documenté, pas par oubli** : elle est déjà intégralement
+        extraite dans `fratrie-oublies-step31.json` (routeStepId 31, guide
+        `[GP59] La Fratrie des Oubliés`, étapes 1-6, donjon "Cache de
+        Kankreblath") — note déjà présente dans ce fichier-là ("Aventure
+        miniature (quête 1) est déjà couverte par la route id=2"), écrite
+        par anticipation lors d'une session précédente avant même que ce
+        fichier n'existe. Pas dupliquée ici pour éviter une 2e copie du
+        même contenu Ganymede dans le projet.
+      - **Les 4 `related_achievements`** : seul "Mais où sont les Dofus"
+        est annoncé texte pour texte par un guide (étape 27 de `[GP4]`).
+        Les 3 autres ("En route pour l'aventure", "Un citoyen modèle", "La
+        Grande bibliothèque") ne sont jamais annoncés par leur nom dans
+        aucun des 3 guides — cohérent avec le reste du projet, où seul
+        l'achievement "Fri Carré" (Frigost) a déjà été vu annoncé
+        littéralement. Ce sont très probablement des achievements de
+        complétion globale (toutes les quêtes d'Incarnam pour "En route
+        pour l'aventure", toutes celles d'Astrub pour "Un citoyen modèle",
+        les quêtes de la bibliothèque d'Astrub pour "La Grande
+        bibliothèque") qui se débloquent automatiquement une fois leurs
+        quêtes composantes finies — toutes couvertes par ce fichier. Non
+        vérifié en jeu (pas d'accès au jeu depuis cette session), à
+        confirmer par l'utilisateur à l'usage si possible.
+      **Décision volontaire sur les étapes 1-2 du guide communautaire
+      "Incarnam guide" (Phuxen, non utilisé au final)** : ce guide
+      commençait par des listes de farm pour un "5ème compte" (multi-compte,
+      hors scope du projet qui est mono-personnage) — un signal fort
+      supplémentaire, en plus du mélange de zones sans rapport plus loin
+      dans ce même guide, confirmant que `[GP1] Incarnam Astrub` était le
+      bon choix.
+      `npm run check` et `npm run build` passent sans erreur après ajout de
+      ce fichier.
+
 Note usage : contenu Ganymede copié à usage strictement personnel/local
 (pas de republication), avec attribution conservée (auteur + lien source).
 

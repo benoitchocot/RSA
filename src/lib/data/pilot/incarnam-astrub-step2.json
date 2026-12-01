@@ -1,0 +1,2880 @@
+{
+  "routeStepId": 2,
+  "sourceGuides": [
+    {
+      "name": "[GP1] Incarnam Astrub",
+      "url": "https://ganymede-app.com/guides/2",
+      "author": "Pynx"
+    },
+    {
+      "name": "[GP2] Krosmoz",
+      "url": "https://ganymede-app.com/guides/374",
+      "author": "Mazette"
+    },
+    {
+      "name": "[GP4] Mais où sont les dofus ?",
+      "url": "https://ganymede-app.com/guides/3",
+      "author": "Pynx"
+    }
+  ],
+  "microSteps": [
+    {
+      "order": 1,
+      "ganymedeStepNumber": 1,
+      "coords": "[-3,-3]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "INCARNAM\n\nBienvenue !\n\nVous venez de commencer le premier guide de la longue série officielle appelée \"GP\" pour \"Guide Principal\".\n\nElle a pour objectif de vous accompagner du début à la fin de votre aventure, que vous soyez un joueur averti ou un débutant.\n\nIl est conseillé de bien lire toutes les étapes en entier.\n\nLes parties en JAUNE indiquent les noms des PNJ ainsi que les informations importantes.\n\nLes parties en BLEU indiquent les directions ainsi que les lieux.\n\nLes guides n'ont pas d'ordre précis, mais certains ont des prérequis que vous pourrez retrouver sur le site officiel Ganymede, dans l'onglet Progression. Mais aussi au début de chaque guide si cela est nécessaire.\n\nSi vous cherchez un guide optimisé qui permet de ne pas réfléchir à l'ordre des guides, le\n[GP0] Guide complet Ganymède est fait pour vous !\n\nLes guides prennent en compte tous les aspects pour vous faire gagner du temps.\nSi vous passez proche d'un objectif mais que le guide ne vous demande pas d'y aller, c'est parce qu'il est préférable de le faire plus tard.\n\nSi vous constatez une erreur ou souhaitez proposer une amélioration, n'hésitez pas à nous le signaler via le bouton de rapport (logo d'insecte en haut à droite de l'application) ou sur le DISCORD, dans le canal #feedback-guides.",
+      "checklist": []
+    },
+    {
+      "order": 2,
+      "ganymedeStepNumber": 2,
+      "coords": "[1,1]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "INCARNAM\n\nÀ la création de votre personnage, si vous n'êtes pas un nouveau joueur, passez le tutoriel grâce au bouton en haut à droite, sinon suivez le jusqu'à avoir vaincu le groupe de trois squelettes en compagnie de\nMaître Darm\n.\n\nParlez à Ganymède pour lancer la quête\nRéponses à tout\n.\n\nCliquez sur les sculptures des 6 dofus primordiaux.\n\nAstuce :\n\n- La touche \"y\" vous permet de mettre en surbrillance les objets interactifs.\n\nEnsuite, allez 1 map à droite.",
+      "checklist": []
+    },
+    {
+      "order": 3,
+      "ganymedeStepNumber": 3,
+      "coords": "[2,2]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "INCARNAM\n\nCliquez sur le Livre du Temple Céleste.\n\nParlez à Ganymède pour finir la quête\nRéponses à tout\n.\n\nAllez 1 map à droite.\n\nParlez à Andrée Inkarnay pour L'ignorer et sortir du Temple.\n\nAstuces :\n\n- Si vous avez peur que votre classe ne vous plaise pas, parlez à Andrée Inkarnay et Répondre qu'il n'est de toute façon pas possible... puis Dire qu'à la réflexion... pour obtenir un\nPhiltre de changement de classe (20)\n.\n\n- Ce consommable vous permet de changer de classe avant le niveau 20.\n\nEnsuite passez à l'étape suivante.",
+      "checklist": []
+    },
+    {
+      "order": 4,
+      "ganymedeStepNumber": 4,
+      "coords": "[-2,-3]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "INCARNAM\n\nDans ce guide et tous les suivants de la série [GP], nous commençons par vous donner la liste des ressources nécessaires pour l'entièreté ou une bonne partie de celui-ci, vous êtes libres de tout acheter avant ou de le faire au fur et à mesure de votre progression.\n\nNous vous rappellerons à chaque fois qu'un objet sera nécessaire avant que ça soit le cas pour éviter des aller-retour superflu à l'hôtel de vente.\n\nVous trouverez la liste des ressources nécessaires pour les quêtes d'Incarnam à l'étape suivante.",
+      "checklist": []
+    },
+    {
+      "order": 5,
+      "ganymedeStepNumber": 5,
+      "coords": "[-2,-3]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Pour les quêtes d'Incarnam, prévoyez les objets suivants :\n\nProduits naturels\n :\n\n4\nBlé\n (18 pour tout le guide)\n\n4\nGoujon\n (8 pour tout le guide)\n\n4\nOrtie\n (13 pour tout le guide)\n\nLa hache et la pioche\n :\n\n10\nBois de Frêne\n\n10\nFer\n\nBoune un jour, boune toujours\n :\n\n4\nOrtie\n (13 pour tout le guide)\n\n4\nGoujon\n (8 pour tout le guide)\n\n4\nBlé\n (18 pour tout le guide)\n\n2\nPlume Chimérique\n\n2\nFeu Intérieur\n\n2\nPétale Diaphane\n\n2\nPeau de Gloot\n\n2\nCendres Éternelles\n (11 pour tout le guide)\n\n2\nLaine Céleste\n\nPréparation au combat\n :\n\n5\nCendres Éternelles\n (11 pour tout le guide)\n\n4\nViande Intangible\n\n3\nRelique d'Incarnam\n\nLa galette secrète\n :\n\n10\nBlé\n (18 pour tout le guide)\n\n4\nPoudre de Perlinpainpain\n\n4\nCendres Éternelles\n (11 pour tout le guide)\n\n4\nBave de Bouftou\n\n5\nOrtie\n (13 pour tout le guide)\n\n2\nŒuf Chimérique\n\n1\nLailait\n\nEnsuite passez à l'étape suivante.",
+      "checklist": []
+    },
+    {
+      "order": 6,
+      "ganymedeStepNumber": 6,
+      "coords": "[-2,-3]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "INCARNAM\n\nParlez à Lykhen Lesurviven et Répondre que vous préférez... puis Demander où trouver Ternette pour lancer la quête\nLe village dans les nuages\n.\n\nEnsuite, allez en [-1,-3]\n\n1 map à droite",
+      "checklist": [
+        "1 map à droite"
+      ]
+    },
+    {
+      "order": 7,
+      "ganymedeStepNumber": 7,
+      "coords": "[-1,-3]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "INCARNAM\n\nParlez à Ternette Nhin pour Se présenter.\n\nContinuez de lui parler et Dire que vous êtes impatient... pour lancer la quête\nTransport peu commun\n.\n\nEnsuite, allez en [0,-3]\n\n1 map à droite",
+      "checklist": [
+        "1 map à droite"
+      ]
+    },
+    {
+      "order": 8,
+      "ganymedeStepNumber": 8,
+      "coords": "[0,-3]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "INCARNAM\n\nParlez à Berb Nhin pour Se présenter.\n\nContinuez de lui parler pour Lui demander comment devenir... et Dire que vous êtes... pour lancer la quête\nProduits naturels\n.\n\nCliquez sur l'Offre d'emploi placardé au mur ci-dessous puis sur Accepter l'offre d'emploi pour lancer la quête\nMort au rat !\n :\n\nEnsuite, entrez dans la Taverne d'Incarnam.",
+      "checklist": []
+    },
+    {
+      "order": 9,
+      "ganymedeStepNumber": 9,
+      "coords": "[0,-3]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "INCARNAM\n\nParlez à Grobid pour Se présenter.\n\nReparlez lui pour Demander à boire et achetez :\n\n1\nLimonade d'Incarnam\n\n1\nLailait\n\nEnsuite, prenez les escaliers en bas à droite.",
+      "checklist": []
+    },
+    {
+      "order": 10,
+      "ganymedeStepNumber": 10,
+      "coords": "[0,-3]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "INCARNAM\n\nCliquez 2 fois sur le tonneau de bière ci-dessous :\n\n\nParlez au Rat Soiffé pour lancer un combat faisable à plusieurs.\n\nAstuces :\n\n- Le\nRat Soiffé\n tape au corps à corps (CAC) et n'a que 3PM.\n\n- Il peut se soigner.\n\n- Tapez de loin et essayez de fuir ou repoussez le.\n\nSi ce combat est trop difficile pour votre classe, revenez plus tard pour retentez.\n\nUne fois vaincu, remontez les escaliers.",
+      "checklist": []
+    },
+    {
+      "order": 11,
+      "ganymedeStepNumber": 11,
+      "coords": "[0,-3]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "INCARNAM\n\nParler à Grobid et Annoncer que vous avez neutralisé le rat pour finir la quête\nMort au rat !\n\nEnsuite, allez en [1,-3]\n\nSortez\n\n1 map à droite",
+      "checklist": [
+        "Sortez",
+        "1 map à droite"
+      ]
+    },
+    {
+      "order": 12,
+      "ganymedeStepNumber": 12,
+      "coords": "[1,-3]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "INCARNAM\n\nParlez à Hollie Brok pour Se présenter.\n\nEnsuite, allez en [1,-2]\n\n1 map en bas",
+      "checklist": [
+        "1 map en bas"
+      ]
+    },
+    {
+      "order": 13,
+      "ganymedeStepNumber": 13,
+      "coords": "[1,-2]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "INCARNAM\n\nParlez à Anta Brok et Dire que vous appréciez... pour lancer\nLa galette secrète\n.\n\nDouble cliquez sur la\nRecette de la galette d'Incarnam\n dans vos objets de quête.\n\n\nEnsuite, allez en [0,-4]\n\n1 map à gauche\n\n2 maps en haut",
+      "checklist": [
+        "1 map à gauche",
+        "2 maps en haut"
+      ]
+    },
+    {
+      "order": 14,
+      "ganymedeStepNumber": 14,
+      "coords": "[0,-4]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "INCARNAM\n\nEntrez dans la Milice.\n\nParlez au Capitaine des Kerubims pour Se présenter.\n\nContinuez de lui parler et Proposer vos services puis Accepter d'être... pour lancer\nMise à l'épreuve\n.\n\nEnsuite, prenez l'escalier en haut.",
+      "checklist": []
+    },
+    {
+      "order": 15,
+      "ganymedeStepNumber": 15,
+      "coords": "[0,-4]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "INCARNAM\n\nParlez au Caporale Mynerve puis Protester et insister... pour lancer un combat seul.\n\nAstuce :\n\n- La\nCaporale Mynerve\n a 2PM et ne tape qu'en ligne.\n\nUne fois le combat terminé, reparlez lui.\n\nEnsuite, descendez par l'échelle.",
+      "checklist": []
+    },
+    {
+      "order": 16,
+      "ganymedeStepNumber": 16,
+      "coords": "[0,-4]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "INCARNAM\n\nParlez au Capitaine des Kerubims pour finir la quête\nMise à l'épreuve\n.\n\nContinuez de lui parler et Répondre que vous êtes... pour lancer la quête\nChamps de bataille\n.\n\nEnsuite, allez en [-1,-3]\n\nSortez\n\n1 map en bas\n\n1 map à gauche",
+      "checklist": [
+        "Sortez",
+        "1 map en bas",
+        "1 map à gauche"
+      ]
+    },
+    {
+      "order": 17,
+      "ganymedeStepNumber": 17,
+      "coords": "[-1,-3]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "INCARNAM\n\nParlez à Ternette Nhin.\n\nEnsuite, allez en [2,-3]\n\n3 maps à droite",
+      "checklist": [
+        "3 maps à droite"
+      ]
+    },
+    {
+      "order": 18,
+      "ganymedeStepNumber": 18,
+      "coords": "[2,-3]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "INCARNAM\n\nEntrez dans la Bibliothèque.\n\nParlez à Fécaline la sage pour finir la quête\nLe village dans les nuages\n.\n\nContinuez de lui parler et Avouer une certaine ignorance pour lancer la quête\nEspoirs et tragédies\n.\n\nCliquez sur le livre rouge ci-dessous :\n\nReparlez à Fécaline la sage.\n\nEnsuite, allez en [2,-5]\n\nSortez\n\n2 maps en haut",
+      "checklist": [
+        "Sortez",
+        "2 maps en haut"
+      ]
+    },
+    {
+      "order": 19,
+      "ganymedeStepNumber": 19,
+      "coords": "[2,-5]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "INCARNAM\n\nParlez à Xélora Fistol.\n\nCliquez sur le Zaap pour l'Examiner.\n\nEnsuite, allez en [3,-5]\n\n1 map à droite",
+      "checklist": [
+        "1 map à droite"
+      ]
+    },
+    {
+      "order": 20,
+      "ganymedeStepNumber": 20,
+      "coords": "[3,-5]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "INCARNAM\n\nParlez à Marylork pour lancer\nUn peu de pigment\n.\n\nEnsuite, allez en [-1,-3]\n\n1 map à gauche\n\nZaap vers la Route des âmes",
+      "checklist": [
+        "1 map à gauche",
+        "Zaap vers la Route des âmes"
+      ]
+    },
+    {
+      "order": 21,
+      "ganymedeStepNumber": 21,
+      "coords": "[-1,-3]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "INCARNAM\n\nParlez à Ternette Nhin pour terminer la quête\nTransport peu commun\n.\n\nContinuez de lui parler pour lancer la quête\nDes vestiges de légende\n.\n\nEnsuite, allez en [-2,-3]\n\n1 map à gauche",
+      "checklist": [
+        "1 map à gauche"
+      ]
+    },
+    {
+      "order": 22,
+      "ganymedeStepNumber": 22,
+      "coords": "[-2,-3]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "INCARNAM\n\nParlez à Lykhen Lesurviven et choisissez les lignes de dialogues suivants :\n\n\nLui demander s'il a cherché les 6 Dofus.\n\nDire que vous ne croyez pas un mot de ce qu'il raconte.\n\nSoutenir son regard.\n\nEnsuite, allez en [-2,-4]\n\n1 map en haut",
+      "checklist": [
+        "1 map en haut"
+      ]
+    },
+    {
+      "order": 23,
+      "ganymedeStepNumber": 23,
+      "coords": "[-2,-4]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "INCARNAM\n\nRéalisez ces objectifs dans l'ordre qui vous arrange :\n\nCliquez sur la stèle en [0,-5]\n\nTuez 1\nTofu Chimérique\n\nTuez 1\nPissenlit Miroitant\n\nTuez 1\nRose Vaporeuse\n\nTuez 1\nTournesol Nébuleux\n\nFabriquez 1\nPain d'Incarnam\n à l'Atelier des paysans en [-1,-4]\n\n2\nŒuf Chimérique\n à 59% sur les\nTofu Chimérique\n.\n\nSi vous ne les avez pas acheté précédemment, profitez en pour récupérer ces objets :\n\nDroppez 6\nPoudre de Perlinpainpain\n sur n'importe quel monstre des champs.\n\nRécoltez 18\nBlé\n.\n\nEnsuite, allez en [0,-4]",
+      "checklist": []
+    },
+    {
+      "order": 24,
+      "ganymedeStepNumber": 24,
+      "coords": "[0,-4]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "INCARNAM\n\nEntrez dans la Milice.\n\nParlez au Capitaine des Kerubims pour finir la quête\nChamps de bataille\n\nContinuez de lui parler pour lancer la quête\nCoups d'épée dans l'eau\n.\n\nEnsuite, allez en [0,-3]\n\nSortez\n\n1 map en bas",
+      "checklist": [
+        "Sortez",
+        "1 map en bas"
+      ]
+    },
+    {
+      "order": 25,
+      "ganymedeStepNumber": 25,
+      "coords": "[0,-3]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "INCARNAM\n\nCliquez sur la stèle.\n\nEntrez dans la Taverne d'Incarnam.\n\nParlez à Aléha.\n\nEnsuite, allez en [0,-2]\n\nRessortez\n\n1 map en bas",
+      "checklist": [
+        "Ressortez",
+        "1 map en bas"
+      ]
+    },
+    {
+      "order": 26,
+      "ganymedeStepNumber": 26,
+      "coords": "[0,-2]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "INCARNAM\n\nRéalisez ces objectifs dans l'ordre qui vous arrange :\n\n\nCliquez sur la stèle à l'Atelier des alchimistes en [-2,-2]\n\nCliquer sur la stèle en [1,-1]\n\nCueillez 13\nOrtie\n et fabriquez 1\nPotion de Mini Soin\n (gardez le reste pour la suite) dans l'atelier en [-2,-2]\n\nPêchez 8\nGoujon\n et fabriquez 1\nGoujon en Tranche\n (gardez le reste pour la suite) dans l'atelier en [0,-1]\n\nTuez 2\nPetit Gloot\n\nTuez 2\nPlikplok\n\nTuez 1\nGrand Splatch\n\nEnsuite, allez en [0,-3]",
+      "checklist": []
+    },
+    {
+      "order": 27,
+      "ganymedeStepNumber": 27,
+      "coords": "[0,-3]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "INCARNAM\n\nParlez à Berb Nhin pour valider la quête\nProduits naturels\n.\n\nContinuez de lui parler pour lancer la quête\nLe métier des aventuriers\n.\n\nEnsuite, allez en [-1,-2]\n\n1 map en bas\n\n1 map à gauche",
+      "checklist": [
+        "1 map en bas",
+        "1 map à gauche"
+      ]
+    },
+    {
+      "order": 28,
+      "ganymedeStepNumber": 28,
+      "coords": "[-1,-2]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Equipez le\nCouteau de chasse de Berb Nhin\n que vous avez reçu et lancez des combats sur cette map jusqu'a drop une\nViande Intangible\n.\n\nAttention ! Gardez le couteau équipé tant que vous êtes sur Incarnam car vous aurez besoin d'autres viandes plus tard si vous n'en avez pas acheté.\n\nEntrez dans l'Atelier des chasseurs.\n\nUtilisez le Plan de Travail pour fabriquer 1\nBouillon de Chair\n.\n\nEnsuite, allez en [0,-3]\n\nSortez\n\n1 map en haut\n\n1 map à droite",
+      "checklist": [
+        "Sortez",
+        "1 map en haut",
+        "1 map à droite"
+      ]
+    },
+    {
+      "order": 29,
+      "ganymedeStepNumber": 29,
+      "coords": "[0,-3]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Berb Nhin pour terminer la quête\nLe métier des aventuriers\n\nContinuez de lui parler pour lancer la quête\nLa hache et la pioche\n\nEnsuite, allez en [0,-4]\n\n1 map en haut",
+      "checklist": [
+        "1 map en haut"
+      ]
+    },
+    {
+      "order": 30,
+      "ganymedeStepNumber": 30,
+      "coords": "[0,-4]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "INCARNAM\n\nEntrez dans la Milice.\n\nParlez au Capitaine des Kerubims pour finir la quête\nCoups d'épée dans l'eau\n\nContinuez de lui parler pour lancer la quête\nDécime-moi des bouftous\n\nEnsuite, allez en [1,-4]\n\nSortez\n\n1 map à droite",
+      "checklist": [
+        "Sortez",
+        "1 map à droite"
+      ]
+    },
+    {
+      "order": 31,
+      "ganymedeStepNumber": 31,
+      "coords": "[1,-4]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "INCARNAM\n\nRéalisez ces objectifs dans l'ordre qui vous arrange :\n\nCliquez sur la stèle en [1,-5]\n\nDroppez 3\nPoudre d'Aminite\n sur les\nAminite\n dans la mine en [2,-4] ou [3,-4]\n\nRamenez les 3\nPoudre d'Aminite\n à Marylork en [3,-5] pour finir\nUn peu de pigment\n\nRécoltez 10\nFer\n dans la mine en [2,-4] ou [3,-4]\n\nAvec votre fer, fabriquez une\nFerrite\n dans l'atelier en [2,-4]\n\nTuez 1\nBoufton Pâlichon\n\nTuez 1\nBoufton Orageux\n\nTuez 1\nBouftou Nuageux\n\nTuez 1\nBouftor Éthéré\n\nDroppez 2\nLaine Céleste\n\nDroppez 4\nBave de Bouftou\n\nEnsuite, allez en [0,-4]",
+      "checklist": []
+    },
+    {
+      "order": 32,
+      "ganymedeStepNumber": 32,
+      "coords": "[0,-4]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "INCARNAM\n\nEntrez dans la Milice.\n\nParlez au Capitaine des Kerubims pour terminer la quête\nDécime-moi des bouftous\n.\n\nContinuez de lui parler pour lancer la quête\nChasse aux chapardams\n.\n\nEnsuite, allez en [-1,-4]\n\nSortez\n\n1 map à gauche",
+      "checklist": [
+        "Sortez",
+        "1 map à gauche"
+      ]
+    },
+    {
+      "order": 33,
+      "ganymedeStepNumber": 33,
+      "coords": "[-1,-4]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "INCARNAM\n\nEntrez dans l'Atelier des paysans.\n\nFabriquez 1\nGalette d'Incarnam\n depuis un Four.\n\nSi vous n'avez pas la recette, double cliquez sur la\nRecette de la galette d'Incarnam\n dans vos objets de quête.\n\nEnsuite, allez en [-1,-3]\n\nSortez\n\n1 map en bas",
+      "checklist": [
+        "Sortez",
+        "1 map en bas"
+      ]
+    },
+    {
+      "order": 34,
+      "ganymedeStepNumber": 34,
+      "coords": "[-1,-3]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "INCARNAM\n\nParlez à Ternette Nhin pour terminer la quête\nDes vestiges de légende\n\nContinuez de lui parler pour lancer la quête\nVu du ciel\n\nEnsuite, allez en [-1,-6]\n\n3 maps en haut",
+      "checklist": [
+        "3 maps en haut"
+      ]
+    },
+    {
+      "order": 35,
+      "ganymedeStepNumber": 35,
+      "coords": "[-1,-6]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "INCARNAM\n\nParlez à Matu Vuh.\n\nPuis cliquez sur la lunette et choisissez une zone à observer.\n\nAstuces :\n\n- Si vous êtes niveau 10, vous débloquez l'autopilote qui grâce à un double clic sur la minimap permet de vous rendre à une position.\n\n- Également, vous débloquez aussi l'Havre-Sac (touche \"h\"), qui vous fournit un coffre et un zaap.\n\nEnsuite, allez en [2,-2]\n\nZaap des Pâturages\n\n3 maps en bas",
+      "checklist": [
+        "Zaap des Pâturages",
+        "3 maps en bas"
+      ]
+    },
+    {
+      "order": 36,
+      "ganymedeStepNumber": 36,
+      "coords": "[2,-2]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "INCARNAM\n\nRéalisez ces objectifs dans l'ordre qui vous arrange :\n\n\nTuez 2\nRonronchon\n\nTuez 2\nTigrimas\n\nTuez 2\nChakrobat\n\nCoupez 10\nBois de Frêne\n si vous n'en avez pas acheté et fabriquez 1\nPlanche Agglomérée\n en [2,-2]\n\nParlez à Anta Brok en [1,-2]\n\nParlez à Oskar Khas en [2,-1] et S'enfuir pour éviter un combat.\n\nAllez débloquer le Zaap du Cimetière en [3,0]\n\nEnsuite, allez en [2,-3]",
+      "checklist": []
+    },
+    {
+      "order": 37,
+      "ganymedeStepNumber": 37,
+      "coords": "[2,-3]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "INCARNAM\n\nParlez à Pipelette qui vous échange 5\nOrtie\n contre 1\nPot de Confiture Maison\n.\n\nAstuce :\n\n- Si vous n'avez pas assez d'\nOrtie\n, il y en a un peu partout sur les maps aux alentours.\n\nEntrez dans la Bibliothèque.\n\nParlez à Fécaline la Sage pour finir la quête\nEspoirs et tragédies\n.\n\nContinuez de lui parler pour lancer la quête\nDans la gueule du Milimilou\n.\n\nEnsuite, allez en [0,-4]\n\nSortez\n\n1 map en haut\n\n2 maps à gauche",
+      "checklist": [
+        "Sortez",
+        "1 map en haut",
+        "2 maps à gauche"
+      ]
+    },
+    {
+      "order": 38,
+      "ganymedeStepNumber": 38,
+      "coords": "[0,-4]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "INCARNAM\n\nEntrez dans la Milice.\n\nParlez au Capitaine des Kerubims pour finir la quête\nChasse aux chapardams\n.\n\nContinuez de lui parler pour lancer la quête\nLeçon d'humilité\n.\n\nEnsuite, allez en [0,-3]\n\nSortez\n\n1 map en bas",
+      "checklist": [
+        "Sortez",
+        "1 map en bas"
+      ]
+    },
+    {
+      "order": 39,
+      "ganymedeStepNumber": 39,
+      "coords": "[0,-3]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "INCARNAM\n\nParlez à Berb Nhin pour terminer la quête\nLa hache et la pioche\n\nContinuez de lui parler pour lancer la quête\nBoune un jour, boune toujours\n.\n\nEnsuite, allez en [0,-2]\n\n1 map en bas",
+      "checklist": [
+        "1 map en bas"
+      ]
+    },
+    {
+      "order": 40,
+      "ganymedeStepNumber": 40,
+      "coords": "[0,-2]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "INCARNAM\n\nEntrez dans l'Atelier pour craft :\n\n\nSur la Table de confection :\n\nLa Spamette\n\nLes Incrustes\n\nSur la Machine à coudre :\n\nLa Cape S'loque\n\nLe Floude\n\nEnsuite, allez en [1,-2]\n\nSortez\n\n1 map à droite",
+      "checklist": [
+        "Sortez",
+        "1 map à droite"
+      ]
+    },
+    {
+      "order": 41,
+      "ganymedeStepNumber": 41,
+      "coords": "[1,-2]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "INCARNAM\n\nParlez à Anta Brok et Ne pas toucher à la confiture pour finir la quête\nLa galette secrète\n.\n\nEnsuite, allez en [1,0]\n\n2 maps en bas",
+      "checklist": [
+        "2 maps en bas"
+      ]
+    },
+    {
+      "order": 42,
+      "ganymedeStepNumber": 42,
+      "coords": "[1,0]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "INCARNAM\n\nParlez à Kruella Freuz pour lancer un combat seul.\n\nAstuces :\n\n-\nKruella Freuz\n tape à 3PO et invoque un\nBouftou\n.\n\n- Le\nBouftou\n a 2PM et tape au CAC.\n\nEnsuite, allez en [-1,1]\n\n1 map à gauche\n\n1 map en bas\n\n1 map à gauche",
+      "checklist": [
+        "1 map à gauche",
+        "1 map en bas",
+        "1 map à gauche"
+      ]
+    },
+    {
+      "order": 43,
+      "ganymedeStepNumber": 43,
+      "coords": "[-1,1]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "INCARNAM\n\nParlez à Galilea.\n\nCliquez sur la lunette et choisissez une zone à observer.\n\nEnsuite, allez en [-1,-3]\n\nZaap de la Route des âmes",
+      "checklist": [
+        "Zaap de la Route des âmes"
+      ]
+    },
+    {
+      "order": 44,
+      "ganymedeStepNumber": 44,
+      "coords": "[-1,-3]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "INCARNAM\n\nParlez à Ternette Nhin pour finir la quête\nVu du ciel\n.\n\nEnsuite, allez en [0,-4]\n\n1 map à droite\n\n1 map en haut",
+      "checklist": [
+        "1 map à droite",
+        "1 map en haut"
+      ]
+    },
+    {
+      "order": 45,
+      "ganymedeStepNumber": 45,
+      "coords": "[0,-4]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "INCARNAM\n\nEntrez dans la Milice.\n\nParlez au Capitaine des Kerubims pour finir la quête\nLeçon d'humilité\n.\n\nContinuez de lui parler pour lancer\nDes chafers qui marchent\n.\n\nEnsuite, allez en [1,-4]\n\nSortez\n\n1 map à droite",
+      "checklist": [
+        "Sortez",
+        "1 map à droite"
+      ]
+    },
+    {
+      "order": 46,
+      "ganymedeStepNumber": 46,
+      "coords": "[1,-4]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "INCARNAM\n\nEntrez dans l'Atelier des bijoutiers.\n\nUtilisez l'atelier pour craft :\n\n\nLe S'Mesme\n\nLe Plussain\n\nEnsuite, allez en [0,-3]\n\nSortez\n\n1 map en bas\n\n1 map à gauche",
+      "checklist": [
+        "Sortez",
+        "1 map en bas",
+        "1 map à gauche"
+      ]
+    },
+    {
+      "order": 47,
+      "ganymedeStepNumber": 47,
+      "coords": "[0,-3]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "INCARNAM\n\nParlez à Berb Nhin pour terminer la quête\nBoune un jour, boune toujours\n.\n\nContinuez de lui parler pour lancer la quête\nPréparation au combat\n.\n\nEnsuite, allez en [4,1]\n\nZaap du Cimetière\n\n1 map en bas\n\n1 map à droite",
+      "checklist": [
+        "Zaap du Cimetière",
+        "1 map en bas",
+        "1 map à droite"
+      ]
+    },
+    {
+      "order": 48,
+      "ganymedeStepNumber": 48,
+      "coords": "[4,1]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "INCARNAM\n\nEntrez dans la Crypte à droite.\n\nCliquez sur la tombe.\n\nParlez à Percy Klop et Se défendre pour lancer un combat faisable à plusieurs.\n\nAstuce :\n\n- Si vous êtes plusieurs, il faut que tout le monde clique sur la tombe avant de faire le combat.\n\nEnsuite, allez en [5,-1]\n\nSortez\n\n2 maps en haut\n\n1 map à droite",
+      "checklist": [
+        "Sortez",
+        "2 maps en haut",
+        "1 map à droite"
+      ]
+    },
+    {
+      "order": 49,
+      "ganymedeStepNumber": 49,
+      "coords": "[5,-1]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "INCARNAM\n\nParlez à Klasmor le fossoyeur pour Se renseigner sur le Milimilou.\n\nReparlez lui pour Utiliser le trousseau de clefs pour entrer dans la\nCrypte de Kardorim\n.\n\nLes donjons sont composés de 4 salles de monstres puis d'1 salle avec un Boss.\n\nUne fois devant un Boss, ouvrez vos succès (touche \"u\") pour voir lesquels sont liés à ce dernier.\n\nLe\nTrousseau de clefs\n permet de rentrer gratuitement dans les donjons 1 fois par semaine.\n\nChaque mardi, celui-ci est reset, sinon si vous voulez le faire plus d'une fois, il vous faudra une clé.\n\nPassez à l'étape suivante.",
+      "checklist": []
+    },
+    {
+      "order": 50,
+      "ganymedeStepNumber": 50,
+      "coords": "[5,-1]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "INCARNAM\n\nEffectuez le donjon\nCrypte de Kardorim\n.\n\nAstuces :\n\n- Equipez la panoplie du boune que vous avez craft.\n\n- Remplacez là par les objets de la panoplie du jeune aventurier si vous en avez drop.\n\nAttention ne sortez pas à la fin !\n\nUne fois avoir battu le boss, parlez à Kardorim pour En savoir plus sur lui puis L'interroger... et Accéder à la crypte...\n\nUne fois dans la Crypte du Milimilou passez à l'étape suivante.\n\nAstuce :\n\n- Si vous n'avez pas fait le bon dialogue, vous pourrez aller dans la crypte en [4,-1].",
+      "checklist": []
+    },
+    {
+      "order": 51,
+      "ganymedeStepNumber": 51,
+      "coords": "[4,-1]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "INCARNAM\n\nParlez au Milimilou pour Sortir un pot de confiture... et éviter un combat.\n\nParlez à Hargnok et Demander où est passé le Milimilou.\n\nEnsuite, allez en [2,-4]\n\nZaap des Pâturages\n\n1 map en bas",
+      "checklist": [
+        "Zaap des Pâturages",
+        "1 map en bas"
+      ]
+    },
+    {
+      "order": 52,
+      "ganymedeStepNumber": 52,
+      "coords": "[2,-4]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "INCARNAM\n\nEntrez dans l'Atelier.\n\nUtilisez l'enclume pour fabriquer 1\nBounihimée\n.\n\nEnsuite, allez en [2,-3]\n\nSortez\n\n1 map en bas",
+      "checklist": [
+        "Sortez",
+        "1 map en bas"
+      ]
+    },
+    {
+      "order": 53,
+      "ganymedeStepNumber": 53,
+      "coords": "[2,-3]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "INCARNAM\n\nEntrez dans la Bibliothèque.\n\nParlez à Fécaline la Sage pour finir la quête\nDans la gueule du Milimilou\n.\n\nContinuez de lui parler et Aller trouver Maître Anemo pour lancer la quête\nDestination Astrub\n.\n\nEnsuite, allez en [3,-3]\n\nSortez\n\n1 map à droite",
+      "checklist": [
+        "Sortez",
+        "1 map à droite"
+      ]
+    },
+    {
+      "order": 54,
+      "ganymedeStepNumber": 54,
+      "coords": "[3,-3]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "INCARNAM\n\nEntrez dans l'Atelier.\n\nUtilisez le Plan de Travail pour fabriquer\nLa Halte Efkat\n.\n\nEnsuite, allez en [1,-2]\n\nSortez\n\n2 map à gauche\n\n1 map en bas",
+      "checklist": [
+        "Sortez",
+        "2 map à gauche",
+        "1 map en bas"
+      ]
+    },
+    {
+      "order": 55,
+      "ganymedeStepNumber": 55,
+      "coords": "[1,-2]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "INCARNAM\n\nEntrez dans l'Atelier des bricoleurs.\n\nFabriquez 1\nClef de la Crypte de Kardorim\n.\n\nEnsuite, allez en [0,-3]\n\nSortez\n\n1 map à gauche\n\n1 map en haut",
+      "checklist": [
+        "Sortez",
+        "1 map à gauche",
+        "1 map en haut"
+      ]
+    },
+    {
+      "order": 56,
+      "ganymedeStepNumber": 56,
+      "coords": "[0,-3]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "INCARNAM\n\nParlez à Berb Nhin pour terminer la quête\nPréparation au combat\n.\n\nSi vous n'avez pas vaincu le\nRat Soiffé\n au début, entrez dans la taverne et allez dans la cave pour le faire maintenant puis parlez à Grobid pour terminer\nMort au rat !\n\nEnsuite, allez en [0,-4]\n\n1 map en haut",
+      "checklist": [
+        "1 map en haut"
+      ]
+    },
+    {
+      "order": 57,
+      "ganymedeStepNumber": 57,
+      "coords": "[0,-4]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "INCARNAM\n\nEntrez dans la Milice.\n\nParlez au Capitaine des Kerubims pour finir la quête\nDes chafers qui marchent\n.\n\nEnsuite, allez en [4,-3]\n\nSortez\n\n1 map en bas\n\n4 maps à droite",
+      "checklist": [
+        "Sortez",
+        "1 map en bas",
+        "4 maps à droite"
+      ]
+    },
+    {
+      "order": 58,
+      "ganymedeStepNumber": 58,
+      "coords": "[4,-3]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "INCARNAM\n\nParlez au Maître Anemo et Répondre que... puis S'approcher du portail.\n\nCliquez sur le Portail vers Astrub.",
+      "checklist": []
+    },
+    {
+      "order": 59,
+      "ganymedeStepNumber": 59,
+      "coords": "[6,-19]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à l'Envoyée des Douze pour terminer la quête\nDestination Astrub\n.\n\nContinuez de lui parler pour lancer la quête\nLes principes d'Archie m'aident\n.\n\nEnsuite, allez en [5,-18]\n\nSortez\n\n1 map à gauche\n\n1 map en bas",
+      "checklist": [
+        "Sortez",
+        "1 map à gauche",
+        "1 map en bas"
+      ]
+    },
+    {
+      "order": 60,
+      "ganymedeStepNumber": 60,
+      "coords": "[5,-18]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Maintenant que vous avez terminé Incarnam, vous allez commencer Astrub mais pour cela il vous faudra quelques ressources. Ces ressources pourront être achetées, récoltées ou droppées.\n\nVous trouverez la liste à la prochaine étape.",
+      "checklist": []
+    },
+    {
+      "order": 61,
+      "ganymedeStepNumber": 61,
+      "coords": "[5,-18]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Liste de objets nécéssaires :\n\nLes as de la cambriole\n:\n\n1\nBaguette Rikiki\n\nGolémancien\n:\n\n1\nFerrite\n\n1\nServiette de Plage\n\n1\nCuir de Scélérat Strubien\n\n1\nPlanche Contreplaquée\n\nChacha Blues\n:\n\n1\nLailait\n ( achetable à la taverne )\n\n1\nGoujon\n\nQui sème le vent récolte l'Artempeth\n:\n\n5\nEau Potable\n ( 8 au total )\n\n1\nFleur de Pissenlit Diabolique\n\n1\nPétale de Rose Démoniaque\n\n1\nPétale de Tournesol Sauvage\n\n1\nLangue d'Épouvanteur\n\nLe repos est dans le champ\n:\n\n3\nPoudre de Perlinpainpain\n\n3\nOrtie\n\n3\nSauge\n\n3\nTrèfle à 5 feuilles\n\n3\nEau Potable\n ( 8 au total )",
+      "checklist": []
+    },
+    {
+      "order": 62,
+      "ganymedeStepNumber": 62,
+      "coords": "[5,-18]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Commencez par réaliser le succès monstre : Pious et droppez pour arriver à un total de 3\nGraine de Sésame\n.\n\nDroppez aussi une Panoplie Piou de votre élément pour rendre la suite plus facile si vous n'avez pas acheté d'équipements et que vous débutez.\n\nEnsuite, allez en [4,-19]",
+      "checklist": []
+    },
+    {
+      "order": 63,
+      "ganymedeStepNumber": 63,
+      "coords": "[4,-19]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la Tour du Conseil.\n\nParlez à la Conseillère Archie pour finir la quête\nLes principes d'Archie m'aident\n.\n\nContinuez de lui parler pour lancer la quête\nOn marche sur des œufs\n.\n\nReparlez lui pour lancer la quête\nÇa tombe à l'eau\n.\n\nEnsuite, allez en [2,-20]\n\nSortez\n\n1 map en haut\n\n2 maps à gauche",
+      "checklist": [
+        "Sortez",
+        "1 map en haut",
+        "2 maps à gauche"
+      ]
+    },
+    {
+      "order": 64,
+      "ganymedeStepNumber": 64,
+      "coords": "[2,-20]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Didier Jean pour Discuter avec les mercenaires.\n\nParlez au Mercenaire agacé.\n\nReparlez à Didier Jean.\n\nEnsuite, allez en [4,-19]\n\n2 maps à droite\n\n1 map en bas",
+      "checklist": [
+        "2 maps à droite",
+        "1 map en bas"
+      ]
+    },
+    {
+      "order": 65,
+      "ganymedeStepNumber": 65,
+      "coords": "[4,-19]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la Tour du Conseil.\n\nParlez à la Conseillère Archie.\n\nEnsuite, allez en [2,-20]\n\nSortez\n\n1 map en haut\n\n2 maps à gauche",
+      "checklist": [
+        "Sortez",
+        "1 map en haut",
+        "2 maps à gauche"
+      ]
+    },
+    {
+      "order": 66,
+      "ganymedeStepNumber": 66,
+      "coords": "[2,-20]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Didier Jean.\n\nEnsuite, allez en [6,-18]\n\nZaap de la Cité d'Astrub\n\n1 map à droite",
+      "checklist": [
+        "Zaap de la Cité d'Astrub",
+        "1 map à droite"
+      ]
+    },
+    {
+      "order": 67,
+      "ganymedeStepNumber": 67,
+      "coords": "[6,-18]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la Taverne d'Astrub.\n\nAchetez à Tek Abir 1\nLailait\n et 1\nBière d'Astrub\n.\n\nParlez à Tek Abir pour Donner la description de Maître...\n\nParlez à Acidrik Fenlapanse pour Dire que vous êtes à la recherche....\n\nMontez à l'étage.\n\nParlez à Huze Belli pour Prétendre que vous avez hérité...\n\nEnsuite, allez en [4,-18]\n\nSortez\n\n2 maps à gauche",
+      "checklist": [
+        "Sortez",
+        "2 maps à gauche"
+      ]
+    },
+    {
+      "order": 68,
+      "ganymedeStepNumber": 68,
+      "coords": "[4,-18]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Snori Nairb et S'inquiéter de la dispute... puis Partir à la rencontre... pour lancer la quête\nLes deux font l'impair\n.\n\nEnsuite, allez en [4,-17]\n\n1 map en bas",
+      "checklist": [
+        "1 map en bas"
+      ]
+    },
+    {
+      "order": 69,
+      "ganymedeStepNumber": 69,
+      "coords": "[4,-17]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Camille Démouleur.\n\nParlez au Gredin Crâ et S'interposer pour lancer un combat seul.\n\nUne fois le combat remporté, reparlez à Camille Démouleur.\n\nEnsuite, allez en [3,-14]\n\n1 map à droite\n\n3 maps en bas\n\n2 maps à gauche",
+      "checklist": [
+        "1 map à droite",
+        "3 maps en bas",
+        "2 maps à gauche"
+      ]
+    },
+    {
+      "order": 70,
+      "ganymedeStepNumber": 70,
+      "coords": "[3,-14]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez au Mercenaire d'Astrub et Proposer de réduire le nombre... pour lancer la quête\nLa petite mission dans la prairie\n\nTuez 10 Larves sur les maps suivantes pour drop 10\nMorceau de larve\n :\n\n[3,-14]\n\n[4,-14]\n\n[4,-13]\n\n[3,-13]\n\nProfitez en pour faire le succès monstre : Larves.\n\nReparlez au Mercenaire d'Astrub pour Accepter de jouer les garde...\n\nParlez à Luki Loushiano et Refuser puis Refuser encore.\n\nEnsuite, allez en [3,-9]\n\n5 maps en bas\n\n1 map à gauche",
+      "checklist": [
+        "5 maps en bas",
+        "1 map à gauche"
+      ]
+    },
+    {
+      "order": 71,
+      "ganymedeStepNumber": 71,
+      "coords": "[3,-9]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Alka Traz pour lancer un combat faisable à plusieurs.\n\nParlez au Mercenaire d'Astrub pour terminer la quête\nLa petite mission dans la prairie\n.\n\nEnsuite, allez en [2,-15]\n\n6 maps en haut\n\n1 map à gauche",
+      "checklist": [
+        "6 maps en haut",
+        "1 map à gauche"
+      ]
+    },
+    {
+      "order": 72,
+      "ganymedeStepNumber": 72,
+      "coords": "[2,-15]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Abrazelon Sixgriffe et Évoquer l'art de la Maîtrise des invocations pour être téléporté sur une île.\n\nParlez à Marissa Domaseau pour Accepter l'épreuve et l'affronter.\n\nUn combat seul se lance, dans celui-ci utilisez le sort Invocation de Pichon Bleu puis le sort Maîtrise des invocations.\n\nEnsuite, utilisez le\nPichon Bleu\n pour vaincre le\nPichon Orange\n et terminer le combat.\n\nUne fois fini, cliquez sur l'autel pour obtenir le sort maîtrise des invocations.\n\nReparlez à Marissa Domaseau pour retourner à Astrub.\n\nParlez à Nowa et Répondre que vous êtes incorruptible pour lancer un combat faisable à plusieurs.\n\nReparlez lui pour obtenir\nNowa\n en personnage suiveur.\n\nEnsuite, allez en [1,-15]\n\n1 map à gauche",
+      "checklist": [
+        "1 map à gauche"
+      ]
+    },
+    {
+      "order": 73,
+      "ganymedeStepNumber": 73,
+      "coords": "[1,-15]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Emma Tompouce et Demander ce qu'elle fait ici puis Accepter pour lancer la quête\nDonjon en mousse\n.\n\nAstuce :\n\n- Il faut être abonné pour lancer cette quête.\n\nEnsuite, allez en [5,-19]\n\nZaap de la Cité d'Astrub\n\n1 map en haut",
+      "checklist": [
+        "Zaap de la Cité d'Astrub",
+        "1 map en haut"
+      ]
+    },
+    {
+      "order": 74,
+      "ganymedeStepNumber": 74,
+      "coords": "[5,-19]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la Milice.\n\nParlez à Badufron pour Livrer le trafiquant à Badufron.\n\nReparlez lui Se porter volontaire pour des missions... et Partir chercher... pour lancer la quête\nBière qui roule n'amasse pas mousse\n\nEnsuite, allez en [4,-19]\n\nSortez\n\n1 map à gauche",
+      "checklist": [
+        "Sortez",
+        "1 map à gauche"
+      ]
+    },
+    {
+      "order": 75,
+      "ganymedeStepNumber": 75,
+      "coords": "[4,-19]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la Tour du Conseil.\n\nParlez à la Conseillère Archie pour terminer la quête\nOn marche sur des œufs\n.\n\nContinuez de lui parler pour lancer la quête\nConseil de classe\n.\n\nEnsuite, allez en [4,-18]\n\nSortez\n\n1 map en bas",
+      "checklist": [
+        "Sortez",
+        "1 map en bas"
+      ]
+    },
+    {
+      "order": 76,
+      "ganymedeStepNumber": 76,
+      "coords": "[4,-18]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la Banque.\n\nParlez à Al Etsop pour Poser des questions...\n\nParlez à Delcour Vitt.\n\nPassez à l'étape suivante.",
+      "checklist": []
+    },
+    {
+      "order": 77,
+      "ganymedeStepNumber": 77,
+      "coords": "[4,-18]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Pour cette étape, vous devez finir la quête\nConseil de classe\n.\n\nSelon votre classe, référez vous au sommaire de l'étape 1 du guide\n[GP] Conseil de classe pour la finir.\n\nUne fois fini, vous débloquez votre quête de classe.\n\nRéalisez là jusqu'à obtenir la quête\nÇa sent le gaz\n puis reprenez ce guide.\n\nEnsuite, allez en [4,-19]\n\nZaap de la Cité d'Astrub\n\n1 map en haut\n\n1 map à gauche",
+      "checklist": [
+        "Zaap de la Cité d'Astrub",
+        "1 map en haut",
+        "1 map à gauche"
+      ]
+    },
+    {
+      "order": 78,
+      "ganymedeStepNumber": 78,
+      "coords": "[4,-19]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la Tour du Conseil.\n\nParlez à Conseillère Archie.\n\nMontez les escaliers.\n\nPrenez les escaliers de droite.\n\nParlez à Fallanster et Accepter.\n\nDescendez 2 fois les escaliers.\n\nParlez à Paule Amploa pour Dire que vous venez...\n\nReparlez lui pour Expliquer être... et Proposer votre aide pour lancer la quête\nCrise sanitaire\n.\n\nEnsuite, allez en [5,-17]\n\nSortez\n\n2 maps en bas\n\n1 map à droite",
+      "checklist": [
+        "Sortez",
+        "2 maps en bas",
+        "1 map à droite"
+      ]
+    },
+    {
+      "order": 79,
+      "ganymedeStepNumber": 79,
+      "coords": "[5,-17]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans les égouts via la bouche d'égout.\n\nEnsuite, dans les égouts, allez en [6,-13]\n\n1 map à gauche\n\n2 maps à droite",
+      "checklist": [
+        "1 map à gauche",
+        "2 maps à droite"
+      ]
+    },
+    {
+      "order": 80,
+      "ganymedeStepNumber": 80,
+      "coords": "[6,-13]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Profitez en pour faire le succès monstres : Rats Strubiens et drop 1\nCuir de Scélérat Strubien\n si vous ne l'avez pas acheté.\n\nParlez au Rat Famé pour lancer un combat faisable à plusieurs.\n\nUne fois terminé, parlez au Ramane Hitoo.\n\nEnsuite, allez en [6,-18]\n\nZaap de la Cité d'Astrub\n\n1 map à droite",
+      "checklist": [
+        "Zaap de la Cité d'Astrub",
+        "1 map à droite"
+      ]
+    },
+    {
+      "order": 81,
+      "ganymedeStepNumber": 81,
+      "coords": "[6,-18]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la Taverne.\n\nParlez à Tek Abir pour Commander une bière pour Badufron et Payer les 40 kamas.\n\nEnsuite, allez en [7,-17]\n\nSortez\n\n1 map à droite\n\n1 map en bas",
+      "checklist": [
+        "Sortez",
+        "1 map à droite",
+        "1 map en bas"
+      ]
+    },
+    {
+      "order": 82,
+      "ganymedeStepNumber": 82,
+      "coords": "[7,-17]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à la Milicienne de Brâkmar.\n\nEnsuite, allez en [7,-19]\n\n2 maps en haut",
+      "checklist": [
+        "2 maps en haut"
+      ]
+    },
+    {
+      "order": 83,
+      "ganymedeStepNumber": 83,
+      "coords": "[7,-19]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la Bibliothèque.\n\nMontez à l'étage.\n\nParlez à Aisling pour Discuter de l'escroquerie...\n\nParlez à Rodrigue Olpa.\n\nParlez à Kaulysse Himo pour terminer la quête\nÇa tombe à l'eau\n.\n\nContinuez de lui parler pour lancer la quête\nSix pieds sous terre\n.\n\nEnsuite, allez en [7,-20]\n\nSortez\n\n1 map en haut",
+      "checklist": [
+        "Sortez",
+        "1 map en haut"
+      ]
+    },
+    {
+      "order": 84,
+      "ganymedeStepNumber": 84,
+      "coords": "[7,-20]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Soki et Caresser le chacha puis Se dire que... pour lancer la quête\nChacha Blues\n.\n\nEnsuite, allez en [5,-18]\n\nZaap de la Cité d'Astrub",
+      "checklist": [
+        "Zaap de la Cité d'Astrub"
+      ]
+    },
+    {
+      "order": 85,
+      "ganymedeStepNumber": 85,
+      "coords": "[5,-18]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à l'Aventurière expérimentée.\n\nEnsuite, allez en [5,-19]\n\n1 map en haut",
+      "checklist": [
+        "1 map en haut"
+      ]
+    },
+    {
+      "order": 86,
+      "ganymedeStepNumber": 86,
+      "coords": "[5,-19]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la Milice.\n\nParlez à Badufron et Donner la bière mousseuse pour finir la quête\nBière qui roule n'amasse pas mousse\n.\n\nContinuez de lui parler et Acquiescer puis Prendre la liste pour lancer la quête\nCombat de rue\n.\n\nEnsuite, allez en [5,-22]\n\nSortez\n\n1 map à gauche\n\n3 maps en haut\n\n1 map à droite",
+      "checklist": [
+        "Sortez",
+        "1 map à gauche",
+        "3 maps en haut",
+        "1 map à droite"
+      ]
+    },
+    {
+      "order": 87,
+      "ganymedeStepNumber": 87,
+      "coords": "[5,-22]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Vaiguy et Partir combattre les plantes pour lancer la quête\nDéjeuner à la fourchette\n.\n\nEnsuite, allez en [7,-24]\n\n2 maps en haut\n\n2 maps à droite",
+      "checklist": [
+        "2 maps en haut",
+        "2 maps à droite"
+      ]
+    },
+    {
+      "order": 88,
+      "ganymedeStepNumber": 88,
+      "coords": "[7,-24]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans l'Atelier des paysans.\n\nParlez à Metag Robill et Accepter pour lancer la quête\nLe tour du monde\n.\n\nParlez à Emia Elliesol.\n\nEffectuez le donjon\nGrange du Tournesol Affamé\n en faisant des challenges pour le succès monstre : Plantes des champs.\n\nEnsuite, allez en [11,-24]\n\nSortez\n\n2 maps à droite\n\n1 map en haut\n\n2 maps à droite\n\n1 map en bas",
+      "checklist": [
+        "Sortez",
+        "2 maps à droite",
+        "1 map en haut",
+        "2 maps à droite",
+        "1 map en bas"
+      ]
+    },
+    {
+      "order": 89,
+      "ganymedeStepNumber": 89,
+      "coords": "[11,-24]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Bart Cousti et Partir massacrer des pichons... pour lancer la quête\nComme un pichon hors de l'eau\n.\n\nEnsuite, allez en [13,-28]\n\n4 maps en haut\n\n2 maps à droite",
+      "checklist": [
+        "4 maps en haut",
+        "2 maps à droite"
+      ]
+    },
+    {
+      "order": 90,
+      "ganymedeStepNumber": 90,
+      "coords": "[13,-28]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Effectuez le\nChâteau Ensablé\n.\n\nEnsuite, allez en [11,-24]\n\n2 maps à gauche\n\n4 maps en bas",
+      "checklist": [
+        "2 maps à gauche",
+        "4 maps en bas"
+      ]
+    },
+    {
+      "order": 91,
+      "ganymedeStepNumber": 91,
+      "coords": "[11,-24]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Bart Cousti pour terminer la quête\nComme un pichon hors de l'eau\n.\n\nEnsuite, allez en [5,-22]\n\nZaap de la Cité d'Astrub\n\n1 map à gauche\n\n4 maps en haut\n\n1 map à droite",
+      "checklist": [
+        "Zaap de la Cité d'Astrub",
+        "1 map à gauche",
+        "4 maps en haut",
+        "1 map à droite"
+      ]
+    },
+    {
+      "order": 92,
+      "ganymedeStepNumber": 92,
+      "coords": "[5,-22]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Vaiguy.\n\nParlez à la Poupée Champêtre qui est apparue pour lancer un combat faisable à plusieurs.\n\nReparlez à Vaiguy pour terminer la quête\nDéjeuner à la fourchette\n.\n\nEnsuite, allez en [1,-23]\n\n4 maps à gauche\n\n1 map en haut",
+      "checklist": [
+        "4 maps à gauche",
+        "1 map en haut"
+      ]
+    },
+    {
+      "order": 93,
+      "ganymedeStepNumber": 93,
+      "coords": "[1,-23]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Unterix Unter pour Parler des problèmes avec...\n\nEnsuite, allez en [0,-19]\n\n1 map à gauche\n\n4 maps en bas",
+      "checklist": [
+        "1 map à gauche",
+        "4 maps en bas"
+      ]
+    },
+    {
+      "order": 94,
+      "ganymedeStepNumber": 94,
+      "coords": "[0,-19]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Erty Trapchet puis Accepter pour lancer la quête\nQui sème le vent récolte l'Artempeth\n.\n\nEnsuite, allez en [1,-21]\n\n2 maps en haut\n\n1 map à droite",
+      "checklist": [
+        "2 maps en haut",
+        "1 map à droite"
+      ]
+    },
+    {
+      "order": 95,
+      "ganymedeStepNumber": 95,
+      "coords": "[1,-21]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Prévoyez 5\nEau Potable\n, si vous n'en avez pas, il faudra aller en chercher en [2,-19] ou en acheter.\n\nEntrez dans la maison.\n\nCliquez sur la plante au rez-de-chaussée.\n\nCliquez sur la plante à la cave.\n\nEnsuite, allez en [2,-21]\n\nSortez\n\n1 map à droite",
+      "checklist": [
+        "Sortez",
+        "1 map à droite"
+      ]
+    },
+    {
+      "order": 96,
+      "ganymedeStepNumber": 96,
+      "coords": "[2,-21]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à l'Apprenti d'Otomaï et Accepter de l'aider pour lancer la quête\nAttention à la Bête !\n.\n\nEnsuite, allez en [0,-19]\n\n2 maps à gauche\n\n2 maps en bas",
+      "checklist": [
+        "2 maps à gauche",
+        "2 maps en bas"
+      ]
+    },
+    {
+      "order": 97,
+      "ganymedeStepNumber": 97,
+      "coords": "[0,-19]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Erty Trapchet.\n\nEnsuite, passez à l'étape suivante.",
+      "checklist": []
+    },
+    {
+      "order": 98,
+      "ganymedeStepNumber": 98,
+      "coords": "[1,-21]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Vous allez devoir récolter des ressources à des endroits spécifiques aux alentours d'astrub, dans n'importe quel ordre :\n\n1\nÉchantillon de céréale contaminée\n sur du blé dans les champs d'astrub.\n\n1\nÉchantillon de viande contaminée\n sur des pious avec la\nBounihimée\n ou n'importe quelle arme de chasse équipée n'importe où dans Astrub.\n\n1\nÉchantillon de bois contaminé\n sur du frêne dans la forêt ou dans Astrub.\n\n1\nÉchantillon de plante contaminée\n sur des orties dans la forêt ou les champs d'Astrub.\n\n1\nÉchantillon de poisson contaminé\n sur des goujons dans le lac d'Astrub.\n\nSi vous ne trouvez pas certaines ressources, vous pouvez utilisez l'outil Carte en haut à gauche de l'application Ganymède.\n\nEnsuite, allez en [3,-21]",
+      "checklist": []
+    },
+    {
+      "order": 99,
+      "ganymedeStepNumber": 99,
+      "coords": "[3,-21]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans l'Atelier des alchimistes.\n\nParlez à Nibé Lulle.\n\nEnsuite, allez en [1,-18]\n\nSortez\n\n2 maps à gauche\n\n3 maps en bas",
+      "checklist": [
+        "Sortez",
+        "2 maps à gauche",
+        "3 maps en bas"
+      ]
+    },
+    {
+      "order": 100,
+      "ganymedeStepNumber": 100,
+      "coords": "[1,-18]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à la Milicienne de Bonta pour teminer la quête\nLes deux font l'impair\n.\n\nEnsuite, allez en [1,-17]\n\n1 map en bas",
+      "checklist": [
+        "1 map en bas"
+      ]
+    },
+    {
+      "order": 101,
+      "ganymedeStepNumber": 101,
+      "coords": "[1,-17]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Gasdaure pour Demander si un groupe de touristes...\n\nParlez à Dan Gevo.\n\nEnsuite, entrez dans la mine et allez 1 map en haut à droite.",
+      "checklist": []
+    },
+    {
+      "order": 102,
+      "ganymedeStepNumber": 102,
+      "coords": "[2,-18]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Chipo Atufe.\n\nEnsuite, toujours dans la mine, allez en [4,-15] :\n\n1 map à droite\n\nEchelle\n\n1 map en bas à gauche\n\n1 map en bas\n\nPorte en haut à droite",
+      "checklist": [
+        "1 map à droite",
+        "Echelle",
+        "1 map en bas à gauche",
+        "1 map en bas",
+        "Porte en haut à droite"
+      ]
+    },
+    {
+      "order": 103,
+      "ganymedeStepNumber": 103,
+      "coords": "[4,-15]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Marie-Denise puis Défendre les touristes... pour lancer un combat seul.\n\nAstuces :\n\n- Les énutrofs ne doivent pas mourir.\n\n- Essayez de focus le\nRamane Famélique\n.\n\nUne fois terminé, parlez à Joséphine.\n\nEnsuite, sortez en [1,-17]\n\nSortez en bas à gauche\n\n1 map en haut à gauche\n\n1 map en haut à droite\n\n2 maps en haut\n\n2 maps à gauche",
+      "checklist": [
+        "Sortez en bas à gauche",
+        "1 map en haut à gauche",
+        "1 map en haut à droite",
+        "2 maps en haut",
+        "2 maps à gauche"
+      ]
+    },
+    {
+      "order": 104,
+      "ganymedeStepNumber": 104,
+      "coords": "[1,-17]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Joséphine.\n\nEnsuite, allez en [6,-18]\n\nZaap de la Cité d'Astrub\n\n1 map à droite",
+      "checklist": [
+        "Zaap de la Cité d'Astrub",
+        "1 map à droite"
+      ]
+    },
+    {
+      "order": 105,
+      "ganymedeStepNumber": 105,
+      "coords": "[6,-18]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la Taverne d'Astrub.\n\nParlez à Metag Robill pour finir la quête\nLe tour du monde\n\nReparlez lui et Suggérer de préparer... pour lancer la quête\nRevenons à nos bouftons\n.\n\nEnsuite, allez en [10,-19]\n\nSortez\n\n2 maps à droite\n\n1 map en haut\n\n2 maps à droite",
+      "checklist": [
+        "Sortez",
+        "2 maps à droite",
+        "1 map en haut",
+        "2 maps à droite"
+      ]
+    },
+    {
+      "order": 106,
+      "ganymedeStepNumber": 106,
+      "coords": "[10,-19]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la mine puis allez :\n\n1 map en haut à droite\n\n1 map à droite",
+      "checklist": []
+    },
+    {
+      "order": 107,
+      "ganymedeStepNumber": 107,
+      "coords": "[10,-19]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez au Gardoa vétéran et S'en aller.\n\nEnsuite, toujours dans la mine, allez :\n\n1 map en arrière\n\n1 map en haut",
+      "checklist": [
+        "1 map en arrière",
+        "1 map en haut"
+      ]
+    },
+    {
+      "order": 108,
+      "ganymedeStepNumber": 108,
+      "coords": "[10,-19]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Cliquez sur la sacoche pour prendre là\nFée de signalisation\n.\n\nParlez Feldz Paffe et Parler des réserves de nourriture.\n\nEnsuite, toujours dans la mine, allez :\n\n1 map en bas",
+      "checklist": [
+        "1 map en bas"
+      ]
+    },
+    {
+      "order": 109,
+      "ganymedeStepNumber": 109,
+      "coords": "[10,-19]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Double cliquez sur la\nFée de signalisation\n dans vos objets de quêtes.\n\nEnsuite, toujours dans la mine, allez :\n\n1 map à droite",
+      "checklist": [
+        "1 map à droite"
+      ]
+    },
+    {
+      "order": 110,
+      "ganymedeStepNumber": 110,
+      "coords": "[10,-19]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Placez-vous comme ci-dessous :\n\nParlez successivement aux deux gardes jusqu'à ce qu'ils disparaissent.\n\nAstuce :\n\n- S'ils ne disparaissent pas, vérifiez que vous êtes bien placés.\n\nEntrez dans la porte blindée et passez à l'étape suivante.",
+      "checklist": []
+    },
+    {
+      "order": 111,
+      "ganymedeStepNumber": 111,
+      "coords": "[10,-19]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Rathrosk pour Attirer l'attention du jeune dragon.\n\nEnsuite, toujours dans la mine, allez :\n\n3 maps à gauche",
+      "checklist": [
+        "3 maps à gauche"
+      ]
+    },
+    {
+      "order": 112,
+      "ganymedeStepNumber": 112,
+      "coords": "[10,-19]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Vous devriez être dans la première map de la mine, cliquez sur le tonneau de TNT ci-dessous :\n\nEnsuite, sortez de la mine",
+      "checklist": []
+    },
+    {
+      "order": 113,
+      "ganymedeStepNumber": 113,
+      "coords": "[10,-19]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Cliquez sur la pioche bleu.\n\nEquipez la\nPioche de Sidoa\n.\n\nEnsuite, entrez dans la mine, et allez :\n\n1 map en haut à droite",
+      "checklist": [
+        "1 map en haut à droite"
+      ]
+    },
+    {
+      "order": 114,
+      "ganymedeStepNumber": 114,
+      "coords": "[10,-19]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Cliquez sur la grosse roche en bas à droite.\n\nUne fois téléporté, parlez à Fidel Gastro.\n\nEnsuite, dans la mine, allez :\n\n1 map en arrière\n\n1 map à droite\n\nPorte blindée",
+      "checklist": [
+        "1 map en arrière",
+        "1 map à droite",
+        "Porte blindée"
+      ]
+    },
+    {
+      "order": 115,
+      "ganymedeStepNumber": 115,
+      "coords": "[10,-19]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Rathrosk et Attirer l'attention du jeune dragon.\n\nAstuce :\n\n- Vérifiez que vous avez bien équipé la\nPioche de Sidoa\n.\n\nEnsuite, dans la mine, allez :\n\n1 map en arrière",
+      "checklist": [
+        "1 map en arrière"
+      ]
+    },
+    {
+      "order": 116,
+      "ganymedeStepNumber": 116,
+      "coords": "[10,-19]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez au Gardoa vétéran pour lancer un combat seul.\n\nAstuces :\n\n- Restez loin des monstres et laissez\nRathrosk\n les tuer à votre place.\n\n- Rééquipez votre arme habituelle, vous n'avez plus besoin de la pioche.\n\nUne fois fini, vous obtenez\nRathrosk\n en personnage suiveur.\n\nEnsuite, allez en [4,-19]\n\nZaap de la Cité d'Astrub\n\n1 map en haut\n\n1 map à gauche",
+      "checklist": [
+        "Zaap de la Cité d'Astrub",
+        "1 map en haut",
+        "1 map à gauche"
+      ]
+    },
+    {
+      "order": 117,
+      "ganymedeStepNumber": 117,
+      "coords": "[4,-19]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la Tour du Conseil.\n\nMontez les escaliers.\n\nPrenez les escaliers de droite.\n\nParlez 2 fois à Falanster.\n\nEnsuite, allez en [7,-20]\n\nSortez\n\n1 map en haut\n\n3 maps à droite",
+      "checklist": [
+        "Sortez",
+        "1 map en haut",
+        "3 maps à droite"
+      ]
+    },
+    {
+      "order": 118,
+      "ganymedeStepNumber": 118,
+      "coords": "[7,-20]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Soki pour Donner le lailait et le goujon...\n\nVous obtenez\nSoki\n en personnage suiveur.\n\nEnsuite, allez en [3,-19]\n\n3 maps à gauche\n\n1 map en bas\n\n1 map à gauche",
+      "checklist": [
+        "3 maps à gauche",
+        "1 map en bas",
+        "1 map à gauche"
+      ]
+    },
+    {
+      "order": 119,
+      "ganymedeStepNumber": 119,
+      "coords": "[3,-19]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Pour cette étape, il faudra passer sur des maps en suivant le chemin ci-dessous :\n\n2 maps en bas en [3,-17]\n\n3 maps à droite en [6,-17]\n\n2 maps en haut en [6,-19]\n\n1 map en bas en [6,-18]\n\n1 map à droite en [7,-18]\n\n2 maps en haut en [7,-20]",
+      "checklist": []
+    },
+    {
+      "order": 120,
+      "ganymedeStepNumber": 120,
+      "coords": "[7,-20]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Soki pour Se rendre compte que le chacha est toujours déprimé.\n\nEnsuite, allez en [7,-19]\n\n1 map en bas",
+      "checklist": [
+        "1 map en bas"
+      ]
+    },
+    {
+      "order": 121,
+      "ganymedeStepNumber": 121,
+      "coords": "[7,-19]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la maison en bas à gauche.\n\nAllez à la cave.\n\nParlez aux sousouris pour lancer un combat faisable à plusieurs.\n\nEnsuite, sortez de la maison.",
+      "checklist": []
+    },
+    {
+      "order": 122,
+      "ganymedeStepNumber": 122,
+      "coords": "[7,-19]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la bibliothèque.\n\nMontez les escaliers.\n\nParlez à Aisling pour Parler du dragon Rathrosk.\n\nParlez à la Recrue Mercenaire pour terminer la quête\nÇa sent le gaz\n.\n\nContinuez de lui parler pour lancer la quête\nBalade en forêt\n.\n\nReparlez à Aisling et Demander comment l'aider... pour lancer la quête\nL'histoire en mouvement\n.\n\nMontez à l'étage.",
+      "checklist": []
+    },
+    {
+      "order": 123,
+      "ganymedeStepNumber": 123,
+      "coords": "[7,-19]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Oz Dralet.\n\nEnsuite, allez en [7,-20]\n\nSortez\n\n1 map en haut",
+      "checklist": [
+        "Sortez",
+        "1 map en haut"
+      ]
+    },
+    {
+      "order": 124,
+      "ganymedeStepNumber": 124,
+      "coords": "[7,-20]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Soki pour Donner la sousouris au chacha et terminer la quête\nChacha Blues\n.\n\nEnsuite, allez en [-1,-23]\n\n3 maps en haut\n\n8 maps à gauche",
+      "checklist": [
+        "3 maps en haut",
+        "8 maps à gauche"
+      ]
+    },
+    {
+      "order": 125,
+      "ganymedeStepNumber": 125,
+      "coords": "[-1,-23]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parler à la Recrue mercenaire pour lancer un combat faisable à plusieurs.\n\nEnsuite, allez en [5,-19]\n\nZaap de la Cité d'Astrub\n\n1 map en haut",
+      "checklist": [
+        "Zaap de la Cité d'Astrub",
+        "1 map en haut"
+      ]
+    },
+    {
+      "order": 126,
+      "ganymedeStepNumber": 126,
+      "coords": "[5,-19]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la Milice.\n\nParlez à Badufron pour Exiger des explications sur l'embuscade...\n\nReparlez lui pour Dire que vous enquêtez sur la Bête d'Astrub.\n\nEnsuite, allez en [4,-19]\n\nSortez\n\n1 map à gauche",
+      "checklist": [
+        "Sortez",
+        "1 map à gauche"
+      ]
+    },
+    {
+      "order": 127,
+      "ganymedeStepNumber": 127,
+      "coords": "[4,-19]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la Tour du Conseil.\n\nMontez les escaliers.\n\nPrenez les escaliers de droite.\n\nParlez à Fallanster pour terminer la quête\nBalade en forêt\n.\n\nContinuez de lui parler et Prendre le message pour lancer\nLe réceptacle des Dofus\n.\n\nDès maintenant, si vous ne voulez pas continuer le guide du\nDofus Argenté\n vous pouvez passer au guide\n[GP4] Mais où sont les dofus ?\n\nEnsuite, allez en [3,-17]\n\nSortez\n\n2 maps en bas\n\n1 map à gauche",
+      "checklist": [
+        "Sortez",
+        "2 maps en bas",
+        "1 map à gauche"
+      ]
+    },
+    {
+      "order": 128,
+      "ganymedeStepNumber": 128,
+      "coords": "[3,-17]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Nacf Virgil.\n\nEntrez dans la maison de Kerubim Crépin.\n\nMontez les escaliers.",
+      "checklist": []
+    },
+    {
+      "order": 129,
+      "ganymedeStepNumber": 129,
+      "coords": "[3,-17]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Kerubim Crépin et Décrire l'homme ayant guide... pour terminer la quête\nSix pieds sous terre\n.\n\nContinuez de lui parler puis Accepter de suivre son plan pour lancer la quête\nTel est pris qui croyait prendre\n.\n\nReparlez à Kerubim Crépin et suivez les lignes de dialogues suivante :\n\nEn savoir plus sur Ecaflipus.\n\nInsister pour se rendre en Ecaflipus.\n\nAccepter avec enthousiasme.\n\nCe qui lance la quête\nBalade en Ecaflipus\n.\n\nUne fois téléporté dans les Confins d'Ecaflipus, reparlez lui pour Dire que vous...\n\nCombattez les 3 groupes d'\nEcaflipuce Irritante\n sur les 3 maps disponibles.\n\nAstuces :\n\n- Les combats se font seul.\n\n- Les\nEcaflipuce Irritante\n tapent en ligne à 5PO.\n\n- Evitez la mêlée.\n\nUne fois tous les combats remportés, retournez en [-6,-1]",
+      "checklist": []
+    },
+    {
+      "order": 130,
+      "ganymedeStepNumber": 130,
+      "coords": "[-6,-1]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Kerubim Crépin pour Demander s'il a fini d'installer...\n\nPuis Examiner la Longue-vue pour Regarder par...\n\nReparlez lui pour Suivre Kerubim et répétez l'opération 2 autres fois.\n\nRetournez à Astrub pour finir\nBalade en Ecaflipus\n.\n\nEnsuite, allez en [6,-18]\n\nRessortez\n\n3 maps à droite\n\n1 map en haut",
+      "checklist": [
+        "Ressortez",
+        "3 maps à droite",
+        "1 map en haut"
+      ]
+    },
+    {
+      "order": 131,
+      "ganymedeStepNumber": 131,
+      "coords": "[6,-18]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la Taverne d'Astrub.\n\nAchetez à Tek Abir une\nBière d'Astrub\n.\n\nParlez à Acidrik Fenlapanse pour Dire que vous enquêtez sur la Bête d'Astrub.\n\nEnsuite allez en [7,-19]\n\nRessortez\n\n1 map à droite\n\n1 map en haut",
+      "checklist": [
+        "Ressortez",
+        "1 map à droite",
+        "1 map en haut"
+      ]
+    },
+    {
+      "order": 132,
+      "ganymedeStepNumber": 132,
+      "coords": "[7,-19]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la Bibliothèque.\n\nParlez à Prim pour Expliquer le besoin...\n\nEnsuite, allez en [7,-16]\n\nSortez\n\n3 maps en bas",
+      "checklist": [
+        "Sortez",
+        "3 maps en bas"
+      ]
+    },
+    {
+      "order": 133,
+      "ganymedeStepNumber": 133,
+      "coords": "[7,-16]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans l'Atelier.\n\nParlez à Latem Sa.\n\nCliquez sur l'enclume à gauche pour lancer un combat faisable à plusieurs.\n\nAstuces :\n\n- Le\nFeu de forge\n tape du 500 au CAC.\n\n- Il attire en ligne et n'a que 2PM.\n\nEnsuite, allez en [7,-19]\n\nRessortez\n\n3 maps en haut",
+      "checklist": [
+        "Ressortez",
+        "3 maps en haut"
+      ]
+    },
+    {
+      "order": 134,
+      "ganymedeStepNumber": 134,
+      "coords": "[7,-19]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la Bibliothèque.\n\nMontez à l'étage.\n\nParlez à Aisling pour Montrer le livre calciné.\n\nParlez à Neria.\n\nReparlez à Aisling pour terminer la quête\nL'histoire en mouvement\n.\n\nContinuez de lui parler pour lancer la quête\nRestauration rapide\n.\n\nEnsuite, allez en [3,-21]\n\nZaap de la Cité d'Astrub\n\n1 map à gauche\n\n3 maps en haut\n\n1 map à gauche",
+      "checklist": [
+        "Zaap de la Cité d'Astrub",
+        "1 map à gauche",
+        "3 maps en haut",
+        "1 map à gauche"
+      ]
+    },
+    {
+      "order": 135,
+      "ganymedeStepNumber": 135,
+      "coords": "[3,-21]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans l'Atelier des Alchimistes.\n\nParlez au Mage Ax pour Expliquer votre problème...\n\nEnsuite, allez en [2,-21]\n\nSortez\n\n1 map à gauche",
+      "checklist": [
+        "Sortez",
+        "1 map à gauche"
+      ]
+    },
+    {
+      "order": 136,
+      "ganymedeStepNumber": 136,
+      "coords": "[2,-21]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à l'Apprenti d'Otomaï.\n\nEnsuite, allez en [7,-24]\n\n3 maps en haut\n\n5 maps à droite",
+      "checklist": [
+        "3 maps en haut",
+        "5 maps à droite"
+      ]
+    },
+    {
+      "order": 137,
+      "ganymedeStepNumber": 137,
+      "coords": "[7,-24]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans l'Atelier des Paysans.\n\nParlez à Mawy pour Discuter de la recrudescence...\n\nParlez à Emia Elliesol.\n\nEnsuite, allez en [0,-25]\n\n7 maps à gauche\n\n1 map en haut",
+      "checklist": [
+        "7 maps à gauche",
+        "1 map en haut"
+      ]
+    },
+    {
+      "order": 138,
+      "ganymedeStepNumber": 138,
+      "coords": "[0,-25]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez au Disciple de Sêpt et Accepter pour lancer la quête\nBûcherons en détresse\n.\n\nTuez 5\nMilimulou\n dans la Forêt d'Astrub et profitez en pour faire le succès monstre : Animaux de la foret.\n\nRevenez en [0,-25] et parlez au Disciple de Sêpt.\n\nEnsuite, allez en [1,-28]\n\n1 map à droite\n\n3 maps en haut",
+      "checklist": [
+        "1 map à droite",
+        "3 maps en haut"
+      ]
+    },
+    {
+      "order": 139,
+      "ganymedeStepNumber": 139,
+      "coords": "[1,-28]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Cliquez sur le tronc d'arbre au sol pour lancer un combat faisable à plusieurs.\n\nEnsuite, allez en [2,-31]\n\n2 maps à droite\n\n4 maps en haut\n\n1 map à gauche\n\n1 map en bas",
+      "checklist": [
+        "2 maps à droite",
+        "4 maps en haut",
+        "1 map à gauche",
+        "1 map en bas"
+      ]
+    },
+    {
+      "order": 140,
+      "ganymedeStepNumber": 140,
+      "coords": "[2,-31]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Jeffrey Baratourte et Partir massacrer... pour lancer la quête\nLa coupe des vices\n.\n\nEnsuite, allez en [1,-29]\n\n1 map à gauche\n\n2 maps en bas",
+      "checklist": [
+        "1 map à gauche",
+        "2 maps en bas"
+      ]
+    },
+    {
+      "order": 141,
+      "ganymedeStepNumber": 141,
+      "coords": "[1,-29]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Eleanor Mande et Accepter pour lancer la quête\nLe génie se meut\n.\n\nEnsuite, allez en [0,-32] en passant par le Zaap de Tainéla pour le débloquer.\n\n3 maps en haut\n\n1 map à gauche",
+      "checklist": [
+        "3 maps en haut",
+        "1 map à gauche"
+      ]
+    },
+    {
+      "order": 142,
+      "ganymedeStepNumber": 142,
+      "coords": "[0,-32]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la ferme.\n\nCliquez sur le biberon pour obtenir le\nLailait de boufette\n.\n\nEnsuite, allez en [2,-34]\n\nSortez\n\n2 maps à droite\n\n2 maps en haut",
+      "checklist": [
+        "Sortez",
+        "2 maps à droite",
+        "2 maps en haut"
+      ]
+    },
+    {
+      "order": 143,
+      "ganymedeStepNumber": 143,
+      "coords": "[2,-34]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Effectuez le donjon\nCour du Bouftou Royal\n.\n\nFaites un maximum de challenges pour drop 5\nPrélèvement de chef de guerre bouftou\n à 25% sur les\nChef de Guerre Bouftou\n.\n\nSortez du donjon et passez à l'étape suivante.",
+      "checklist": []
+    },
+    {
+      "order": 144,
+      "ganymedeStepNumber": 144,
+      "coords": "[2,-34]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Si vous ne les avez pas, finissez de drop les 5\nPrélèvement de chef de guerre bouftou\n à 25% sur les\nChef de Guerre Bouftou\n.\n\nEnsuite, allez en [2,-31]",
+      "checklist": []
+    },
+    {
+      "order": 145,
+      "ganymedeStepNumber": 145,
+      "coords": "[2,-31]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Jeffrey Baratourte pour terminer la quête\nLa coupe des vices\n.\n\nSi vous ne les avez pas achetés précédemment, achetez ou droppez ces ressources pour\nQui sème le vent récolte l'Artempeth\n :\n\n1\nFleur de Pissenlit Diabolique\n\n1\nPétale de Rose Démoniaque\n\n1\nPétale de Tournesol Sauvage\n\n1\nLangue d'Épouvanteur\n\nEnsuite, allez en [3,-21]\n\nZaap de la Cité d'Astrub\n\n1 map à gauche\n\n3 maps en haut\n\n1 map à gauche",
+      "checklist": [
+        "Zaap de la Cité d'Astrub",
+        "1 map à gauche",
+        "3 maps en haut",
+        "1 map à gauche"
+      ]
+    },
+    {
+      "order": 146,
+      "ganymedeStepNumber": 146,
+      "coords": "[3,-21]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans l'Atelier des alchimistes.\n\nParlez au Mage Ax pour Donner le lailait et l'écorce.\n\nParlez à Nibé Lulle pour Rapporter les propos de fidel Gastro.\n\nReparlez lui pour Donner les prélèvements pour Eleanor Mande.\n\nReparlez lui pour Discuter de l'infestation de parasites...\n\nReparlez lui pour Montrer les ingrédients manquants.\n\nUtilisez l'alambic pour faire 1\nVermifuge de Nibé Lulle\n.\n\nSortez de l'Atelier des alchimistes et passez à l'étape suivante.",
+      "checklist": []
+    },
+    {
+      "order": 147,
+      "ganymedeStepNumber": 147,
+      "coords": "[3,-21]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la maison à gauche.\n\nParlez au Bûcheron traumatisé.\n\nEnsuite, allez en [1,-21]\n\nSortez\n\n2 maps à gauche",
+      "checklist": [
+        "Sortez",
+        "2 maps à gauche"
+      ]
+    },
+    {
+      "order": 148,
+      "ganymedeStepNumber": 148,
+      "coords": "[1,-21]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Alberta Borida pour Lancer la rumeur...\n\nEnsuite, allez en [1,-23]\n\n2 maps en haut",
+      "checklist": [
+        "2 maps en haut"
+      ]
+    },
+    {
+      "order": 149,
+      "ganymedeStepNumber": 149,
+      "coords": "[1,-23]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Unterix Unter pour Montrer la griffe et parler...\n\nReparlez lui pour Parler du camouflage pour piéger la bête.\n\nEnsuite, allez en [1,-29]\n\nZaap de Tainéla\n\n3 maps en bas",
+      "checklist": [
+        "Zaap de Tainéla",
+        "3 maps en bas"
+      ]
+    },
+    {
+      "order": 150,
+      "ganymedeStepNumber": 150,
+      "coords": "[1,-29]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Eleanor Mande.\n\nEnsuite, allez en [0,-29]\n\n1 map à gauche",
+      "checklist": [
+        "1 map à gauche"
+      ]
+    },
+    {
+      "order": 151,
+      "ganymedeStepNumber": 151,
+      "coords": "[0,-29]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Cliquez sur les traces de sabot.\n\nEnsuite, allez en [-2,-29]\n\n2 maps à gauche",
+      "checklist": [
+        "2 maps à gauche"
+      ]
+    },
+    {
+      "order": 152,
+      "ganymedeStepNumber": 152,
+      "coords": "[-2,-29]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Cliquez sur les traces de sabot.\n\nEnsuite, allez en [1,-29]\n\n3 maps à droite",
+      "checklist": [
+        "3 maps à droite"
+      ]
+    },
+    {
+      "order": 153,
+      "ganymedeStepNumber": 153,
+      "coords": "[1,-29]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Eleanor Mande.\n\nEnsuite, allez en [6,-18]\n\nZaap de la Cité d'Astrub\n\n1 map à droite",
+      "checklist": [
+        "Zaap de la Cité d'Astrub",
+        "1 map à droite"
+      ]
+    },
+    {
+      "order": 154,
+      "ganymedeStepNumber": 154,
+      "coords": "[6,-18]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Sel Dawa pour Lancer la rumeur...\n\nEntrez dans la Taverne d'Astrub.\n\nParlez à Metag Robill pour finir la quête\nRevenons à nos bouftons\n.\n\nReparlez lui et Se rendre chez... pour lancer la quête\nLe maître des clefs\n.\n\nEnsuite, allez en [7,-19]\n\nSortez\n\n1 map à droite\n\n1 map en haut",
+      "checklist": [
+        "Sortez",
+        "1 map à droite",
+        "1 map en haut"
+      ]
+    },
+    {
+      "order": 155,
+      "ganymedeStepNumber": 155,
+      "coords": "[7,-19]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la Bibliothèque.\n\nParlez à Prim pour Lui remettre l'écorce...\n\nMontez les escaliers.\n\nParlez à Aisling et Dire que la restauration du livre... pour terminer la quête\nRestauration rapide\n.\n\nContinuez de lui parler et Proposer de faire... pour lancer la quête\nDe vrais rats de bibliothèque\n.\n\nEnsuite, allez en [10,-19]\n\nSortez\n\n3 maps à droite",
+      "checklist": [
+        "Sortez",
+        "3 maps à droite"
+      ]
+    },
+    {
+      "order": 156,
+      "ganymedeStepNumber": 156,
+      "coords": "[10,-19]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la mine.\n\nParlez à l'Apprenti d'Otomaï.\n\nRessortez de la mine.\n\nCliquez sur les rochers ci-dessous :\n\nEnsuite allez en [10,-20]\n\nPrenez l'échelle\n\n1 map en haut",
+      "checklist": [
+        "Prenez l'échelle",
+        "1 map en haut"
+      ]
+    },
+    {
+      "order": 157,
+      "ganymedeStepNumber": 157,
+      "coords": "[10,-20]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Cliquez sur les fougères ci-dessous :\n\nEnsuite allez en [9,-20]\n\n1 map à gauche",
+      "checklist": [
+        "1 map à gauche"
+      ]
+    },
+    {
+      "order": 158,
+      "ganymedeStepNumber": 158,
+      "coords": "[9,-20]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Cliquez sur les fleurs ci-dessous :\n\nEnsuite allez en [8,-19]\n\n1 map à gauche\n\n1 map en bas",
+      "checklist": [
+        "1 map à gauche",
+        "1 map en bas"
+      ]
+    },
+    {
+      "order": 159,
+      "ganymedeStepNumber": 159,
+      "coords": "[8,-19]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Cliquez sur les trèfles ci-dessous :\n\nEnsuite allez en [9,-19]\n\n1 map à droite",
+      "checklist": [
+        "1 map à droite"
+      ]
+    },
+    {
+      "order": 160,
+      "ganymedeStepNumber": 160,
+      "coords": "[9,-19]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Cliquez sur le poteau en hauteur ci-dessous :\n\nEnsuite allez en [10,-19]\n\n1 map à droite",
+      "checklist": [
+        "1 map à droite"
+      ]
+    },
+    {
+      "order": 161,
+      "ganymedeStepNumber": 161,
+      "coords": "[10,-19]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la mine.\n\nCliquez sur les pierres moussues entouré en rouge ci-dessous :\n\nPlacez vous sur la dalle pour ouvrir la grille.\n\nEntrez dans la pièce et passez à l'étape suivante.",
+      "checklist": []
+    },
+    {
+      "order": 162,
+      "ganymedeStepNumber": 162,
+      "coords": "[10,-19]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à l'Apprenti d'Otomaï.\n\nPrenez le passage en haut à droite.\n\nReparlez lui.\n\nParlez à la Créature d'Otomaï pour lancer un combat faisable à plusieurs.\n\nAstuce :\n\n- La\nCréature d'Otomaï\n retire des PA au CAC et des PM de 2 à 6 PO.\n\nUne fois fini, parlez aux PNJ suivants dans l'ordre :\n\nApprenti d'Otomaï\n\nJykel\n\nApprenti d'Otomaï\n\nJykel\n\nUne fois téléporté, parlez à Jykel.\n\nEnfin, parlez à l'Apprenti d'Otomaï pour finir la quête\nAttention à la Bête !\n.\n\nEnsuite allez en [7,-24]\n\nRessortez\n\n1 map à gauche\n\n5 maps en haut\n\n2 maps à gauche",
+      "checklist": [
+        "Ressortez",
+        "1 map à gauche",
+        "5 maps en haut",
+        "2 maps à gauche"
+      ]
+    },
+    {
+      "order": 163,
+      "ganymedeStepNumber": 163,
+      "coords": "[7,-24]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans l'Atelier des paysans.\n\nParlez à Emia Elliesol.\n\nEnsuite, allez en [6,-23]\n\nSortez\n\n1 map à gauche\n\n1 map en bas",
+      "checklist": [
+        "Sortez",
+        "1 map à gauche",
+        "1 map en bas"
+      ]
+    },
+    {
+      "order": 164,
+      "ganymedeStepNumber": 164,
+      "coords": "[6,-23]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans le grenier.\n\nCliquez sur le silo de blé.\n\nEnsuite, allez en [5,-26]\n\nSortez\n\n1 map à gauche\n\n3 maps en haut",
+      "checklist": [
+        "Sortez",
+        "1 map à gauche",
+        "3 maps en haut"
+      ]
+    },
+    {
+      "order": 165,
+      "ganymedeStepNumber": 165,
+      "coords": "[5,-26]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans le grenier.\n\nCliquez sur le sac d'oranges pour lancer un combat seul.\n\nEnsuite, allez en [5,-17]\n\nZaap de la Cité d'Astrub\n\n1 map en bas",
+      "checklist": [
+        "Zaap de la Cité d'Astrub",
+        "1 map en bas"
+      ]
+    },
+    {
+      "order": 166,
+      "ganymedeStepNumber": 166,
+      "coords": "[5,-17]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Cindy Cah et Accepter pour lancer la quête\nLes as de la cambriole\n.\n\nEntrez dans les égouts via la plaque d'égout à sa gauche, allez :\n\n1 map en bas à gauche",
+      "checklist": []
+    },
+    {
+      "order": 167,
+      "ganymedeStepNumber": 167,
+      "coords": "[5,-16]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez au Rat de bibliothèque pour lancer un combat seul.\n\nEnsuite, toujours dans les égouts, allez :\n\n1 map en bas",
+      "checklist": [
+        "1 map en bas"
+      ]
+    },
+    {
+      "order": 168,
+      "ganymedeStepNumber": 168,
+      "coords": "[5,-11]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez au Rat de bibliothèque pour lancer un combat seul.\n\nEnsuite, toujours dans les égouts, allez :\n\n1 map en arrière\n\n2 maps à gauche",
+      "checklist": [
+        "1 map en arrière",
+        "2 maps à gauche"
+      ]
+    },
+    {
+      "order": 169,
+      "ganymedeStepNumber": 169,
+      "coords": "[2,-13]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez au Rat de bibliothèque pour lancer un combat seul.\n\nEnsuite, toujours dans les égouts, allez :\n\n4 maps à droite",
+      "checklist": [
+        "4 maps à droite"
+      ]
+    },
+    {
+      "order": 170,
+      "ganymedeStepNumber": 170,
+      "coords": "[6,-13]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez au Ramane Hitoo.\n\nEnsuite, allez en [7,-19]\n\nZaap de la Cité d'Astrub\n\n2 maps à droite\n\n1 map en haut",
+      "checklist": [
+        "Zaap de la Cité d'Astrub",
+        "2 maps à droite",
+        "1 map en haut"
+      ]
+    },
+    {
+      "order": 171,
+      "ganymedeStepNumber": 171,
+      "coords": "[7,-19]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la Bibliothèque.\n\nMontez les escaliers.\n\nParlez à Aisling pour Montrer le parchemin.\n\nDescendez les escaliers.\n\nParlez à Prim pour Se renseigner à propos... pour finir la quête\nDe vrais rats de bibliothèque\n.\n\nContinuez de lui parler et Demander s'il est... pour lancer la quête\nLégende d'automne\n.\n\nAttention à bien lire le document quand vous parlez à Prim !\n\nRemontez les escaliers et passez à l'étape suivante.",
+      "checklist": []
+    },
+    {
+      "order": 172,
+      "ganymedeStepNumber": 172,
+      "coords": "[7,-19]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Aisling pour Evoquer le contenu du livre...\n\nDouble cliquez sur le\nParchemin traduit par Aisling\n dans vos objets de quête.\n\nEnsuite, allez en [4,-19]\n\nZaap de la Cité d'Astrub\n\n1 map en haut\n\n1 map à gauche",
+      "checklist": [
+        "Zaap de la Cité d'Astrub",
+        "1 map en haut",
+        "1 map à gauche"
+      ]
+    },
+    {
+      "order": 173,
+      "ganymedeStepNumber": 173,
+      "coords": "[4,-19]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la Tour du Conseil.\n\nParlez à Paule Amploa puis Faire un résumé... pour finir la quête\nCrise sanitaire\n\nReparlez lui et Demander du travail pour lancer la quête\nLivraison par intérim\n.\n\nMontez les escaliers puis prenez les escaliers de droite.",
+      "checklist": []
+    },
+    {
+      "order": 174,
+      "ganymedeStepNumber": 174,
+      "coords": "[4,-19]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Rathrosk pour obtenir\nRathrosk\n en personnage suiveur.\n\nVérifiez que vous avez les ressources suivantes :\n\n3\nPoudre de Perlinpainpain\n\n3\nOrtie\n\n3\nSauge\n\n3\nTrèfle à 5 feuilles\n\n3\nEau Potable\n\nEnsuite, allez en [2,-14]\n\nSortez\n\n1 map à droite\n\n5 maps en bas\n\n3 maps à gauche",
+      "checklist": [
+        "Sortez",
+        "1 map à droite",
+        "5 maps en bas",
+        "3 maps à gauche"
+      ]
+    },
+    {
+      "order": 175,
+      "ganymedeStepNumber": 175,
+      "coords": "[2,-14]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Nistracolamus et Demander si... puis Demander s'il est possible... pour lancer la quête\nLe repos est dans le champ\n.\n\nReparlez lui pour lui Donner les ingrédients...\n\nEnsuite, allez en [0,-14]\n\n2 maps à gauche",
+      "checklist": [
+        "2 maps à gauche"
+      ]
+    },
+    {
+      "order": 176,
+      "ganymedeStepNumber": 176,
+      "coords": "[0,-14]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Double cliquez sur l'\nEau bénite de Nistracolamus\n dans vos objets de quête.\n\nParlez à Judas Narschi qui vient d'apparaître.\n\nEnsuite, allez en [-1,-14]\n\n1 map à gauche",
+      "checklist": [
+        "1 map à gauche"
+      ]
+    },
+    {
+      "order": 177,
+      "ganymedeStepNumber": 177,
+      "coords": "[-1,-14]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Arrivé sur la map, vous verrez le message dans le chat Rathrosk détale à toute vitesse...\n\nEnsuite, allez en [-1,-13]\n\n1 map en bas",
+      "checklist": [
+        "1 map en bas"
+      ]
+    },
+    {
+      "order": 178,
+      "ganymedeStepNumber": 178,
+      "coords": "[-1,-13]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Becky Gorr puis Accepter de l'aider pour lancer la quête\nL'invasion des profanateurs de sépultures\n.\n\nEnsuite, allez en [-3,-12]\n\n1 map en bas\n\n2 maps à gauche",
+      "checklist": [
+        "1 map en bas",
+        "2 maps à gauche"
+      ]
+    },
+    {
+      "order": 179,
+      "ganymedeStepNumber": 179,
+      "coords": "[-3,-12]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à la Gargrouille en colère pour lancer un combat faisable à plusieurs.\n\nCliquez sur la tombe en haut ci-dessous :\n\nEnsuite, allez en [-1,-14]\n\n2 maps à droite\n\n2 maps en haut",
+      "checklist": [
+        "2 maps à droite",
+        "2 maps en haut"
+      ]
+    },
+    {
+      "order": 180,
+      "ganymedeStepNumber": 180,
+      "coords": "[-1,-14]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à la Garglyphe en colère pour lancer un combat faisable à plusieurs.\n\nCliquez sur la tombe ci-dessous :\n\nEnsuite, allez en [0,-13]\n\n1 map à droite\n\n1 map en bas",
+      "checklist": [
+        "1 map à droite",
+        "1 map en bas"
+      ]
+    },
+    {
+      "order": 181,
+      "ganymedeStepNumber": 181,
+      "coords": "[0,-13]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à la Ouassingue en colère pour lancer un combat faisable à plusieurs.\n\nCliquez sur la tombe en haut ci-dessous :\n\nEnsuite, allez en [-1,-13]\n\n1 map à gauche",
+      "checklist": [
+        "1 map à gauche"
+      ]
+    },
+    {
+      "order": 182,
+      "ganymedeStepNumber": 182,
+      "coords": "[-1,-13]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Becky Gorr.\n\nParlez à Finney pour obtenir\nFinney\n en personnage suiveur.\n\nEnsuite, déplacez vous dans cet ordre :\n\nà droite en [0,-13]\n\nen bas en [0,-12]\n\nen bas en [0,-11]\n\n1 map à gauche",
+      "checklist": [
+        "à droite en [0,-13]",
+        "en bas en [0,-12]",
+        "en bas en [0,-11]",
+        "1 map à gauche"
+      ]
+    },
+    {
+      "order": 183,
+      "ganymedeStepNumber": 183,
+      "coords": "[-1,-11]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Double cliquez sur l'\nEau bénite de Nistracolamus\n dans vos objets de quête.\n\nParlez à Guy Denoudeu qui vient d'apparaître.\n\nEnsuite, allez en [1,-11]\n\n2 maps à droite",
+      "checklist": [
+        "2 maps à droite"
+      ]
+    },
+    {
+      "order": 184,
+      "ganymedeStepNumber": 184,
+      "coords": "[1,-11]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Cliquez sur la grille ci-dessous :\n\nEnsuite, allez en [2,-10]\n\n1 map à droite\n\n1 map en bas",
+      "checklist": [
+        "1 map à droite",
+        "1 map en bas"
+      ]
+    },
+    {
+      "order": 185,
+      "ganymedeStepNumber": 185,
+      "coords": "[2,-10]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Rathrosk.\n\nEnsuite, allez en [2,-14]\n\n4 maps en haut",
+      "checklist": [
+        "4 maps en haut"
+      ]
+    },
+    {
+      "order": 186,
+      "ganymedeStepNumber": 186,
+      "coords": "[2,-14]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Nistracolamus et Evoquer le sommeil éternel...\n\nEnsuite, allez en [-1,-13]\n\n1 map en bas\n\n3 maps à gauche",
+      "checklist": [
+        "1 map en bas",
+        "3 maps à gauche"
+      ]
+    },
+    {
+      "order": 187,
+      "ganymedeStepNumber": 187,
+      "coords": "[-1,-13]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Becky Gorr.\n\nEnsuite, allez en [0,-12]\n\n1 map en bas\n\n1 map à droite",
+      "checklist": [
+        "1 map en bas",
+        "1 map à droite"
+      ]
+    },
+    {
+      "order": 188,
+      "ganymedeStepNumber": 188,
+      "coords": "[0,-12]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Réalisez les tâches suivantes dans l'ordre :\n\nParlez au Spectre de l'Aurore Pourpre en [0,-12] pour lancer un combat faisable à plusieurs. (Peut être dur seul)\n\nCliquez sur le banc en [0,-10].\n\nAllez drop 3\nCeinture de Gargrouille\n à 100% sur les\nGargrouille\n.\n\nDouble cliquez sur l'\nUrne sacrée\n dans vos objets de quête.\n\nAstuce :\n\n- Pensez à faire le succès monstre Monstres du repos.\n\nEnsuite, allez en [1,-11]",
+      "checklist": []
+    },
+    {
+      "order": 189,
+      "ganymedeStepNumber": 189,
+      "coords": "[1,-11]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Becky Gorr.\n\nEnsuite, allez en [-2,-14]\n\n3 maps à gauche\n\n3 maps en haut",
+      "checklist": [
+        "3 maps à gauche",
+        "3 maps en haut"
+      ]
+    },
+    {
+      "order": 190,
+      "ganymedeStepNumber": 190,
+      "coords": "[-2,-14]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans le cabanon.\n\nCliquez sur la caisse ci-dessous :\n\nEnsuite, allez en [1,-11]\n\nSortez\n\n3 maps à droite\n\n3 maps en bas",
+      "checklist": [
+        "Sortez",
+        "3 maps à droite",
+        "3 maps en bas"
+      ]
+    },
+    {
+      "order": 191,
+      "ganymedeStepNumber": 191,
+      "coords": "[1,-11]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Finney.\n\nCliquez sur la grille comme à l'\nEtape 184.\n\nUne fois téléporté, passez à l'étape suivante.",
+      "checklist": []
+    },
+    {
+      "order": 192,
+      "ganymedeStepNumber": 192,
+      "coords": "[1,-11]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Becky Gorr.\n\nParlez à Selim Llenneb pour lancer un combat seul.\n\nAstuces :\n\n- Vous serez accompagné de monstre.\n\n- Essayez d'éviter\nSelim Llenneb\n car il frappe fort.\n\nUne fois terminé, reparlez à Selim Llenneb.\n\nParlez à Becky Gorr pour finir la quête\nL'invasion des profanateurs de sépultures\n.\n\nEnsuite, allez en [2,-11]\n\nSortez\n\n1 map à droite",
+      "checklist": [
+        "Sortez",
+        "1 map à droite"
+      ]
+    },
+    {
+      "order": 193,
+      "ganymedeStepNumber": 193,
+      "coords": "[2,-11]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Placez-vous comme à l'\nEtape 185 pour descendre d'une map.\n\nCliquez sur la tombe.\n\nParlez à Rathrosk pour finir la quête\nLégende d'automne\n.\n\nEnsuite, allez en [9,-11]\n\n1 map en haut\n\n7 maps à droite",
+      "checklist": [
+        "1 map en haut",
+        "7 maps à droite"
+      ]
+    },
+    {
+      "order": 194,
+      "ganymedeStepNumber": 194,
+      "coords": "[9,-11]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Julie Lescroc.\n\nParlez à la Brute Sram pour lancer un combat faisable à plusieurs.\n\nUne fois fini, reparlez à Julie Lescroc.\n\nCliquez sur la caisse à coté d'elle.\n\nEnsuite, allez en [3,-19]\n\nZaap de la Cité d'Astrub\n\n2 maps à gauche\n\n1 map en haut",
+      "checklist": [
+        "Zaap de la Cité d'Astrub",
+        "2 maps à gauche",
+        "1 map en haut"
+      ]
+    },
+    {
+      "order": 195,
+      "ganymedeStepNumber": 195,
+      "coords": "[3,-19]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à René Gossian.\n\nEnsuite, allez en [4,-19]\n\n1 map à droite",
+      "checklist": [
+        "1 map à droite"
+      ]
+    },
+    {
+      "order": 196,
+      "ganymedeStepNumber": 196,
+      "coords": "[4,-19]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la Tour du Conseil.\n\nParlez à Paule Amploa puis Annoncer la livraison... pour finir la quête\nLivraison par intérim\n.\n\nReparlez lui puis Demander du travail et Accepter pour lancer la quête\nGolémancien\n.\n\nAvant d'aller à la suite, vérifiez que vous avez ou achetez :\n\n1\nFerrite\n\n1\nPlanche Contreplaquée\n\n1\nCuir de Scélérat Strubien\n\n1\nServiette de Plage\n\nVous aurez aussi besoin d'une\nBaguette Rikiki\n qui demande un sculpteur lvl 40.\n\nEnsuite, allez en [7,-16]",
+      "checklist": []
+    },
+    {
+      "order": 197,
+      "ganymedeStepNumber": 197,
+      "coords": "[7,-16]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans l'Atelier des forgerons.\n\nParlez à Deudoiné.\n\nUtilisez une enclume pour fabriquer un\nFléau d'armes\n.\n\nEnsuite, allez en [7,-15]\n\nSortez\n\n1 map en bas",
+      "checklist": [
+        "Sortez",
+        "1 map en bas"
+      ]
+    },
+    {
+      "order": 198,
+      "ganymedeStepNumber": 198,
+      "coords": "[7,-15]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans l'Atelier des tailleurs.\n\nParlez à Alit Elfminate.\n\nUtilisez une machine à coudre pour fabriquer un\nTabard Nak\n.\n\nEnsuite, allez en [6,-15]\n\nSortez\n\n1 map à gauche",
+      "checklist": [
+        "Sortez",
+        "1 map à gauche"
+      ]
+    },
+    {
+      "order": 199,
+      "ganymedeStepNumber": 199,
+      "coords": "[6,-15]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans l'Atelier des bijoutiers.\n\nParlez à Shani Sings.\n\nEnsuite, allez en [7,-15]\n\nSortez\n\n1 map à droite",
+      "checklist": [
+        "Sortez",
+        "1 map à droite"
+      ]
+    },
+    {
+      "order": 200,
+      "ganymedeStepNumber": 200,
+      "coords": "[7,-15]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à l'Investigateur Amaknéen.\n\nEnsuite, allez en [4,-15]\n\n3 maps à gauche",
+      "checklist": [
+        "3 maps à gauche"
+      ]
+    },
+    {
+      "order": 201,
+      "ganymedeStepNumber": 201,
+      "coords": "[4,-15]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans l'Atelier des façonneurs.\n\nParlez à Daniel Pavois pour Demander les indications...\n\nUtilisez le Plan de Travail pour fabriquer un\nÉcu Rikulome\n.\n\nEnsuite, allez en [2,-16]\n\nSortez\n\n1 map en haut\n\n2 maps à gauche",
+      "checklist": [
+        "Sortez",
+        "1 map en haut",
+        "2 maps à gauche"
+      ]
+    },
+    {
+      "order": 202,
+      "ganymedeStepNumber": 202,
+      "coords": "[2,-16]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Oli Venders.\n\nEntrez dans l'Atelier des sculpteurs.\n\nUtilisez un établi pour fabriquer un\nCorps de Quintaine\n.\n\nEnsuite, allez en [3,-15]\n\nSortez\n\n1 map en bas\n\n1 map à droite",
+      "checklist": [
+        "Sortez",
+        "1 map en bas",
+        "1 map à droite"
+      ]
+    },
+    {
+      "order": 203,
+      "ganymedeStepNumber": 203,
+      "coords": "[3,-15]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans l'Atelier des bricoleurs.\n\nParlez à Sylvie Lebrekin pour Demander les indications...\n\nUtilisez un établi pour fabriquer la\nQuintaine\n.\n\nEnsuite, allez en [1,-15]\n\nSortez\n\n2 maps à gauche",
+      "checklist": [
+        "Sortez",
+        "2 maps à gauche"
+      ]
+    },
+    {
+      "order": 204,
+      "ganymedeStepNumber": 204,
+      "coords": "[1,-15]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Emma tompouce et Faire un rapport... pour terminer la quête\nDonjon en mousse\n.\n\nContinuez de lui parler et Accepter pour lancer la quête\nDonjon rikiki\n.\n\nEnsuite, allez en [1,-16]\n\n1 map en haut",
+      "checklist": [
+        "1 map en haut"
+      ]
+    },
+    {
+      "order": 205,
+      "ganymedeStepNumber": 205,
+      "coords": "[1,-16]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans l'Epicerie.\n\nParlez à Seth Sourcet.\n\nParlez à Artand.\n\nEnsuite, allez en [-2,-16]\n\nSortez\n\n3 maps à gauche",
+      "checklist": [
+        "Sortez",
+        "3 maps à gauche"
+      ]
+    },
+    {
+      "order": 206,
+      "ganymedeStepNumber": 206,
+      "coords": "[-2,-16]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Cliquez sur le trio de tonneaux.\n\nPuis parlez à l'Homme Ours pour lancer un combat seul.\n\nAstuces :\n\n- Vous êtes accompagné par\nArtand\n.\n\n- Le but est de tuer l'\nHomme-Ours\n.\n\n- Laissez\nArtand\n au CAC de l'\nOurs Meurtrier\n.\n\n- L'\nOurs Meurtrier\n attire en ligne et OS au CAC.\n\nUne fois vaincu, parlez à Artand.\n\nEnsuite, allez en [3,-21]\n\nZaap de la Cité d'Astrub\n\n1 map à gauche\n\n3 maps en haut\n\n1 map à gauche",
+      "checklist": [
+        "Zaap de la Cité d'Astrub",
+        "1 map à gauche",
+        "3 maps en haut",
+        "1 map à gauche"
+      ]
+    },
+    {
+      "order": 207,
+      "ganymedeStepNumber": 207,
+      "coords": "[3,-21]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans l'Atelier des alchimistes.\n\nParlez au Mage Ax pour Demander les indications...\n\nParlez à Nibé Lulle.\n\nEnsuite, allez en [5,-19]\n\nZaap de la Cité d'Astrub\n\n1 map en haut",
+      "checklist": [
+        "Zaap de la Cité d'Astrub",
+        "1 map en haut"
+      ]
+    },
+    {
+      "order": 208,
+      "ganymedeStepNumber": 208,
+      "coords": "[5,-19]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la Milice.\n\nParlez à Badufron.\n\nEnsuite, allez en [4,-19]\n\nSortez\n\n1 map à gauche",
+      "checklist": [
+        "Sortez",
+        "1 map à gauche"
+      ]
+    },
+    {
+      "order": 209,
+      "ganymedeStepNumber": 209,
+      "coords": "[4,-19]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la Tour du Conseil.\n\nParlez à Paule Amploa puis Annoncer la livraison de... pour terminer la quête\nGolémancien\n.\n\nReparlez lui et Demander du travail puis Proposer de partir... pour lancer la quête\nLe rebelle de la forêt\n.\n\nEnsuite, allez en [5,-19]\n\nSortez\n\n1 map à droite",
+      "checklist": [
+        "Sortez",
+        "1 map à droite"
+      ]
+    },
+    {
+      "order": 210,
+      "ganymedeStepNumber": 210,
+      "coords": "[5,-19]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la Milice.\n\nParlez à Badufron.\n\nEnsuite, allez en [6,-19]\n\nSortez\n\n1 map à droite",
+      "checklist": [
+        "Sortez",
+        "1 map à droite"
+      ]
+    },
+    {
+      "order": 211,
+      "ganymedeStepNumber": 211,
+      "coords": "[6,-19]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Hyppolyte Hique.\n\nParlez à l'Investigateur Amaknéen.\n\nReparlez à Hyppolyte Hique pour obtenir\nHippolyte Hique\n en personnage suiveur.\n\nEnsuite, allez en [5,-19]\n\n1 map à gauche",
+      "checklist": [
+        "1 map à gauche"
+      ]
+    },
+    {
+      "order": 212,
+      "ganymedeStepNumber": 212,
+      "coords": "[5,-19]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la Milice.\n\nParlez à Badufron.\n\nDescendez les escaliers.\n\nParlez à Hippolyte Hique pour terminer la quête\nTel est pris qui croyait prendre\n.\n\nEnsuite, allez en [0,-19]\n\nSortez\n\n1 map en bas\n\n5 maps à gauche\n\n1 map en haut",
+      "checklist": [
+        "Sortez",
+        "1 map en bas",
+        "5 maps à gauche",
+        "1 map en haut"
+      ]
+    },
+    {
+      "order": 213,
+      "ganymedeStepNumber": 213,
+      "coords": "[0,-19]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Erty Trapchet.\n\nEnsuite, allez en [1,-20]\n\n1 map en haut\n\n1 map à droite",
+      "checklist": [
+        "1 map en haut",
+        "1 map à droite"
+      ]
+    },
+    {
+      "order": 214,
+      "ganymedeStepNumber": 214,
+      "coords": "[1,-20]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Guy Al'eudroi.\n\nEnsuite, allez en [1,-21]\n\n1 map en haut",
+      "checklist": [
+        "1 map en haut"
+      ]
+    },
+    {
+      "order": 215,
+      "ganymedeStepNumber": 215,
+      "coords": "[1,-21]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la maison.\n\nDescendez les escaliers.\n\nParlez à la Rose Artempeth pour lancer un combat seul.\n\nEnsuite, allez en [0,-19]\n\nSortez\n\n1 map à gauche\n\n2 maps en bas",
+      "checklist": [
+        "Sortez",
+        "1 map à gauche",
+        "2 maps en bas"
+      ]
+    },
+    {
+      "order": 216,
+      "ganymedeStepNumber": 216,
+      "coords": "[0,-19]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Erty Trapchet.\n\nEnsuite, allez en [-3,-15]\n\n3 maps à gauche\n\n4 maps en bas",
+      "checklist": [
+        "3 maps à gauche",
+        "4 maps en bas"
+      ]
+    },
+    {
+      "order": 217,
+      "ganymedeStepNumber": 217,
+      "coords": "[-3,-15]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à l'Enfant insouciant.\n\nEnsuite, allez en [-2,-18]\n\n1 map à droite\n\n3 maps en haut",
+      "checklist": [
+        "1 map à droite",
+        "3 maps en haut"
+      ]
+    },
+    {
+      "order": 218,
+      "ganymedeStepNumber": 218,
+      "coords": "[-2,-18]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Cliquez sur le livre dans la tente.\n\nUne fois téléporté, parlez à Fée Brèze.\n\nEnsuite, allez en [-3,-22]\n\nSortez\n\n1 map à gauche\n\n4 maps en haut",
+      "checklist": [
+        "Sortez",
+        "1 map à gauche",
+        "4 maps en haut"
+      ]
+    },
+    {
+      "order": 219,
+      "ganymedeStepNumber": 219,
+      "coords": "[-3,-22]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Cliquez sur la souche avec une hache.\n\nSi vous ne l'avez pas, débloquez le Zaap de la Plaine des porkass en [-5,-23].\n\nEnsuite, allez en [-2,-24]\n\n1 map à droite\n\n2 maps en haut",
+      "checklist": [
+        "1 map à droite",
+        "2 maps en haut"
+      ]
+    },
+    {
+      "order": 220,
+      "ganymedeStepNumber": 220,
+      "coords": "[-2,-24]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Cliquez sur la charrette Blanche.\n\nPuis parlez à Vangey.\n\nParlez au Ruffian et Choisir de leur couper les bourses... pour lancer un combat seul.\n\nAstuces :\n\n- Vous êtes en compagnie de\nVangey\n.\n\n- Restez en ligne de vue et à 8PO max pour qu'il puisse vous boost.\n\nUne fois fini, reparlez à Vangey pour obtenir\nVangey\n en personnage suiveur.\n\nEnsuite, allez en [0,-25]\n\n2 maps à droite\n\n1 map en haut",
+      "checklist": [
+        "2 maps à droite",
+        "1 map en haut"
+      ]
+    },
+    {
+      "order": 221,
+      "ganymedeStepNumber": 221,
+      "coords": "[0,-25]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez au Disciple de Sêpt et Annoncer que... pour terminer la quete\nBûcherons en détresse\n.\n\n[Note RSA : la route Rush Sylvestre s'arrête ici dans ce guide [GP1] Incarnam Astrub (étape 221), qui est la fin exacte des 4 dernières quêtes attendues par l'étape de route 2 (Restauration rapide, De vrais rats de bibliothèque, Légende d'automne, Bûcherons en détresse). La suite du guide (étapes 222 à 237) correspond à l'obtention effective du Dofus Argenté lui-même (donjon final, objet Dofus Argenté) — explicitement PAS nécessaire pour le Rush Sylvestre d'après la note de route.json id=2 (\"L'argenté n'est PAS nécessaire\"), donc non extraite ici.]",
+      "checklist": []
+    },
+    {
+      "order": 222,
+      "ganymedeStepNumber": 15,
+      "coords": "[7,-19]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "Parlez à Herdegrize et suivez les lignes de dialogues suivantes :\n\nEngager la conversation.\n\nPatientez tandis qu'Herdegrize sort une plume et un petit livre de son sac.\n\nApplaudir des deux mains.\n\nSouffler sur la page comme Herdegrize vous l'a demandé.\n\nReparlez lui pour Lui demander une plume puis Le flatter sans vergogne.\n\nEntrez dans la Bibliothèque.\n\nParlez à Prim pour S'étonner qu'un Gobelin... puis Répondre que... pour lancer la quête\nMieux vaut ne pas se fier à la première impression\n.\n\n[Note RSA : à partir d'ici, le guide [GP2] Krosmoz enchaîne environ 18 étapes (16 à 33) consacrées à une toute autre série de quêtes de ce guide (le PNJ Kerubim Crépin : \"Scène de ménage\", \"Shushu et Lulu\", \"Bien velu, c'est Kerubim\", plus des combats de Xélors), sans rapport avec le Rush Sylvestre ni avec la quête \"Mieux vaut ne pas se fier à la première impression\" elle-même. Rien dans ce guide n'indique qu'une action supplémentaire soit nécessaire pour cette quête entre son lancement ici et sa conclusion : il suffit de retourner parler à Prim à la Bibliothèque d'Astrub (même lieu, [7,-19]) pour la finir, voir l'étape suivante (= étape 34 du guide [GP2] Krosmoz).]",
+      "checklist": []
+    },
+    {
+      "order": 223,
+      "ganymedeStepNumber": 34,
+      "coords": "[7,-19]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "Entrez dans la Bibliothèque.\n\nParlez à Prim et Résumer la situation... pour finir la quête\nMieux vaut ne pas se fier à la première impression\n.\n\n[Note RSA : la suite du texte original de cette étape 34 (\"Prévoyez 1 Pomme qui s'achète en HDV...\") concerne la préparation d'une autre quête du guide [GP2] Krosmoz (\"À la recherche des instants perdus\"), sans rapport avec le Rush Sylvestre, donc non reprise ici.]",
+      "checklist": []
+    },
+    {
+      "order": 224,
+      "ganymedeStepNumber": 2,
+      "coords": "[4,-19]",
+      "zone": null,
+      "sourceGuideIndex": 2,
+      "text": "[Note RSA : les étapes 1 et 3 du guide [GP4] Mais où sont les dofus ? sont volontairement sautées ici. L'étape 1 du guide indique explicitement : \"Si vous avez déjà lancé la quête Le réceptacle des Dofus dans le guide [GP1] Incarnam Astrub : Etape 127 alors prenez les ressources de l'Etape 2 puis allez à l'Etape 4 en [12,-21]\" — ce qui est exactement notre cas, la quête ayant été lancée à la fin du guide [GP1] ci-dessus. L'étape 3 (qui relance la même quête depuis le début, pour les joueurs n'étant pas passés par [GP1]) est donc également sautée.]\n\nPrévoyez les ressources suivantes :\n\nLe réveil de Pandala\n:\n\n50\nOrtie\n\n5\nLaine de Boufton Noir\n\nSi vous n'avez pas fait la quête\nIntrusion chez les wabbits\n qui donne l'accès à l'Île des Wabbits, prévoyez aussi :\n\n1\nAiles de Scarafeuille Bleu\n\n1\nAiles de Scarafeuille Blanc\n\n1\nAiles de Scarafeuille Rouge\n\n1\nAiles de Scarafeuille Vert\n\nSi vous n'avez pas fait la quête\nUn pendule pour guider ses pas\n qui donne l'accès à la Forêt Maléfique, prévoyez aussi :\n\n1\nChaînes Brisées\n\n1\nÉbonite\n\n1\nScalp de Bwork Archer\n\nSi vous avez déja réalisé la quête\nLe réveil de Pandala\n qui donne accès à l'Île de Pandala, allez directement à la fin de l'\nétape 9.\n\nSinon allez en [4,-19] et passez à l'étape suivante.\n\nZaap de la Cité d'Astrub\n\n1 map à gauche\n\n1 map en haut",
+      "checklist": []
+    },
+    {
+      "order": 225,
+      "ganymedeStepNumber": 4,
+      "coords": "[12,-21]",
+      "zone": null,
+      "sourceGuideIndex": 2,
+      "text": "Parlez à Moktwa pour lancer la quête\nLe réveil de Pandala\n.\n\nTuez les monstres ci-dessous :\n\n5\nMartoa\n\n5\nSherpoa\n\n5\nDouzdoa\n\n5\nPikdoa\n\nRetournez en [12,-21] pour parler à Moktwa.\n\nEnsuite allez en [3,-21]\n\nZaap de la Cité d'Astrub\n\n1 map à gauche\n\n3 maps en haut\n\n1 map à gauche",
+      "checklist": [
+        "Zaap de la Cité d'Astrub",
+        "1 map à gauche",
+        "3 maps en haut",
+        "1 map à gauche"
+      ]
+    },
+    {
+      "order": 226,
+      "ganymedeStepNumber": 5,
+      "coords": "[3,-21]",
+      "zone": null,
+      "sourceGuideIndex": 2,
+      "text": "Entrez dans la maison à gauche.\n\nParlez à Nepra Lido pour Annoncer venir pour un sérum...\n\nSortez et entrez dans l'Atelier des alchimistes.\n\nParlez à Nibé Lulle pour Demander s'il lui reste...\n\nEnsuite allez en [6,-18]\n\nZaap de la Cité d'Astrub\n\n1 map à droite",
+      "checklist": [
+        "Zaap de la Cité d'Astrub",
+        "1 map à droite"
+      ]
+    },
+    {
+      "order": 227,
+      "ganymedeStepNumber": 6,
+      "coords": "[6,-18]",
+      "zone": null,
+      "sourceGuideIndex": 2,
+      "text": "Parlez à Sel Dawa pour Demander si vous pouvez prélever un peu de son sang.\n\nVérifiez que vous avez les ressources suivantes :\n\n50\nOrtie\n\n5\nLaine de Boufton Noir\n\nEnsuite allez en [3,-21]\n\n2 maps à gauche\n\n3 maps en haut\n\n1 map à gauche",
+      "checklist": [
+        "2 maps à gauche",
+        "3 maps en haut",
+        "1 map à gauche"
+      ]
+    },
+    {
+      "order": 228,
+      "ganymedeStepNumber": 7,
+      "coords": "[3,-21]",
+      "zone": null,
+      "sourceGuideIndex": 2,
+      "text": "Entrez dans l'Atelier des alchimistes.\n\nFabriquez un\nSérum contre la Pandrista\n.\n\nSortez et entrez dans la maison à gauche.\n\nParlez à Nepra Lido pour Annoncer que vous avez parlé à Nibé Lulle.\n\nRetournez au Pont de Pandala en [12,-21] et traversez le jusqu'à arriver à l'entrée de Pandala en [19,-28].",
+      "checklist": []
+    },
+    {
+      "order": 229,
+      "ganymedeStepNumber": 8,
+      "coords": "[19,-28]",
+      "zone": null,
+      "sourceGuideIndex": 2,
+      "text": "Parlez au Garde Chopynju.\n\nDouble cliquez sur la\nPinte de lait de bambou fermenté\n dans vos objets de quête.\n\nUne fois téléporté, passez à l'étape suivante.",
+      "checklist": []
+    },
+    {
+      "order": 230,
+      "ganymedeStepNumber": 9,
+      "coords": "[20,-29]",
+      "zone": null,
+      "sourceGuideIndex": 2,
+      "text": "Parlez à Doukwang pour Balbutier quelques mots...\n\nSortez de la pièce pour finir la quête\nLe réveil de Pandala\n.\n\nEnsuite allez en [22,-29]\n\nSortez\n\n2 maps à droite",
+      "checklist": [
+        "Sortez",
+        "2 maps à droite"
+      ]
+    },
+    {
+      "order": 231,
+      "ganymedeStepNumber": 10,
+      "coords": "[22,-29]",
+      "zone": null,
+      "sourceGuideIndex": 2,
+      "text": "Entrez dans le Palais de bambou.\n\nParlez au Pandarin Sudopong pour Dire que vous avez une lettre.\n\nEnsuite allez en [20,-27]\n\nSortez\n\n2 maps à gauche\n\n2 maps en bas",
+      "checklist": [
+        "Sortez",
+        "2 maps à gauche",
+        "2 maps en bas"
+      ]
+    },
+    {
+      "order": 232,
+      "ganymedeStepNumber": 11,
+      "coords": "[20,-27]",
+      "zone": null,
+      "sourceGuideIndex": 2,
+      "text": "Entrez dans la maison à droite.\n\nParlez à Surivitna pour Le saluer et dire que vous êtes en quête des six Dofus.\n\nEnsuite allez en [22,-27]\n\nSortez\n\n2 maps à droite",
+      "checklist": [
+        "Sortez",
+        "2 maps à droite"
+      ]
+    },
+    {
+      "order": 233,
+      "ganymedeStepNumber": 12,
+      "coords": "[22,-27]",
+      "zone": null,
+      "sourceGuideIndex": 2,
+      "text": "Entrez dans la Taverne du Fermenthé.\n\nParlez à Chonayu pour Demander une pinte du visionnaire.\n\nPuis parlez au Pandawa éméché pour lancer un combat faisable à plusieurs.\n\nAprès les avoir vaincu, reparlez à Chonayu.\n\nEnsuite allez en [19,-32]\n\nSortez\n\n3 maps à gauche\n\n5 maps en haut",
+      "checklist": [
+        "Sortez",
+        "3 maps à gauche",
+        "5 maps en haut"
+      ]
+    },
+    {
+      "order": 234,
+      "ganymedeStepNumber": 13,
+      "coords": "[19,-32]",
+      "zone": null,
+      "sourceGuideIndex": 2,
+      "text": "Parlez à l'Assistant du chaman.\n\nUne fois téléporté, passez à l'étape suivante.",
+      "checklist": []
+    },
+    {
+      "order": 235,
+      "ganymedeStepNumber": 14,
+      "coords": "[21,-33]",
+      "zone": null,
+      "sourceGuideIndex": 2,
+      "text": "Entrez dans la cascade ci-dessous :\n\nMontez les escaliers.\n\nDouble cliquez sur la\nPinte du visionnaire\n dans vos objets de quête.\n\nUne fois le\nFeu prophétique\n apparut, passez à l'étape suivante.",
+      "checklist": []
+    },
+    {
+      "order": 236,
+      "ganymedeStepNumber": 15,
+      "coords": "[21,-33]",
+      "zone": null,
+      "sourceGuideIndex": 2,
+      "text": "Parlez au Feu prophétique pour lancer un combat seul.\n\nAstuces :\n\n- Le but du combat est de tuer le\nFeu prophétique\n.\n\n- Les flammes invoquées OS au CAC.\n\n- Vous échangez de place avec une flamme si vous la tapez.\n\n- A chaque début de tour, le\nFeu prophétique\n inflige 100 de dégâts à tout le monde excepté lui même, ce qui déclenche les effets des flammes.\n\n- Celles-ci ont un effet différent qui se déclenche quand elles subissent des dégâts, ces effets sont en zone de 3 cases autour d'elles :\n\nFlamme Ocre\n : Donne 2 PA pour 1 tour.\n\nFlamme Ébène\n : Inflige des dégâts air.\n\nFlamme Ivoire\n : Soigne 25% des PV max.\n\nFlamme Pourpre\n : Renvoie les dégats subits.\n\nFlamme Émeraude\n : Donne 200% du niveau en bouclier.\n\nFlamme Turquoise\n : Donne 1 PM pour 1 tour.\n\n- Essayez de placer les flammes pourpre et ébène proche du boss et les flammes ivoire et émeraude loin de lui.\n\nUne fois le combat terminé, allez en [20,-27]\n\nSortez\n\nZaap du Village de Pandala\n\nSortez\n\n2 maps en bas",
+      "checklist": []
+    },
+    {
+      "order": 237,
+      "ganymedeStepNumber": 16,
+      "coords": "[20,-27]",
+      "zone": null,
+      "sourceGuideIndex": 2,
+      "text": "Entrez dans la maison à droite.\n\nParlez à Surivitna et Dire que vous avez justement été confronté à la vision... pour finir la quête\nLe réceptacle des Dofus\n.\n\nContinuez de lui parler pour lancer la quête\nUn sage parmi les sages\n.\n\nEnsuite allez en [22,-28]\n\nSortez\n\n2 maps à droite\n\n1 map en haut",
+      "checklist": [
+        "Sortez",
+        "2 maps à droite",
+        "1 map en haut"
+      ]
+    },
+    {
+      "order": 238,
+      "ganymedeStepNumber": 17,
+      "coords": "[22,-28]",
+      "zone": null,
+      "sourceGuideIndex": 2,
+      "text": "Entrez dans la maison.\n\nParlez à Guipol et Accepter le défi de Guipol pour lancer un combat seul.\n\nAstuce :\n\n-\nGuipol\n meurt au tour 5 s'il a moins de 500 points de vie.\n\nUne fois le combat terminé, parlez à Helmeline.\n\nSi vous n'avez pas accès à l'Île des Wabbits, vérifiez que vous avez les ailes de scarafeuille de l'\nEtape 2 et faites un détour en [-2,-4].\n\nParlez à l'Assistant d'Otomaï pour lancer et finir la quête\nIntrusion chez les wabbits\n.\n\nEnsuite allez en [9,-2]\n\nZaap du Port de Madrestam\n\n2 maps en bas\n\n2 maps à droite",
+      "checklist": [
+        "Zaap du Port de Madrestam",
+        "2 maps en bas",
+        "2 maps à droite"
+      ]
+    },
+    {
+      "order": 239,
+      "ganymedeStepNumber": 18,
+      "coords": "[9,-2]",
+      "zone": null,
+      "sourceGuideIndex": 2,
+      "text": "Parlez à la Capitaine Lily pour payer 500 kamas et aller sur l'ile wabbit.\n\nEnsuite allez en [23,-4]\n\n2 maps en haut\n\n1 map à droite pour débloquer le Zaap\n\n2 maps à gauche",
+      "checklist": [
+        "2 maps en haut",
+        "1 map à droite pour débloquer le Zaap",
+        "2 maps à gauche"
+      ]
+    },
+    {
+      "order": 240,
+      "ganymedeStepNumber": 19,
+      "coords": "[23,-4]",
+      "zone": null,
+      "sourceGuideIndex": 2,
+      "text": "Parlez à Wanald le Sage Lenald pour Lui parler de Ronald le sage lenald.\n\nEnsuite allez en [24,-7]\n\n1 map à droite\n\n1 map en haut\n\n1 map à gauche\n\n3 maps en haut\n\n1 map à droite\n\n1 map en bas",
+      "checklist": [
+        "1 map à droite",
+        "1 map en haut",
+        "1 map à gauche",
+        "3 maps en haut",
+        "1 map à droite",
+        "1 map en bas"
+      ]
+    },
+    {
+      "order": 241,
+      "ganymedeStepNumber": 20,
+      "coords": "[24,-7]",
+      "zone": null,
+      "sourceGuideIndex": 2,
+      "text": "Entrez dans l'une des deux maisons.\n\nDescendez dans le souterrain.\n\nParlez à Ronald le sage lenald et Suggérer une autre forme de négociation pour lancer un combat faisable à plusieurs.\n\nAstuce :\n\n- Si vous êtes plusieurs, choisissez la seconde option avant le combat pour mettre à jour la quête.\n\nUne fois le combat terminé, reparlez lui pour obtenir\nRonald le sage lenald\n en personnage suiveur.\n\nEnsuite allez en [23,-4]\n\nZaap de l'Île de la Cawotte\n\n2 maps à gauche",
+      "checklist": [
+        "Zaap de l'Île de la Cawotte",
+        "2 maps à gauche"
+      ]
+    },
+    {
+      "order": 242,
+      "ganymedeStepNumber": 21,
+      "coords": "[23,-4]",
+      "zone": null,
+      "sourceGuideIndex": 2,
+      "text": "Parlez à Ronald le sage lenald pour finir la quête\nUn sage parmi les sages\n.\n\nContinuez de lui parler pour lancer la quête\nProtection divine\n.\n\nPassez à l'étape suivante.",
+      "checklist": []
+    },
+    {
+      "order": 243,
+      "ganymedeStepNumber": 22,
+      "coords": "[-2,0]",
+      "zone": null,
+      "sourceGuideIndex": 2,
+      "text": "La quête\nProtection divine\n change selon votre classe.\n\nCommencez par aller dans votre temple de classe.\n\nAstuce :\n\n- Si besoin, ouvrez la carte du monde (touche \"m\") puis cherchez votre temple en tapant le nom de votre classe.\n\nParlez au maître du temple pour Dire que vous êtes sur le chemin...\n\nPuis parlez au Maitre des Dopeul et Evoquer votre voyage vers la Forêt Maléfique pour lancer un combat seul.\n\nUne fois vaincu, cherchez la statue de votre classe dans votre temple de classe.\n\nCliquez dessus pour Prier ce qui vous donne l'altération Bénédiction des douze.\n\nEnsuite allez en [4,1]",
+      "checklist": []
+    },
+    {
+      "order": 244,
+      "ganymedeStepNumber": 23,
+      "coords": "[4,1]",
+      "zone": null,
+      "sourceGuideIndex": 2,
+      "text": "Entrez dans la Bibliothèque.\n\nMontez les escaliers.\n\nParlez à Wally Elconom pour Se racler la gorge pour attirer son attention.\n\nDouble cliquez sur les\nNotes sur la Forêt Maléfique\n dans vos objets de quête.\n\nEnsuite allez en [-5,13]\n\nZaap du Bord de la forêt maléfique\n\n4 maps à gauche",
+      "checklist": [
+        "Zaap du Bord de la forêt maléfique",
+        "4 maps à gauche"
+      ]
+    },
+    {
+      "order": 245,
+      "ganymedeStepNumber": 24,
+      "coords": "[-5,13]",
+      "zone": null,
+      "sourceGuideIndex": 2,
+      "text": "Parlez à Lanseuft de Troille pour finir la quête\nProtection divine\n.\n\nContinuez de lui parler et Demander à entrer dans la forêt pour lancer la quête\nVoir le Dark Vlad et mourir... ou pas\n.\n\nSi vous n'avez pas accès à la Forêt Maléfique, la quête\nUn pendule pour guider ses pas\n se lance aussi.\n\nVérifiez que vous avez les ressources de l'\nEtape 2.\n\nReparlez lui pour Lui remettre les objets demandées...\n\nVous allez devoir attendre 3 minutes.\n\nUne fois fait, reparlez lui pour Demander si le pendule est prêt et obtenir un\nPendule de Lanseuft\n.\n\nDouble cliquez dessus pour finir la quête\nUn pendule pour guider ses pas\n.\n\nEnsuite allez en [-5,17]\n\n4 maps en bas",
+      "checklist": [
+        "4 maps en bas"
+      ]
+    },
+    {
+      "order": 246,
+      "ganymedeStepNumber": 25,
+      "coords": "[-5,17]",
+      "zone": null,
+      "sourceGuideIndex": 2,
+      "text": "Montez les escaliers.\n\nParlez au Dark Vlad et Se défendre vaillamment pour lancer un combat seul.\n\nAstuce :\n\n- Tentez de fuir pour éviter la téléportation du\nOni maléfique\n à 6 PO qui peut être dévastatrice en coup critique.\n\nUne fois fini, reparlez lui et Tenter de survivre pour lancer un second combat de 4 vagues seul.\n\nUne fois fini, reparlez lui pour Insister.\n\nEnsuite allez en [10,-5]\n\nZaap du Port de Madrestam\n\n1 map en bas\n\n2 maps à droite\n\n2 maps en haut\n\n1 map à droite",
+      "checklist": [
+        "Zaap du Port de Madrestam",
+        "1 map en bas",
+        "2 maps à droite",
+        "2 maps en haut",
+        "1 map à droite"
+      ]
+    },
+    {
+      "order": 247,
+      "ganymedeStepNumber": 26,
+      "coords": "[10,-5]",
+      "zone": null,
+      "sourceGuideIndex": 2,
+      "text": "Parlez à Ronald le sage lenald pour finir la quête\nVoir le Dark Vlad et mourir... ou pas\n.\n\nContinuez de lui parler pour lancer la quête\nLa magicienne des marécages\n.\n\nEnsuite allez en [-6,-3]\n\nZaap du Village des Eleveurs\n\n2 maps en haut\n\n6 maps à droite\n\n1 map en haut\n\n1 map à droite\n\n2 maps en haut\n\n2 maps à droite\n\n1 map en bas\n\n1 map à droite",
+      "checklist": [
+        "Zaap du Village des Eleveurs",
+        "2 maps en haut",
+        "6 maps à droite",
+        "1 map en haut",
+        "1 map à droite",
+        "2 maps en haut",
+        "2 maps à droite",
+        "1 map en bas",
+        "1 map à droite"
+      ]
+    },
+    {
+      "order": 248,
+      "ganymedeStepNumber": 27,
+      "coords": "[-6,-3]",
+      "zone": null,
+      "sourceGuideIndex": 2,
+      "text": "Entrez dans la maison.\n\nParlez à Mériana et Dire que vous êtes envoyé par Ronald le Sage Lenald pour finir la quête\nLa magicienne des marécages\n.\n\nFélicitation ! Vous obtenez le succès : Mais où sont les Dofus ?.",
+      "checklist": []
+    }
+  ]
+}
