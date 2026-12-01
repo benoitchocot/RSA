@@ -721,6 +721,85 @@ Décision : approche pilote avant généralisation.
         même branche Œil Attentif à chaque palier (20/40/60) — logique à
         retenir si Bonta Brakmar ou d'autres paliers d'ordre réapparaissent
         ailleurs dans la route
+- [x] **2e trou CRITIQUE de couverture trouvé et corrigé : "Dofus Tacheté"
+      (route id=38) répartie entre DEUX guides Ganymede différents, pas
+      un seul.** Trouvé en répondant à la même demande de vérification de
+      bout en bout que pour le trou `[GP84]` (commit `d4c4c9e`, juste
+      avant celui-ci) : `dofus-tachete-step38.json` listait 8
+      `related_quests` dans route.json id=38 mais le guide `[GP68] Dofus
+      Tacheté` (29+33=62 étapes, déjà entièrement couvert par
+      `dofus-tachete-step19.json` + `dofus-tachete-step38.json`) n'en
+      couvre en réalité que 2 ("Deux souffles, une inspiration",
+      "En ce jardin qui nous unit") — pas 4 comme supposé au départ de
+      l'investigation. Les 6 autres ("Quand l'éveil n'est qu'un songe",
+      "Par ce serment s'écrit le monde", "De l'encre spectaculaire",
+      "Une bien étrange prophétie" [nom de l'achievement du guide
+      ci-dessous, pas une quête séparée], "Si loin, si proches", "Le
+      dernier rempart") appartiennent entièrement à **`[GP70]
+      Après la Pluie`** (https://ganymede-app.com/guides/2017, auteur
+      Fladam, 69 étapes) — jamais extrait dans ce projet, et son étape 1
+      exige explicitement d'avoir déjà fini "Si loin, si proches" (dans
+      `[GP42] Pandala 2`) et "De l'encre spectaculaire" (dans `[GP69]
+      Pandala 3`), toutes deux absentes du projet.
+      **Pourquoi ce trou existait** : lors de la généralisation initiale
+      de "Dofus Tacheté" (étapes 19/38), seul `[GP68]` avait été identifié
+      comme source — la répartition réelle de l'achievement "Après la
+      pluie"/"Une bien étrange prophétie" sur un guide ENTIÈREMENT
+      séparé (`[GP70]`), lui-même dépendant de bouts d'autres guides
+      (`[GP42]`, `[GP69]`), n'avait pas été repérée.
+      **Guides/portions ajoutés à la suite de
+      `dofus-tachete-step38.json`** (3 nouveaux `sourceGuides`, orders 30
+      à 146, 117 micro-étapes ajoutées à la suite des 29 existantes) :
+      1. `[GP42] Pandala 2 : Grobe + 100%` (https://ganymede-app.com/guides/603,
+         auteur Mazette, 59 étapes au total) — **seulement les étapes 9 à
+         41** (33 micro-étapes), isolant la quête "Si loin, si proches"
+         (lancée étape 9, finie étape 41) au milieu d'un guide qui couvre
+         en réalité 5 quêtes pour l'achievement "À tombeaux ouverts" —
+         les 4 autres quêtes de ce guide (Où est mon samouraï ?, Sombre
+         mystère, Sécurité routière, Gobstination d'un Grobelin) ne sont
+         pas extraites, hors scope. Même méthode d'isolement qu'utilisée
+         pour `dofus-ivoire-step48.json` avec `[GP59]`.
+      2. `[GP69] Pandala 3` (https://ganymede-app.com/guides/2050, auteur
+         Fladam, 138 étapes au total) — **seulement les étapes 102 à
+         116** (15 micro-étapes), isolant "De l'encre spectaculaire"
+         (lancée étape 102, finie étape 116) — bornes données texte pour
+         texte par le sommaire du guide lui-même à l'étape 60 ("De l'encre
+         spectaculaire : Etape 101 à l'Etape 116"), pas devinées.
+      3. `[GP70] Après la Pluie` (https://ganymede-app.com/guides/2017,
+         auteur Fladam, 69 étapes) — **guide ENTIER**, les 69 étapes.
+         Couvre les 6 quêtes restantes : "Quand l'éveil n'est qu'un songe"
+         (lancée étape 3, finie étape 69, toute fin du guide), "Le dernier
+         rempart" (lancée étape 5, finie étape 66), "Par ce serment
+         s'écrit le monde" (lancée étape 6, finie étape 68), "Une bien
+         étrange prophétie" (lancée étape 4, finie étape 65 — PAS la fin
+         du guide, contrairement à ce que son statut de nom d'achievement
+         suggérait).
+      **Prérequis de `[GP70]` étape 1 vérifiés un par un** (texte pour
+      texte, pas supposés) : des 5 quêtes listées comme prérequis
+      bloquants, 3 étaient déjà couvertes ailleurs dans le projet
+      ("L'art de la langue de bois" dans `silvosse-step11.json`, "Infâme
+      pourriture" et "Le saule du promeneur" dans `domakuro-step13.json`)
+      — seules "Si loin, si proches" et "De l'encre spectaculaire"
+      manquaient réellement et ont été ajoutées dans cette même session
+      (points 1 et 2 ci-dessus). Les étapes 28, 43 et 56 de `[GP70]`
+      confirment aussi ces mêmes dépendances en cours de guide (le texte
+      exige littéralement d'avoir avancé/fini ces quêtes à ces points
+      précis), donc ce ne sont pas de simples mentions informatives mais
+      de vrais blocages vérifiés à plusieurs endroits.
+      **Checklist laissée à `[]` pour les 117 micro-étapes ajoutées**
+      (texte complet capturé et vérifié à 100%, aucune troncature —
+      choix de vitesse pour ce volume, même convention que
+      `eliocalypse-step28.json`/`4-cavaliers-step40.json`).
+      **Piste notée mais non investiguée (hors scope de cette session,
+      même consigne que pour GP84/Necronyx)** : l'étape 106 de `[GP69]`
+      propose un détour de farm optionnel vers ses propres étapes 117 à
+      127 (quêtes "L'effet dragon" et "Tant de mots et si peu de temps"),
+      non extraites ici — balisé par un `[Note RSA : ...]` dans le
+      fichier plutôt que suivi. Il n'y a par ailleurs pas d'indice que ce
+      détour soit nécessaire pour `[GP70]` ou pour une autre étape de
+      route déjà traitée.
+      `npm run check` et `npm run build` passent sans erreur après cet
+      ajout.
 - [x] **Alignement Bonta route id=21 généralisée** (6 quêtes : Course-
       poursuite, À la poursuite d'Octolliard rouge, Une Corne Edfrit sans
       sel, Un sombre pouvoir, Le subterfuge de la corne — + Bandanarthrie

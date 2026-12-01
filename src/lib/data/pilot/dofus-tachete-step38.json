@@ -1,37 +1,1459 @@
 {
   "routeStepId": 38,
   "sourceGuides": [
-    { "name": "[GP68] Dofus Tacheté", "url": "https://ganymede-app.com/guides/1867", "author": "Ganymede" }
+    {
+      "name": "[GP68] Dofus Tacheté",
+      "url": "https://ganymede-app.com/guides/1867",
+      "author": "Ganymede"
+    },
+    {
+      "name": "[GP42] Pandala 2 : Grobe + 100%",
+      "url": "https://ganymede-app.com/guides/603",
+      "author": "Mazette"
+    },
+    {
+      "name": "[GP69] Pandala 3",
+      "url": "https://ganymede-app.com/guides/2050",
+      "author": "Fladam"
+    },
+    {
+      "name": "[GP70] Après la Pluie",
+      "url": "https://ganymede-app.com/guides/2017",
+      "author": "Fladam"
+    }
   ],
   "microSteps": [
-    { "order": 1, "ganymedeStepNumber": 34, "coords": "[15,-31]", "zone": null, "sourceGuideIndex": 0, "text": "Entrez dans la grotte.\n\nAllez 1 map à droite.\n\nEntrez dans le temple.\n\nSi vous avez déjà été dans le Wukin et Wukang, suivez le chemin à la fin de l'étape.\n\nSinon s'il s'agit de votre première fois ici, parlez à Daoh pour En savoir plus sur cet endroit et suivez les lignes de dialogues suivantes :\n\nPremière question :\n\nEcaflip, Eniripsa, Iop, Crâ, Féca, Sacrieur, Eliotrope : Le Feu Blanc.\n\nSadida, Osamodas, Enutrof, Sram, Xélor, Pandawa, Roublard, Zobal, Steamer, Ouginak : Le feu Noir.\n\nHuppermage, Forgelance : Le Feu Blanc et le Feu Noir.\n\nSeconde question :\n\nToutes les classes confondues : Le dragon de Pandala.\n\nAstuces :\n\n- Pour les fois suivantes, pas besoin de parler à Daoh, il suffit de prendre le passage en bas à gauche.\n\n- Le Wukin et Wukang est une dimension, il faut une clef pour les donjons.\n\n- A 10% de leurs PV les monstres deviennent invulnérables et invoquent leur homologue de la zone opposée.\n\n- A la mort de l'homologue, le monstre invocateur meurt aussi.\n\nPrenez le passage en bas à gauche.\n\nEnsuite allez en [2,-1]\n\n2 maps à droite\n\n3 maps en haut", "checklist": ["Ecaflip, Eniripsa, Iop, Crâ, Féca, Sacrieur, Eliotrope : Le Feu Blanc.", "Sadida, Osamodas, Enutrof, Sram, Xélor, Pandawa, Roublard, Zobal, Steamer, Ouginak : Le feu Noir.", "Huppermage, Forgelance : Le Feu Blanc et le Feu Noir.", "Toutes les classes confondues : Le dragon de Pandala.", "2 maps à droite", "3 maps en haut"] },
-    { "order": 2, "ganymedeStepNumber": 35, "coords": "[2,-1]", "zone": null, "sourceGuideIndex": 0, "text": "Parlez à Zangzang.\n\nParlez au Mabram gardien pour lancer un combat de 3 vagues seul.\n\nPrincipes du combat :\n\n- Le combat est très difficile selon les classes.\n\n- Le but du combat est de survivre 10 tour.\n\n- Vous contrôlez Zangzang qui ne doit pas mourir.\n\n- A son tour 10, il finit le combat.\n\n- Il n'est pas nécessaire de tuer les monstres.\n\n- Les monstres possèdent la mécanique de la zone (voir :Etape 34)\n\nAstuces :\n\n- Wujinsha peut se mettre invulnérable à distance.\n\n- Zhuba Jin soigne en zone ses alliés plus ils sont proche de lui.\n\n- Shun Gokong attire de 63 cases en ligne et repousse de 5 cases.\n\n- Zangzang finit le combat à son tour 10.\n\n- Ne laissez pas Shun Gokong attiré les ennemis dès le début du combat.\n\n- Protégez Zhuba Jin pour profiter de son soin le plus longtemps possible.\n\n- Si vous êtes une classe distance, repoussez et temporisez les mobs en laissant vos alliés en mêlée.\n\n- Si vous êtes une classe mêlée, éloignez vous de Zangzang et temporisez le plus possible.\n\n- Ne laissez pas les Tsunam bagarreur se téléporter vers Zangzang.\n\nUne fois fini, parlez aux Portes de Padambhalla.\n\nEnsuite passez à l'étape suivante.", "checklist": [] },
-    { "order": 3, "ganymedeStepNumber": 36, "coords": "[2,-1]", "zone": null, "sourceGuideIndex": 0, "text": "Parlez à Pouddah pour Demander s'il est bel et bien le grand Pouddah.\n\nParlez à Zhuba Jin.\n\nParlez à Wujinsha.\n\nParlez à Shun Gokong.\n\nParlez à Wanglong.\n\nParlez à Zangzang.\n\nEnsuite allez en [0,2] ou [-1,-3]", "checklist": [] },
-    { "order": 4, "ganymedeStepNumber": 37, "coords": "[0,2]", "zone": null, "sourceGuideIndex": 0, "text": "Entrez dans le temple.\n\nParlez à Daoh pour Dire que vous souhaitez retourner sur Pandala.\n\nPrenez le passage en bas à gauche.\n\nSi vous avez pris le temple en [0,2] alors sortez de la grotte.\n\nSi vous avez pris le temple en [-1,-3] alors parlez au Kwak des sommets.\n\nEnsuite allez en [22,-29]\n\nZaap du Village de Pandala\n\nSortez\n\n2 maps à droite", "checklist": ["Zaap du Village de Pandala", "Sortez", "2 maps à droite"] },
-    { "order": 5, "ganymedeStepNumber": 38, "coords": "[22,-29]", "zone": null, "sourceGuideIndex": 0, "text": "Entrez dans le Palais de bambou.\n\nParlez au Samouraï Holi.\n\nParlez à la Daimya Hikomi pour finir la quête L'épopée du moine pèlerin.\n\nAchetez soit 4 fois la même ressources soit 2 lots différents de 2 ressources parmi les monstres de la zone Wukin et Wukang.\n\nAstuces :\n\n- Dans le Bestiaire, cliquez sur Plan Astral dans la catégorie Monde puis Wukin et Wukang pour avoir la liste des monstres.\n\n- Regardez quelles sont les ressources de ces monstres les moins chers.\n\n- Si les ressources sont trop cher, allez les drop dans la dimension Wukin et Wukang.\n\n- Attentions ! Les Pétale d'encre et les Pétale de Papier ne fonctionne pas.\n\nVérifiez que vous avez aussi les ressources suivantes :\n\n5 Bière Tsingtawo\n\n10 Pwimen\n\n1 Pétale de Papier\n\n1 Pétale d'encre\n\n20 Bois de Bambou Sacré\n\n100 Riz\n\nEnsuite allez en [15,-31]\n\nRessortez\n\n4 maps à gauche\n\n2 maps en haut\n\n3 maps à gauche", "checklist": ["5 Bière Tsingtawo", "10 Pwimen", "1 Pétale de Papier", "1 Pétale d'encre", "20 Bois de Bambou Sacré", "100 Riz", "Ressortez", "4 maps à gauche", "2 maps en haut", "3 maps à gauche"] },
-    { "order": 6, "ganymedeStepNumber": 39, "coords": "[15,-31]", "zone": null, "sourceGuideIndex": 0, "text": "Entrez dans la grotte.\n\nAllez 1 map à droite.\n\nEntrez dans le temple.\n\nEchangez à Daoh les 2 paires ou 4 ressources identiques pour avoir 2 Offrande aux esprits célestes.\n\nPrenez le passage en bas à gauche.\n\nEnsuite allez en [-1,4]\n\n1 map à gauche\n\n2 maps en bas", "checklist": ["1 map à gauche", "2 maps en bas"] },
-    { "order": 7, "ganymedeStepNumber": 40, "coords": "[-1,4]", "zone": null, "sourceGuideIndex": 0, "text": "Cliquez sur l'Autel pour Faire une offrande aux esprits de récolte.\n\nEnsuite allez en [1,2]\n\n2 maps à droite\n\n2 maps en haut", "checklist": ["2 maps à droite", "2 maps en haut"] },
-    { "order": 8, "ganymedeStepNumber": 41, "coords": "[1,2]", "zone": null, "sourceGuideIndex": 0, "text": "Cliquez sur le Puit de Feu Blanc.\n\nEnsuite allez en [-1,-5]\n\n2 maps à gauche\n\n7 maps en haut", "checklist": ["2 maps à gauche", "7 maps en haut"] },
-    { "order": 9, "ganymedeStepNumber": 42, "coords": "[-1,-5]", "zone": null, "sourceGuideIndex": 0, "text": "Cliquez sur l'Autel pour Faire une offrande aux esprits de récolte.\n\nPour la suite il faut avoir 30 ressources récoltables dans la dimension Wukin et Wukang.\n\nSoit vous les achetez à l'Hôtel de vente des ressources soit vous les récoltez si vous avez les métiers ci-dessous.\n\nChoisissez une ressource parmi la liste ci-dessous selon si vous pouvez la récolter ou si c'est la moins cher à acheter.\n\nSi vous n'avez pas les métiers, vous achèterez les ressources à l'Etape 44. (voir astuce)\n\nListe des ressources récoltables :\n\n30 Pichon d'encre : métier pêcheur 200.\n\nOu 30 Tulipe en papier : métier alchimiste 200.\n\nOu 30 Cristal pliable : métier mineur 200.\n\nOu 30 Cristal liquide : métier mineur 200.\n\nAstuce :\n\n- Le plus rapide est d'acheter car on sort de la dimension.\n\nEnsuite allez en [-1,-3]\n\n2 maps en bas", "checklist": ["30 Pichon d'encre : métier pêcheur 200.", "Ou 30 Tulipe en papier : métier alchimiste 200.", "Ou 30 Cristal pliable : métier mineur 200.", "Ou 30 Cristal liquide : métier mineur 200.", "2 maps en bas"] },
-    { "order": 10, "ganymedeStepNumber": 43, "coords": "[-1,-3]", "zone": null, "sourceGuideIndex": 0, "text": "Entrez dans le temple.\n\nParlez à Daoh pour Dire que vous souhaitez retourner sur Pandala.\n\nPrenez le passage en bas à gauche.\n\nParlez au Kwak des sommets.\n\nEnsuite allez en [20,-26]\n\n1 map à droite\n\nZaap du Village de Pandala\n\nSortez\n\n3 maps en bas", "checklist": ["1 map à droite", "Zaap du Village de Pandala", "Sortez", "3 maps en bas"] },
-    { "order": 11, "ganymedeStepNumber": 44, "coords": "[20,-26]", "zone": null, "sourceGuideIndex": 0, "text": "Entrez dans l'Atelier des paysans.\n\nUtilisez un four pour fabriquer vous même avec le métier de paysan 20 une Offrande au Wukang.\n\nAstuce :\n\n- Vous trouverez la liste des ressources à l'Etape 38.\n\nSi pas encore fait, achetez les ressources récoltables de l'Etape 42.\n\nVérifiez que vous avez les ressources suivantes :\n\n1 Clef de la Mémoire d'Orukam\n\n1 Clef du Souvenir d'Imagiro\n\n10 Artefact Pandawushu Bois\n\n10 Artefact Pandawushu Feu\n\n10 Artefact Pandawushu Eau\n\n10 Artefact Pandawushu Vent\n\n10 Artefact Pandawushu Roc\n\nEnsuite allez en [22,-27]\n\nRessortez\n\n1 map en haut\n\n2 maps à droite", "checklist": ["1 Clef de la Mémoire d'Orukam", "1 Clef du Souvenir d'Imagiro", "10 Artefact Pandawushu Bois", "10 Artefact Pandawushu Feu", "10 Artefact Pandawushu Eau", "10 Artefact Pandawushu Vent", "10 Artefact Pandawushu Roc", "Ressortez", "1 map en haut", "2 maps à droite"] },
-    { "order": 12, "ganymedeStepNumber": 45, "coords": "[22,-27]", "zone": null, "sourceGuideIndex": 0, "text": "Entrez dans la Taverne du Fermenthé.\n\nAchetez à Chonayu un Umeshushu.\n\nEnsuite allez en [15,-31]\n\nRessortez\n\n2 maps en haut\n\n4 maps à gauche\n\n2 maps en haut\n\n3 maps à gauche", "checklist": ["Ressortez", "2 maps en haut", "4 maps à gauche", "2 maps en haut", "3 maps à gauche"] },
-    { "order": 13, "ganymedeStepNumber": 46, "coords": "[15,-31]", "zone": null, "sourceGuideIndex": 0, "text": "Entrez dans la grotte.\n\nAllez 1 map à droite.\n\nEntrez dans le temple.\n\nPrenez le passage en bas à gauche.\n\nEnsuite allez en [1,2]\n\n1 map à droite", "checklist": ["1 map à droite"] },
-    { "order": 14, "ganymedeStepNumber": 47, "coords": "[1,2]", "zone": null, "sourceGuideIndex": 0, "text": "Cliquez sur le Puit de Feu Blanc pour Faire une offrande au Wukang.\n\nParlez au Yokianzhi du Wukang.\n\nEnsuite allez en [-2,-3]\n\n3 maps à gauche\n\n5 maps en haut", "checklist": ["3 maps à gauche", "5 maps en haut"] },
-    { "order": 15, "ganymedeStepNumber": 48, "coords": "[-2,-3]", "zone": null, "sourceGuideIndex": 0, "text": "Cliquez sur le Puit de Feu Noir.\n\nRecliquez 6 fois sur le Puit de Feu Noir pour donner les 30 ressources récoltables par lot de 5 ressources.\n\nAstuce :\n\n- Si le puit n'est pas cliquable, vérifiez que vous avez cliqué sur l'Autel à l'Etape 42 ou faites un aller-retour dans votre havre sac.\n\nParlez au Yokianzhi du Wukin et Constater que la protection de papier se déplie... pour lancer un combat seul.\n\nAstuces :\n\n- La Fumée noire de la Paume se téléporte symétriquement à son attaquant pour chaque ligne de dégât reçues.\n\n- Elle pose un glyphe vert qui rend les ennemis invisible.\n\n- La Colère noire de la Paume change de place avec son attaquant pour chaque ligne de dégât reçues.\n\n- L'Étoile noire de la Paume s'attire à son attaquant pour chaque ligne de dégât reçues et soigne ses alliés.\n\n- Une fois les Yokianzhi protecteur invulnérable, protégez leur homologue pour éviter qu'ils ne meurent.\n\nMaintenant vous devez faire les 2 donjons ci-dessous dans l'ordre que vous voulez :\n\nAttention ! Lisez les étapes suivantes pour parler aux PNJ dans le bon ordre AVANT et APRES les boss.\n\nMémoire d'Orukam : explication à l'étape suivante.\n\nSouvenir d'Imagiro : explication à l'Etape 50.\n\nUne fois ceci fait, allez en [-3,2] et passez à l'Etape 51.", "checklist": ["Mémoire d'Orukam : explication à l'étape suivante.", "Souvenir d'Imagiro : explication à l'Etape 50."] },
-    { "order": 16, "ganymedeStepNumber": 49, "coords": "[-3,-1]", "zone": null, "sourceGuideIndex": 0, "text": "Lancez la quête optionnelle Tant de mots et si peu de temps du guide [GP69] PANDALA 3 à l'étape 119.\n\nVérifiez que vous avez la Clef de la Mémoire d'Orukam pour entrer dans le donjon.\n\nDans la première salle, parlez à l'Imetsu, l'Imushi, l'Imiyama, l'Imorok et l'Imafugo puis à Imagami en dernier.\n\nEffectuez le donjon Mémoire d'Orukam.\n\nAttention ne sortez pas à la fin !\n\nPrincipes du combat :\n\n- Il s'agit d'un combat de 3 vagues.\n\n- Les monstres ont un bonus de 13 500 PV.\n\n- Le Roi Imagami possède 3 seuils de PV à 75%, 50% et 25%.\n\n- Pour chaque seuil de PV, il devient invulnérable, se soigne chaque tour, ne joue plus durant 5 tours.\n\n- Le Roi Imagami invoque la Reine Amirukam pour vous aider.\n\n- Elle est contrôlé par le joueur le plus proche du Roi Imagami.\n\n- Si la Reine Amirukam meurt avant les 5 tours, alors le Roi Imagami reprend sa forme.\n\n- Le glyphe blanc autour du Roi Imagami tue tout les monstres d'encre présent au moment où il reprend sa forme.\n\nAstuces :\n\n- Déclenchez le plus vite possible les seuils de PV du Roi Imagami.\n\n- Tapez le plus possible avec la Reine Amirukam.\n\n- Elle tape en ligne et diagonale.\n\nUne fois fini, parlez à l'Imetsu, l'Imushi, l'Imiyama, l'Imorok, l'Imafugo et Imagami puis à l'Imihasu en dernier.\n\nVous obtenez l'Origami du Wukin.\n\nRevenez à l'Etape 48.", "checklist": [] },
-    { "order": 17, "ganymedeStepNumber": 50, "coords": "[2,0]", "zone": null, "sourceGuideIndex": 0, "text": "Lancez la quête optionnel Tant de mots et si peu de temps du guide [GP69] PANDALA 3 à l'étape 119.\n\nVérifiez que vous avez la Clef du Souvenir d'Imagiro pour entrer dans le donjon.\n\nDans la première salle, parlez au Tsunam, Shinlam, Mabram, Rokoram et Fugokam puis à Amirukam en dernier.\n\nEffectuez le donjon Souvenir d'Imagiro.\n\nAttention ne sortez pas à la fin !\n\nPrincipes du combat :\n\n- Il s'agit d'un combat de 3 vagues.\n\n- Les monstres ont un bonus de 13 500 PV.\n\n- La Reine Amirukam possède 3 seuils de PV à 75%, 50% et 25%.\n\n- Pour chaque seuil de PV, elle devient invulnérable, se soigne chaque tour, ne joue plus durant 5 tours.\n\n- La Reine Amirukam invoque le Roi Imagami pour vous aider.\n\n- Il est contrôlé par le joueur le plus proche de la Reine Amirukam.\n\n- Si le Roi Imagami meurt avant les 5 tours, alors la Reine Amirukam reprend sa forme.\n\n- Le glyphe noir autour de la Reine Amirukam tue tout les monstres de papier présent au moment où elle reprend sa forme.\n\nAstuces :\n\n- Déclenchez le plus vite possible les seuils de PV de la Reine Amirukam.\n\n- Cachez vous de ses lignes et diagonales pour éviter ses poisons.\n\n- Tapez le plus possible avec le Roi Imagami.\n\n- Il tape à 4 PO.\n\nUne fois fini, parlez au Tsunam, Shinlam, Mabram, Rokoram, Fugokam et Amirukam puis au Sulianam en dernier.\n\nVous obtenez la Silhouette du Wukang.\n\nRevenez à l'Etape 48.", "checklist": [] },
-    { "order": 18, "ganymedeStepNumber": 51, "coords": "[-3,2]", "zone": null, "sourceGuideIndex": 0, "text": "Prenez la porte à gauche.\n\nParlez à Orukam pour Montrer les trois formes du Kianzhi du Wukin...\n\nEnsuite allez en [2,-3]\n\nRessortez\n\n5 maps à droite\n\n5 maps en haut", "checklist": ["Ressortez", "5 maps à droite", "5 maps en haut"] },
-    { "order": 19, "ganymedeStepNumber": 52, "coords": "[2,-3]", "zone": null, "sourceGuideIndex": 0, "text": "Entrez dans la grotte à droite.\n\nParlez à Imagiro pour Dévoiler les trois formes du Kianzhi du Wukang...\n\nVérifiez que vous avez les ressources suivantes :\n\n10 Artefact Pandawushu Bois\n\n10 Artefact Pandawushu Feu\n\n10 Artefact Pandawushu Eau\n\n10 Artefact Pandawushu Vent\n\n10 Artefact Pandawushu Roc\n\n1 Bière forte légère : Taverne interdite en [23,-32].\n\n1 Umeshushu : Taverne du Fermenthé en [22,-27].\n\n1 Gnôle de Grobe : Taverne du Cimetière en [36,-43].\n\nEnsuite allez en [0,0]\n\nAttention ! Un combat seul se lance en arrivant.\n\nRessortez\n\n3 maps en bas\n\n2 maps à gauche", "checklist": ["10 Artefact Pandawushu Bois", "10 Artefact Pandawushu Feu", "10 Artefact Pandawushu Eau", "10 Artefact Pandawushu Vent", "10 Artefact Pandawushu Roc", "1 Bière forte légère : Taverne interdite en [23,-32].", "1 Umeshushu : Taverne du Fermenthé en [22,-27].", "1 Gnôle de Grobe : Taverne du Cimetière en [36,-43].", "Ressortez", "3 maps en bas", "2 maps à gauche"] },
-    { "order": 20, "ganymedeStepNumber": 53, "coords": "[0,0]", "zone": null, "sourceGuideIndex": 0, "text": "Un combat seul se lance en arrivant.\n\nPrincipes du combat :\n\n- Au début du combat, des glyphes noirs apparaissent.\n\n- Si les Chtigre de papier sont dessus alors ils gagnent 400 de boucliers et devienne invisible.\n\n- S'ils sortent du glyphe alors ils gagnent 6 PM et 30% de dommage finaux.\n\nUne fois fini, montez les escaliers.\n\nCliquez sur la coupe d'offrande en papier.\n\nAstuce :\n\n- Vous avez besoin des artefacts pandawushu pour cliquer sur la coupe d'offrande en papier.\n\nUne fois téléporté, passez à l'étape suivante.", "checklist": [] },
-    { "order": 21, "ganymedeStepNumber": 54, "coords": null, "zone": null, "sourceGuideIndex": 0, "text": "Astuce :\n\n- Si vous vous trompez dans les dialogues vous devrez attendre 1 heure.\n\nParlez à Tensojobo pour Saluer l'esprit du Vent.\n\nParlez à Tanu pour Solliciter son vote et Dire que les artistes du Monde des Douze...\n\nParlez à Wapishikami pour Solliciter son vote.\n\nParlez à Akwanokima pour Solliciter son vote.\n\nParlez aux Akaitei qui sont en groupe de 2 ci-dessous pour Solliciter son vote et Demander quel est son, ou leur, avis.\n\nVous obtenez 3 Vote favorable et 2 Vote défavorable.\n\nAstuce :\n\n- Si vous vous trompez dans les dialogues vous devrez attendre 10 minutes.\n\nUne fois téléporté, parlez à Urazim pour Comprendre que vous avez affaire à un érudit...\n\nReparlez lui pour donner un Umeshushu.\n\nParlez à Urazawi pour donner une Gnôle de Grobe.\n\nParlez à Urazaki pour donner une Bière forte légère.\n\nParlez à Urazawi pour Retourner dans le rêve du taciturne.\n\nUne fois téléporté, passez à l'étape suivante.", "checklist": [] },
-    { "order": 22, "ganymedeStepNumber": 55, "coords": "[14,4]", "zone": null, "sourceGuideIndex": 0, "text": "Parlez à Kian Zhi pour Avoir l'étrange impression de connaître cette personne endormie.\n\nParlez au Doshidorobo pour lancer un combat seul.\n\nPrincipes du combat :\n\n- Le Doshidorobo retire 3 PA et pose un piège qui retire 10 PA.\n\n- Au tour 2, il invoque 6 glyphes noires.\n\n- En passant dessus donne 700 boucliers au Doshidorobo, vous vole 2 PM et vous frappe au tour suivant.\n\nAstuces :\n\n- Eloignez vous de Pwapwapwa pour le laisser tank le Doshidorobo.\n\n- Placez vous à plus de 6 cases du Doshidorobo.\n\nUne fois fini, parlez à Le maître des rêves.\n\nEnsuite allez en [0,2]\n\nDescendez les escaliers\n\n1 map à gauche\n\n2 maps en bas\n\n1 maps à droite", "checklist": ["Descendez les escaliers", "1 map à gauche", "2 maps en bas", "1 maps à droite"] },
-    { "order": 23, "ganymedeStepNumber": 56, "coords": "[0,2]", "zone": null, "sourceGuideIndex": 0, "text": "Entrez dans le temple.\n\nParlez à Daoh pour Dire que vous souhaitez retourner sur Pandala.\n\nPrenez le passage en bas à gauche.\n\nSortez de la grotte.\n\nEnsuite allez en [23,-32]\n\nZaap du Village de Pandala\n\nSortez\n\n1 map à droite\n\n1 map en haut\n\nPorte\n\nMontez 2 fois les escaliers", "checklist": ["Zaap du Village de Pandala", "Sortez", "1 map à droite", "1 map en haut", "Porte", "Montez 2 fois les escaliers"] },
-    { "order": 24, "ganymedeStepNumber": 57, "coords": "[23,-32]", "zone": null, "sourceGuideIndex": 0, "text": "Entrez dans la Taverne interdite.\n\nPrenez le passage à droite.\n\nParlez à Shufamukin.\n\nEnsuite allez en [22,-29]\n\nZaap du Village de Pandala\n\nSortez\n\n2 maps à droite", "checklist": ["Zaap du Village de Pandala", "Sortez", "2 maps à droite"] },
-    { "order": 25, "ganymedeStepNumber": 58, "coords": "[22,-29]", "zone": null, "sourceGuideIndex": 0, "text": "Entrez dans le Palais de bambou.\n\nParlez au Samouraï Holi.\n\nUne fois téléporté, parlez à la Daimya Hikomi et Distinguer une ombre massive... pour lancer un combat seul.\n\nPrincipes du combat :\n\n- Le but du combat est que Wulan tue Wukirigi.\n\n- Attendez que les 3 Samouraï dévoué meurt et que Wukirigi vous tape pour que Wulan apparaisse.\n\n- Elle doit tuer les Shinobi sacrifié pour se boost en puissance et se soigner.\n\n- Elle vous boost en PV et boucliers.\n\n- Les glyphes bleu soigne et donne une réduction des dommages subis pour 1 tour.\n\n- Wukirigi pose un piège qui invoque un glyphe vert qui rend les ennemis dedans invisibles.\n\nAstuces :\n\n- Jouez un stuff tank/soutien car on ne se base pas sur nos dégâts.\n\n- Aidez au maximum Wulan à tuer les Shinobi sacrifié.\n\n- Tapez un Shinobi sacrifié le téléporte symétriquement.\n\n- Wulan OS un Shinobi sacrifié si celui-ci finit en ligne à 4 PO maximum après une téléportation.\n\n- Si vous êtes un Panda ne portez pas Wukirigi sinon vous êtes OS.\n\nUne fois fini, reparlez lui.\n\nEnsuite allez en [23,-32]\n\nRessortez\n\n1 map à gauche\n\n1 map en haut\n\nPorte\n\nMontez 2 fois les escaliers", "checklist": ["Ressortez", "1 map à gauche", "1 map en haut", "Porte", "Montez 2 fois les escaliers"] },
-    { "order": 26, "ganymedeStepNumber": 59, "coords": "[23,-32]", "zone": null, "sourceGuideIndex": 0, "text": "Entrez dans la Taverne interdite.\n\nAllez 2 fois en haut à droite.\n\nParlez à Le Grandapan pour finir la quête Deux souffles, une inspiration.\n\nParlez à la Déesse Pandawa.\n\nParlez à Keltra Ekazumi.\n\nParlez à la Déesse Pandawa et Supposer que ses fidèles la remercieront... pour finir la quête Main dans la main.\n\nContinuez de lui parler pour lancer la quête En ce jardin qui nous unit.\n\nEnsuite allez en [4,-2]\n\nZaap du Port de Madrestam\n\n2 maps en bas\n\n3 maps à gauche", "checklist": ["Zaap du Port de Madrestam", "2 maps en bas", "3 maps à gauche"] },
-    { "order": 27, "ganymedeStepNumber": 60, "coords": "[4,-2]", "zone": null, "sourceGuideIndex": 0, "text": "Entrez dans le Temple Pandawa.\n\nParlez au Pandiwan Kenobi.\n\nCliquez sur la chope de bière posé sur la table.\n\nPrenez 2 fois la porte à droite.\n\nCliquez sur le livre ouvert à droite.\n\nPrenez la porte en haut.\n\nCliquez sur la Statue de classe pour Prier.\n\nParlez à Keltra Ekazumi pour lancer un combat seul.\n\nAstuces :\n\n- Le but du combat est de tuer Torakhan.\n\n- Il tape très fort à 2 PO uniquement et de loin à 10 PO maximum.\n\n- Keltra Ekazumi est invulnérable et téléporte à votre position de début de tour, la pesanteur contre cet effet.\n\n- Si vous avez environ 150 de tacle, placez vous contre un mur et tacler Torakhan pour éviter son sort à 2 PO.\n\nRecliquez sur la Statue de classe et Prier pour obtenir l'altération : Volonté de la Grande Ourse.\n\nAllez 1 map en bas.\n\nPuis allez 1 map en bas à gauche.", "checklist": [] },
-    { "order": 28, "ganymedeStepNumber": 61, "coords": "[4,-2]", "zone": null, "sourceGuideIndex": 0, "text": "Parlez au Pandiwan Kenobi.\n\nPlacez vous comme ci-dessous en regardant le gong :\n\nReparlez lui et suivez les lignes de dialogues suivantes :\n\nLibérer vos pensées.\n\nExécuter le mouvement en continuant à ne penser à rien.\n\nLe Feu. Le Vent. Le Bois. Le Roc. L'Eau.\n\nInviter et libérer les deux souffles simultanément.\n\nHéritage et union.\n\nÉvoquer l'image d'une chopine.\n\nFermer la main droite de toutes vos forces.\n\nVous obtenez la Main de Pandawa.\n\nEnsuite allez en [20,-29]\n\nZaap du Village de Pandala", "checklist": ["Libérer vos pensées.", "Exécuter le mouvement en continuant à ne penser à rien.", "Le Feu. Le Vent. Le Bois. Le Roc. L'Eau.", "Inviter et libérer les deux souffles simultanément.", "Héritage et union.", "Évoquer l'image d'une chopine.", "Fermer la main droite de toutes vos forces.", "Zaap du Village de Pandala"] },
-    { "order": 29, "ganymedeStepNumber": 62, "coords": "[20,-29]", "zone": null, "sourceGuideIndex": 0, "text": "Double cliquez sur la Main de Pandawa.\n\nUne fois téléporté, parlez à Imagiro.\n\nParlez à Orukam.\n\nReparlez à Imagiro.\n\nEquipez le Domakuro et le Dorigami.\n\nCliquez sur le Rocher puis sur Utiliser.\n\nParlez à Keltra Ekazumi.\n\nPuis parlez à Imagirorukam.\n\nEnfin reparlez lui.\n\nUne fois téléporté, attaquez le Reflet d'Imagirorukam pour lancer un combat tactique seul.\n\nAstuce :\n\n- Cette vidéo explique bien le combat tactique.\n\nUne fois fini, parlez à Imagirorukam pour finir la quête En ce jardin qui nous unit.\n\nFélicitations ! Vous obtenez le Dofus Tacheté.", "checklist": [] }
+    {
+      "order": 1,
+      "ganymedeStepNumber": 34,
+      "coords": "[15,-31]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la grotte.\n\nAllez 1 map à droite.\n\nEntrez dans le temple.\n\nSi vous avez déjà été dans le Wukin et Wukang, suivez le chemin à la fin de l'étape.\n\nSinon s'il s'agit de votre première fois ici, parlez à Daoh pour En savoir plus sur cet endroit et suivez les lignes de dialogues suivantes :\n\nPremière question :\n\nEcaflip, Eniripsa, Iop, Crâ, Féca, Sacrieur, Eliotrope : Le Feu Blanc.\n\nSadida, Osamodas, Enutrof, Sram, Xélor, Pandawa, Roublard, Zobal, Steamer, Ouginak : Le feu Noir.\n\nHuppermage, Forgelance : Le Feu Blanc et le Feu Noir.\n\nSeconde question :\n\nToutes les classes confondues : Le dragon de Pandala.\n\nAstuces :\n\n- Pour les fois suivantes, pas besoin de parler à Daoh, il suffit de prendre le passage en bas à gauche.\n\n- Le Wukin et Wukang est une dimension, il faut une clef pour les donjons.\n\n- A 10% de leurs PV les monstres deviennent invulnérables et invoquent leur homologue de la zone opposée.\n\n- A la mort de l'homologue, le monstre invocateur meurt aussi.\n\nPrenez le passage en bas à gauche.\n\nEnsuite allez en [2,-1]\n\n2 maps à droite\n\n3 maps en haut",
+      "checklist": [
+        "Ecaflip, Eniripsa, Iop, Crâ, Féca, Sacrieur, Eliotrope : Le Feu Blanc.",
+        "Sadida, Osamodas, Enutrof, Sram, Xélor, Pandawa, Roublard, Zobal, Steamer, Ouginak : Le feu Noir.",
+        "Huppermage, Forgelance : Le Feu Blanc et le Feu Noir.",
+        "Toutes les classes confondues : Le dragon de Pandala.",
+        "2 maps à droite",
+        "3 maps en haut"
+      ]
+    },
+    {
+      "order": 2,
+      "ganymedeStepNumber": 35,
+      "coords": "[2,-1]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Zangzang.\n\nParlez au Mabram gardien pour lancer un combat de 3 vagues seul.\n\nPrincipes du combat :\n\n- Le combat est très difficile selon les classes.\n\n- Le but du combat est de survivre 10 tour.\n\n- Vous contrôlez Zangzang qui ne doit pas mourir.\n\n- A son tour 10, il finit le combat.\n\n- Il n'est pas nécessaire de tuer les monstres.\n\n- Les monstres possèdent la mécanique de la zone (voir :Etape 34)\n\nAstuces :\n\n- Wujinsha peut se mettre invulnérable à distance.\n\n- Zhuba Jin soigne en zone ses alliés plus ils sont proche de lui.\n\n- Shun Gokong attire de 63 cases en ligne et repousse de 5 cases.\n\n- Zangzang finit le combat à son tour 10.\n\n- Ne laissez pas Shun Gokong attiré les ennemis dès le début du combat.\n\n- Protégez Zhuba Jin pour profiter de son soin le plus longtemps possible.\n\n- Si vous êtes une classe distance, repoussez et temporisez les mobs en laissant vos alliés en mêlée.\n\n- Si vous êtes une classe mêlée, éloignez vous de Zangzang et temporisez le plus possible.\n\n- Ne laissez pas les Tsunam bagarreur se téléporter vers Zangzang.\n\nUne fois fini, parlez aux Portes de Padambhalla.\n\nEnsuite passez à l'étape suivante.",
+      "checklist": []
+    },
+    {
+      "order": 3,
+      "ganymedeStepNumber": 36,
+      "coords": "[2,-1]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Pouddah pour Demander s'il est bel et bien le grand Pouddah.\n\nParlez à Zhuba Jin.\n\nParlez à Wujinsha.\n\nParlez à Shun Gokong.\n\nParlez à Wanglong.\n\nParlez à Zangzang.\n\nEnsuite allez en [0,2] ou [-1,-3]",
+      "checklist": []
+    },
+    {
+      "order": 4,
+      "ganymedeStepNumber": 37,
+      "coords": "[0,2]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans le temple.\n\nParlez à Daoh pour Dire que vous souhaitez retourner sur Pandala.\n\nPrenez le passage en bas à gauche.\n\nSi vous avez pris le temple en [0,2] alors sortez de la grotte.\n\nSi vous avez pris le temple en [-1,-3] alors parlez au Kwak des sommets.\n\nEnsuite allez en [22,-29]\n\nZaap du Village de Pandala\n\nSortez\n\n2 maps à droite",
+      "checklist": [
+        "Zaap du Village de Pandala",
+        "Sortez",
+        "2 maps à droite"
+      ]
+    },
+    {
+      "order": 5,
+      "ganymedeStepNumber": 38,
+      "coords": "[22,-29]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans le Palais de bambou.\n\nParlez au Samouraï Holi.\n\nParlez à la Daimya Hikomi pour finir la quête L'épopée du moine pèlerin.\n\nAchetez soit 4 fois la même ressources soit 2 lots différents de 2 ressources parmi les monstres de la zone Wukin et Wukang.\n\nAstuces :\n\n- Dans le Bestiaire, cliquez sur Plan Astral dans la catégorie Monde puis Wukin et Wukang pour avoir la liste des monstres.\n\n- Regardez quelles sont les ressources de ces monstres les moins chers.\n\n- Si les ressources sont trop cher, allez les drop dans la dimension Wukin et Wukang.\n\n- Attentions ! Les Pétale d'encre et les Pétale de Papier ne fonctionne pas.\n\nVérifiez que vous avez aussi les ressources suivantes :\n\n5 Bière Tsingtawo\n\n10 Pwimen\n\n1 Pétale de Papier\n\n1 Pétale d'encre\n\n20 Bois de Bambou Sacré\n\n100 Riz\n\nEnsuite allez en [15,-31]\n\nRessortez\n\n4 maps à gauche\n\n2 maps en haut\n\n3 maps à gauche",
+      "checklist": [
+        "5 Bière Tsingtawo",
+        "10 Pwimen",
+        "1 Pétale de Papier",
+        "1 Pétale d'encre",
+        "20 Bois de Bambou Sacré",
+        "100 Riz",
+        "Ressortez",
+        "4 maps à gauche",
+        "2 maps en haut",
+        "3 maps à gauche"
+      ]
+    },
+    {
+      "order": 6,
+      "ganymedeStepNumber": 39,
+      "coords": "[15,-31]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la grotte.\n\nAllez 1 map à droite.\n\nEntrez dans le temple.\n\nEchangez à Daoh les 2 paires ou 4 ressources identiques pour avoir 2 Offrande aux esprits célestes.\n\nPrenez le passage en bas à gauche.\n\nEnsuite allez en [-1,4]\n\n1 map à gauche\n\n2 maps en bas",
+      "checklist": [
+        "1 map à gauche",
+        "2 maps en bas"
+      ]
+    },
+    {
+      "order": 7,
+      "ganymedeStepNumber": 40,
+      "coords": "[-1,4]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Cliquez sur l'Autel pour Faire une offrande aux esprits de récolte.\n\nEnsuite allez en [1,2]\n\n2 maps à droite\n\n2 maps en haut",
+      "checklist": [
+        "2 maps à droite",
+        "2 maps en haut"
+      ]
+    },
+    {
+      "order": 8,
+      "ganymedeStepNumber": 41,
+      "coords": "[1,2]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Cliquez sur le Puit de Feu Blanc.\n\nEnsuite allez en [-1,-5]\n\n2 maps à gauche\n\n7 maps en haut",
+      "checklist": [
+        "2 maps à gauche",
+        "7 maps en haut"
+      ]
+    },
+    {
+      "order": 9,
+      "ganymedeStepNumber": 42,
+      "coords": "[-1,-5]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Cliquez sur l'Autel pour Faire une offrande aux esprits de récolte.\n\nPour la suite il faut avoir 30 ressources récoltables dans la dimension Wukin et Wukang.\n\nSoit vous les achetez à l'Hôtel de vente des ressources soit vous les récoltez si vous avez les métiers ci-dessous.\n\nChoisissez une ressource parmi la liste ci-dessous selon si vous pouvez la récolter ou si c'est la moins cher à acheter.\n\nSi vous n'avez pas les métiers, vous achèterez les ressources à l'Etape 44. (voir astuce)\n\nListe des ressources récoltables :\n\n30 Pichon d'encre : métier pêcheur 200.\n\nOu 30 Tulipe en papier : métier alchimiste 200.\n\nOu 30 Cristal pliable : métier mineur 200.\n\nOu 30 Cristal liquide : métier mineur 200.\n\nAstuce :\n\n- Le plus rapide est d'acheter car on sort de la dimension.\n\nEnsuite allez en [-1,-3]\n\n2 maps en bas",
+      "checklist": [
+        "30 Pichon d'encre : métier pêcheur 200.",
+        "Ou 30 Tulipe en papier : métier alchimiste 200.",
+        "Ou 30 Cristal pliable : métier mineur 200.",
+        "Ou 30 Cristal liquide : métier mineur 200.",
+        "2 maps en bas"
+      ]
+    },
+    {
+      "order": 10,
+      "ganymedeStepNumber": 43,
+      "coords": "[-1,-3]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans le temple.\n\nParlez à Daoh pour Dire que vous souhaitez retourner sur Pandala.\n\nPrenez le passage en bas à gauche.\n\nParlez au Kwak des sommets.\n\nEnsuite allez en [20,-26]\n\n1 map à droite\n\nZaap du Village de Pandala\n\nSortez\n\n3 maps en bas",
+      "checklist": [
+        "1 map à droite",
+        "Zaap du Village de Pandala",
+        "Sortez",
+        "3 maps en bas"
+      ]
+    },
+    {
+      "order": 11,
+      "ganymedeStepNumber": 44,
+      "coords": "[20,-26]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans l'Atelier des paysans.\n\nUtilisez un four pour fabriquer vous même avec le métier de paysan 20 une Offrande au Wukang.\n\nAstuce :\n\n- Vous trouverez la liste des ressources à l'Etape 38.\n\nSi pas encore fait, achetez les ressources récoltables de l'Etape 42.\n\nVérifiez que vous avez les ressources suivantes :\n\n1 Clef de la Mémoire d'Orukam\n\n1 Clef du Souvenir d'Imagiro\n\n10 Artefact Pandawushu Bois\n\n10 Artefact Pandawushu Feu\n\n10 Artefact Pandawushu Eau\n\n10 Artefact Pandawushu Vent\n\n10 Artefact Pandawushu Roc\n\nEnsuite allez en [22,-27]\n\nRessortez\n\n1 map en haut\n\n2 maps à droite",
+      "checklist": [
+        "1 Clef de la Mémoire d'Orukam",
+        "1 Clef du Souvenir d'Imagiro",
+        "10 Artefact Pandawushu Bois",
+        "10 Artefact Pandawushu Feu",
+        "10 Artefact Pandawushu Eau",
+        "10 Artefact Pandawushu Vent",
+        "10 Artefact Pandawushu Roc",
+        "Ressortez",
+        "1 map en haut",
+        "2 maps à droite"
+      ]
+    },
+    {
+      "order": 12,
+      "ganymedeStepNumber": 45,
+      "coords": "[22,-27]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la Taverne du Fermenthé.\n\nAchetez à Chonayu un Umeshushu.\n\nEnsuite allez en [15,-31]\n\nRessortez\n\n2 maps en haut\n\n4 maps à gauche\n\n2 maps en haut\n\n3 maps à gauche",
+      "checklist": [
+        "Ressortez",
+        "2 maps en haut",
+        "4 maps à gauche",
+        "2 maps en haut",
+        "3 maps à gauche"
+      ]
+    },
+    {
+      "order": 13,
+      "ganymedeStepNumber": 46,
+      "coords": "[15,-31]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la grotte.\n\nAllez 1 map à droite.\n\nEntrez dans le temple.\n\nPrenez le passage en bas à gauche.\n\nEnsuite allez en [1,2]\n\n1 map à droite",
+      "checklist": [
+        "1 map à droite"
+      ]
+    },
+    {
+      "order": 14,
+      "ganymedeStepNumber": 47,
+      "coords": "[1,2]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Cliquez sur le Puit de Feu Blanc pour Faire une offrande au Wukang.\n\nParlez au Yokianzhi du Wukang.\n\nEnsuite allez en [-2,-3]\n\n3 maps à gauche\n\n5 maps en haut",
+      "checklist": [
+        "3 maps à gauche",
+        "5 maps en haut"
+      ]
+    },
+    {
+      "order": 15,
+      "ganymedeStepNumber": 48,
+      "coords": "[-2,-3]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Cliquez sur le Puit de Feu Noir.\n\nRecliquez 6 fois sur le Puit de Feu Noir pour donner les 30 ressources récoltables par lot de 5 ressources.\n\nAstuce :\n\n- Si le puit n'est pas cliquable, vérifiez que vous avez cliqué sur l'Autel à l'Etape 42 ou faites un aller-retour dans votre havre sac.\n\nParlez au Yokianzhi du Wukin et Constater que la protection de papier se déplie... pour lancer un combat seul.\n\nAstuces :\n\n- La Fumée noire de la Paume se téléporte symétriquement à son attaquant pour chaque ligne de dégât reçues.\n\n- Elle pose un glyphe vert qui rend les ennemis invisible.\n\n- La Colère noire de la Paume change de place avec son attaquant pour chaque ligne de dégât reçues.\n\n- L'Étoile noire de la Paume s'attire à son attaquant pour chaque ligne de dégât reçues et soigne ses alliés.\n\n- Une fois les Yokianzhi protecteur invulnérable, protégez leur homologue pour éviter qu'ils ne meurent.\n\nMaintenant vous devez faire les 2 donjons ci-dessous dans l'ordre que vous voulez :\n\nAttention ! Lisez les étapes suivantes pour parler aux PNJ dans le bon ordre AVANT et APRES les boss.\n\nMémoire d'Orukam : explication à l'étape suivante.\n\nSouvenir d'Imagiro : explication à l'Etape 50.\n\nUne fois ceci fait, allez en [-3,2] et passez à l'Etape 51.",
+      "checklist": [
+        "Mémoire d'Orukam : explication à l'étape suivante.",
+        "Souvenir d'Imagiro : explication à l'Etape 50."
+      ]
+    },
+    {
+      "order": 16,
+      "ganymedeStepNumber": 49,
+      "coords": "[-3,-1]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Lancez la quête optionnelle Tant de mots et si peu de temps du guide [GP69] PANDALA 3 à l'étape 119.\n\nVérifiez que vous avez la Clef de la Mémoire d'Orukam pour entrer dans le donjon.\n\nDans la première salle, parlez à l'Imetsu, l'Imushi, l'Imiyama, l'Imorok et l'Imafugo puis à Imagami en dernier.\n\nEffectuez le donjon Mémoire d'Orukam.\n\nAttention ne sortez pas à la fin !\n\nPrincipes du combat :\n\n- Il s'agit d'un combat de 3 vagues.\n\n- Les monstres ont un bonus de 13 500 PV.\n\n- Le Roi Imagami possède 3 seuils de PV à 75%, 50% et 25%.\n\n- Pour chaque seuil de PV, il devient invulnérable, se soigne chaque tour, ne joue plus durant 5 tours.\n\n- Le Roi Imagami invoque la Reine Amirukam pour vous aider.\n\n- Elle est contrôlé par le joueur le plus proche du Roi Imagami.\n\n- Si la Reine Amirukam meurt avant les 5 tours, alors le Roi Imagami reprend sa forme.\n\n- Le glyphe blanc autour du Roi Imagami tue tout les monstres d'encre présent au moment où il reprend sa forme.\n\nAstuces :\n\n- Déclenchez le plus vite possible les seuils de PV du Roi Imagami.\n\n- Tapez le plus possible avec la Reine Amirukam.\n\n- Elle tape en ligne et diagonale.\n\nUne fois fini, parlez à l'Imetsu, l'Imushi, l'Imiyama, l'Imorok, l'Imafugo et Imagami puis à l'Imihasu en dernier.\n\nVous obtenez l'Origami du Wukin.\n\nRevenez à l'Etape 48.",
+      "checklist": []
+    },
+    {
+      "order": 17,
+      "ganymedeStepNumber": 50,
+      "coords": "[2,0]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Lancez la quête optionnel Tant de mots et si peu de temps du guide [GP69] PANDALA 3 à l'étape 119.\n\nVérifiez que vous avez la Clef du Souvenir d'Imagiro pour entrer dans le donjon.\n\nDans la première salle, parlez au Tsunam, Shinlam, Mabram, Rokoram et Fugokam puis à Amirukam en dernier.\n\nEffectuez le donjon Souvenir d'Imagiro.\n\nAttention ne sortez pas à la fin !\n\nPrincipes du combat :\n\n- Il s'agit d'un combat de 3 vagues.\n\n- Les monstres ont un bonus de 13 500 PV.\n\n- La Reine Amirukam possède 3 seuils de PV à 75%, 50% et 25%.\n\n- Pour chaque seuil de PV, elle devient invulnérable, se soigne chaque tour, ne joue plus durant 5 tours.\n\n- La Reine Amirukam invoque le Roi Imagami pour vous aider.\n\n- Il est contrôlé par le joueur le plus proche de la Reine Amirukam.\n\n- Si le Roi Imagami meurt avant les 5 tours, alors la Reine Amirukam reprend sa forme.\n\n- Le glyphe noir autour de la Reine Amirukam tue tout les monstres de papier présent au moment où elle reprend sa forme.\n\nAstuces :\n\n- Déclenchez le plus vite possible les seuils de PV de la Reine Amirukam.\n\n- Cachez vous de ses lignes et diagonales pour éviter ses poisons.\n\n- Tapez le plus possible avec le Roi Imagami.\n\n- Il tape à 4 PO.\n\nUne fois fini, parlez au Tsunam, Shinlam, Mabram, Rokoram, Fugokam et Amirukam puis au Sulianam en dernier.\n\nVous obtenez la Silhouette du Wukang.\n\nRevenez à l'Etape 48.",
+      "checklist": []
+    },
+    {
+      "order": 18,
+      "ganymedeStepNumber": 51,
+      "coords": "[-3,2]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Prenez la porte à gauche.\n\nParlez à Orukam pour Montrer les trois formes du Kianzhi du Wukin...\n\nEnsuite allez en [2,-3]\n\nRessortez\n\n5 maps à droite\n\n5 maps en haut",
+      "checklist": [
+        "Ressortez",
+        "5 maps à droite",
+        "5 maps en haut"
+      ]
+    },
+    {
+      "order": 19,
+      "ganymedeStepNumber": 52,
+      "coords": "[2,-3]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la grotte à droite.\n\nParlez à Imagiro pour Dévoiler les trois formes du Kianzhi du Wukang...\n\nVérifiez que vous avez les ressources suivantes :\n\n10 Artefact Pandawushu Bois\n\n10 Artefact Pandawushu Feu\n\n10 Artefact Pandawushu Eau\n\n10 Artefact Pandawushu Vent\n\n10 Artefact Pandawushu Roc\n\n1 Bière forte légère : Taverne interdite en [23,-32].\n\n1 Umeshushu : Taverne du Fermenthé en [22,-27].\n\n1 Gnôle de Grobe : Taverne du Cimetière en [36,-43].\n\nEnsuite allez en [0,0]\n\nAttention ! Un combat seul se lance en arrivant.\n\nRessortez\n\n3 maps en bas\n\n2 maps à gauche",
+      "checklist": [
+        "10 Artefact Pandawushu Bois",
+        "10 Artefact Pandawushu Feu",
+        "10 Artefact Pandawushu Eau",
+        "10 Artefact Pandawushu Vent",
+        "10 Artefact Pandawushu Roc",
+        "1 Bière forte légère : Taverne interdite en [23,-32].",
+        "1 Umeshushu : Taverne du Fermenthé en [22,-27].",
+        "1 Gnôle de Grobe : Taverne du Cimetière en [36,-43].",
+        "Ressortez",
+        "3 maps en bas",
+        "2 maps à gauche"
+      ]
+    },
+    {
+      "order": 20,
+      "ganymedeStepNumber": 53,
+      "coords": "[0,0]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Un combat seul se lance en arrivant.\n\nPrincipes du combat :\n\n- Au début du combat, des glyphes noirs apparaissent.\n\n- Si les Chtigre de papier sont dessus alors ils gagnent 400 de boucliers et devienne invisible.\n\n- S'ils sortent du glyphe alors ils gagnent 6 PM et 30% de dommage finaux.\n\nUne fois fini, montez les escaliers.\n\nCliquez sur la coupe d'offrande en papier.\n\nAstuce :\n\n- Vous avez besoin des artefacts pandawushu pour cliquer sur la coupe d'offrande en papier.\n\nUne fois téléporté, passez à l'étape suivante.",
+      "checklist": []
+    },
+    {
+      "order": 21,
+      "ganymedeStepNumber": 54,
+      "coords": null,
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Astuce :\n\n- Si vous vous trompez dans les dialogues vous devrez attendre 1 heure.\n\nParlez à Tensojobo pour Saluer l'esprit du Vent.\n\nParlez à Tanu pour Solliciter son vote et Dire que les artistes du Monde des Douze...\n\nParlez à Wapishikami pour Solliciter son vote.\n\nParlez à Akwanokima pour Solliciter son vote.\n\nParlez aux Akaitei qui sont en groupe de 2 ci-dessous pour Solliciter son vote et Demander quel est son, ou leur, avis.\n\nVous obtenez 3 Vote favorable et 2 Vote défavorable.\n\nAstuce :\n\n- Si vous vous trompez dans les dialogues vous devrez attendre 10 minutes.\n\nUne fois téléporté, parlez à Urazim pour Comprendre que vous avez affaire à un érudit...\n\nReparlez lui pour donner un Umeshushu.\n\nParlez à Urazawi pour donner une Gnôle de Grobe.\n\nParlez à Urazaki pour donner une Bière forte légère.\n\nParlez à Urazawi pour Retourner dans le rêve du taciturne.\n\nUne fois téléporté, passez à l'étape suivante.",
+      "checklist": []
+    },
+    {
+      "order": 22,
+      "ganymedeStepNumber": 55,
+      "coords": "[14,4]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez à Kian Zhi pour Avoir l'étrange impression de connaître cette personne endormie.\n\nParlez au Doshidorobo pour lancer un combat seul.\n\nPrincipes du combat :\n\n- Le Doshidorobo retire 3 PA et pose un piège qui retire 10 PA.\n\n- Au tour 2, il invoque 6 glyphes noires.\n\n- En passant dessus donne 700 boucliers au Doshidorobo, vous vole 2 PM et vous frappe au tour suivant.\n\nAstuces :\n\n- Eloignez vous de Pwapwapwa pour le laisser tank le Doshidorobo.\n\n- Placez vous à plus de 6 cases du Doshidorobo.\n\nUne fois fini, parlez à Le maître des rêves.\n\nEnsuite allez en [0,2]\n\nDescendez les escaliers\n\n1 map à gauche\n\n2 maps en bas\n\n1 maps à droite",
+      "checklist": [
+        "Descendez les escaliers",
+        "1 map à gauche",
+        "2 maps en bas",
+        "1 maps à droite"
+      ]
+    },
+    {
+      "order": 23,
+      "ganymedeStepNumber": 56,
+      "coords": "[0,2]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans le temple.\n\nParlez à Daoh pour Dire que vous souhaitez retourner sur Pandala.\n\nPrenez le passage en bas à gauche.\n\nSortez de la grotte.\n\nEnsuite allez en [23,-32]\n\nZaap du Village de Pandala\n\nSortez\n\n1 map à droite\n\n1 map en haut\n\nPorte\n\nMontez 2 fois les escaliers",
+      "checklist": [
+        "Zaap du Village de Pandala",
+        "Sortez",
+        "1 map à droite",
+        "1 map en haut",
+        "Porte",
+        "Montez 2 fois les escaliers"
+      ]
+    },
+    {
+      "order": 24,
+      "ganymedeStepNumber": 57,
+      "coords": "[23,-32]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la Taverne interdite.\n\nPrenez le passage à droite.\n\nParlez à Shufamukin.\n\nEnsuite allez en [22,-29]\n\nZaap du Village de Pandala\n\nSortez\n\n2 maps à droite",
+      "checklist": [
+        "Zaap du Village de Pandala",
+        "Sortez",
+        "2 maps à droite"
+      ]
+    },
+    {
+      "order": 25,
+      "ganymedeStepNumber": 58,
+      "coords": "[22,-29]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans le Palais de bambou.\n\nParlez au Samouraï Holi.\n\nUne fois téléporté, parlez à la Daimya Hikomi et Distinguer une ombre massive... pour lancer un combat seul.\n\nPrincipes du combat :\n\n- Le but du combat est que Wulan tue Wukirigi.\n\n- Attendez que les 3 Samouraï dévoué meurt et que Wukirigi vous tape pour que Wulan apparaisse.\n\n- Elle doit tuer les Shinobi sacrifié pour se boost en puissance et se soigner.\n\n- Elle vous boost en PV et boucliers.\n\n- Les glyphes bleu soigne et donne une réduction des dommages subis pour 1 tour.\n\n- Wukirigi pose un piège qui invoque un glyphe vert qui rend les ennemis dedans invisibles.\n\nAstuces :\n\n- Jouez un stuff tank/soutien car on ne se base pas sur nos dégâts.\n\n- Aidez au maximum Wulan à tuer les Shinobi sacrifié.\n\n- Tapez un Shinobi sacrifié le téléporte symétriquement.\n\n- Wulan OS un Shinobi sacrifié si celui-ci finit en ligne à 4 PO maximum après une téléportation.\n\n- Si vous êtes un Panda ne portez pas Wukirigi sinon vous êtes OS.\n\nUne fois fini, reparlez lui.\n\nEnsuite allez en [23,-32]\n\nRessortez\n\n1 map à gauche\n\n1 map en haut\n\nPorte\n\nMontez 2 fois les escaliers",
+      "checklist": [
+        "Ressortez",
+        "1 map à gauche",
+        "1 map en haut",
+        "Porte",
+        "Montez 2 fois les escaliers"
+      ]
+    },
+    {
+      "order": 26,
+      "ganymedeStepNumber": 59,
+      "coords": "[23,-32]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans la Taverne interdite.\n\nAllez 2 fois en haut à droite.\n\nParlez à Le Grandapan pour finir la quête Deux souffles, une inspiration.\n\nParlez à la Déesse Pandawa.\n\nParlez à Keltra Ekazumi.\n\nParlez à la Déesse Pandawa et Supposer que ses fidèles la remercieront... pour finir la quête Main dans la main.\n\nContinuez de lui parler pour lancer la quête En ce jardin qui nous unit.\n\nEnsuite allez en [4,-2]\n\nZaap du Port de Madrestam\n\n2 maps en bas\n\n3 maps à gauche",
+      "checklist": [
+        "Zaap du Port de Madrestam",
+        "2 maps en bas",
+        "3 maps à gauche"
+      ]
+    },
+    {
+      "order": 27,
+      "ganymedeStepNumber": 60,
+      "coords": "[4,-2]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Entrez dans le Temple Pandawa.\n\nParlez au Pandiwan Kenobi.\n\nCliquez sur la chope de bière posé sur la table.\n\nPrenez 2 fois la porte à droite.\n\nCliquez sur le livre ouvert à droite.\n\nPrenez la porte en haut.\n\nCliquez sur la Statue de classe pour Prier.\n\nParlez à Keltra Ekazumi pour lancer un combat seul.\n\nAstuces :\n\n- Le but du combat est de tuer Torakhan.\n\n- Il tape très fort à 2 PO uniquement et de loin à 10 PO maximum.\n\n- Keltra Ekazumi est invulnérable et téléporte à votre position de début de tour, la pesanteur contre cet effet.\n\n- Si vous avez environ 150 de tacle, placez vous contre un mur et tacler Torakhan pour éviter son sort à 2 PO.\n\nRecliquez sur la Statue de classe et Prier pour obtenir l'altération : Volonté de la Grande Ourse.\n\nAllez 1 map en bas.\n\nPuis allez 1 map en bas à gauche.",
+      "checklist": []
+    },
+    {
+      "order": 28,
+      "ganymedeStepNumber": 61,
+      "coords": "[4,-2]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Parlez au Pandiwan Kenobi.\n\nPlacez vous comme ci-dessous en regardant le gong :\n\nReparlez lui et suivez les lignes de dialogues suivantes :\n\nLibérer vos pensées.\n\nExécuter le mouvement en continuant à ne penser à rien.\n\nLe Feu. Le Vent. Le Bois. Le Roc. L'Eau.\n\nInviter et libérer les deux souffles simultanément.\n\nHéritage et union.\n\nÉvoquer l'image d'une chopine.\n\nFermer la main droite de toutes vos forces.\n\nVous obtenez la Main de Pandawa.\n\nEnsuite allez en [20,-29]\n\nZaap du Village de Pandala",
+      "checklist": [
+        "Libérer vos pensées.",
+        "Exécuter le mouvement en continuant à ne penser à rien.",
+        "Le Feu. Le Vent. Le Bois. Le Roc. L'Eau.",
+        "Inviter et libérer les deux souffles simultanément.",
+        "Héritage et union.",
+        "Évoquer l'image d'une chopine.",
+        "Fermer la main droite de toutes vos forces.",
+        "Zaap du Village de Pandala"
+      ]
+    },
+    {
+      "order": 29,
+      "ganymedeStepNumber": 62,
+      "coords": "[20,-29]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Double cliquez sur la Main de Pandawa.\n\nUne fois téléporté, parlez à Imagiro.\n\nParlez à Orukam.\n\nReparlez à Imagiro.\n\nEquipez le Domakuro et le Dorigami.\n\nCliquez sur le Rocher puis sur Utiliser.\n\nParlez à Keltra Ekazumi.\n\nPuis parlez à Imagirorukam.\n\nEnfin reparlez lui.\n\nUne fois téléporté, attaquez le Reflet d'Imagirorukam pour lancer un combat tactique seul.\n\nAstuce :\n\n- Cette vidéo explique bien le combat tactique.\n\nUne fois fini, parlez à Imagirorukam pour finir la quête En ce jardin qui nous unit.\n\nFélicitations ! Vous obtenez le Dofus Tacheté.",
+      "checklist": []
+    },
+    {
+      "order": 30,
+      "ganymedeStepNumber": 9,
+      "coords": "[24,-31]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "[Note RSA : extrait isolé de [GP42] Pandala 2 — seule la quête \"Si loin, si proches\" (prérequis bloquant de [GP70] Après la Pluie) est couverte ici, pas le guide entier (59 étapes, 5 quêtes pour l'achievement \"À tombeaux ouverts\"). Les étapes 1 à 8 du guide (introduction + préparatifs d'autres quêtes) sont sautées.]\n\nEntrez dans la maison.\n\nParlez à Sabomori et Remarquer qu'elle semble préoccupée... puis Proposer d'aller récupérer le talisman... pour lancer la quête Si loin, si proches.\n\nAstuce :\n\n- Pour lancer la quête, vous il faut avoir fini le guide [GP41] DORIGAMI.\n\nPartez en [20,-30]\n\nZaap du Village de Pandala\n\nSortez de la Taverne du Pandazaap\n\n1 map en haut",
+      "checklist": []
+    },
+    {
+      "order": 31,
+      "ganymedeStepNumber": 10,
+      "coords": "[20,-30]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "Parlez à l'Adepte de Nékinéko.\n\nVérifiez que vous avez les ressources suivantes :\n\n5x Substrat de Bosquet\n\n1x Cœur du Capitaine Ekarlatte\n\n10x Antenne de Trésantène\n\n10x Peau de Mandrine\n\n3x Coco du Bitouf des Plaines\n\nVous devez maintenant vous rendre en [6,3]\n\nZaap du Coin des Bouftous\n\n1 map à droite\n\n4 maps en haut",
+      "checklist": []
+    },
+    {
+      "order": 32,
+      "ganymedeStepNumber": 11,
+      "coords": "[6,3]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "Utilisez l'Atelier pour fabriquer l'idole Nékinéko.\n\nAllez en [20,-31]\n\nZaap du Village de Pandala\n\nSortez de la Taverne du Pandazaap\n\n2 maps en haut",
+      "checklist": []
+    },
+    {
+      "order": 33,
+      "ganymedeStepNumber": 12,
+      "coords": "[20,-31]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "Entrez dans le Dojo.\n\nDescendez les escaliers.\n\nDouble cliquez sur le Nékinéko dans vos objets de quête.\n\nPuis, parlez à l'Oniyami du dojo pour lancer un combat réalisable en groupe.\n\nAstuce :\n\n- Le Nékinéko modifie le combat en donnant aux ennemis 200% de dégâts au CAC et 1 PM à chaque coup subis.\n\nUne fois le combat remporté, allez en [18,-29]\n\nSortez\n\n2 maps en bas\n\n2 maps à gauche",
+      "checklist": []
+    },
+    {
+      "order": 34,
+      "ganymedeStepNumber": 13,
+      "coords": "[18,-29]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "Parlez à la Dragodinde blessée.\n\nPuis allez Examiner les Traces de sang ci-dessous :\n\nParlez alors à la Geisha du Fermenthé qui vient d'apparaître.\n\nDirigez vous en [17,-32]\n\n1 map à gauche\n\n3 maps en haut",
+      "checklist": []
+    },
+    {
+      "order": 35,
+      "ganymedeStepNumber": 14,
+      "coords": "[17,-32]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "Double cliquez sur le Nékinéko dans vos objets de quête.\n\nParlez à l'Oniyami de la lanterne pour lancer un combat réalisable en groupe.\n\nAstuce :\n\n- Le Nékinéko modifie le combat en donnant aux ennemis 200% de dégâts au CAC et 1 PM à chaque coup subis.\n\nUne fois le combat remporté, partez en [22,-20]\n\nZaap du Village de Pandala\n\nSortez de la Taverne du Pandazaap\n\n2 maps en bas\n\n1 map à gauche\n\nBarque vers Akwadala\n\n1 map à droite\n\n1 map en haut",
+      "checklist": []
+    },
+    {
+      "order": 36,
+      "ganymedeStepNumber": 15,
+      "coords": "[22,-20]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "Double cliquez sur le Nékinéko dans vos objets de quête.\n\nParlez à l'Oniyami du port pour lancer un combat réalisable en groupe.\n\nAstuce :\n\n- Le Nékinéko modifie le combat en donnant aux ennemis 200% de dégâts au CAC et 1 PM à chaque coup subis.\n\nUne fois le combat remporté, partez en [20,-30]\n\nZaap du Village de Pandala\n\nSortez de la Taverne du Pandazaap\n\n1 map en haut",
+      "checklist": []
+    },
+    {
+      "order": 37,
+      "ganymedeStepNumber": 16,
+      "coords": "[20,-30]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "Parlez à l'Adepte de Nékinéko.\n\nAllez en [22,-29]\n\n1 map en bas\n\n2 maps à droite",
+      "checklist": []
+    },
+    {
+      "order": 38,
+      "ganymedeStepNumber": 17,
+      "coords": "[22,-29]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "Entrez dans le Palais de bambou.\n\nParlez à l'un des Samouraï.\n\nParlez à la Daimya Hikomi.\n\nPartez ensuite en [24,-31]\n\nRessortez\n\n2 maps à droite\n\n2 maps en haut",
+      "checklist": []
+    },
+    {
+      "order": 39,
+      "ganymedeStepNumber": 18,
+      "coords": "[24,-31]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "Entrez dans la maison.\n\nParlez à Sabomori pour Dire que vous avez accompli votre mission et montrer le porte-bonheur béni.\n\nPartez en [19,-23]\n\nZaap du Village de Pandala\n\nSortez de la Taverne du Pandazaap\n\n6 maps en bas\n\n2 maps à gauche",
+      "checklist": []
+    },
+    {
+      "order": 40,
+      "ganymedeStepNumber": 19,
+      "coords": "[19,-23]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "Cliquez sur la pancarte avec un dessin de chacha pour vous transformer en chacha.\n\nPuis dirigez vous en [25,-34]\n\nZaap du Village de Pandala\n\nSortez de la Taverne du Pandazaap\n\n5 maps à droite\n\n5 maps en haut",
+      "checklist": []
+    },
+    {
+      "order": 41,
+      "ganymedeStepNumber": 20,
+      "coords": "[25,-34]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "Entrez dans le temple abandonné.\n\nAllez 1 map à droite.\n\nPrenez l'entrée à gauche.\n\nCliquez sur l'herbe à chacha au centre.\n\nLancez le combat seul contre Charouvarou qui vient d'apparaître.\n\nUne fois le combat remporté, parlez à Nixie.\n\nPartez maintenant en [21,-27]\n\nZaap du Village de Pandala\n\nSortez de la Taverne du Pandazaap\n\n1 map à droite\n\n2 maps en bas",
+      "checklist": []
+    },
+    {
+      "order": 42,
+      "ganymedeStepNumber": 21,
+      "coords": "[21,-27]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "Entrez dans la Bibliothèque.\n\nParlez à Narber Rihen Levihawa.\n\nPuis parlez à Hakakigami.\n\nMontez 2 fois les escaliers.\n\nParlez à Hokorinosu pour lancer un combat seul.\n\nUne fois le combat remporté, cliquez sur les rouleaux de parchemins en bas à droite de la pièce.\n\nPartez en [34,-40]\n\nRessortez\n\n6 maps à droite\n\nBateau vers l'Île de Grobe",
+      "checklist": []
+    },
+    {
+      "order": 43,
+      "ganymedeStepNumber": 22,
+      "coords": "[34,-40]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "Parlez au Grobelin Jardinier pour lancer la quête Gobstination d'un Grobelin.\n\nAllez en [36,-40]\n\n2 maps à droite",
+      "checklist": []
+    },
+    {
+      "order": 44,
+      "ganymedeStepNumber": 23,
+      "coords": "[36,-40]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "Entrez dans la tente.\n\nPuis parlez à Danaba Retzu pour lui Expliquer la situation...\n\nReparlez lui et Demander comment se déroule la lutte... pour lancer la quête Où est mon samouraï ?.\n\nDirigez vous alors en [37,-40]\n\nRessortez\n\n1 map à droite",
+      "checklist": []
+    },
+    {
+      "order": 45,
+      "ganymedeStepNumber": 24,
+      "coords": "[37,-40]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "Parlez à Kamiki.\n\nAllez en [39,-40]\n\n2 maps à droite",
+      "checklist": []
+    },
+    {
+      "order": 46,
+      "ganymedeStepNumber": 25,
+      "coords": "[39,-40]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "Entrez dans la forge par l'échelle.\n\nParlez à Nasumara.\n\nAllez drop 5 Essence Spirituelle à 100% sur les monstres de la zone Mont des Tombeaux.\n\nVérifiez que vous avez aussi 10 Viande Fraîche.\n\nUne fois les ressources obtenus, retournez en [37,-40].",
+      "checklist": []
+    },
+    {
+      "order": 47,
+      "ganymedeStepNumber": 26,
+      "coords": "[37,-40]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "Parlez à Kamiki.\n\nAllez en [36,-40]\n\n1 map à gauche",
+      "checklist": []
+    },
+    {
+      "order": 48,
+      "ganymedeStepNumber": 27,
+      "coords": "[36,-40]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "Entrez dans la tente.\n\nParlez à Danaba Retzu pour lui Résumer l'histoire contée par Nasumara.\n\nRetournez en [37,-40]\n\nRessortez\n\n1 map à droite",
+      "checklist": []
+    },
+    {
+      "order": 49,
+      "ganymedeStepNumber": 28,
+      "coords": "[37,-40]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "Parlez à Zhou'tan.\n\nAllez en [33,-43]\n\n4 maps à gauche\n\n3 maps en haut",
+      "checklist": []
+    },
+    {
+      "order": 50,
+      "ganymedeStepNumber": 29,
+      "coords": "[33,-43]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "Parlez à Minato Tsuneyoshi pour lancer un combat seul.\n\nAstuce :\n\n- Vous êtes accompagné de Zhou'tan qui ne doit pas mourir.\n\nUne fois le combat remporté, entrez dans le tombeau.\n\nReparlez à Minato Tsuneyoshi.\n\nPuis sortez du tombeau.\n\nParlez à Zhou'tan.\n\nPuis allez en [36,-40]\n\n3 maps en bas\n\n3 maps à droite",
+      "checklist": []
+    },
+    {
+      "order": 51,
+      "ganymedeStepNumber": 30,
+      "coords": "[36,-40]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "Parlez à Zhou'tan.\n\nParlez au Feu de la malédiction pour lancer un combat réalisable en groupe.\n\nUne fois le combat remporté, parlez à Glutu le Mange-tout.\n\nPuis parlez à Zhou'Tan.\n\nPartez en [37,-42]\n\n1 map à droite\n\n2 maps en haut",
+      "checklist": []
+    },
+    {
+      "order": 52,
+      "ganymedeStepNumber": 31,
+      "coords": "[37,-42]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "Entrez dans la maison délabrée.\n\nParlez à Hakamori pour Dire que vous avez rencontré une sorcière dans la forêt de Plantala puis S'avancer avec une certaine appréhension.\n\nDirigez vous ensuite en [36,-43]\n\nRessortez\n\n1 map à gauche\n\n1 map en haut",
+      "checklist": []
+    },
+    {
+      "order": 53,
+      "ganymedeStepNumber": 32,
+      "coords": "[36,-43]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "Entrez dans la Taverne du Cimetière.\n\nParlez à Namabiru.\n\nPuis parlez au Tambouraï bourré.\n\nEnfin parlez à Onabu Affamée.\n\nPuis partez en [39,-44]\n\nZaap du Mont des Tombeaux\n\n1 map à gauche",
+      "checklist": []
+    },
+    {
+      "order": 54,
+      "ganymedeStepNumber": 33,
+      "coords": "[39,-44]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "Parlez à Jibakurei pour Le saluer et demander à voir Koumiho.\n\nUne fois téléporté, parlez à Koumiho pour Parler du Bakénéko qui l'a libérée autrefois.\n\nReparlez lui pour sortir du donjon.\n\nPuis parlez au Kitsou lunaire.\n\nDirigez vous ensuite en [37,-45]\n\n1 map en haut\n\n2 maps à gauche",
+      "checklist": []
+    },
+    {
+      "order": 55,
+      "ganymedeStepNumber": 34,
+      "coords": "[37,-45]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "Cliquez sur le rocher.\n\nParlez à Tsukimao qui vient d'apparaître.\n\nRendez-vous en [36,-45]\n\n1 map à gauche",
+      "checklist": []
+    },
+    {
+      "order": 56,
+      "ganymedeStepNumber": 35,
+      "coords": "[36,-45]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "Cliquez sur les plantes en forme d'éventail.\n\nParlez ensuite au Kaonashi imposant qui vient d'apparaître pour lancer un combat seul.\n\nUne fois le combat remporté, parlez à Kamiki.\n\nDirigez vous en [20,-28]\n\nZaap du Village de Pandala\n\nSortez de la Taverne du Pandazaap\n\n1 map en bas",
+      "checklist": []
+    },
+    {
+      "order": 57,
+      "ganymedeStepNumber": 36,
+      "coords": "[20,-28]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "Parlez à Belzoniwa le Marchand pour Accuser le marchand d'avoir volé le Harusame.\n\nAstuce :\n\n- Il faut avoir au moins 300 de sagesse dans vos caractéristiques pour lui parler.\n\nPartez ensuite en [20,-27]\n\n1 map en bas",
+      "checklist": []
+    },
+    {
+      "order": 58,
+      "ganymedeStepNumber": 37,
+      "coords": "[20,-27]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "Entrez dans la maison à droite.\n\nParlez à Kamiki.\n\nDirigez vous ensuite en [22,-29]\n\n2 maps en haut\n\n2 maps à droite",
+      "checklist": []
+    },
+    {
+      "order": 59,
+      "ganymedeStepNumber": 38,
+      "coords": "[22,-29]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "Entrez dans le Palais de bambou.\n\nParlez à l'un des Samouraï.\n\nParlez à la Daimya Hikomi.\n\nVérifiez que vous avez les ressources suivantes :\n\n30 Huile de Pichon\n\n30 Blague de Soufre (Achat auprés d'Ernest Laye en [-77,-45])\n\n30 Plastron de Tambouraï\n\n30 Fleur d'Onabu-Geisha\n\n30 Croissant de Tsukinochi\n\n30 Os de Jiangshi-Nobi\n\nCommencez par faire 30 Concassé de brume auprès d'un Concasseur d'un Atelier des forgemages. (fusionner des ressources)\n\nPuis fabriquez 30 Savon grobelin avec le métier bricoleur 1.\n\nUne fois les 30 Savon grobelin obtenus, rendez-vous en [34,-40]\n\nZaap du Mont des Tombeaux\n\n1 map à gauche\n\n4 maps en bas\n\n5 maps à gauche",
+      "checklist": []
+    },
+    {
+      "order": 60,
+      "ganymedeStepNumber": 39,
+      "coords": "[34,-40]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "Parlez au Grobelin Jardinier pour lui donner les Savon grobelin et finir la quête Gobstination d'un Grobelin.\n\nRendez-vous en [39,-40]\n\n5 maps à droite",
+      "checklist": []
+    },
+    {
+      "order": 61,
+      "ganymedeStepNumber": 40,
+      "coords": "[39,-40]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "Entrez dans la forge par l'échelle.\n\nParlez à Nasumara pour finir la quête Où est mon samouraï ?.\n\nDirigez vous maintenant en [38,-42]\n\nRessortez\n\n2 maps à gauche\n\n1 map en haut\n\n1 map à droite\n\n1 map en haut",
+      "checklist": []
+    },
+    {
+      "order": 62,
+      "ganymedeStepNumber": 41,
+      "coords": "[38,-42]",
+      "zone": null,
+      "sourceGuideIndex": 1,
+      "text": "Parlez à Kamiki.\n\nS'il y a un groupe de monstre sur la map, lancez le combat pour vider celle-ci.\n\nCliquez sur le gros champignon.\n\nUne fois téléporté, parlez à l'un des Bushitake pour lancer un combat réalisable en groupe.\n\nPuis double cliquez sur le Rayon de lune dans vos objets de quête.\n\nParlez à Sekitan qui vient d'apparaître.\n\nEnsuite parlez au Chaferokuro pour lancer un second combat réalisable en groupe.\n\nUne fois le combat remporté, parlez à Mona.\n\nUne fois téléporté, parlez à Mona.\n\nPuis parlez Sekitan.\n\nEnfin parlez à Mona pour finir la quête Si loin, si proches.\n\nRendez-vous ensuite en [39,-43]\n\n2 maps en bas\n\n3 maps à droite\n\n2 maps en bas",
+      "checklist": []
+    },
+    {
+      "order": 63,
+      "ganymedeStepNumber": 102,
+      "coords": "[19,-21]",
+      "zone": null,
+      "sourceGuideIndex": 2,
+      "text": "[Note RSA : extrait isolé de [GP69] Pandala 3 — seule la quête \"De l'encre spectaculaire\" (prérequis bloquant de [GP70] Après la Pluie) est couverte ici, pas le guide entier (138 étapes). D'après le sommaire du guide lui-même (Etape 60), la quête couvre exactement les étapes 102 à 116 (lancement à finition).]\n\nParlez à Pandawayang pour lancer la quête De l'encre spectaculaire.\n\nEnsuite allez en [15,-31]\n\nZaap du Village de Pandala\n\n1 map en haut\n\n4 maps à gauche\n\n1 map en haut\n\n1 map à gauche",
+      "checklist": []
+    },
+    {
+      "order": 64,
+      "ganymedeStepNumber": 103,
+      "coords": "[15,-31]",
+      "zone": null,
+      "sourceGuideIndex": 2,
+      "text": "Entrez dans la grotte.\n\nAllez 1 map à droite.\n\nEntrez dans le temple.\n\nPrenez le passage en bas à gauche.\n\nEnsuite allez en [-1,-2]\n\n1 map à gauche\n\n4 maps en haut",
+      "checklist": []
+    },
+    {
+      "order": 65,
+      "ganymedeStepNumber": 104,
+      "coords": "[-1,-2]",
+      "zone": null,
+      "sourceGuideIndex": 2,
+      "text": "Parlez à Kugutsu et suivez les lignes de dialogues suivantes :\n\nDemander comment obtenir une silhouette de sage.\n\nDemander des informations à propos d'une autre silhouette.\n\nDemander comment obtenir une silhouette de cygrue.\n\nDemander comment obtenir une silhouette de sousouris.\n\nDemander comment obtenir une silhouette de chacha.\n\nDemander comment obtenir une silhouette de chtigre.\n\nReparlez lui pour Dire que vous êtes prêt à manger du chtigre.\n\nEnsuite allez en [-1,-4]\n\n2 maps en haut",
+      "checklist": []
+    },
+    {
+      "order": 66,
+      "ganymedeStepNumber": 105,
+      "coords": "[-1,-4]",
+      "zone": null,
+      "sourceGuideIndex": 2,
+      "text": "Cliquez sur le bloc noir ci-dessous :\n\nEnsuite allez en [-2,2]\n\n6 maps en bas\n\n1 map à gauche",
+      "checklist": []
+    },
+    {
+      "order": 67,
+      "ganymedeStepNumber": 106,
+      "coords": "[-2,2]",
+      "zone": null,
+      "sourceGuideIndex": 2,
+      "text": "Cliquez sur le bloc de papier en bas pour lancer un combat seul.\n\nAstuces :\n\n- Vous êtes accompagné de Kugutsu.\n\n- Vous affrontez un Yokianzhi d'un chtigre qui a 80% de résistances.\n\nUne fois fini, allez drop 3 Goutte d'encre indélébile à 12% sur les monstres de la zone Royaume de Papier.\n\nAstuces :\n\n- Si vous voulez optimiser le drop : [Note RSA : la suite de cette astuce renvoie vers les étapes 117 à 127 de [GP69], qui concernent d'autres quêtes (\"L'effet dragon\", \"Tant de mots et si peu de temps\") hors scope ici — non extraites, ce n'est qu'un détour de farm optionnel.]\n\n- Allez directement à l'Etape 117 pour lancer la quête L'effet dragon.\n\n- Puis allez à l'Etape 120, pour lancer la quête Tant de mots et si peu de temps.\n\n- Allez à l'Etape 118, suivez la liste pour drop et combattre les monstres aux bon endroits.\n\n- Allez à l'Etape 126 ou Etape 127, profitez du temps de farm pour faire l'offrande 1 fois par heure.\n\n- Une fois fini, revenez à cette étape pour continuer normalement.\n\nUne fois drop, allez en [-3,-1]",
+      "checklist": []
+    },
+    {
+      "order": 68,
+      "ganymedeStepNumber": 107,
+      "coords": "[-3,-1]",
+      "zone": null,
+      "sourceGuideIndex": 2,
+      "text": "Parler à la Cygrue théâtrale.\n\nEnsuite allez en [-2,-2]\n\n1 map à droite\n\n1 map en haut",
+      "checklist": []
+    },
+    {
+      "order": 69,
+      "ganymedeStepNumber": 108,
+      "coords": "[-2,-2]",
+      "zone": null,
+      "sourceGuideIndex": 2,
+      "text": "Cliquez sur la pierre ci-dessous :\n\nEnsuite allez en [-1,-3]\n\n1 map à droite\n\n1 map en haut",
+      "checklist": []
+    },
+    {
+      "order": 70,
+      "ganymedeStepNumber": 109,
+      "coords": "[-1,-3]",
+      "zone": null,
+      "sourceGuideIndex": 2,
+      "text": "Cliquez sur l'arbre en papier ci-dessous :\n\nEnsuite passez à l'étape suivante.",
+      "checklist": []
+    },
+    {
+      "order": 71,
+      "ganymedeStepNumber": 110,
+      "coords": "[-1,-3]",
+      "zone": null,
+      "sourceGuideIndex": 2,
+      "text": "Entrez dans le temple.\n\nParlez à Daoh pour Dire que vous souhaitez retourner sur Pandala.\n\nPrenez le passage en bas à gauche.\n\nCliquez sur le bambou coupé ci-dessous :\n\nParlez à la Silhouette de cygrue.\n\nParlez au Kwak des sommets.\n\nVérifiez que vous avez 10 Pichon d'encre.\n\nEnsuite allez en [23,-32]\n\n1 map à droite\n\nZaap du Village de Pandala\n\nSortez\n\n1 map en haut\n\n1 map à droite\n\nPorte\n\nMontez 2 fois les escaliers",
+      "checklist": []
+    },
+    {
+      "order": 72,
+      "ganymedeStepNumber": 111,
+      "coords": "[23,-32]",
+      "zone": null,
+      "sourceGuideIndex": 2,
+      "text": "Entrez dans la Taverne Interdite.\n\nTraversez la première pièce.\n\nPrenez le passage à gauche.\n\nParlez à la Chachatte comédienne.\n\nReparlez lui pour lui donner les 10 Pichon d'encre.\n\nVous obtenez la Chachatte comédienne en personnage suiveur.\n\nFabriquez vous même un Piège à sousouris avec le métier bricoleur 30.\n\nRecette du Piège à sousouris :\n\n12 Fer\n\n5 Étain\n\n2 Planche de Toilette\n\nEnsuite allez en [22,-27]\n\nZaap du Village de Pandala\n\nSortez\n\n2 maps en bas\n\n2 maps à droite",
+      "checklist": []
+    },
+    {
+      "order": 73,
+      "ganymedeStepNumber": 112,
+      "coords": "[22,-27]",
+      "zone": null,
+      "sourceGuideIndex": 2,
+      "text": "Entrez dans la Taverne du Fermenthé.\n\nMontez les escaliers.\n\nCliquez sur le pot sur l'étagère en haut à gauche.\n\nAttendez 2-3 minutes.\n\nRecliquez sur le pot sur l'étagère.\n\nAstuce :\n\n- Pour pouvoir recliquer, il est possible que vous deviez sortir et revenir dans la pièce.\n\nEnsuite allez en [15,-31]\n\nZaap du Village de Pandala\n\n1 map en haut\n\n4 maps à gauche\n\n1 map en haut\n\n1 map à gauche",
+      "checklist": []
+    },
+    {
+      "order": 74,
+      "ganymedeStepNumber": 113,
+      "coords": "[15,-31]",
+      "zone": null,
+      "sourceGuideIndex": 2,
+      "text": "Entrez dans la grotte.\n\nAllez 1 map à droite.\n\nEntrez dans le temple.\n\nPrenez le passage en bas à gauche.\n\nEnsuite allez en [-1,-2]\n\n1 map à gauche\n\n4 maps en haut",
+      "checklist": []
+    },
+    {
+      "order": 75,
+      "ganymedeStepNumber": 114,
+      "coords": "[-1,-2]",
+      "zone": null,
+      "sourceGuideIndex": 2,
+      "text": "Parlez à Kugutsu pour Donner le caractère du « sage »...\n\nReparlez lui pour Lui présenter la chachatte comédienne.\n\nReparlez lui pour Lui donner la sousouris.\n\nEnsuite allez en [-1,-3]\n\n1 map en haut",
+      "checklist": []
+    },
+    {
+      "order": 76,
+      "ganymedeStepNumber": 115,
+      "coords": "[-1,-3]",
+      "zone": null,
+      "sourceGuideIndex": 2,
+      "text": "Entrez dans le temple.\n\nParlez à Daoh pour Dire que vous souhaitez retourner sur Pandala.\n\nPrenez le passage en bas à gauche.\n\nParlez au Kwak des sommets.\n\nEnsuite allez en [19,-21]\n\nZaap du Village de Pandala\n\nSortez\n\n2 maps en bas\n\n1 map à gauche\n\nBarque vers Akwadala\n\n2 maps en hauts\n\n2 maps à gauche",
+      "checklist": []
+    },
+    {
+      "order": 77,
+      "ganymedeStepNumber": 116,
+      "coords": "[19,-21]",
+      "zone": null,
+      "sourceGuideIndex": 2,
+      "text": "Parlez à Pandawayang pour finir la quête De l'encre spectaculaire.\n\nVous pouvez revenir au sommaire à l'Etape 60 ou continuez si vous suivez l'ordre.\n\nEnsuite allez en [15,-31]\n\nZaap du Village de Pandala\n\n1 map en haut\n\n4 maps à gauche\n\n1 map en haut\n\n1 map à gauche",
+      "checklist": []
+    },
+    {
+      "order": 78,
+      "ganymedeStepNumber": 1,
+      "coords": null,
+      "zone": null,
+      "sourceGuideIndex": 3,
+      "text": "[Note RSA : [GP70] Après la Pluie couvre l'achievement \"Une bien étrange prophétie\" (sous-titre du guide), mentionné comme prérequis de [GP84] Le Secret des Dofus: Prologue (déjà fait, voir six-sur-six-step55.json) et comme prérequis partiel de silvosse-step9.json (partie niveau 180). Des 5 quêtes listées ci-dessous comme prérequis bloquants, 3 étaient déjà faites : \"L'art de la langue de bois\" (silvosse-step11.json), \"Infâme pourriture\" et \"Le saule du promeneur\" (domakuro-step13.json) — seules \"Si loin, si proches\" (GP42, juste au-dessus dans ce fichier) et \"De l'encre spectaculaire\" (GP69, juste au-dessus) manquaient réellement et ont été ajoutées dans cette même session.]\n\nCe guide couvre l'obtention du succès : Après la pluie.\n\nIl faut avoir fait les guides suivants :\n\n[GP68] DOFUS TACHETE\n\n[GP66] Eliocalypse Résonance\n\nIl faut avoir fait les quêtes suivantes :\n\nSi loin, si proches dans le guide [GP42] Pandala 2 : Grobe + 100%.\n\nDe l'encre spectaculaire dans le guide [GP69] PANDALA 3.\n\nL'art de la langue de bois dans le guide [GP86] L'ARBRE QUI CACHE LA FORÊT.\n\nInfâme pourriture dans le guide [GP35] Pandala 1 : Villages + 100%.\n\nLe saule du promeneur dans le guide [GP35] Pandala 1 : Villages + 100%.",
+      "checklist": []
+    },
+    {
+      "order": 79,
+      "ganymedeStepNumber": 2,
+      "coords": null,
+      "zone": null,
+      "sourceGuideIndex": 3,
+      "text": "Prévoyez les ressources suivantes :\n\nPar ce serment s'écrit le monde :\n\n200 Pépite\n\n40 Bois de Bambou Sacré\n\n20 Dolomite\n\n10 Bois de Bambou ou 10 Bois de Bambou Sombre\n\n5 Pétale d'encre\n\n5 Pétale de Papier\n\n5 Yokayu\n\n1 Diacritique de la Reine Amirukam\n\n1 Diacritique du Roi Imagami\n\n1 Cristal pliable\n\n1 Cristal liquide\n\nUne bien étrange prophétie :\n\n50 Riz\n\n5 Nectar de l'Orient\n\n1 Dofus Tacheté\n\nEnsuite allez en [21,-33]\n\nZaap du Village de Pandala\n\nSortez\n\n4 maps en haut\n\n1 map à droite",
+      "checklist": []
+    },
+    {
+      "order": 80,
+      "ganymedeStepNumber": 3,
+      "coords": "[21,-33]",
+      "zone": null,
+      "sourceGuideIndex": 3,
+      "text": "Entrez dans la cascade.\n\nMontez les escaliers.\n\nParlez à Draconiros et Dire que vous n'attendez que cela pour lancer la quête Quand l'éveil n'est qu'un songe.\n\nEnsuite allez en [20,-27]\n\nRessortez\n\nZaap du Village de Pandala\n\nSortez\n\n2 maps en bas",
+      "checklist": []
+    },
+    {
+      "order": 81,
+      "ganymedeStepNumber": 4,
+      "coords": "[20,-27]",
+      "zone": null,
+      "sourceGuideIndex": 3,
+      "text": "Entrez dans la maison à droite.\n\nParlez à Surivitna et Dire que le maître des rêves... pour lancer la quête Une bien étrange prophétie.\n\nEnsuite allez en [22,-29]\n\nRessortez\n\n2 maps à droite\n\n2 maps en haut",
+      "checklist": []
+    },
+    {
+      "order": 82,
+      "ganymedeStepNumber": 5,
+      "coords": "[22,-29]",
+      "zone": null,
+      "sourceGuideIndex": 3,
+      "text": "Entrez dans le Palais de bambou.\n\nParlez au Samouraï Holi.\n\nUne fois téléporté, parlez à Wulan pour lancer la quête le Le dernier rempart.\n\nEnsuite allez en [23,-32]\n\nRessortez\n\n1 map à gauche\n\n1 map en haut\n\nPorte\n\nMontez 2 fois les escaliers",
+      "checklist": []
+    },
+    {
+      "order": 83,
+      "ganymedeStepNumber": 6,
+      "coords": "[23,-32]",
+      "zone": null,
+      "sourceGuideIndex": 3,
+      "text": "Entrez dans la Taverne interdite.\n\nPrenez le passage ci-dessous :\n\nParlez à Shodowa pour lancer la quête Par ce serment s'écrit le monde.\n\nCliquez sur les rouleaux dans l'étagère à gauche.\n\nReparlez lui.\n\nVérifiez que vous avez un Dofus Tacheté.\n\nEnsuite allez en [20,-23]\n\nRessortez\n\nDescendez 2 fois les escaliers\n\nPorte\n\n7 maps en bas\n\n1 map à gauche",
+      "checklist": []
+    },
+    {
+      "order": 84,
+      "ganymedeStepNumber": 7,
+      "coords": "[20,-23]",
+      "zone": null,
+      "sourceGuideIndex": 3,
+      "text": "Parlez à Kwamabie pour dire Plic.\n\nEnsuite allez en [26,-30]\n\nZaap du Village de Pandala\n\nSortez\n\n6 maps à droite\n\n1 map en haut",
+      "checklist": []
+    },
+    {
+      "order": 85,
+      "ganymedeStepNumber": 8,
+      "coords": "[26,-30]",
+      "zone": null,
+      "sourceGuideIndex": 3,
+      "text": "Parlez à Vusi pour Dire que vous êtes à la recherche d'une certaine Supahi.\n\nEnsuite allez en [27,-29]\n\n1 map en bas\n\n1 map à droite",
+      "checklist": []
+    },
+    {
+      "order": 86,
+      "ganymedeStepNumber": 9,
+      "coords": "[27,-29]",
+      "zone": null,
+      "sourceGuideIndex": 3,
+      "text": "Cliquez sur la touffe d'herbe ci-dessous :\n\nEnsuite allez en [27,-27]\n\n2 maps en bas",
+      "checklist": []
+    },
+    {
+      "order": 87,
+      "ganymedeStepNumber": 10,
+      "coords": "[27,-27]",
+      "zone": null,
+      "sourceGuideIndex": 3,
+      "text": "Parlez au Général Kozaru et Mettre votre menace à exécution pour lancer un combat faisable à plusieurs.\n\nAstuces :\n\n- Tapez en mêlée le Général Kozaru pour lui retirer son shield.\n\n- Le Soldat Lichangoro se téléporte, tape au CAC et rend un allié invulnérable à distance.\n\n- Le Soldat Kurookin shield ses alliés et devient invisible.\n\nUne fois fini, reparlez lui.\n\nEnsuite allez en [36,-43]\n\nBateau vers l'Ile de Grobe\n\n3 maps en haut\n\n2 maps à droite",
+      "checklist": []
+    },
+    {
+      "order": 88,
+      "ganymedeStepNumber": 11,
+      "coords": "[36,-43]",
+      "zone": null,
+      "sourceGuideIndex": 3,
+      "text": "Entrez dans la Taverne du Cimetière.\n\nAchetez à Namabiru une Gnôle de Grobe.\n\nEnsuite allez en [38,-47]\n\nRessortez\n\n1 map à droite\n\n1 map en haut\n\nEscaliers\n\n1 map à droite\n\n2 maps en haut",
+      "checklist": []
+    },
+    {
+      "order": 89,
+      "ganymedeStepNumber": 12,
+      "coords": "[38,-47]",
+      "zone": null,
+      "sourceGuideIndex": 3,
+      "text": "Parlez à Supahi pour lancer un combat seul.\n\nAstuces :\n\n- Vous êtes accompagné de Supahi.\n\n- Les Kaonashi invisible sont invisibles.\n\n- Inutile d'utiliser la Lanterne des Spiritueurs pour les trouver.\n\n- Tuez un Kaokurimono vous soigne, shield et boost Puissance.\n\n- S'ils sont bas en HP, ils ont une IA fuyarde.\n\nUne fois fini, reparlez lui pour obtenir Supahi en personnage suiveur.\n\nEnsuite allez en [20,-27]\n\nRessortez\n\nZaap du Village de Pandala\n\nSortez\n\n2 maps en bas",
+      "checklist": []
+    },
+    {
+      "order": 90,
+      "ganymedeStepNumber": 13,
+      "coords": "[20,-27]",
+      "zone": null,
+      "sourceGuideIndex": 3,
+      "text": "Entrez dans la maison à droite.\n\nParlez à Surivitna pour Rapporter à Surivitna l'échange avec la Kwamabie.\n\nEnsuite allez en [22,-29]\n\nRessortez\n\n2 maps à droite\n\n2 maps en haut",
+      "checklist": []
+    },
+    {
+      "order": 91,
+      "ganymedeStepNumber": 14,
+      "coords": "[22,-29]",
+      "zone": null,
+      "sourceGuideIndex": 3,
+      "text": "Entrez dans le Palais de bambou.\n\nParlez au Samouraï Holi.\n\nUne fois téléporté, équipez votre Pandaclier.\n\nPrenez le passage à gauche.\n\nParlez au PNJ suivant dans l'ordre :\n\nWulan\n\nMigi Ude\n\nMaître du Pandawushu\n\nPandarin Sudopong\n\nWulan\n\nEnsuite allez en [23,-32]\n\nRessortez\n\n1 map à gauche\n\n1 map en haut\n\nPorte\n\nMontez 2 fois les escaliers",
+      "checklist": []
+    },
+    {
+      "order": 92,
+      "ganymedeStepNumber": 15,
+      "coords": "[23,-32]",
+      "zone": null,
+      "sourceGuideIndex": 3,
+      "text": "Entrez dans la Taverne interdite.\n\nTraversez la première pièce.\n\nAchetez à Urakoru 6 Bière forte légère et une Pizwa.\n\nVérifiez que vous avez les ressources suivantes :\n\n1 Gnôle de Grobe\n\n5 Pétale d'encre\n\n5 Pétale de Papier\n\nEnsuite allez en [15,-31]\n\nRessortez\n\nDescendez 2 fois les escaliers\n\n5 maps à gauche\n\n1 map en haut\n\n1 map à gauche",
+      "checklist": []
+    },
+    {
+      "order": 93,
+      "ganymedeStepNumber": 16,
+      "coords": "[15,-31]",
+      "zone": null,
+      "sourceGuideIndex": 3,
+      "text": "Entrez dans la grotte.\n\nAllez 1 map à droite.\n\nEntrez dans le temple.\n\n\nPrenez le passage en bas à gauche.\n\nEnsuite allez en [0,0]\n\n1 map à droite\n\n2 maps en haut\n\n1 map à gauche",
+      "checklist": []
+    },
+    {
+      "order": 94,
+      "ganymedeStepNumber": 17,
+      "coords": "[0,0]",
+      "zone": null,
+      "sourceGuideIndex": 3,
+      "text": "Montez les escaliers.\n\nParlez à Urazaki pour Tracer les caractères des mots \" Yokai, Danse, Protéger, Mort \" sur le papier devant l'esprit.\n\nAstuce :\n\n- Il faut avoir une Bière forte légère de l'Etape 15 sur soi.\n\nParlez maintenant à Urazawi pour Dire que vous cherchez à... puis Lui donner une chope de Gnôle de Grobe...\n\nUne fois téléporté, passez à l'étape suivante.",
+      "checklist": []
+    },
+    {
+      "order": 95,
+      "ganymedeStepNumber": 18,
+      "coords": null,
+      "zone": null,
+      "sourceGuideIndex": 3,
+      "text": "Parlez à la Théière céleste pour S'incliner devant la théière et Prononcer le nom \" Tanukang Jei \".\n\nReparlez lui pour Saluer humblement le Tanuki en forme de théière.\n\nParlez au Yokianzhi d'encre ci-dessous pour Désigner l'esprit comme étant celui du mot \"Wukin\" :\n\nParlez au Yokianzhi de papier ci-dessous pour Désigner l'esprit comme étant celui du mot \"Danse\" :\n\nParlez au Yokianzhi de papier pour Dire à Tanukang que le Yokianzhi signifie \"Wukang\".\n\nParlez à Tanukang Jei pour Évoquer à nouveau la bénédiction des cinq trésors du lettré.\n\nReparlez lui pour Se pincer pour quitter le rêve étoilé.\n\nUne fois téléporté, passez à l'étape suivante.",
+      "checklist": []
+    },
+    {
+      "order": 96,
+      "ganymedeStepNumber": 19,
+      "coords": null,
+      "zone": null,
+      "sourceGuideIndex": 3,
+      "text": "Parlez à Urazaki pour Annoncer à Urazaki que vous êtes prêt à plonger dans son rêve.\n\nParlez à Keiko.\n\nParlez au Moine de l'Ordre du Silence entouré en bleu ci-dessous :\n\nParlez au Moine de l'Ordre du Silence entouré en rouge ci-dessus.\n\nParlez au Moine de l'Ordre du Silence entouré en noir ci-dessus.\n\nParlez à Urazaki pour S'incliner pour témoigner de votre respect au Kozaru.\n\nUne fois les Yokomainu apparus, passez à l'étape suivante.",
+      "checklist": []
+    },
+    {
+      "order": 97,
+      "ganymedeStepNumber": 20,
+      "coords": null,
+      "zone": null,
+      "sourceGuideIndex": 3,
+      "text": "Parlez au Yokomainu et S'interposer entre les Yokai et le sage sans défense pour lancer un combat seul.\n\nAstuces :\n\n- Vous êtes accompagné d'Urazaki qui ne fait rien du combat et ne doit pas mourir.\n\n- Les Yokomainu partagent les dégâts subis entre eux.\n\n- Ils retirent des PA, mettent 10% d'érosion et vous débuff 2 tours.\n\n- L'un d'eux met l'état A-Gyō de 4 à 6 PO.\n\n- L'autre met l'état Un-Gyō au CAC.\n\n- Si vous avez les 2 états alors vous prendrez d'énorme dégâts.\n\n- Soit vous jouez à distance en les repoussant.\n\n- Soit vous jouez en mêlée tout en les taclant.\n\nUne fois fini, parlez à Urazaki pour Guetter le moindre changement chez le Kozaru.\n\nReparlez à Urazki en haut pour Désigner l'endroit où sont apparus les Yokai...\n\nParlez à Keiko.\n\nEnsuite allez en [1,-2]\n\n1 map en bas\n\n1 map à droite\n\n2 maps en haut",
+      "checklist": []
+    },
+    {
+      "order": 98,
+      "ganymedeStepNumber": 21,
+      "coords": "[1,-2]",
+      "zone": null,
+      "sourceGuideIndex": 3,
+      "text": "Parlez à Kenshi Ka pour lancer un combat tactique seul.\n\nPrincipes du combat :\n\n- Vous avez 10 HP.\n\n- Vous avez 2 sorts, le premier vous permet de poser une pierre blanche et le second d'abandonner.\n\n- Vous avez 2 façon de faire perdre 1 HP à l'adversaire.\n\n- 1ere façon : entouré une pierre noire de 4 pierres blanches à son CAC.\n\n- 2ème façon : entouré une pierre blanche de 4 pierres blanches à son CAC.\n\nAstuces :\n\n- Faites clique droit > options de combat > désactivez : afficher les états principaux au-dessus des combattants.\n\n- Protégez vos pierres blanches tout en entourant les pierres noires.\n\n- Faites un damier et il placera lui même des pierres noires entre 3 blanches.\n\nUne fois fini, reparlez lui pour Exiger d'avoir le plan de la muraille...\n\nAstuce :\n\n- Vous pouvez maintenant refaire ce combat quand vous le voulez.\n\nEnsuite allez en [-2,2]\n\n3 maps à gauche\n\n4 maps en bas",
+      "checklist": []
+    },
+    {
+      "order": 99,
+      "ganymedeStepNumber": 22,
+      "coords": "[-2,2]",
+      "zone": null,
+      "sourceGuideIndex": 3,
+      "text": "Double cliquez sur le Plan de la muraille.\n\nVous obtenez un Plan de la muraille corrigé.\n\nEnsuite allez en [0,2]\n\n2 maps à droite",
+      "checklist": []
+    },
+    {
+      "order": 100,
+      "ganymedeStepNumber": 23,
+      "coords": "[0,2]",
+      "zone": null,
+      "sourceGuideIndex": 3,
+      "text": "Entrez dans le temple.\n\nEchangez à Daoh 5 Pétale de Papier et 5 Pétale d'encre contre une Crinière de Qilin.\n\nVérifiez que vous avez les ressources suivantes :\n\n200 Pépite\n\n40 Bois de Bambou Sacré\n\n20 Dolomite\n\n5 Yokayu\n\n1 Diacritique de la Reine Amirukam\n\n1 Diacritique du Roi Imagami\n\n5 Bière forte légère (Achetées à l'Etape 15)\n\nFabriquez un Pinceau de calligraphie avec le métier sculpteur 180.\n\nAstuces :\n\n- Le sculpteur doit avoir fait un certain prérequis pour pouvoir le fabriquer (prérequis inconnu).\n\n- On sait à 100% que s'il est au même stade ou a fini la quête Par ce serment s'écrit le monde alors tout est bon.\n\nEnsuite allez en [20,-27]\n\nZaap du Village de Pandala\n\nSortez\n\n2 maps en bas",
+      "checklist": []
+    },
+    {
+      "order": 101,
+      "ganymedeStepNumber": 24,
+      "coords": "[20,-27]",
+      "zone": null,
+      "sourceGuideIndex": 3,
+      "text": "Entrez dans la maison à droite.\n\nParlez à Surivitna pour Annoncer que vous avez de quoi résister à l'influence des Yokai.\n\nVous obtenez le Duo d'artistes en personnages suiveurs.\n\nEnsuite allez en [38,-45]\n\nZaap du Mont des Tombeaux\n\n1 map en haut\n\n2 maps à gauche",
+      "checklist": []
+    },
+    {
+      "order": 102,
+      "ganymedeStepNumber": 25,
+      "coords": "[38,-45]",
+      "zone": null,
+      "sourceGuideIndex": 3,
+      "text": "Parler à Obareppon.\n\nParlez à Maba Kadabra.\n\nEnsuite allez en [22,-29]\n\nZaap du Village de Pandala\n\nSortez\n\n2 maps à droite",
+      "checklist": []
+    },
+    {
+      "order": 103,
+      "ganymedeStepNumber": 26,
+      "coords": "[22,-29]",
+      "zone": null,
+      "sourceGuideIndex": 3,
+      "text": "Entrez dans le Palais de bambou.\n\nParlez au Samouraï Holi.\n\nUne fois téléporté, équipez votre Pandaclier.\n\nPrenez le passage à gauche.\n\nParlez à Wulan.\n\nEnsuite allez en [23,-27]\n\nRessortez\n\n2 maps en bas\n\n1 map à droite",
+      "checklist": []
+    },
+    {
+      "order": 104,
+      "ganymedeStepNumber": 27,
+      "coords": "[23,-27]",
+      "zone": null,
+      "sourceGuideIndex": 3,
+      "text": "Entrez chez le chocolatier.\n\nAchetez à Stayfun Bonnawa un Carré de Chocolat au Lait.\n\nEnsuite allez en [21,-27]\n\nRessortez\n\n2 maps à gauche",
+      "checklist": []
+    },
+    {
+      "order": 105,
+      "ganymedeStepNumber": 28,
+      "coords": "[21,-27]",
+      "zone": null,
+      "sourceGuideIndex": 3,
+      "text": "Entrez dans la Bibliothèque.\n\nMontez 2 fois les escaliers.\n\nAstuces :\n\n- Il faut avancer la quête Si loin, si proches jusqu'au moment où vous découvrez le second étage pour monter.\n\n- Vous trouverez la quête dans le guide [GP42] Pandala 2 : Grobe + 100% : Etape 1.\n\nCliquez sur la carte à gauche.\n\nEnsuite allez en [20,-20]\n\nRessortez\n\n2 maps à gauche\n\nBarque vers Akwadala\n\n1 map en haut\n\n1 map à gauche",
+      "checklist": []
+    },
+    {
+      "order": 106,
+      "ganymedeStepNumber": 29,
+      "coords": "[20,-20]",
+      "zone": null,
+      "sourceGuideIndex": 3,
+      "text": "Entrez dans la Taverne d'Osakwa.\n\nAchetez à Sakwaba un Sirop de Yuzuzu.\n\nVérifiez que vous avez 50 Riz.\n\nEnsuite allez en [21,-26]\n\nZaap du Village de Pandala\n\nSortez\n\n3 maps en bas\n\n1 map à droite",
+      "checklist": []
+    },
+    {
+      "order": 107,
+      "ganymedeStepNumber": 30,
+      "coords": "[21,-26]",
+      "zone": null,
+      "sourceGuideIndex": 3,
+      "text": "Parlez à Shakeoza pour obtenir une Fiole de shaké millénaire contre 50 Riz.\n\nEnsuite allez en [15,-31]\n\n4 maps en haut\n\n5 maps à gauche\n\n1 map en haut\n\n1 map à gauche",
+      "checklist": []
+    },
+    {
+      "order": 108,
+      "ganymedeStepNumber": 31,
+      "coords": "[15,-31]",
+      "zone": null,
+      "sourceGuideIndex": 3,
+      "text": "Entrez dans la grotte.\n\nAllez 1 map à droite.\n\nEntrez dans le temple.\n\n\nPrenez le passage en bas à gauche.\n\nEnsuite allez en [0,0]\n\n1 map à droite\n\n2 maps en haut\n\n1 map à gauche",
+      "checklist": []
+    },
+    {
+      "order": 109,
+      "ganymedeStepNumber": 32,
+      "coords": "[0,0]",
+      "zone": null,
+      "sourceGuideIndex": 3,
+      "text": "Montez les escaliers.\n\nParlez à Urazawi pour Suivre le chemin des étoiles pour revoir le premier calligraphe.\n\nUne fois téléporté, parlez à Tanukang Jei pour Montrer le pinceau de calligraphie.\n\nEnsuite allez drop 1 Deuxième morceau de parchemin oublié à 12% sur les monstres de la zone Royaume de papier.\n\nEnfin allez drop 1 Troisième morceau de parchemin oublié à 12% sur les monstres de la zone Royaume d'encre.\n\nEnsuite allez en [23,-32] dans le Monde des Douze.\n\nZaap du Village de Pandala\n\nSortez\n\n1 map en haut\n\n1 map à droite\n\nPorte\n\nMontez 2 fois les escaliers",
+      "checklist": []
+    },
+    {
+      "order": 110,
+      "ganymedeStepNumber": 33,
+      "coords": "[23,-32]",
+      "zone": null,
+      "sourceGuideIndex": 3,
+      "text": "Entrez dans la Taverne interdite.\n\nPrenez le passage comme à l'Etape 6.\n\nParlez à Shufamukin.\n\nEnsuite allez en [22,-29]\n\nRessortez\n\nDescendez 2 fois les escaliers\n\nPorte\n\n1 map en bas\n\n1 map à droite",
+      "checklist": []
+    },
+    {
+      "order": 111,
+      "ganymedeStepNumber": 34,
+      "coords": "[22,-29]",
+      "zone": null,
+      "sourceGuideIndex": 3,
+      "text": "Entrez dans le Palais de bambou.\n\nParlez au Samouraï Holi.\n\nUne fois téléporté, équipez votre Pandaclier.\n\nPrenez le passage à gauche.\n\nParlez à Wulan.\n\nEnsuite allez en [22,-27]\n\nRessortez\n\n2 maps en bas",
+      "checklist": []
+    },
+    {
+      "order": 112,
+      "ganymedeStepNumber": 35,
+      "coords": "[22,-27]",
+      "zone": null,
+      "sourceGuideIndex": 3,
+      "text": "Entrez dans la Taverne du Fermenthé.\n\nAchetez à Chonayu un Umeshushu.\n\nVérifiez que vous avez les ressources suivantes :\n\n1 Carré de Chocolat au Lait (Achetée à l'Etape 27)\n\n1 Sirop de Yuzuzu (Acheté à l'Etape 29)\n\n1 Pizwa (Achetée à l'Etape 15)\n\n5 Nectar de l'Orient\n\n1 Fiole de shaké millénaire\n\nEnsuite allez en [38,-45]\n\nZaap du Mont des Tombeaux\n\n1 map en haut\n\n2 maps à gauche",
+      "checklist": []
+    },
+    {
+      "order": 113,
+      "ganymedeStepNumber": 36,
+      "coords": "[38,-45]",
+      "zone": null,
+      "sourceGuideIndex": 3,
+      "text": "Parlez à Maba Kadabra.\n\nVous obtenez le Duo d'artistes en personnages suiveurs.\n\nEnsuite allez en [15,-31]\n\nZaap du Village de Pandala\n\nSortez\n\n1 map en haut\n\n4 maps à gauche\n\n1 map en haut\n\n1 map à gauche",
+      "checklist": []
+    },
+    {
+      "order": 114,
+      "ganymedeStepNumber": 37,
+      "coords": "[15,-31]",
+      "zone": null,
+      "sourceGuideIndex": 3,
+      "text": "Entrez dans la grotte.\n\nAllez 1 map à droite.\n\nEntrez dans le temple.\n\n\nPrenez le passage en bas à gauche.\n\nEnsuite allez en [0,0]\n\n1 map à droite\n\n2 maps en haut\n\n1 map à gauche",
+      "checklist": []
+    },
+    {
+      "order": 115,
+      "ganymedeStepNumber": 38,
+      "coords": "[0,0]",
+      "zone": null,
+      "sourceGuideIndex": 3,
+      "text": "Montez les escaliers.\n\nParlez à Urazim pour Dire que vous lui avez apporté une bouteille d'umeshushu.\n\nAstuce :\n\n- Il faut d'avoir l'Umeshushu de l'Etape 35 sur soi.\n\nParlez à Wulan.\n\nUne fois téléporté, reparlez lui et suivez les dialogues suivants :\n\nSupposer qu'il s'agissait du bras d'une femme.\n\n Lui demander ce qui l'angoisse.\n\nEnsuite allez en [-1,2]\n\n1 map en bas",
+      "checklist": []
+    },
+    {
+      "order": 116,
+      "ganymedeStepNumber": 39,
+      "coords": "[-1,2]",
+      "zone": null,
+      "sourceGuideIndex": 3,
+      "text": "Parlez à Wulan.\n\nEnsuite allez en [0,1]\n\n1 map à droite\n\n1 map en haut",
+      "checklist": []
+    },
+    {
+      "order": 117,
+      "ganymedeStepNumber": 40,
+      "coords": "[0,1]",
+      "zone": null,
+      "sourceGuideIndex": 3,
+      "text": "Parlez à Wulan.\n\nEnsuite allez en [20,-32] dans le Monde des Douze.\n\nZaap du Village de Pandala\n\nSortez\n\n3 maps en haut",
+      "checklist": []
+    },
+    {
+      "order": 118,
+      "ganymedeStepNumber": 41,
+      "coords": "[20,-32]",
+      "zone": null,
+      "sourceGuideIndex": 3,
+      "text": "Parlez à Migi Ude pour lancer un combat seul.\n\nAstuces :\n\n- Migi Ude invoque des Kaonashi invisible.\n\n- Il peut donner du shield et des PA à ses alliés.\n\n- Il tape à 5 PO maximum.\n\nUne fois fini, allez en [22,-29]\n\n3 maps en bas\n\n2 map à droite",
+      "checklist": []
+    },
+    {
+      "order": 119,
+      "ganymedeStepNumber": 42,
+      "coords": "[22,-29]",
+      "zone": null,
+      "sourceGuideIndex": 3,
+      "text": "Entrez dans le Palais de bambou.\n\nParlez au Samouraï Holi.\n\nUne fois téléporté, équipez votre Pandaclier.\n\nPrenez le passage à gauche.\n\nParlez aux PNJ suivant dans l'ordre :\n\nWulan\n\nPrêtre de Pandawa\n\nMaître du Pandawushu\n\nDanaba Retzu\n\nDaimya Hikomi\n\nAstuce :\n\n- Si vous avez perdu le Duo d'artistes, reprenez les en [38,-45].\n\nEnsuite allez en [19,-21]\n\nRessortez\n\n1 map à gauche\n\n7 maps en bas\n\n2 maps à gauche\n\n2 maps en bas",
+      "checklist": []
+    },
+    {
+      "order": 120,
+      "ganymedeStepNumber": 43,
+      "coords": "[19,-21]",
+      "zone": null,
+      "sourceGuideIndex": 3,
+      "text": "Entrez dans la cale du bateau à gauche.\n\nParlez à Pandawayang.\n\nAstuces :\n\n- Il faut avoir fini la quête De l'encre spectaculaire pour lui parler.\n\n- Vous la trouverez dans le guide [GP69] PANDALA 3.\n\nParlez à Maba Kadabra.\n\nVous obtenez le Duo d'artistes en personnages suiveurs.\n\nEnsuite allez en [19,-24]\n\nRessortez\n\n2 maps en bas\n\n3 maps à gauche\n\nBarque vers Akwadala\n\n2 maps en haut\n\n2 maps à gauche",
+      "checklist": []
+    },
+    {
+      "order": 121,
+      "ganymedeStepNumber": 44,
+      "coords": "[19,-24]",
+      "zone": null,
+      "sourceGuideIndex": 3,
+      "text": "Parlez à l'Inspiration du calligraphe et Combattre les vagues de Kwapa pour lancer un combat de 3 vagues faisable à plusieurs.\n\nAstuces :\n\n- Vous affrontez une version améliorée des monstres du donjon Vallée de la Dame des eaux.\n\n- Il y a 4 monstres par vague.\n\n- Si vous perdez, récupérez le Duo d'artistes dans la calle du bateau en [19,-21].\n\nUne fois fini, reparlez lui.\n\nUne fois téléporté, parlez à Akwanokima l'esprit de l'Eau pour Saluer Akwanokima.\n\nEquipez votre Pinceau des serments.\n\nParlez à l'Inspiration du calligraphe.\n\nEnsuite allez en [20,-26]\n\n2 maps en haut\n\n1 map à droite",
+      "checklist": []
+    },
+    {
+      "order": 122,
+      "ganymedeStepNumber": 45,
+      "coords": "[20,-26]",
+      "zone": null,
+      "sourceGuideIndex": 3,
+      "text": "Parlez à la Paysanne lenalde pour obtenir un Vote pandalien.\n\nAstuces :\n\n- Si vous avez perdu le Duo d'artistes, reprenez les en [19,-21].\n\n- Passez sur la map [38,-45], vous fait perdre automatiquement le Duo d'artistes.\n\n- Le plus simple est de prendre le chemin ci-dessous ou depuis le Zaap du Mont des Tombeaux faites un détour par le bas.\n\nEnsuite allez en [35,-46]\n\n1 map en haut\n\n7 maps à droite\n\nBateau vers l'Île de Grobe\n\n1 map à droite\n\n4 maps en haut\n\nEscaliers\n\n1 map en haut",
+      "checklist": []
+    },
+    {
+      "order": 123,
+      "ganymedeStepNumber": 46,
+      "coords": "[35,-46]",
+      "zone": null,
+      "sourceGuideIndex": 3,
+      "text": "Cliquez sur le puit.\n\nParlez 3 fois à Maba Kadabra.\n\nReparlez lui une quatrième fois pour lancer un combat de 3 vagues faisable à plusieurs.\n\nAstuces :\n\n- Il est conseillé de faire le combat à plusieurs.\n\n- Vague 1 : Vous affrontez 5 monstres de la zone Mont des Tombeaux.\n\n- Commencez par focus les Tsume-bozu en parade.\n\n- Vague 2 : 2 Yokomainu apparaissent et partagent tous les dégâts subis entre les monstres.\n\n- Vague 3 : un Hyakune apparaît.\n\n- Il est invulnérable et invoque 3 Oeil de Hyakune tous les tours.\n\n- Chaque tour, les Oeil de Hyakune gagne 200 HP.\n\n- A la mort d'un Oeil de Hyakune, le Hyakune perd des HP selon les HP qu'avait l'Oeil de Hyakune.\n\n- Exemple : si l'Oeil de Hyakune a 500 HP à sa mort alors le Hyakune perd environ 500 HP.\n\nUne fois fini, parlez 2 fois à Maba Kadabra.\n\nParlez à Obareppon.\n\nParlez à Nurarihyon pour Serrer les dents et vous incliner devant le vieux Yokai.\n\nUne fois téléporté, parlez à Migouze.\n\nVous obtenez Le vieil ermite en personnage suiveur.\n\nVérifiez que vous avez 10 Bois de Bambou ou 10 Bois de Bambou Sombre.\n\nEnsuite allez en [16,-32]\n\nZaap du Village de Pandala\n\nSortez\n\n1 map en haut\n\n4 maps à gauche\n\n2 maps en haut",
+      "checklist": []
+    },
+    {
+      "order": 124,
+      "ganymedeStepNumber": 47,
+      "coords": "[16,-32]",
+      "zone": null,
+      "sourceGuideIndex": 3,
+      "text": "Parlez à l'Inspiration du calligraphe.\n\nReparlez lui pour Explorer Feudala à la recherche...\n\nEnsuite allez en [18,-34]\n\n2 maps en haut\n\n2 maps à droite",
+      "checklist": []
+    },
+    {
+      "order": 125,
+      "ganymedeStepNumber": 48,
+      "coords": "[18,-34]",
+      "zone": null,
+      "sourceGuideIndex": 3,
+      "text": "Entrez dans l'Atelier d'emballage de cadeaux.\n\nParlez à Pandako Shazaki pour Exposer votre problème avec les élémentaires de suie.\n\nReparlez lui pour Lui parler du projet du mur d'isolement et du vote... pour obtenir un Vote pandalien.\n\nParlez à Maytésé Nyhil.\n\nMontez les escaliers.\n\nParlez à Manaia.\n\nVous obtenez un Barnabé de papier en personnage suiveur.\n\nEnsuite allez en [16,-32]\n\nRessortez\n\n2 maps à gauche\n\n2 maps en bas",
+      "checklist": []
+    },
+    {
+      "order": 126,
+      "ganymedeStepNumber": 49,
+      "coords": "[16,-32]",
+      "zone": null,
+      "sourceGuideIndex": 3,
+      "text": "Parlez à l'Inspiration du calligraphe et Attaquer les élémentaires... pour lancer un combat seul.\n\nAstuces :\n\n- Vous êtes accompagné de Barnabé de papier.\n\n- Si vous perdez le combat retournez en [18,-34] pour récupérer Barnabé de papier.\n\n- Les Élémentaire de suie tape jusqu'à 7 PO et s'attire en ligne à 8 PO.\n\nUne fois fini, reparlez lui.\n\nUne fois téléporté, parlez à l'Esprit du Feu.\n\nEquipez votre Pinceau des serments.\n\nParlez à l'Inspiration du calligraphe.\n\nEnsuite allez en [21,-38]\n\n2 maps à droite\n\n3 maps en haut\n\n3 maps à droite\n\n3 maps en haut",
+      "checklist": []
+    },
+    {
+      "order": 127,
+      "ganymedeStepNumber": 50,
+      "coords": "[21,-38]",
+      "zone": null,
+      "sourceGuideIndex": 3,
+      "text": "Parlez à l'Inspiration du calligraphe.\n\nEnsuite allez en [21,-34]\n\n4 maps en bas",
+      "checklist": []
+    },
+    {
+      "order": 128,
+      "ganymedeStepNumber": 51,
+      "coords": "[21,-34]",
+      "zone": null,
+      "sourceGuideIndex": 3,
+      "text": "Placez vous comme ci-dessous :\n\nParlez au Vent d'Aerdala pour Faire face au vent.\n\nEnsuite allez en [23,-33]\n\n2 maps à droite\n\n1 map en bas",
+      "checklist": []
+    },
+    {
+      "order": 129,
+      "ganymedeStepNumber": 52,
+      "coords": "[23,-33]",
+      "zone": null,
+      "sourceGuideIndex": 3,
+      "text": "Placez vous comme ci-dessous :\n\nParlez au Vent d'Aerdala pour Faire face au vent.\n\nEnsuite allez en [19,-36]\n\n1 map en haut\n\n4 maps à gauche\n\n2 maps en haut",
+      "checklist": []
+    },
+    {
+      "order": 130,
+      "ganymedeStepNumber": 53,
+      "coords": "[19,-36]",
+      "zone": null,
+      "sourceGuideIndex": 3,
+      "text": "Placez vous comme ci-dessous :\n\nParlez au Vent d'Aerdala pour Faire face au vent.\n\nEnsuite allez en [21,-39]\n\n1 map à droite\n\n1 map en haut\n\n1 map à droite\n\n2 maps en haut",
+      "checklist": []
+    },
+    {
+      "order": 131,
+      "ganymedeStepNumber": 54,
+      "coords": "[21,-39]",
+      "zone": null,
+      "sourceGuideIndex": 3,
+      "text": "Parlez à Ten Rowa pour obtenir un Vote pandalien.\n\nParlez à l'Esprit du Vent.\n\nEnsuite allez en [21,-38]\n\n1 map en bas",
+      "checklist": []
+    },
+    {
+      "order": 132,
+      "ganymedeStepNumber": 55,
+      "coords": "[21,-38]",
+      "zone": null,
+      "sourceGuideIndex": 3,
+      "text": "Equipez votre Pinceau des serments.\n\nPlacez vous comme ci-dessous :\n\nParlez à l'Inspiration du calligraphe.\n\nEnsuite allez en [24,-31]\n\nZaap du Village de Pandala\n\nSortez\n\n4 maps à droite\n\n2 maps en haut",
+      "checklist": []
+    },
+    {
+      "order": 133,
+      "ganymedeStepNumber": 56,
+      "coords": "[24,-31]",
+      "zone": null,
+      "sourceGuideIndex": 3,
+      "text": "Entrez dans la maison.\n\nParlez à Sobomori pour Lui parler du projet du mur d'isolement... pour obtenir un Vote pandalien.\n\nAstuces :\n\n- Il faut avoir fini la quête Si loin, si proches pour lui parler.\n\n- Vous la trouverez dans le guide [GP42] Pandala 2 : Grobe + 100% : Etape 1.\n\nEnsuite allez en [27,-29]\n\nRessortez\n\n2 maps en bas\n\n3 maps à droite",
+      "checklist": []
+    },
+    {
+      "order": 134,
+      "ganymedeStepNumber": 57,
+      "coords": "[27,-29]",
+      "zone": null,
+      "sourceGuideIndex": 3,
+      "text": "Parlez à Inataba.\n\nAstuces :\n\n- Il faut avoir fini la quête Le saule du promeneur pour lui parler.\n\n- Vous la trouverez dans le guide [GP35] Pandala 1 : Villages + 100% : Etape 1.\n\nParlez à l'Inspiration du calligraphe.\n\nUne fois téléporté, allez 1 map à droite.\n\nParlez à l'Esprit du Bois pour obtenir un Mildiou violacé.\n\nAstuces :\n\n- Il faut avoir fini la quête Infâme pourriture pour lui parler.\n\n- Vous la trouverez dans le guide [GP35] Pandala 1 : Villages + 100% : Etape 1.\n\nAllez 2 maps à gauche.\n\nEnsuite allez en [26,-27]\n\n1 map à gauche\n\n4 maps en bas\n\n1 map à droite\n\n1 map en bas",
+      "checklist": []
+    },
+    {
+      "order": 135,
+      "ganymedeStepNumber": 58,
+      "coords": "[26,-27]",
+      "zone": null,
+      "sourceGuideIndex": 3,
+      "text": "Parlez à Tanuki Durtouki pour obtenir un Vote pandalien.\n\nVérifiez que vous avez un Cristal pliable et un Cristal liquide.\n\nAstuce :\n\n- Pour les multicomptes, 1 seul de chaque suffit.\n\nEnsuite allez en [25,-25]\n\n2 maps en bas\n\n1 map à gauche",
+      "checklist": []
+    },
+    {
+      "order": 136,
+      "ganymedeStepNumber": 59,
+      "coords": "[25,-25]",
+      "zone": null,
+      "sourceGuideIndex": 3,
+      "text": "Cliquez sur la pile de pierre au milieu.\n\nPlacez vous sur les cases ci-dessous pour y placer le Cristal pliable et le Cristal liquide :\n\nParlez à l'Inspiration du calligraphe pour Percevoir le symbole de l'Iroru dans le motif et les cristaux placés sur le sol.\n\nParlez à l'Esprit du Roc.\n\nEquipez votre Pinceau des serments.\n\nParlez à l'Inspiration du calligraphe.\n\nEnsuite allez en [27,-27]\n\n2 maps en haut\n\n2 maps à droite",
+      "checklist": []
+    },
+    {
+      "order": 137,
+      "ganymedeStepNumber": 60,
+      "coords": "[27,-27]",
+      "zone": null,
+      "sourceGuideIndex": 3,
+      "text": "Parlez à Barnabé.\n\nUne fois téléporté, reparlez lui.\n\nEnsuite allez en [37,-42]\n\n2 maps en haut\n\n3 maps à droite",
+      "checklist": []
+    },
+    {
+      "order": 138,
+      "ganymedeStepNumber": 61,
+      "coords": "[37,-42]",
+      "zone": null,
+      "sourceGuideIndex": 3,
+      "text": "Entrez dans la maison.\n\nParlez à Hakamori pour Dire que la bénédiction du porte-bonheur ne fait plus effet.\n\nAstuce :\n\n- Vous avez 30 minutes pour faire l'Etape 62 sinon il faudra reprendre le Porte-bonheur de la sorcière.\n\nReparlez lui et Lui parler du projet du mur d'isolement... pour obtenir un Vote pandalien.\n\nEnsuite allez en [35,-44]\n\nRessortez\n\n2 maps à gauche\n\n2 maps en haut",
+      "checklist": []
+    },
+    {
+      "order": 139,
+      "ganymedeStepNumber": 62,
+      "coords": "[35,-44]",
+      "zone": null,
+      "sourceGuideIndex": 3,
+      "text": "A chaque fois, suivez le chemin après avoir parler à Barnabé.\n\nParlez à Barnabé en [35,-44]\n\nMontez les escaliers\n\n1 map à droite\n\nParlez à Barnabé en [36,-45]\n\n1 map à droite\n\n1 map en haut\n\nParlez à Barnabé en [37,-46]\n\n1 map à droite\n\nParlez à Barnabé en [38,-46]\n\n1 map en bas\n\n1 map à droite\n\nMontez les escaliers\n\nParlez à Barnabé en [39,-46]\n\nPassez à l'étape suivante.",
+      "checklist": []
+    },
+    {
+      "order": 140,
+      "ganymedeStepNumber": 63,
+      "coords": "[39,-46]",
+      "zone": null,
+      "sourceGuideIndex": 3,
+      "text": "Entrez dans le crâne.\n\nParlez à Barnabé.\n\nParlez à Maba Kadabra pour lancer un combat seul.\n\nAstuces :\n\n- En cas d'échec si vous n'avez plus accès à la map, récupérez le Porte-bonheur de la sorcière (Etape 61).\n\n- Le but du combat est de mettre Maba Kadabra à 2750 HP.\n\n- Il invoque des Créature d'encre tous les tours et les frappe pour se soigner.\n\n- Elles ont des apparences différentes mais les même sorts.\n\n- Les Créature d'encre tapent à 5 PO maximum.\n\n- Barnabé invoque un glyphe qui vous rend invisible et vous donne 2 PM.\n\n- Utilisez de l'érosion et de quoi faire des dégâts rapidement.\n\nUne fois fini, reparlez 3 fois lui.\n\nVous obtenez Le peintre maudit en personnage suiveur.\n\nEnsuite allez en [-11,-13]\n\nRessortez\n\nDescendez les escaliers\n\nZaap de la Montage des Craqueleurs\n\n1 map en haut\n\n1 map à gauche\n\n3 maps en haut\n\n5 maps à gauche\n\n1 map en haut",
+      "checklist": []
+    },
+    {
+      "order": 141,
+      "ganymedeStepNumber": 64,
+      "coords": "[-11,-13]",
+      "zone": null,
+      "sourceGuideIndex": 3,
+      "text": "Parlez à Silvosse pour obtenir Marteau de Silvosse en altération.\n\nAstuces :\n\n- Il faut avoir fini la quête L'art de la langue de bois pour lui parler.\n\n- Vous la trouverez dans le guide [GP86] L'ARBRE QUI CACHE LA FORÊT.\n\nEnsuite allez en [20,-27]\n\nZaap du Village de Pandala\n\nSortez\n\n2 maps en bas",
+      "checklist": []
+    },
+    {
+      "order": 142,
+      "ganymedeStepNumber": 65,
+      "coords": "[20,-27]",
+      "zone": null,
+      "sourceGuideIndex": 3,
+      "text": "Entrez dans la maison à droite.\n\nParlez à Surivitna et Résumer les évènements au chaman pour finir la quête Une bien étrange prophétie.\n\nAstuce :\n\n- Si vous avez perdu le Le peintre maudit reprenez le en [39,-46].\n\nEnsuite allez en [22,-29]\n\nRessortez\n\n2 maps à droite\n\n2 maps en haut",
+      "checklist": []
+    },
+    {
+      "order": 143,
+      "ganymedeStepNumber": 66,
+      "coords": "[22,-29]",
+      "zone": null,
+      "sourceGuideIndex": 3,
+      "text": "Entrez dans le Palais de bambou.\n\nParlez au Samouraï Holi.\n\nUne fois téléporté, équipez votre Pandaclier.\n\nPrenez le passage à gauche.\n\nParlez à Daimya Hikomi.\n\nParlez à Wulan pour finir la quête Le dernier rempart.\n\nEnsuite allez en [25,-33]\n\nRessortez\n\n3 maps à droite\n\n4 maps en haut",
+      "checklist": []
+    },
+    {
+      "order": 144,
+      "ganymedeStepNumber": 67,
+      "coords": "[25,-33]",
+      "zone": null,
+      "sourceGuideIndex": 3,
+      "text": "Parlez à l'Esprit de contagion et Affronter l'horrible créature... pour lancer un combat faisable à plusieurs.\n\nAstuces :\n\n- L'Esprit de contagion est invulnérable.\n\n- En plus des 3 Germildiou, il invoque un Germildiou invoqué chaque tour.\n\n- Les Germildiou et Germildiou invoqué ont 90% de résistance terre.\n\n- Il y a 3 façons de le rendre vulnérable pour 2 tours.\n\n- 1 ère façon : Tuez 2 Germildiou dans le même tour d'un personnage. (les Germildiou invoqué marche aussi)\n\n- 2 ème façon : Tuez tous les Germildiou sur la map.\n\n- 3 ème façon : tuez 2 Germildiou invoqué avec le sort Désinfection dans le même tour globale.\n\n- Vous obtenez 2 nouveaux sorts.\n\n- Désinfection permet d'OS un Germildiou invoqué au CAC.\n\n- Retardement lancé au CAC sur l'Esprit de contagion, retarde d'1 tour l'invocation d'un Germildiou invoqué.\n\nUne fois fini, allez en [26,-32]\n\n1 map en bas\n\n1 map à droite",
+      "checklist": []
+    },
+    {
+      "order": 145,
+      "ganymedeStepNumber": 68,
+      "coords": "[26,-32]",
+      "zone": null,
+      "sourceGuideIndex": 3,
+      "text": "Entrez dans le tronc.\n\nAllez 1 map à droite.\n\nParlez à l'Esprit du Bois pour Accepter sa proposition.\n\nUne fois téléporté, équipez votre Pinceau des serments.\n\nParlez à l'Inspiration du calligraphe.\n\nDouble cliquez sur la Main de Pandawa.\n\nUne fois téléporté, parlez à Imagirorukam et Annoncer au dragon... pour finir la quête Par ce serment s'écrit le monde.\n\nCliquez sur le rocher pour sortir.\n\nEnsuite passez à l'étape suivante.",
+      "checklist": []
+    },
+    {
+      "order": 146,
+      "ganymedeStepNumber": 69,
+      "coords": "[21,-33]",
+      "zone": null,
+      "sourceGuideIndex": 3,
+      "text": "Entrez dans la cascade.\n\nMontez les escaliers.\n\nParlez à Draconiros pour finir la quête Quand l'éveil n'est qu'un songe.\n\nFélicitation ! Vous avez obtenu le succès : Après la pluie.\n\nVous obtenez en plus le succès : Eliocalypse : Résilience.",
+      "checklist": []
+    }
   ]
 }
