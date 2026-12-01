@@ -1536,6 +1536,67 @@ Décision : approche pilote avant généralisation.
       une autre étape de route déjà traitée, mais pas vérifié par recherche
       de mots-clés comme cela a été fait pour la piste Necronyx.
 
+- [x] **4e trou CRITIQUE trouvé et corrigé : prérequis `[GP62] DOFUS
+      FORGELAVE` de la chaîne Dofus Ébène, jamais extrait.** Trouvé par la
+      même vérification systématique de bout en bout de la chaîne critique
+      (Quatre sur Six → Ivoire/Ébène → Six sur Six → Dom de Pin → Sylvestre)
+      qui avait déjà révélé les trous `[GP84]`, `[GP70]` et `[GP56]`
+      documentés plus haut : `dofus-ebene-step43.json` (order=1, `[GP61]`
+      étape 1) liste comme prérequis la quête "La colère des dieux dans le
+      guide [GP62] DOFUS FORGELAVE" ; `dofus-ebene-step49.json` (order=1,
+      `[GP61]` étape 35) confirme, texte pour texte : "Il faut avoir fait la
+      quête La colère des dieux pour continuer. - Elle se trouve dans le
+      guide [GP62] DOFUS FORGELAVE." `[GP62] DOFUS FORGELAVE`
+      (https://ganymede-app.com/guides/2029, "CRÉÉ PAR Ganymede" mais "écrit
+      par **Fladam**", même convention que GP30/GP50/GP84/GP56) fait 150
+      étapes au total.
+      **Point de coupure déterminé texte pour texte, pas deviné** : chargé
+      les 30 premières étapes (`?page=1&stepsPerPage=30`) et recherché
+      "colère des dieux" par mot-clé avant d'extraire quoi que ce soit — 2
+      occurrences seulement, toutes deux à l'étape 4 elle-même : la quête y
+      est à la fois **LANCÉE** ("...pour lancer la quête La colère des
+      dieux.") et **TERMINÉE** ("...pour finir la quête La colère des
+      dieux.") quelques lignes plus loin, après un aller-retour au Domaine
+      des dieux. Portion nécessaire minuscule : seulement les étapes 1 à 4
+      du guide (pas 150), ajoutées à la SUITE de `dofus-ebene-step43.json`
+      (2e `sourceGuides`, `sourceGuideIndex: 1`, orders 35 à 38 — 4
+      micro-étapes). Checklists capturées (petites, 3/18/11/0 items).
+      `npm run check` et `npm run build` passent sans erreur après cet
+      ajout.
+      **Prérequis de `[GP62]` étape 1 vérifié, pas comblé** : exige d'avoir
+      fait le guide ENTIER `[GP59] La Fratrie des Oubliés` (87 étapes) —
+      notre route n'en couvre que les 46 premières
+      (`fratrie-oublies-step31.json`, route id=31). Pas vérifié si bloquant
+      pour ce point précis de la chaîne Ébène (même statut que GP20/GP24/GP8
+      notés ailleurs : pas d'indice que ce soit bloquant pour la LECTURE du
+      texte déjà extrait, juste un prérequis informatif non vérifié plus
+      loin). À garder en tête pour une session future.
+      **Découverte potentiellement importante pour la piste "Necronyx"
+      (route id=33), signalée mais PAS réinvestiguée ici (hors scope de
+      cette tâche)** : l'étape 1 de `[GP62]` indique que ce guide est divisé
+      en 3 parties correspondant aux 3 succès "**L'armée des morts**" (étapes
+      4-35), "Cimetière marin" (36-91) et "Marche et crève" (92-149) ; son
+      étape 2 liste des ressources pour une quête nommée littéralement
+      "**L'arme fatale**". Or la conclusion précédente sur "Necronyx"
+      (achievement "L'armée des morts", quête "L'arme fatale", voir plus
+      haut dans cette roadmap) affirmait **"aucun guide Ganymede, de quelque
+      nature que ce soit, ne traite de ce contenu"**, après une recherche
+      exhaustive (mots-clés "necronyx"/"arme fatale"/"armée des morts" sur
+      les deux catalogues du site via la barre de recherche native, 0
+      résultat). **Ce guide `[GP62]` n'était apparemment pas indexé par
+      cette recherche native à l'époque** (ou le guide a été ajouté/renommé
+      depuis), alors qu'il contient très probablement le contenu réel de
+      "Necronyx"/route id=33 — "L'arme fatale" et "L'armée des morts" y
+      apparaissent littéralement comme titres de succès/quête, exactement
+      les noms attendus. **Ne pas considérer la conclusion "Necronyx :
+      aucun guide" comme définitive** : une session future devrait relire
+      `[GP62]` en entier (150 étapes, 5 pages à `stepsPerPage=30`) à la
+      lumière de la note de route.json id=33 ("S'arreter au drop des
+      sacrifices... lier le drop aux salles des donjons Missiz, Tal Kasha")
+      avant de décider si ce guide comble effectivement ce trou — pas fait
+      ici pour rester dans le périmètre strict de cette tâche (seules les 4
+      premières étapes, nécessaires au prérequis Ébène, ont été lues).
+
 Note usage : contenu Ganymede copié à usage strictement personnel/local
 (pas de republication), avec attribution conservée (auteur + lien source).
 
