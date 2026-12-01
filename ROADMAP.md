@@ -1318,6 +1318,82 @@ Décision : approche pilote avant généralisation.
       `npm run check` et `npm run build` passent sans erreur après ajout de
       ce fichier.
 
+- [x] **Trou CRITIQUE de la chaîne de prérequis du Dom de Pin trouvé et
+      corrigé** : en répondant à une demande directe de l'utilisateur
+      ("la route va bien jusqu'au Sylvestre sans blocage ?"), **pas**
+      pendant la généralisation initiale — vérification de la chaîne de
+      prérequis réelle de `dom-de-pin-step57.json` (étape 57). Son étape
+      Ganymede 1 exige texte pour texte : "Il faut avoir fait les guides
+      suivants : [GP84] LE SECRET DES DOFUS : PROLOGUE, [GP11] Valonia 1,
+      [GP49] Valonia 2, [GP77] VALONIA 3." Les 3 guides Valonia étaient
+      déjà faits (`valonia-step37/39/41.json`), mais **`[GP84] Le Secret
+      des Dofus : Prologue`** (21 étapes,
+      https://ganymede-app.com/guides/2024, auteur **Fladam** — "CRÉÉ PAR
+      Ganymede" mais "écrit par Fladam", même convention que GP30/GP50)
+      n'avait JAMAIS été extrait malgré ses 2 quêtes ("Au détour d'un rêve
+      perdu", "Entretemps une renaissance") listées dans les
+      `related_quests` de route.json id=55 — elles étaient seulement
+      mentionnées en passant dans `dofus-cauchemar-step50.json` (astuce
+      d'avancement en parallèle), jamais réellement couvertes. Extrait
+      intégralement (21/21 étapes Ganymede lues et vérifiées) et ajouté à
+      la suite de `six-sur-six-step55.json` (2e `sourceGuides`,
+      `sourceGuideIndex: 1`, orders 57 à 71 — 15 micro-étapes ajoutées, pas
+      21, voir branche ci-dessous).
+      **Branche de raccourci suivie et documentée (pas de contenu
+      silencieusement sauté)** : l'étape Ganymede 1 de GP84 propose un
+      raccourci — "Pour ceux ayant dû faire la quête 'Au détour d'un rêve
+      perdu' dans le guide [GP71] RAVAGES : Etape 1 allez en [21,-33] puis
+      à l'Etape 8. Sinon continuez depuis l'étape suivante." Vérifié que
+      notre route a bien déjà fini cette quête via `ravageurs-step45.json`
+      (route id=45, guide GP71, étape Ganymede 9 : "...pour finir la quête
+      Au détour d'un rêve perdu"). Le raccourci s'applique donc : les
+      étapes Ganymede 2 à 7 (branche normale pour ceux n'ayant pas fait
+      Ravagés, qui relance et refait la même quête via un combat contre
+      Dark Vlad) sont omises avec un `[Note RSA : ...]` explicite, reprise
+      directe à l'étape 8 (point de jonction des deux branches, qui finit
+      quand même "Au détour d'un rêve perdu" et lance "Entretemps, une
+      renaissance"). Les 2 quêtes attendues par route.json id=55 sont
+      vérifiées texte pour texte comme se terminant bien dans ce fichier
+      (order 58/Ganymede 8 pour la première, order 65/Ganymede 15 pour la
+      seconde).
+      **Découverte non anticipée par la consigne initiale** : l'achievement
+      "Le secret des dofus : prologue" (qui conditionne réellement le
+      prérequis du Dom de Pin, "avoir fait le guide") nécessite en fait
+      une **3e quête, "La bête au bois dormant"**, absente des
+      `related_quests` de route.json id=55 — lancée à l'étape Ganymede 16,
+      terminée à l'étape 21 (toute fin du guide, "Félicitations ! Vous
+      avez obtenu le succès : Le secret des dofus : prologue."). Incluse
+      intégralement (orders 66-71) car nécessaire pour que le prérequis
+      "avoir fait [GP84]" du Dom de Pin soit réellement satisfait, même si
+      route.json ne la liste pas — cohérent avec plusieurs précédents déjà
+      documentés plus haut où `related_quests` de Dofusyelle est incomplet
+      par rapport au guide Ganymede réel.
+      **Chaîne de prérequis du Dom de Pin maintenant RÉELLEMENT complète
+      côté app** : GP84 (`six-sur-six-step55.json`, orders 57-71) + GP11 +
+      GP49 + GP77 (Valonia, déjà fait) sont désormais tous couverts par un
+      fichier pilote dans le projet. `npm run check` et `npm run build`
+      passent sans erreur après cet ajout.
+      **2 pistes similaires repérées en cours de route, documentées mais
+      PAS investiguées plus loin (hors scope de cette session, comme
+      demandé)** :
+      1. L'étape Ganymede 1 de GP84 liste aussi `[GP70] APRES LA PLUIE`
+         comme prérequis (aux côtés de GP78/GP82/GP7, déjà faits). Ce même
+         `[GP70]` apparaît aussi comme prérequis de la partie "niveau 180"
+         de l'achievement Silvosse dans `silvosse-step9.json` ("Par ce
+         serment s'écrit le monde dans le guide [GP70] APRES LA PLUIE").
+         Aucun fichier pilote ne couvre ce guide à ce jour. Comme pour
+         GP20/GP24/GP8 déjà notés ailleurs dans cette roadmap, rien
+         n'indique que ce soit bloquant pour la LECTURE des guides déjà
+         extraits (juste un prérequis informatif non vérifié par le texte
+         lui-même) — mais à vérifier dans une session future si on veut
+         une couverture vraiment exhaustive de la chaîne Sylvestre.
+      2. L'étape Ganymede 13 de GP84 demande d'équiper un "Masque
+         mortuaire" sans l'expliquer — vérifié que ce n'est PAS un trou :
+         cet objet est déjà obtenu plus tôt dans la route via
+         `dofus-ivoire-step48.json`/`dofus-ivoire-step53.json` (chaîne
+         Dofus Ivoire, routes 48/53), point confirmé avant de clore cette
+         tâche.
+
 Note usage : contenu Ganymede copié à usage strictement personnel/local
 (pas de republication), avec attribution conservée (auteur + lien source).
 
