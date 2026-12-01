@@ -56,7 +56,7 @@
 <style>
 	.hint {
 		font-size: 0.8rem;
-		opacity: 0.7;
+		color: var(--rsa-text-muted);
 		margin: 0 0 0.5rem 0;
 	}
 
@@ -71,7 +71,8 @@
 
 	.step {
 		border-radius: 8px;
-		background: rgba(255, 255, 255, 0.04);
+		background: var(--rsa-bg-card);
+		border: 1px solid var(--rsa-border);
 	}
 
 	.step.done {
@@ -90,12 +91,16 @@
 		width: 1.4rem;
 		height: 1.4rem;
 		border-radius: 4px;
-		border: 1px solid rgba(255, 255, 255, 0.3);
+		border: 1px solid var(--rsa-border-strong);
 		background: transparent;
-		color: #6ee7a0;
+		color: var(--rsa-green);
 		font-weight: bold;
 		cursor: pointer;
 		padding: 0;
+	}
+
+	.checkbox:hover {
+		border-color: var(--rsa-accent);
 	}
 
 	.step-main {
@@ -114,12 +119,13 @@
 		font-size: 0.7rem;
 		padding: 0.1rem 0.4rem;
 		border-radius: 999px;
-		background: rgba(255, 255, 255, 0.1);
+		background: rgba(241, 231, 214, 0.1);
 		white-space: nowrap;
 	}
 
 	.badge.shared {
-		background: rgba(110, 170, 255, 0.25);
+		background: rgba(127, 207, 143, 0.2);
+		color: var(--rsa-green);
 	}
 
 	.step-details {
@@ -131,7 +137,8 @@
 		margin: 0 0 0.2rem 0;
 		font-size: 0.75rem;
 		text-transform: uppercase;
-		opacity: 0.6;
+		letter-spacing: 0.03em;
+		color: var(--rsa-text-muted);
 	}
 
 	.detail-group ul {

@@ -68,7 +68,8 @@
 
 	.step {
 		border-radius: 8px;
-		background: rgba(255, 255, 255, 0.04);
+		background: var(--rsa-bg-card);
+		border: 1px solid var(--rsa-border);
 	}
 
 	.step.done {
@@ -87,12 +88,16 @@
 		width: 1.4rem;
 		height: 1.4rem;
 		border-radius: 4px;
-		border: 1px solid rgba(255, 255, 255, 0.3);
+		border: 1px solid var(--rsa-border-strong);
 		background: transparent;
-		color: #6ee7a0;
+		color: var(--rsa-green);
 		font-weight: bold;
 		cursor: pointer;
 		padding: 0;
+	}
+
+	.checkbox:hover {
+		border-color: var(--rsa-accent);
 	}
 
 	.step-main {
@@ -121,7 +126,8 @@
 		margin: 0 0 0.2rem 0;
 		font-size: 0.75rem;
 		text-transform: uppercase;
-		opacity: 0.6;
+		letter-spacing: 0.03em;
+		color: var(--rsa-text-muted);
 	}
 
 	.detail-group ul {

@@ -79,7 +79,9 @@
 
 <div class="app">
 	<header class="titlebar" data-tauri-drag-region>
-		<span class="titlebar-title" data-tauri-drag-region>RSA Overlay — Rush Sylvestre</span>
+		<span class="titlebar-title" data-tauri-drag-region>
+			<span class="titlebar-mark">🌲</span> Rush Sylvestre
+		</span>
 		<button class="titlebar-close" onclick={closeWindow} aria-label="Fermer">✕</button>
 	</header>
 
@@ -123,9 +125,9 @@
 		height: 100vh;
 		border-radius: 10px;
 		overflow: hidden;
-		background: rgba(20, 20, 24, 0.88);
-		border: 1px solid rgba(255, 255, 255, 0.08);
-		color: #f0f0f0;
+		background: rgba(22, 17, 12, 0.92);
+		border: 1px solid var(--rsa-border-strong);
+		color: var(--rsa-text);
 		font-family: Inter, Avenir, Helvetica, Arial, sans-serif;
 	}
 
@@ -133,12 +135,25 @@
 		display: flex;
 		align-items: center;
 		justify-content: space-between;
-		padding: 0.5rem 0.6rem;
-		background: rgba(255, 255, 255, 0.04);
+		padding: 0.5rem 0.7rem;
+		background: var(--rsa-bg-elevated);
+		border-bottom: 1px solid var(--rsa-border);
 		font-size: 0.85rem;
 		font-weight: 600;
+		letter-spacing: 0.02em;
 		-webkit-user-select: none;
 		user-select: none;
+	}
+
+	.titlebar-title {
+		display: flex;
+		align-items: center;
+		gap: 0.4rem;
+		color: var(--rsa-accent-strong);
+	}
+
+	.titlebar-mark {
+		font-size: 0.9rem;
 	}
 
 	.titlebar-close {
@@ -154,55 +169,69 @@
 
 	.titlebar-close:hover {
 		opacity: 1;
-		color: #ff6b6b;
+		color: var(--rsa-danger);
 	}
 
 	.tabs {
 		display: flex;
-		gap: 0.25rem;
-		padding: 0.4rem 0.6rem;
-		border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+		gap: 0.2rem;
+		padding: 0.5rem 0.6rem 0;
+		border-bottom: 1px solid var(--rsa-border);
 	}
 
 	.tabs button {
 		flex: 1;
 		background: transparent;
 		border: none;
-		color: inherit;
-		opacity: 0.6;
-		padding: 0.35rem 0.5rem;
-		border-radius: 6px;
+		border-bottom: 2px solid transparent;
+		color: var(--rsa-text-muted);
+		padding: 0.35rem 0.4rem 0.5rem;
 		cursor: pointer;
-		font-size: 0.85rem;
+		font-size: 0.78rem;
+		font-weight: 600;
+		text-transform: uppercase;
+		letter-spacing: 0.04em;
+		transition:
+			color 0.15s,
+			border-color 0.15s;
 	}
 
 	.tabs button.active {
-		opacity: 1;
-		background: rgba(255, 255, 255, 0.08);
+		color: var(--rsa-accent-strong);
+		border-bottom-color: var(--rsa-accent);
 	}
 
 	.count {
-		opacity: 0.6;
+		opacity: 0.75;
 		font-variant-numeric: tabular-nums;
+		font-weight: 400;
+		text-transform: none;
+		letter-spacing: normal;
 	}
 
 	.search {
-		padding: 0.4rem 0.6rem 0;
+		padding: 0.5rem 0.6rem 0;
 	}
 
 	.search input {
 		width: 100%;
 		box-sizing: border-box;
-		background: rgba(255, 255, 255, 0.06);
-		border: 1px solid rgba(255, 255, 255, 0.1);
+		background: var(--rsa-bg-card);
+		border: 1px solid var(--rsa-border);
 		border-radius: 6px;
 		color: inherit;
 		padding: 0.35rem 0.5rem;
 		font-size: 0.85rem;
+		transition: border-color 0.15s;
+	}
+
+	.search input:focus {
+		outline: none;
+		border-color: var(--rsa-border-strong);
 	}
 
 	.search input::placeholder {
-		color: rgba(240, 240, 240, 0.4);
+		color: var(--rsa-text-faint);
 	}
 
 	.content {

@@ -6,13 +6,49 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>RSA Overlay</title>
     <style>
+      :root {
+        --rsa-bg: #16110c;
+        --rsa-bg-elevated: #1c160f;
+        --rsa-bg-card: #241c13;
+        --rsa-border: rgba(217, 165, 63, 0.16);
+        --rsa-border-strong: rgba(217, 165, 63, 0.38);
+        --rsa-text: #f1e7d6;
+        --rsa-text-muted: rgba(241, 231, 214, 0.62);
+        --rsa-text-faint: rgba(241, 231, 214, 0.4);
+        --rsa-accent: #d9a53f;
+        --rsa-accent-strong: #ecbd5c;
+        --rsa-accent-text: #241a0d;
+        --rsa-pink: #e17fb8;
+        --rsa-blue: #7fb4e8;
+        --rsa-green: #7fcf8f;
+        --rsa-danger: #e0726f;
+      }
+
       html,
       body {
         margin: 0;
         height: 100%;
         background: transparent;
-        color: #f0f0f0;
+        color: var(--rsa-text);
         font-family: Inter, Avenir, Helvetica, Arial, sans-serif;
+      }
+
+      ::-webkit-scrollbar {
+        width: 8px;
+        height: 8px;
+      }
+
+      ::-webkit-scrollbar-track {
+        background: transparent;
+      }
+
+      ::-webkit-scrollbar-thumb {
+        background: var(--rsa-border-strong);
+        border-radius: 999px;
+      }
+
+      ::-webkit-scrollbar-thumb:hover {
+        background: var(--rsa-accent);
       }
     </style>
     %sveltekit.head%

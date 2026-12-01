@@ -140,7 +140,8 @@
 
 	.step {
 		border-radius: 8px;
-		background: rgba(255, 255, 255, 0.04);
+		background: var(--rsa-bg-card);
+		border: 1px solid var(--rsa-border);
 	}
 
 	.step.done {
@@ -159,19 +160,23 @@
 		width: 1.4rem;
 		height: 1.4rem;
 		border-radius: 4px;
-		border: 1px solid rgba(255, 255, 255, 0.3);
+		border: 1px solid var(--rsa-border-strong);
 		background: transparent;
-		color: #6ee7a0;
+		color: var(--rsa-green);
 		font-weight: bold;
 		cursor: pointer;
 		padding: 0;
 	}
 
+	.checkbox:hover {
+		border-color: var(--rsa-accent);
+	}
+
 	.step-main {
 		flex: 1 1 auto;
 		display: flex;
-		align-items: baseline;
-		gap: 0.5rem;
+		align-items: center;
+		gap: 0.55rem;
 		min-width: 0;
 		background: transparent;
 		border: none;
@@ -183,8 +188,23 @@
 
 	.step-number {
 		flex: 0 0 auto;
+		display: flex;
+		align-items: center;
+		justify-content: center;
+		width: 1.5rem;
+		height: 1.5rem;
+		border-radius: 50%;
+		background: var(--rsa-accent);
+		color: var(--rsa-accent-text);
+		font-size: 0.72rem;
+		font-weight: 700;
 		font-variant-numeric: tabular-nums;
-		opacity: 0.6;
+	}
+
+	.step.done .step-number {
+		background: transparent;
+		border: 1px solid var(--rsa-border-strong);
+		color: var(--rsa-text-muted);
 	}
 
 	.step-title {
@@ -205,20 +225,23 @@
 		font-size: 0.7rem;
 		padding: 0.1rem 0.4rem;
 		border-radius: 999px;
-		background: rgba(255, 255, 255, 0.1);
+		background: rgba(241, 231, 214, 0.1);
 		white-space: nowrap;
 	}
 
 	.badge.zone {
-		background: rgba(110, 170, 255, 0.25);
+		background: rgba(127, 180, 232, 0.2);
+		color: var(--rsa-blue);
 	}
 
 	.badge.warn {
-		background: rgba(255, 170, 80, 0.3);
+		background: rgba(217, 165, 63, 0.22);
+		color: var(--rsa-accent-strong);
 	}
 
 	.badge.shared {
-		background: rgba(110, 170, 255, 0.25);
+		background: rgba(127, 207, 143, 0.2);
+		color: var(--rsa-green);
 	}
 
 	.chevron {
@@ -246,20 +269,27 @@
 
 	.detail-toggle {
 		align-self: flex-start;
-		background: rgba(110, 170, 255, 0.15);
-		border: 1px solid rgba(110, 170, 255, 0.3);
+		background: var(--rsa-accent);
+		border: none;
 		border-radius: 6px;
-		color: inherit;
-		padding: 0.3rem 0.55rem;
+		color: var(--rsa-accent-text);
+		padding: 0.35rem 0.65rem;
 		font-size: 0.78rem;
+		font-weight: 600;
 		cursor: pointer;
+		transition: background 0.15s;
+	}
+
+	.detail-toggle:hover {
+		background: var(--rsa-accent-strong);
 	}
 
 	.detail-group h4 {
 		margin: 0 0 0.2rem 0;
 		font-size: 0.75rem;
 		text-transform: uppercase;
-		opacity: 0.6;
+		letter-spacing: 0.03em;
+		color: var(--rsa-text-muted);
 	}
 
 	.detail-group ul {
