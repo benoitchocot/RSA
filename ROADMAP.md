@@ -1633,6 +1633,60 @@ Décision : approche pilote avant généralisation.
       été repéré comme prérequis de la route 49 avant d'être reconnu comme LE
       guide de Necronyx).
 
+- [x] **5e trou CRITIQUE trouvé et corrigé : prérequis `[GP20] DOFUS DES
+      VEILLEURS` manquant pour `[GP82] Six sur Six`.** Repéré en vérifiant
+      systématiquement la chaîne complète de prérequis de l'étape de route 55
+      (même méthode que pour GP84/GP70/GP56/GP62 ci-dessus) : la micro-étape 1
+      de `six-sur-six-step55.json` (ganymedeStepNumber=1, sourceGuideIndex=0)
+      liste "Il est nécessaire d'avoir fait les guides suivants : [GP81]
+      QUATRE SUR SIX / [GP51] DOFUS IVOIRE / [GP61] Dofus Ebène / [GP1]
+      Incarnam Astrub / [GP20] DOFUS DES VEILLEURS". Les 4 premiers sont déjà
+      couverts par le projet (directement ou via leurs propres chaînes de
+      prérequis). **`[GP20] Dofus des Veilleurs`**
+      (https://ganymede-app.com/guides/62, 88 étapes, niveau 100, auteur
+      Ganymede, sous-titre "À travers les dimensions") n'avait jamais été
+      extrait.
+      **Différence importante avec les 4 trous précédents (GP84/GP70/GP56/GP62)** :
+      ce contenu n'apparaît dans AUCUNE étape de `route.json` existante
+      (vérifié : aucune occurrence de "Veilleurs" ni "dimensions" dans
+      route.json) — c'est donc un vrai trou de la route source Dofusyelle
+      elle-même (le succès "Dofus des Veilleurs" n'a simplement jamais été
+      listé comme étape de route), pas une extraction incomplète d'une étape
+      déjà référencée.
+      **Investigation de l'étape 1 de `[GP20]` avant extraction complète**
+      (comme demandé) : son texte ("Ce guide permet l'obtention du Dofus des
+      Veilleurs qui est un des prérequis du Dofus Nébuleux. Il faut être
+      niveau 80 pour l'Etape 39.") ne liste AUCUN autre guide prérequis — pas
+      de chaîne à documenter, contrairement à GP82/GP84/GP62. Aucun indice
+      de découpage/raccourci partiel trouvé non plus (pas de mention
+      "s'arrêter à", pas de branche "pour ceux ayant déjà fait X") : le guide
+      a donc été extrait EN ENTIER, comme prévu par défaut.
+      **Extraction** : 88 étapes extraites via `javascript_tool` +
+      `element.innerText` (sélecteur `article.p-5` du guide, un article par
+      étape ; `<li>` internes = checklist, qu'il s'agisse de ressources à
+      réunir ou d'instructions de déplacement — même convention que les
+      fichiers précédents). Toutes récupérées par lots dimensionnés
+      dynamiquement (seuil de taille calculé en JS pour rester sous la limite
+      de troncature de `javascript_tool`, ~8 étapes truncées sur 88 détectées
+      via `[TRUNCATED]` puis re-récupérées en 2 morceaux avec vérification de
+      concaténation exacte) ; aucune perte de contenu.
+      **Ajout au fichier** : contenu ajouté à la SUITE de
+      `six-sur-six-step55.json` (GP82 + GP84 existants intacts), 3e
+      `sourceGuides` (`[GP20] DOFUS DES VEILLEURS`,
+      https://ganymede-app.com/guides/62, auteur Ganymede), `sourceGuideIndex:
+      2`, `order` continue de 72 à 159 (88 micro-étapes, le fichier passe de
+      71 à 159 micro-étapes au total). `npm run check` (0 erreur/avertissement)
+      et `npm run build` passent sans erreur après cet ajout. Diff vérifié
+      minimal (2 virgules ajoutées + 91 insertions, aucun contenu existant
+      reformaté).
+      **Piste repérée mais PAS investiguée (hors scope de cette tâche)** :
+      l'étape Ganymede 39 de `[GP20]` exige d'être niveau 80 (mentionné dès
+      l'étape 1) ; aucun autre prérequis de guide trouvé dans ce fichier. Les
+      étapes 47-48 mentionnent un `Diamant Dimensionnel` qui se drop dans 5
+      donjons différents selon le niveau (Fabrique de Malléfisk, Mégalithe de
+      Fraktale, Galerie du Phossile, Horologium de XLII, Cave du Toxoliath) —
+      choix du joueur, pas un trou de contenu.
+
 Note usage : contenu Ganymede copié à usage strictement personnel/local
 (pas de republication), avec attribution conservée (auteur + lien source).
 
