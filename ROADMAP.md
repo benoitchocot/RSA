@@ -1687,6 +1687,79 @@ Décision : approche pilote avant généralisation.
       Fraktale, Galerie du Phossile, Horologium de XLII, Cave du Toxoliath) —
       choix du joueur, pas un trou de contenu.
 
+- [x] **6e trou CRITIQUE trouvé et corrigé : chaîne imbriquée Enutrosor
+      1→2→3 manquante dans `dofus-ivoire-step48.json`.** La micro-étape
+      `ganymedeStepNumber=37` de `[GP51] Dofus Ivoire` (déjà dans ce
+      fichier, sourceGuideIndex=2) exige textuellement 5 quêtes avant de
+      continuer : "Espionnage industriel", "Malladie", "Trésorphelinat",
+      "Koffrologie", "Les grandes galeries". Les 5 noms sont bien dans
+      `related_quests` de route.json id=48, mais aucun guide du projet ne
+      couvrait leur déroulé. Elles appartiennent à la série de succès
+      **Enutrosor** (3 guides, prérequis du Dofus Nébuleux), elle-même
+      prérequise par **`[GP20] Dofus des Veilleurs`** — déjà fait dans la
+      session précédente (quête "La porte d'Enutrosor"), confirmé
+      textuellement comme prérequis de `[GP21]` étape 1.
+      **Investigation avant extraction** (pour éviter d'extraire les 144
+      étapes des 3 guides sans nécessité) : recherche par mots-clés
+      (`innerText` de tous les `article.p-5` d'une page, pas `read_page`)
+      des 5 noms de quête + "Topo"/"robot" sur les 3 guides Enutrosor.
+      Résultat : les 5 quêtes ne sont PAS toutes dans le guide directement
+      cité (`[GP54]`) mais réparties sur les 3 :
+      - **`[GP21] Enutrosor 1 — "Même pas malle"`**
+        (https://ganymede-app.com/guides/431, auteur Mazette, niveau
+        100+, 29 étapes) — **guide ENTIER** extrait (aucun indice de
+        raccourci/découpage à l'étape 1, qui ne liste d'ailleurs aucun
+        autre guide prérequis que la quête "La porte d'Enutrosor").
+        Couvre "Koffrologie" (lancée étape 4, finie étape 22),
+        "Trésorphelinat" (lancée étape 22, finie étape 26) et "Malladie"
+        (lancée étape 26, finie étape 29, donjon "Fabrique de Malléfisk"
+        à l'étape 28 — le donjon attendu par route.json id=48).
+      - **`[GP37] Enutrosor 2 — "Après les phorreurs, le réconfort"`**
+        (https://ganymede-app.com/guides/432, auteur Mazette, niveau
+        140-159, 50 étapes au total) — **seules les étapes 12 à 27**
+        extraites (16 micro-étapes), isolant "Les grandes galeries"
+        (lancée étape 12, finie étape 27) parmi les 10 quêtes du guide ;
+        les étapes 1-11 (introduction + 4 autres quêtes : Crache Test, La
+        quatrième dimension, Déphorrestation, La meilleure défense c'est
+        l'attaque) ne sont pas nécessaires ici — même méthode d'isolement
+        que `[GP42]`/`[GP69]` pour le trou `[GP70]` précédent.
+      - **`[GP54] Enutrosor 3 — "Le roi et moi"`**
+        (https://ganymede-app.com/guides/433, auteur Mazette, niveau 200,
+        65 étapes au total) — **seules les étapes 8 à 10** extraites (3
+        micro-étapes), isolant "Espionnage industriel" (lancée étape 8,
+        finie étape 10) parmi les 15 quêtes de ses 2 achievements ("Le
+        roi et moi" + "Raisons de retraite").
+      **"Topo le petite robot" (6e/7e quête citée par la consigne de
+      session) : PAS un trou, déjà couverte.** Recherche par mots-clés
+      ("topo", "robot", insensible à la casse) négative sur les 3 guides
+      Enutrosor, puis confirmée négative sur la barre de recherche native
+      du site (catalogue complet, principaux + communautaires — même
+      méthode exhaustive que pour Necronyx) : aucun guide Ganymede ne
+      contient "topo" ni "robot". `grep` dans les fichiers pilotes
+      existants montre que la quête "Topo le petit robot" est en fait
+      déjà entièrement présente dans `dofus-ivoire-step48.json`, section
+      `[GP56] DOFUS ABYSSAL` (ganymedeStepNumber 81 à 85, déjà extraite
+      lors du 3e trou corrigé plus haut) : lancée en sauvant/parlant à
+      Prosper Meraimée, le PNJ "Topo" lui-même rencontré aux étapes 82-84,
+      quête finie à l'étape 85. Donc aucune extraction supplémentaire
+      nécessaire pour ce point.
+      **Ajout au fichier** : 3 nouveaux `sourceGuides` (GP21, GP37, GP54,
+      dans l'ordre 1→2→3 de la chaîne), 48 nouvelles micro-étapes,
+      `order` continu de 190 à 237 (le fichier passe de 189 à 237
+      micro-étapes, 4 à 7 `sourceGuides`). Vérifié texte pour texte que
+      les 5 quêtes + "Topo le petit robot" sont bien présentes dans le
+      contenu du fichier (recherche de chaîne exacte sur chacune).
+      `npm run check` (0 erreur/avertissement) et `npm run build` passent
+      sans erreur après cet ajout. Diff vérifié en ajouts purs (592
+      insertions, 0 suppression) via insertion de texte ciblée (pas de
+      ré-indentation du fichier).
+      **Piste repérée mais pas suivie (hors scope de cette tâche)** :
+      l'étape 15 de `[GP37]` a une ligne de dialogue conditionnelle "Si
+      vous avez accompli Trésorphelinat" — confirme que `[GP21]` (où
+      Trésorphelinat est faite) doit logiquement précéder `[GP37]` dans
+      l'ordre de la chaîne, cohérent avec l'ordre 1→2→3 déjà choisi, pas
+      une dépendance bloquante supplémentaire à documenter.
+
 Note usage : contenu Ganymede copié à usage strictement personnel/local
 (pas de republication), avec attribution conservée (auteur + lien source).
 
