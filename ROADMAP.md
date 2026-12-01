@@ -1597,6 +1597,42 @@ Décision : approche pilote avant généralisation.
       ici pour rester dans le périmètre strict de cette tâche (seules les 4
       premières étapes, nécessaires au prérequis Ébène, ont été lues).
 
+- [x] **"Necronyx" (route id=33) : RÉSOLU.** Suite directe de la piste ci-dessus,
+      vérifiée immédiatement : `[GP62] Dofus Forgelave` étapes 5 à 8 sont bien
+      le contenu réel de la route 33, confirmé texte pour texte :
+      - Étape 5 : "Parlez à Gobanos le forgeron pour lancer la quête **L'arme
+        fatale**."
+      - Étape 6 `[-10,-31]` : liste des ressources requises (Écume de mer,
+        Salikrone, Patelle, Bois d'Aquajou, Quisnoa, Pierre Angulaire, Sel de
+        Baleine, Étoffe de la Cour Sombre).
+      - Étape 7 : "allez drop les objets de quêtes suivants" — les 4
+        **"Sacrifice de ..."** (Maudits, Goules, Armutins, Brûlâmes), un par
+        zone — correspond mot pour mot à la note de route.json id=33
+        "S'arreter au drop des sacrifices".
+      - Étape 8 : "Double cliquez sur les sacrifices... Parlez au Dieu Sadida
+        pour finir la quête L'arme fatale." — fin exacte de la quête,
+        correspondant au point d'arrêt demandé.
+      Fichier créé : `src/lib/data/pilot/necronyx-step33.json`, 4 micro-étapes
+      (`ganymedeStepNumber` 5-8, pas de duplication avec les étapes 1-4 déjà
+      extraites dans `dofus-ebene-step43.json` pour une autre quête du même
+      guide). La note "lier le drop aux salles des donjons Missiz, Tal Kasha"
+      de route.json n'a pas de correspondance évidente dans ces 4 étapes —
+      probablement une suggestion d'optimisation du joueur source (combiner
+      le farm avec d'autres donjons visités ailleurs dans la route), pas un
+      contenu séparé à extraire.
+      **Prérequis `[GP59]` entier (46/87 couvert) toujours pas vérifié comme
+      bloquant** — même statut que noté juste au-dessus pour la route 49, à
+      garder en tête pour une session future.
+      **Leçon pour la suite** : la conclusion "aucun guide n'existe" d'une
+      recherche par mots-clés sur la barre de recherche native de
+      ganymede-app.com n'est pas fiable à 100% — elle semble chercher dans les
+      titres/métadonnées des guides, pas dans le corps du texte de leurs
+      étapes. Si une quête/achievement reste introuvable après une recherche
+      par titre, il peut valoir le coup de vérifier aussi les guides déjà
+      identifiés comme prérequis d'autres étapes voisines (ici, `[GP62]` avait
+      été repéré comme prérequis de la route 49 avant d'être reconnu comme LE
+      guide de Necronyx).
+
 Note usage : contenu Ganymede copié à usage strictement personnel/local
 (pas de republication), avec attribution conservée (auteur + lien source).
 

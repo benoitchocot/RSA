@@ -1,0 +1,44 @@
+{
+  "routeStepId": 33,
+  "sourceGuides": [
+    { "name": "[GP62] Dofus Forgelave", "url": "https://ganymede-app.com/guides/2029", "author": "Fladam" }
+  ],
+  "microSteps": [
+    {
+      "order": 1,
+      "ganymedeStepNumber": 5,
+      "coords": null,
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "[Note RSA : route id=33 \"Quêtes Necronyx\" correspond en réalité à la quête \"L'arme fatale\" (achievement \"L'armée des morts\") du guide [GP62] Dofus Forgelave — un vrai guide Ganymede existe bien pour ce contenu, contrairement à la conclusion d'une recherche exhaustive précédente qui ne l'avait pas trouvé (voir ROADMAP.md pour le détail). Seules les étapes 5 à 8 de ce guide sont extraites ici (la quête elle-même, jusqu'au \"drop des sacrifices\" exactement comme demandé par la note de route.json). L'étape 1 de ce guide liste un prérequis non vérifié comme bloquant : [GP59] La Fratrie des Oubliés en entier, dont seules les 46 premières des 87 étapes sont couvertes par le projet (fratrie-oublies-step31.json). Les étapes 1 à 4 de ce même guide GP62 sont déjà extraites séparément dans dofus-ebene-step43.json, pour une autre quête (\"La colère des dieux\") — pas de doublon, contenu différent.]\n\nParlez à Gobanos le forgeron pour lancer la quête L'arme fatale.\n\nEnsuite allez en [-10,-31]\n\nRessortez\n\nZaap de la Plaine des Porkass\n\n5 maps en haut\n\n4 maps à gauche\n\n3 maps en haut",
+      "checklist": ["Ressortez", "Zaap de la Plaine des Porkass", "5 maps en haut", "4 maps à gauche", "3 maps en haut"]
+    },
+    {
+      "order": 2,
+      "ganymedeStepNumber": 6,
+      "coords": "[-10,-31]",
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Cliquez sur la pierre noir ci-dessous :\n\nVérifiez que vous avez les ressources suivantes :\n\n5 Écume de mer\n\n5 Salikrone\n\n5 Patelle\n\n5 Bois d'Aquajou\n\n5 Quisnoa\n\n3 Pierre Angulaire\n\n3 Sel de Baleine\n\n2 Étoffe de la Cour Sombre\n\nEnsuite retournez dans le Domaine des dieux.",
+      "checklist": ["5 Écume de mer", "5 Salikrone", "5 Patelle", "5 Bois d'Aquajou", "5 Quisnoa", "3 Pierre Angulaire", "3 Sel de Baleine", "2 Étoffe de la Cour Sombre"]
+    },
+    {
+      "order": 3,
+      "ganymedeStepNumber": 7,
+      "coords": null,
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Descendez les escaliers.\n\nParlez à Gobanos le forgeron.\n\nParlez à la Prêtresse de Sadida.\n\nReparlez lui pour donner les ressources de l'Etape 6.\n\nEnsuite allez drop les objets de quêtes suivants :\n\n1 Sacrifice de Maudits : drop à 3.6% sur les Maudits dans la zone Pyramide Maudite.\n\n1 Sacrifice de Goules : drop à 3.6% sur les Goules dans la zone Terres Désacrées.\n\n1 Sacrifice d'Armutins : drop à 3.6% sur les Armutins dans la zone Bastion des froides légions.\n\n1 Sacrifice de Brûlâmes : drop à 3.6% sur les Brûlâmes dans la zone Caserne du Jour sans fin.\n\nUne fois drop, retournez dans le Domaine des dieux.",
+      "checklist": ["1 Sacrifice de Maudits : drop à 3.6% sur les Maudits dans la zone Pyramide Maudite.", "1 Sacrifice de Goules : drop à 3.6% sur les Goules dans la zone Terres Désacrées.", "1 Sacrifice d'Armutins : drop à 3.6% sur les Armutins dans la zone Bastion des froides légions.", "1 Sacrifice de Brûlâmes : drop à 3.6% sur les Brûlâmes dans la zone Caserne du Jour sans fin."]
+    },
+    {
+      "order": 4,
+      "ganymedeStepNumber": 8,
+      "coords": null,
+      "zone": null,
+      "sourceGuideIndex": 0,
+      "text": "Descendez les escaliers.\n\nDouble cliquez sur les sacrifices que vous avez drop.\n\nParlez à la Prêtresse de Sadida.\n\nParlez au Dieu Sadida pour finir la quête L'arme fatale.\n\nRemontez les escaliers.",
+      "checklist": []
+    }
+  ]
+}
