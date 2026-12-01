@@ -1473,6 +1473,69 @@ Décision : approche pilote avant généralisation.
          Dofus Ivoire, routes 48/53), point confirmé avant de clore cette
          tâche.
 
+- [x] **3e trou CRITIQUE trouvé et corrigé : prérequis conditionnel `[GP56]
+      DOFUS ABYSSAL` de la chaîne Dofus Ivoire, jamais extrait.** Trouvé en
+      vérifiant systématiquement tous les guides `[GPxx]` mentionnés dans le
+      texte déjà extrait de la chaîne critique Quatre sur Six → Ivoire/Ébène
+      → Six sur Six → Dom de Pin → Sylvestre (même type de vérification
+      systématique qui avait révélé les trous `[GP84]` et `[GP70]`
+      documentés plus haut) : `dofus-ivoire-step48.json` (order=69,
+      `[GP51]` étape 1) exige "avoir fait le guide [GP56] DOFUS ABYSSAL ou
+      au moins le faire jusqu'à l'étape 85" (en plus de l'alignement
+      Bontarien/Brâkmarien, déjà fait) ; `dofus-ivoire-step53.json`
+      (order=47, `[GP51]` étape 84) précise l'alternative exacte : "Si vous
+      avez fini la quête Son nom est Personne dans le guide [GP56] DOFUS
+      ABYSSAL, alors faites le donjon Vaisseau du Capitaine Meno. Sinon il
+      faut avoir avancé le guide [GP56] DOFUS ABYSSAL jusqu'à l'étape 85."
+      `[GP56] Dofus Abyssal` (https://ganymede-app.com/guides/1729, auteur
+      **Fladam** — "CRÉÉ PAR Ganymede" mais "Guide écrit par Fladam", même
+      convention que GP30/GP50/GP84) fait 174 étapes au total — bien trop
+      pour tout extraire pour un simple prérequis conditionnel.
+      **Point de coupure déterminé texte pour texte, pas deviné** : chargé
+      les 90 premières étapes du guide (`?page=1&stepsPerPage=90`) et
+      recherché "Son nom est Personne" par mot-clé avant d'extraire quoi
+      que ce soit. Une seule occurrence trouvée dans ces 90 étapes : la
+      quête est **LANCÉE** à l'étape 85 elle-même (pas terminée), juste
+      après un donjon, et ne se termine pas avant l'étape 90 (confirmé par
+      recherche exhaustive, pas supposé). Les deux conditions de
+      `dofus-ivoire-step53.json` ne sont donc pas équivalentes dans notre
+      cas : "avoir fini Son nom est Personne" est hors de portée sans
+      extraire bien plus que 85 étapes, alors que "jusqu'à l'étape 85" est
+      atteignable et correspond à un point d'arrêt cohérent — l'étape 85
+      elle-même effectue le donjon "Vaisseau du Capitaine Meno" en entier,
+      finit la quête "Piège de crystal" puis lance "Son nom est Personne",
+      avant de passer à l'étape 86. C'est donc bien la fin de l'étape 85,
+      pas un numéro arbitraire, qui a été choisie comme point d'arrêt.
+      **Chevauchement repéré, documenté, pas résolu** : le donjon "Vaisseau
+      du Capitaine Meno" fait à l'étape 85 de `[GP56]` est le MÊME donjon
+      que celui refait ensuite par `[GP51]` lui-même à son étape 84
+      (`dofus-ivoire-step53.json`, order=47) — potentiellement une 2e
+      visite non nécessaire si les deux guides sont suivis l'un après
+      l'autre comme ici, mais pas vérifié plus avant (hors scope de cette
+      tâche, signalé par un `[Note RSA : ...]` dans le fichier).
+      **Extraction** : les 85 premières étapes de `[GP56]` extraites une
+      par une via `javascript_tool`+`innerText` (aucune lues avec
+      `read_page`), avec vérification systématique de l'absence de
+      `[TRUNCATED]` — 2 étapes (2 et 55) et la 85e ont dépassé la limite de
+      troncature même seules (~1100-1200 caractères) et ont dû être
+      récupérées en 2 appels avec `slice()` sur le texte puis recollées,
+      sans perte (vérifié par relecture de la jointure, même technique que
+      pour `4-cavaliers-step40.json`). Ajoutées à la SUITE de
+      `dofus-ivoire-step48.json` (4e `sourceGuides`, `sourceGuideIndex: 3`,
+      orders 105 à 189 — 85 micro-étapes). `checklist` laissée à `[]`
+      partout pour ce bloc (texte complet fiable, convention déjà utilisée
+      pour les gros volumes comme `eliocalypse-step28.json`).
+      `npm run check` et `npm run build` passent sans erreur après cet
+      ajout.
+      **Piste repérée mais non suivie (hors scope de cette tâche)** : le
+      guide `[GP56]` fait 174 étapes au total, seules les 85 premières ont
+      été lues/extraites ; les étapes 86-174 (quêtes "Trop Pollie pour être
+      honnête" déjà lancée à l'étape 69, "Son nom est Personne" lancée à
+      l'étape 85, et le reste du guide) restent entièrement non explorées —
+      aucun indice trouvé dans le texte lu qu'elles soient nécessaires pour
+      une autre étape de route déjà traitée, mais pas vérifié par recherche
+      de mots-clés comme cela a été fait pour la piste Necronyx.
+
 Note usage : contenu Ganymede copié à usage strictement personnel/local
 (pas de republication), avec attribution conservée (auteur + lien source).
 

@@ -15,6 +15,11 @@
       "name": "[GP51] Dofus Ivoire",
       "url": "https://ganymede-app.com/guides/658",
       "author": "Ganymede"
+    },
+    {
+      "name": "[GP56] DOFUS ABYSSAL",
+      "url": "https://ganymede-app.com/guides/1729",
+      "author": "Fladam"
     }
   ],
   "microSteps": [
@@ -952,6 +957,771 @@
       "zone": null,
       "sourceGuideIndex": 2,
       "text": "ENUTROSOR\n\nPour cette étape, vous aurez besoin d'avoir fait les quêtes suivantes :\n\nEspionnage industriel\n\nMalladie\n\nTrésorphelinat\n\nKoffrologie\n\nLes grandes galeries\n\nParlez à Pépénible pour Accéder au bâtiment de la Koffrérie.\n\nTraversez les 2 premières salles.\n\nEn arrivant, un combat faisable à plusieurs se lance.\n\nAstuces :\n\n- Pour les multicomptes, faites passer vos personnages un à un pour pas faire X combat à la fois.\n\nUne fois fini, parlez à Barnabarbe.\n\nEnsuite allez en [-5,-5]\n\nRessortez\n\n1 map en haut\n\n1 map à droite\n\n3 maps en bas\n\n2 maps à droite\n\nEscalier",
+      "checklist": []
+    },
+    {
+      "order": 105,
+      "ganymedeStepNumber": 1,
+      "coords": null,
+      "zone": null,
+      "sourceGuideIndex": 3,
+      "text": "[Note RSA : seules les 85 premières étapes de ce guide (174 au total) sont extraites ici, portion nécessaire pour satisfaire le prérequis conditionnel mentionné par [GP51] Dofus Ivoire : son étape 1 (voir order=69 plus haut dans ce fichier) exige \"[GP56] DOFUS ABYSSAL\" fait entièrement ou \"au moins jusqu'à l'étape 85\" ; son étape 84 (voir order=47 de dofus-ivoire-step53.json) propose en alternative d'avoir fini la quête \"Son nom est Personne\". Vérifié texte pour texte sur les 90 premières étapes de ce guide : cette quête n'est que LANCÉE à l'étape 85 (juste après le donjon ci-dessous), pas terminée avant l'étape 90 — l'alternative \"jusqu'à l'étape 85\" est donc la seule atteignable sans sortir du périmètre utile ici, et c'est le point d'arrêt choisi. Chevauchement noté : l'étape 85 fait le donjon \"Vaisseau du Capitaine Meno\", qui est refait ensuite par [GP51] lui-même à son étape 84 (dofus-ivoire-step53.json order=47) — pas résolu, voir ROADMAP.md.]\n\nCe guide permet l'obtention du \nDofus Abyssal\n.\n\nIl est conseillé d'être niveau minimum 190 pour commencer ce guide.\n\nIl est nécessaire d'avoir un métier 200.\n\nSauvegarder le Zaap de Sufokia pour utiliser les \nPotion de Rappel\n.\n\nCe guide introduit les items d'explorations qui permettent d'aller dans les profondeurs de sufokia.\n\nVous pouvez vous les procurer à l'avance ou au fur et à mesure pendant le guide.\n\nConservez les tout le long du guide !",
+      "checklist": []
+    },
+    {
+      "order": 106,
+      "ganymedeStepNumber": 2,
+      "coords": null,
+      "zone": null,
+      "sourceGuideIndex": 3,
+      "text": "Prévoyez les ressources suivantes hors items d'explorations :\n\nL'odeur devant le seuil\n :\n\n1 \nTentacule de Grofond\n (7 pour tout le guide)\n\n1 \nEncre de Poulpée\n\n1 \nPince de Crabe Yoloniste\n\n1 \nBave de Mol Usk\n\n1 \nTrident de Tryde\n\n1 \nLanterne de Tourthon\n\n1 \nÉcaille de Gambaf\n\n1 \nŒil de Shokkoth\n (7 pour tout le guide)\n\n3 \nPatelle\n\n3 \nBois d'Aquajou\n\n3 \nViande Goûtue\n\n3 \nQuisnoa\n\n3 \nÉcume de mer\n\n3 \nSalikrone\n\nRisquer un œil\n :\n\n1 \nDéfense du Phossile\n\n200 \nPépite\n\n5 \nKobalite\n\n10 \nPeau de Rouquette\n\n3 \nÉcorce de Brouture\n\n3 \nDent de Fantômat\n\nIl suffira d'un signe\n :\n\n5 \nTentacule de Grofond\n (7 pour tout le guide)\n\n5 \nŒil de Shokkoth\n (7 pour tout le guide)\n\n5 \nTentacule de N'Yalg\n (6 pour tout le guide)\n\n5 \nPatte de Li-Fo\n\n5 \nFlûte de Klûtiste\n\nLa gueule de l'enfer\n:\n\n5 \nSaucisse Fumée\n\nL'effet Paula Rice\n :\n\n1 \nPeau de Trithon\n\n1 \nParasite Aquatique\n\n1 \nTentacule de Grofond\n (7 pour tout le guide)\n\n1 \nŒil de Shokkoth\n (7 pour tout le guide)\n\n1 \nTentacule de N'Yalg\n (6 pour tout le guide)\n\nRelevez les niveaux\n :\n\n11 \nPile Steamer\n\nAstuce :\n\n- Les 11 \nPile Steamer\n suffisent même pour plusieurs personnages.\n\nEnsuite allez en [14,22]\n\nZaap de Sufokia\n\nZaapi vers le Quai des bandits\n\n1 map à gauche",
+      "checklist": []
+    },
+    {
+      "order": 107,
+      "ganymedeStepNumber": 3,
+      "coords": "[14,22]",
+      "zone": null,
+      "sourceGuideIndex": 3,
+      "text": "Parlez à Sered et Proposer votre aide pour lancer la quête \nLa musique de Rykke Zane\n.\n\nEnsuite allez en [15,21]\n\n1 map en haut\n\n1 map à droite",
+      "checklist": []
+    },
+    {
+      "order": 108,
+      "ganymedeStepNumber": 4,
+      "coords": "[15,21]",
+      "zone": null,
+      "sourceGuideIndex": 3,
+      "text": "Entrez dans l'épave.\n\nPrenez la porte à droite.\n\nCliquez sur le rocher le plus à droite.\n\nEnsuite allez en [14,22]\n\n1 map à gauche\n\nRessortez\n\n1 map à gauche\n\n1 map en bas",
+      "checklist": []
+    },
+    {
+      "order": 109,
+      "ganymedeStepNumber": 5,
+      "coords": "[14,22]",
+      "zone": null,
+      "sourceGuideIndex": 3,
+      "text": "Parlez à Sered.\n\nEnsuite allez en [11,20]\n\n3 maps à gauche\n\n2 maps en haut",
+      "checklist": []
+    },
+    {
+      "order": 110,
+      "ganymedeStepNumber": 6,
+      "coords": "[11,20]",
+      "zone": null,
+      "sourceGuideIndex": 3,
+      "text": "Entrez dans la maison.\n\nParlez à Sassine la Sourdine pour lancer un combat faisable à plusieurs.\n\nAstuce :\n\n- Pour les multicomptes, choisissez de fuir avant le combat pour mettre à jour la quête.\n\nUne fois fini, reparlez lui.\n\nEnsuite allez en [15,18]\n\nRessortez\n\n4 maps à droite\n\n2 maps en haut",
+      "checklist": []
+    },
+    {
+      "order": 111,
+      "ganymedeStepNumber": 7,
+      "coords": "[15,18]",
+      "zone": null,
+      "sourceGuideIndex": 3,
+      "text": "Parlez à Kalfath pour lancer un combat faisable à plusieurs.\n\nAstuce :\n\n- Pour les multicomptes, choisissez de fuir avant le combat pour mettre à jour la quête.\n\nUne fois fini, reparlez lui.\n\nEnsuite allez en [14,22]\n\n1 map à gauche\n\n4 maps en bas",
+      "checklist": []
+    },
+    {
+      "order": 112,
+      "ganymedeStepNumber": 8,
+      "coords": "[14,22]",
+      "zone": null,
+      "sourceGuideIndex": 3,
+      "text": "Parlez à Sered.\n\nEnsuite allez en [21,22]\n\n1 map à droite\n\nZaapi vers le Quai de la voie du temple\n\n1 map en haut\n\n1 map à gauche",
+      "checklist": []
+    },
+    {
+      "order": 113,
+      "ganymedeStepNumber": 9,
+      "coords": "[21,22]",
+      "zone": null,
+      "sourceGuideIndex": 3,
+      "text": "Parlez à Petra Fikante pour lancer la quête \nConcurrence déloyale\n.\n\nEnsuite allez en [21,24]\n\n1 map à droite\n\n1 map en bas\n\n1 map à gauche\n\n1 map en bas",
+      "checklist": []
+    },
+    {
+      "order": 114,
+      "ganymedeStepNumber": 10,
+      "coords": "[21,24]",
+      "zone": null,
+      "sourceGuideIndex": 3,
+      "text": "Parlez à Jett Saite et En savoir plus puis Accepter pour lancer la quête \nDroit de cuissage\n.\n\nEnsuite allez en [23,24]\n\n2 maps à droite",
+      "checklist": []
+    },
+    {
+      "order": 115,
+      "ganymedeStepNumber": 11,
+      "coords": "[23,24]",
+      "zone": null,
+      "sourceGuideIndex": 3,
+      "text": "Parlez à Pollie Perkine et Répondre que vous êtes un combattant émérite pour lancer la quête \nLa pêche aux infos\n.\n\nEntrez dans le Palais de Sufokia.\n\nPrenez la porte à gauche.\n\nParlez à Sered.\n\nParlez à Kiara Byssal pour Dire que Pollie Perkine souhaite l'interviewer.\n\nParlez à Pollie Perkine.\n\nEnsuite allez en [22,28] dans les Abysses.\n\nDescendez dans les Abysses\n\nSortez en bas\n\n2 maps en bas\n\n1 map à gauche",
+      "checklist": []
+    },
+    {
+      "order": 116,
+      "ganymedeStepNumber": 12,
+      "coords": "[22,28]",
+      "zone": null,
+      "sourceGuideIndex": 3,
+      "text": "Parlez à Marine Ancrenage pour lancer la quête \nNos chairs voisines\n.\n\nEntrez dans la maison.\n\nParlez à Prosper Meraimée pour Patienter le temps que Pollie réalise son interview.\n\nParlez à Pollie Perkine.\n\nEnsuite allez en [21,27]\n\nRessortez\n\n1 map en haut\n\n1 map à gauche",
+      "checklist": []
+    },
+    {
+      "order": 117,
+      "ganymedeStepNumber": 13,
+      "coords": "[21,27]",
+      "zone": null,
+      "sourceGuideIndex": 3,
+      "text": "Parlez à Dame Askina pour Patienter le temps que Pollie réalise son interview.\n\nParlez à Pollie Perkine.\n\nEnsuite allez en [20,27]\n\n1 map à gauche",
+      "checklist": []
+    },
+    {
+      "order": 118,
+      "ganymedeStepNumber": 14,
+      "coords": "[20,27]",
+      "zone": null,
+      "sourceGuideIndex": 3,
+      "text": "Parlez à Frédyglb Rardé pour lancer la quête \nQui a la plus grosse ?\n.\n\nEnsuite allez en [25,26]\n\n4 maps à droite\n\n1 map en haut\n\n1 map à droite",
+      "checklist": []
+    },
+    {
+      "order": 119,
+      "ganymedeStepNumber": 15,
+      "coords": "[25,26]",
+      "zone": null,
+      "sourceGuideIndex": 3,
+      "text": "Parlez à Sered.\n\nParlez au Marchand mystérieux pour lancer un combat seul.\n\nAstuces :\n\n- Vous êtes accompagné de\nPollie Perkine\n que vous contrôlez et qui ne doit pas mourir.\n\n- La \nShokkoth fourbasse\n crée une glyphe qui dédouble les personnages prenant ainsi 2 fois les dégâts.\n\n- Il faut DO POU le double contre un ennemi pour le tuer.\n\n- En état II au dessus de votre personnage, vous faîtes du renvoi à 2 cases autour de vous.\n\n- En état X, vous êtes OS.\n\nUne fois fini, parlez à Pollie Perkine.\n\nEnsuite allez en [25,27]\n\n1 map en bas",
+      "checklist": []
+    },
+    {
+      "order": 120,
+      "ganymedeStepNumber": 16,
+      "coords": "[25,27]",
+      "zone": null,
+      "sourceGuideIndex": 3,
+      "text": "Parlez à Markaris pour lancer la quête \nMémoires d'un amnésique\n.\n\nEnsuite allez en [27,27]\n\n2 maps à droite",
+      "checklist": []
+    },
+    {
+      "order": 121,
+      "ganymedeStepNumber": 17,
+      "coords": "[27,27]",
+      "zone": null,
+      "sourceGuideIndex": 3,
+      "text": "Parlez à l'Esprit mélancolique pour Montrer le luth.\n\nDouble cliquez sur la \nFée d'artifice sufokienne\n.\n\nParlez à Sered et Répondre que vous êtes fin prêt pour lancer un combat seul.\n\nAstuces :\n\n- Vous êtes accompagné de \nSered\n que vous contrôlez.\n\n- Placez\nSered\n au CAC du \nGrofond mélomane\n.\n\n- Allez focus le \nJoueur de flûte\n.\n\nUne fois fini, reparlez lui pour finir la quête \nLa musique de Rykke Zane\n.\n\nEnsuite allez en [26,26]\n\n1 map en haut\n\n1 map à gauche",
+      "checklist": []
+    },
+    {
+      "order": 122,
+      "ganymedeStepNumber": 18,
+      "coords": "[26,26]",
+      "zone": null,
+      "sourceGuideIndex": 3,
+      "text": "Parlez à Umra Tawil pour lancer la quête \nL'odeur devant le seuil\n.\n\nAstuce :\n\n- Un métier 200 est nécessaire pour lancer la quête.\n\nEnsuite allez en [22,28]\n\n4 maps à gauche\n\n2 maps en bas",
+      "checklist": []
+    },
+    {
+      "order": 123,
+      "ganymedeStepNumber": 19,
+      "coords": "[22,28]",
+      "zone": null,
+      "sourceGuideIndex": 3,
+      "text": "Entrez dans la maison.\n\nParlez à Prosper Meraimée.\n\nEnsuite allez en [23,24] à la Surface.\n\nRessortez\n\n1 map à droite\n\n2 maps en haut\n\nPorte\n\nRemontez à la Surface",
+      "checklist": []
+    },
+    {
+      "order": 124,
+      "ganymedeStepNumber": 20,
+      "coords": "[23,24]",
+      "zone": null,
+      "sourceGuideIndex": 3,
+      "text": "Parlez à Pollie Perkine pour finir la quête \nLa pêche aux infos\n.\n\nDouble cliquez sur le \nLivre détrempé\n pour lancer la quête \nCelle qui glougloutait dans les ténèbres\n.\n\nPrenez la porte.\n\nPrenez la porte en haut à droite.\n\nParlez à l'Assistant de Deks.\n\nEnsuite allez en [13,25]\n\nZaap de Sufokia\n\n1 map en haut",
+      "checklist": []
+    },
+    {
+      "order": 125,
+      "ganymedeStepNumber": 21,
+      "coords": "[13,25]",
+      "zone": null,
+      "sourceGuideIndex": 3,
+      "text": "Parlez à Mage Hellan pour Parler du problème d'amnésie de Markaris.\n\nReparlez lui pour Parler de la Clef d'Argent.\n\nEnsuite allez en [10,25]\n\n3 maps à gauche",
+      "checklist": []
+    },
+    {
+      "order": 126,
+      "ganymedeStepNumber": 22,
+      "coords": "[10,25]",
+      "zone": null,
+      "sourceGuideIndex": 3,
+      "text": "Parlez à Fessyou.\n\nEnsuite allez en [9,26]\n\n1 map en bas\n\n1 map à gauche",
+      "checklist": []
+    },
+    {
+      "order": 127,
+      "ganymedeStepNumber": 23,
+      "coords": "[9,26]",
+      "zone": null,
+      "sourceGuideIndex": 3,
+      "text": "Parlez à Mousse Taffa.\n\nEnsuite allez en [16,28]\n\nZaap de Sufokia\n\nZaapi vers le Quai du port",
+      "checklist": []
+    },
+    {
+      "order": 128,
+      "ganymedeStepNumber": 24,
+      "coords": "[16,28]",
+      "zone": null,
+      "sourceGuideIndex": 3,
+      "text": "Parlez à Benoît Zaim.\n\nEnsuite allez en [20,25]\n\nZaapi vers le Quai des marchands\n\n2 maps à droite\n\n1 map en bas",
+      "checklist": []
+    },
+    {
+      "order": 129,
+      "ganymedeStepNumber": 25,
+      "coords": "[20,25]",
+      "zone": null,
+      "sourceGuideIndex": 3,
+      "text": "Entrez dans la Bibliothèque.\n\nParlez au Docteur Hou pour Montrer le livre détrempé.\n\nCliquez sur le livre rouge retourné sur la caisse.\n\nReparlez lui pour Demander si les récits de Lavecroft ont un fond de vérité.\n\nEnsuite allez en [21,22]\n\nRessortez\n\n1 map en haut\n\n1 map à droite\n\n1 map en haut\n\n1 map à droite\n\n1 map en haut\n\n1 map à gauche",
+      "checklist": []
+    },
+    {
+      "order": 130,
+      "ganymedeStepNumber": 26,
+      "coords": "[21,22]",
+      "zone": null,
+      "sourceGuideIndex": 3,
+      "text": "Cliquez sur la porte pour essayer d'entrer dans la maison.\n\nEnsuite allez en [7,25]\n\n1 map à droite\n\n1 map en bas\n\nZaapi vers le Quai de la bricole\n\n1 map à gauche",
+      "checklist": []
+    },
+    {
+      "order": 131,
+      "ganymedeStepNumber": 27,
+      "coords": "[7,25]",
+      "zone": null,
+      "sourceGuideIndex": 3,
+      "text": "Entrez dans l'Atelier des bricoleurs.\n\nCliquez sur la caisse à outil.\n\nEnsuite allez en [21,22]\n\nRessortez\n\n1 map à droite\n\nZaapi vers le Quai de la voie du temple\n\n1 map en haut\n\n1 map à gauche",
+      "checklist": []
+    },
+    {
+      "order": 132,
+      "ganymedeStepNumber": 28,
+      "coords": "[21,22]",
+      "zone": null,
+      "sourceGuideIndex": 3,
+      "text": "Entrez dans la maison.\n\nCliquez sur le bassin.\n\nEnsuite allez en [23,24]\n\nRessortez\n\n1 map à droite\n\n1 map en bas\n\n1 map à gauche\n\n1 map en bas\n\n2 maps à droite",
+      "checklist": []
+    },
+    {
+      "order": 133,
+      "ganymedeStepNumber": 29,
+      "coords": "[23,24]",
+      "zone": null,
+      "sourceGuideIndex": 3,
+      "text": "Entrez dans le Palais de Sufokia.\n\nPrenez la porte à gauche.\n\nParlez à Pinke Tada pour Demandez des précisions sur l'attrape-peur et Prétendre que vous avez...\n\nVous avez 2 choix :\n\nAchetez l'\nAttrape-peur\n.\n\nFabriquez \nAttrape-peur\n avec le métier sculpteur 200.\n\nAstuce :\n\n- L'\nAttrape-peur\n fait parti des objets d'exploration nécessaire tout au long de l'abyssale.\n\nRecette :\n\n50 \nTentacule de Grofond\n\n50 \nTentacule de N'Yalg\n\n50 \nŒil de Shokkoth\n\n20 \nPatelle\n\n20 \nÉcume de mer\n\n10 \nBois d'Aquajou\n\n1 \nFiltre à frousse\n : vous l'avez déjà.\n\n1 \nAmbre des profondeurs\n : Pinke Tada à la surface en [23,24].\n\nEnsuite allez en [22,28] dans les Abysses.\n\nDescendez dans les Abysses\n\nSortez en bas\n\n2 map en bas\n\n1 map à gauche",
+      "checklist": []
+    },
+    {
+      "order": 134,
+      "ganymedeStepNumber": 30,
+      "coords": "[22,28]",
+      "zone": null,
+      "sourceGuideIndex": 3,
+      "text": "Entrez dans la maison.\n\nParlez à Prosper Meraimée et Aller voir Marine Ancrenage pour lancer la quête \nIl y a de l'électricité dans l'eau\n.\n\nRessortez de la maison.\n\nParlez à Marine Ancrenage.\n\nEnsuite allez en [23,28]\n\n1 map à droite",
+      "checklist": []
+    },
+    {
+      "order": 135,
+      "ganymedeStepNumber": 31,
+      "coords": "[23,28]",
+      "zone": null,
+      "sourceGuideIndex": 3,
+      "text": "Cliquez sur la machine.\n\nEnsuite allez en [23,27]\n\n1 map en haut",
+      "checklist": []
+    },
+    {
+      "order": 136,
+      "ganymedeStepNumber": 32,
+      "coords": "[23,27]",
+      "zone": null,
+      "sourceGuideIndex": 3,
+      "text": "Parlez à Kaje.\n\nParlez à la Mantaze Survoltée pour lancer un combat faisable à plusieurs.\n\nEnsuite allez en [22,27]\n\n1 map à gauche",
+      "checklist": []
+    },
+    {
+      "order": 137,
+      "ganymedeStepNumber": 33,
+      "coords": "[22,27]",
+      "zone": null,
+      "sourceGuideIndex": 3,
+      "text": "Cliquez sur la machine.\n\nParlez à Sharky pour lancer un combat seul.\n\nUne fois fini, reparlez lui.\n\nEnsuite allez en [21,27]\n\n1 map à gauche",
+      "checklist": []
+    },
+    {
+      "order": 138,
+      "ganymedeStepNumber": 34,
+      "coords": "[21,27]",
+      "zone": null,
+      "sourceGuideIndex": 3,
+      "text": "Parlez au Garde Rocafé pour lancer la quête \nReine de beauté\n.\n\nEnsuite allez en [20,27]\n\n1 map à gauche",
+      "checklist": []
+    },
+    {
+      "order": 139,
+      "ganymedeStepNumber": 35,
+      "coords": "[20,27]",
+      "zone": null,
+      "sourceGuideIndex": 3,
+      "text": "Parlez à l'Assistant de Deks.\n\nEnsuite allez en [22,26]\n\n2 maps à droite\n\n1 map en haut",
+      "checklist": []
+    },
+    {
+      "order": 140,
+      "ganymedeStepNumber": 36,
+      "coords": "[22,26]",
+      "zone": null,
+      "sourceGuideIndex": 3,
+      "text": "Parlez à la Mantaze Survoltée pour lancer un combat faisable à plusieurs.\n\nEnsuite allez en [23,24] à la Surface.\n\n1 map à droite\n\nPorte\n\nMontez à la Surface",
+      "checklist": []
+    },
+    {
+      "order": 141,
+      "ganymedeStepNumber": 37,
+      "coords": "[23,24]",
+      "zone": null,
+      "sourceGuideIndex": 3,
+      "text": "Parlez à Pinke Tada pour Donner le bon au porteur en échange de pièce de rechange.\n\nEnsuite allez en [24,26] dans les Abysses.\n\nDescendez dans les Abysses\n\nSortez en bas\n\n1 map à droite",
+      "checklist": []
+    },
+    {
+      "order": 142,
+      "ganymedeStepNumber": 38,
+      "coords": "[24,26]",
+      "zone": null,
+      "sourceGuideIndex": 3,
+      "text": "Parlez à Lazur.\n\nEnsuite allez en [24,27]\n\n1 map en bas",
+      "checklist": []
+    },
+    {
+      "order": 143,
+      "ganymedeStepNumber": 39,
+      "coords": "[24,27]",
+      "zone": null,
+      "sourceGuideIndex": 3,
+      "text": "Cliquez sur le poteau en métal.\n\nEnsuite allez en [22,28]\n\n1 map en bas\n\n2 maps à gauche",
+      "checklist": []
+    },
+    {
+      "order": 144,
+      "ganymedeStepNumber": 40,
+      "coords": "[22,28]",
+      "zone": null,
+      "sourceGuideIndex": 3,
+      "text": "Parlez à Marine Ancrenage.\n\nEnsuite allez en [20,27]\n\n1 map en haut\n\n2 maps à gauche",
+      "checklist": []
+    },
+    {
+      "order": 145,
+      "ganymedeStepNumber": 41,
+      "coords": "[20,27]",
+      "zone": null,
+      "sourceGuideIndex": 3,
+      "text": "Parlez à l'Assistant de Deks pour lancer un combat seul.\n\nAstuces :\n\n- Le \nTourthon\n attire en ligne à 4 cases et met l'état pacifiste en mêlée.\n\n- Le \nTryde\n est tout le temps invisible, il faut le taper pour le rendre visible 1 tour.\n\nUne fois fini, reparlez lui.\n\nParlez à Frédyglb Rardé pour finir la quête \nQui a la plus grosse ?\n.\n\nEnsuite allez en [26,28]\n\n4 maps à droite\n\n1 map en haut\n\n2 maps à droite\n\n2 maps en bas",
+      "checklist": []
+    },
+    {
+      "order": 146,
+      "ganymedeStepNumber": 42,
+      "coords": "[26,28]",
+      "zone": null,
+      "sourceGuideIndex": 3,
+      "text": "Parlez à Misqua pour lancer un combat seul.\n\nUne fois fini, reparlez lui.\n\nCliquez sur la pierre noir au centre.\n\nParlez au Shokkoth Violent pour lancer un combat seul.\n\nAstuces :\n\n- Le \nShokkoth Violent\n crée une glyphe qui dédouble les personnages prenant ainsi 2 fois les dégâts.\n\n- Le \nN'yalg Violent\n est indéplaçable et attire en ligne si vous marchez sur sa ligne.\n\n- Sa glyphe retire des dommages finaux.\n\nUne fois fini, reparlez lui.\n\nCliquez à nouveau sur la pierre noir au centre.\n\nEnsuite allez en [23,24] à la Surface.\n\n2 maps en haut\n\n3 maps à gauche\n\nPorte\n\nMontez à la Surface",
+      "checklist": []
+    },
+    {
+      "order": 147,
+      "ganymedeStepNumber": 43,
+      "coords": "[23,24]",
+      "zone": null,
+      "sourceGuideIndex": 3,
+      "text": "Parlez à Pinke Tada pour Montrer la pierre mauve.\n\nPrenez la porte.\n\nPrenez la porte à droite.\n\nParlez à Deks.\n\nEnsuite allez en [21,22]\n\nRessortez\n\n1 map à gauche\n\n2 maps en haut\n\n1 map à gauche",
+      "checklist": []
+    },
+    {
+      "order": 148,
+      "ganymedeStepNumber": 44,
+      "coords": "[21,22]",
+      "zone": null,
+      "sourceGuideIndex": 3,
+      "text": "Entrez dans la maison.\n\nCliquez sur le bassin.\n\nParlez à Justine Smousse pour lancer un combat faisable à plusieurs.\n\nUne fois fini, parlez à Celle qui fut Justine Smousse pour lancer un combat faisable à plusieurs.\n\nEnsuite allez en [20,25]\n\nRessortez\n\n1 map à droite\n\n1 map en bas\n\n1 map à gauche\n\n1 map en bas\n\n1 map à gauche\n\n1 map en bas",
+      "checklist": []
+    },
+    {
+      "order": 149,
+      "ganymedeStepNumber": 45,
+      "coords": "[20,25]",
+      "zone": null,
+      "sourceGuideIndex": 3,
+      "text": "Entrez dans la Bibliothèque.\n\nParlez au Docteur Hou pour Montrer la statuette.\n\nEnsuite allez en [12,24]\n\nZaap de Sufokia\n\n2 maps à gauche\n\n2 maps en haut\n\n1 map à droite",
+      "checklist": []
+    },
+    {
+      "order": 150,
+      "ganymedeStepNumber": 46,
+      "coords": "[12,24]",
+      "zone": null,
+      "sourceGuideIndex": 3,
+      "text": "Entrez dans la Taverne du Ripate.\n\nAchetez une \nBière du Ripate\n.\n\nParlez au Tavernier du Ripate pour Demander s'il connait un certain Ilkor.\n\nEnsuite allez en [10,29]\n\nZaap de Sufokia\n\nZaapi vers le Quai des gelées\n\n2 maps à gauche",
+      "checklist": []
+    },
+    {
+      "order": 151,
+      "ganymedeStepNumber": 47,
+      "coords": "[10,29]",
+      "zone": null,
+      "sourceGuideIndex": 3,
+      "text": "Parlez au Colonel Ilkor pour Discuter de ses relations avec des pilleurs...\n\nEnsuite allez en [21,22]\n\n2 maps à droite\n\nZaapi vers le Quai de la voie du Temple\n\n1 map en haut\n\n1 map à gauche",
+      "checklist": []
+    },
+    {
+      "order": 152,
+      "ganymedeStepNumber": 48,
+      "coords": "[21,22]",
+      "zone": null,
+      "sourceGuideIndex": 3,
+      "text": "Parlez à Petra Fikante pour finir la quête \nConcurrence déloyale\n.\n\nEnsuite allez en [22,22]\n\n1 map à droite",
+      "checklist": []
+    },
+    {
+      "order": 153,
+      "ganymedeStepNumber": 49,
+      "coords": "[22,22]",
+      "zone": null,
+      "sourceGuideIndex": 3,
+      "text": "Parlez au Capitaine Grog pour lancer la quête \nL'ivresse des profondeurs\n.\n\nEntrez dans la grande porte.\n\nPrenez 3 fois la porte à gauche.\n\nDescendez 2 fois les escaliers.\n\nPrenez la porte à droite.\n\nParlez à Estave Guiffel et S'inquieter de son air soucieux pour lancer la quête \nLes sept Mercemers\n.\n\nReparlez lui et Dire que vous aimez aussi les automates pour lancer la quête \nPêche aux krabouilleurs\n.\n\nParlez à l'Apprentie de Roukerol et Accepter pour lancer la quête \nLes Mercemers sont bien outillés\n.\n\nAllez 1 map à gauche.\n\nMontez les escaliers.",
+      "checklist": []
+    },
+    {
+      "order": 154,
+      "ganymedeStepNumber": 50,
+      "coords": "[22,19]",
+      "zone": null,
+      "sourceGuideIndex": 3,
+      "text": "Parlez à Pam Chollion pour Se renseigner sur les sabotages.\n\nReparlez lui et Accepter pour lancer la quête \nRelevez les niveaux\n.\n\nMontez les escaliers.\n\nAllez 1 map en bas à gauche.\n\nParlez à Rita Byrla pour Discuter du sabotage de son sous-marin.\n\nEnsuite allez en [17,29]\n\nZaap de Sufokia\n\nZaapi vers le Quai du Port\n\n1 map en bas\n\n1 map à droite",
+      "checklist": []
+    },
+    {
+      "order": 155,
+      "ganymedeStepNumber": 51,
+      "coords": "[17,29]",
+      "zone": null,
+      "sourceGuideIndex": 3,
+      "text": "Parlez à Maxime Laubouftou pour Parler de l'explosion dans l'atelier de révision.\n\nEnsuite allez en [22,22]\n\nZaap de Sufokia\n\nZaapi vers le Quai de la voie du temple\n\n1 map en haut",
+      "checklist": []
+    },
+    {
+      "order": 156,
+      "ganymedeStepNumber": 52,
+      "coords": "[22,22]",
+      "zone": null,
+      "sourceGuideIndex": 3,
+      "text": "Entrez dans la grande porte.\n\nPrenez 3 fois la porte à gauche.\n\nDescendez les escaliers.\n\nParlez à Pam Chollion pour Rapporter les propos de Maxime Laubouftou.\n\nEnsuite allez en [23,24]\n\nMontez les escaliers\n\n3 maps en bas à droite\n\n1 map à gauche\n\n1 map en bas\n\n1 map à gauche\n\n1 map en bas\n\n2 maps à droite",
+      "checklist": []
+    },
+    {
+      "order": 157,
+      "ganymedeStepNumber": 53,
+      "coords": "[23,24]",
+      "zone": null,
+      "sourceGuideIndex": 3,
+      "text": "Entrez dans le Palais de Sufokia.\n\nPrenez la porte à droite.\n\nParlez au Capitaine Skaille pour finir la quête \nCelle qui glougloutait dans les ténèbres\n.\n\nContinuez de lui parler pour lancer la quête \nL'affaire Pollie Perkine\n.\n\nEnsuite allez en [22,28] dans les Abysses.\n\n1 map à gauche\n\nPorte à gauche\n\nDescendez dans les Abysses\n\nSortez en bas\n\n2 maps en bas\n\n1 map à gauche",
+      "checklist": []
+    },
+    {
+      "order": 158,
+      "ganymedeStepNumber": 54,
+      "coords": "[22,28]",
+      "zone": null,
+      "sourceGuideIndex": 3,
+      "text": "Parlez à Marine Ancrenage pour finir la quête \nIl y a de l'électricité dans l'eau\n.\n\nContinuez de lui parler et Aller voir Prosper Meraimée pour lancer la quête \nTopo le petit robot\n.\n\nEntrez dans la maison.\n\nParlez à Prosper Meraimée pour Dire que Marine Ancrenage vous envoie et Accepter cette mission.\n\nReparlez lui pour Parler des risques encourus par l'expédition.\n\nRessortez de la maison.\n\nParlez à Marine Ancrenage.\n\nEnsuite allez en [19,26]\n\n1 map en haut\n\n3 maps à gauche\n\n1 map en haut",
+      "checklist": []
+    },
+    {
+      "order": 159,
+      "ganymedeStepNumber": 55,
+      "coords": "[19,26]",
+      "zone": null,
+      "sourceGuideIndex": 3,
+      "text": "Effectuez le donjon \nPalais de Dantinéa\n.\n\nAstuces donjon :\n\n- Le \nTourthon\n attire en ligne de 4 cases et met pacifiste en mêlée.\n\n- Le \nTryde\n est tout le temps invisible, tapez le pour le rendre visible 1 tour.\n\n- Le \nRilur\n met une glyphe jaune qui fais des dégâts et OS les personnages dans l'état affaibli.\n\n- La \nPoulpée\n change de place avec ses alliés et les soigne.\n\n- Elle met l'état insoignable si vous finissez en ligne de vue avec elle.\n\n- Elle retire 100 PM si vous finissez une seconde fois en ligne de vue avec elle.\n\n- Le \nDiondin\n frappe en zone et repousse.\n\nAstuces boss :\n\n- Chaque joueur fais apparaître un \nGrokillage\n avec lequel il est lié par un numéro au dessus de lui.\n\n- Tuez les \nGrokillage\n car il retire 50% de Dommage et 1 PM par tour qu'ils sont en vie.\n\n- Au bout de 5 tours, si votre \nGrokillage\n est en vie vous êtes OS.\n\n- Tuez les mobs avant \nDantinéa\n car elle ne tape qu'à 3 PO max.\n\nAttention ne sortez pas à la fin !\n\nParlez à Dantinea pour Demander ce qui est arrivée à Dame Askina et son escorte.\n\nEnsuite allez en [26,26]\n\n1 map en bas\n\n5 maps à droite\n\n1 map en haut\n\n2 maps à droite",
+      "checklist": []
+    },
+    {
+      "order": 160,
+      "ganymedeStepNumber": 56,
+      "coords": "[26,26]",
+      "zone": null,
+      "sourceGuideIndex": 3,
+      "text": "Parlez à Umra Tawil pour Montrer la clef et l'anneau.\n\nVérifiez que vous avez les ressource suivantes :\n\n1 \nTentacule de Grofond\n\n1 \nEncre de Poulpée\n\n1 \nPince de Crabe Yoloniste\n\n1 \nBave de Mol Usk\n\n1 \nTrident de Tryde\n\n1 \nLanterne de Tourthon\n\n1 \nÉcaille de Gambaf\n\n1 \nŒil de Shokkoth\n\n3 \nPatelle\n\n3 \nBois d'Aquajou\n\n3 \nViande Goûtue\n\n3 \nQuisnoa\n\n3 \nÉcume de mer\n\n3 \nSalikrone\n\nUtilisez l'Atelier Indicible pour fabriquer un \nGlobes Iridescents\n et une \nChair Protoplasmique\n.\n\nMaintenant tuez 8 mobs pour drop 8 \nTentacule Agité\n dans la zone du Plateau de R'lyugluglu.\n\nParlez à Umra Tawil et Donner les globes, les tentacules et la chair pour finir la quête \nL'odeur devant le seuil\n.\n\nEnsuite allez en [25,28]\n\n2 maps en bas\n\n1 map à gauche",
+      "checklist": []
+    },
+    {
+      "order": 161,
+      "ganymedeStepNumber": 57,
+      "coords": "[25,28]",
+      "zone": null,
+      "sourceGuideIndex": 3,
+      "text": "Parlez à Dan Wich pour lancer la quête \nAux grands mots les grands remèdes\n.\n\nAstuce :\n\n- Vous avez drop dans le donjon \nPalais de Dantinéa\n les 8 \nCerveau de Trithon\n.\n\nCliquez sur la case ci-dessous :\n\nCliquez sur le trio de jarres.\n\nParlez à Mi-To.\n\nEnsuite allez en [23,24]\n\n2 maps en haut\n\n2 maps à gauche\n\nPorte\n\nMontez à la Surface",
+      "checklist": []
+    },
+    {
+      "order": 162,
+      "ganymedeStepNumber": 58,
+      "coords": "[23,24]",
+      "zone": null,
+      "sourceGuideIndex": 3,
+      "text": "Prenez la porte.\n\nParlez à Lie pour lancer un combat faisable à plusieurs.\n\nAstuce :\n\n- Il est conseillé de le faire à plusieurs.\n\nUne fois fini, parlez au Second de Marine Ancrenage.\n\nPrenez la porte à droite.\n\nParlez à la Reine Viktorie et Transmettre les exigences de Dantinéa pour finir la quête \nReine de beauté\n.\n\nReparlez lui et Se renseigner sur la rançon pour lancer la quête \nRançon nage\n.\n\nParlez à Nicole Portson.\n\nEnsuite allez en [-81,-41]\n\nZaap de La Bourgade\n\n3 maps à gauche",
+      "checklist": []
+    },
+    {
+      "order": 163,
+      "ganymedeStepNumber": 59,
+      "coords": "[-81,-41]",
+      "zone": null,
+      "sourceGuideIndex": 3,
+      "text": "Entrez dans la Taverne de Lisa Kaya.\n\nParlez à Quentin Flush.\n\nAstuce :\n\n- Finissez la quête \nÀ qui profite le boufmouth\n si vous l'avez lancée pour faire revenir le PNJ.\n\nParlez à Narouto Hicsixikse et choisissez selon vos stats l'un des dialogues ci-dessous :\n\nPrétendre que le Roro Toto l'a accusé... : Avoir plus de 5000 en vitalité.\n\nPrétendre qu'une armée de Zob... : Dépend de la force.\n\nPrétendre que le trésor de l'oncle Ben... : Dépend de l'intelligence.\n\nPrétendre qu'un vieux Caca a parié... : Dépend de la chance.\n\nPrétendre qu'un disque jockey... : Dépend de l'agilité.\n\nEnsuite allez en [6,-15]\n\nZaap de la Cité d'Astrub\n\n3 maps en bas\n\n1 map à droite",
+      "checklist": []
+    },
+    {
+      "order": 164,
+      "ganymedeStepNumber": 60,
+      "coords": "[6,-15]",
+      "zone": null,
+      "sourceGuideIndex": 3,
+      "text": "Entrez dans l'Atelier des bijoutiers.\n\nParlez à Shani Sings.\n\nEnsuite allez en [0,2]\n\nZaap du Village d'Amakna\n\n2 maps à droite\n\n2 maps en bas",
+      "checklist": []
+    },
+    {
+      "order": 165,
+      "ganymedeStepNumber": 61,
+      "coords": "[0,2]",
+      "zone": null,
+      "sourceGuideIndex": 3,
+      "text": "Entrez dans l'Atelier des bijoutiers.\n\nParlez à Azra Lazarus pour Donner la reconnaissance de dettes.\n\nAstuces :\n\n- Si vous sortez de l'atelier, un combat contre 2 \nDétrousseur Sram\n se lance.\n\n- Le combat est simple mais évitable si vous utilisez l'Havre-Sac dans l'atelier pour aller à la suite.\n\nEnsuite allez en [2,29]\n\nZaap de la Plaine des Scarafeuilles\n\n3 maps à droite\n\n5 maps en bas",
+      "checklist": []
+    },
+    {
+      "order": 166,
+      "ganymedeStepNumber": 62,
+      "coords": "[2,29]",
+      "zone": null,
+      "sourceGuideIndex": 3,
+      "text": "Entrez dans l'Atelier des bijoutiers.\n\nParlez à Laure Faivre.\n\nEnsuite allez en [0,32]\n\nRessortez\n\n1 map à gauche\n\n3 maps en bas\n\n1 map à gauche",
+      "checklist": []
+    },
+    {
+      "order": 167,
+      "ganymedeStepNumber": 63,
+      "coords": "[0,32]",
+      "zone": null,
+      "sourceGuideIndex": 3,
+      "text": "Entrez dans l'Atelier des bijoutiers.\n\nParlez au Trafiquant Porcos pour lancer un combat faisable à plusieurs.\n\nUne fois fini, parlez au Coffre Porcos.\n\nEnsuite allez en [22,22]\n\nZaap de Sufokia\n\nZaapi vers le Quai de la voie du temple\n\n1 map en haut",
+      "checklist": []
+    },
+    {
+      "order": 168,
+      "ganymedeStepNumber": 64,
+      "coords": "[22,22]",
+      "zone": null,
+      "sourceGuideIndex": 3,
+      "text": "Entrez dans la grande porte.\n\nPrenez 3 fois la porte à gauche.\n\nDescendez les escaliers.\n\nParlez à Pam Chollion pour Demander si elle a vu Pollie Perkine récemment.\n\nDescendez les escaliers.\n\nParlez à Vasca Degamo pour Demander s'il a vu Pollie Perkine... puis Insister.\n\nEnsuite allez en [12,24]\n\nZaap de Sufokia\n\n2 maps à gauche\n\n2 maps en haut\n\n1 map à droite",
+      "checklist": []
+    },
+    {
+      "order": 169,
+      "ganymedeStepNumber": 65,
+      "coords": "[12,24]",
+      "zone": null,
+      "sourceGuideIndex": 3,
+      "text": "Entrez dans la Taverne du Ripate.\n\nAchetez une \nBière du Ripate\n.\n\nParlez au Tavernier du Ripate pour Demander s'il a vu Pollie Perkine récemment et Savourer une chope de bière du Ripate.\n\nParlez à Aloin Bambard.\n\nEnsuite allez en [11,25]\n\nRessortez\n\n1 map à gauche\n\n1 map en bas",
+      "checklist": []
+    },
+    {
+      "order": 170,
+      "ganymedeStepNumber": 66,
+      "coords": "[11,25]",
+      "zone": null,
+      "sourceGuideIndex": 3,
+      "text": "Parlez au Capitaine Skaille.\n\nEnsuite allez en [22,22]\n\n3 maps à gauche\n\nZaapi vers le Quai de la voie du temple\n\n1 map en haut",
+      "checklist": []
+    },
+    {
+      "order": 171,
+      "ganymedeStepNumber": 67,
+      "coords": "[22,22]",
+      "zone": null,
+      "sourceGuideIndex": 3,
+      "text": "Entrez dans la grande porte.\n\nSuivez le chemin ci-dessous :\n\n3 fois la porte à gauche\n\n1 map en bas à gauche\n\nSous-marin Steamer vers le temple\n\nPorte\n\nDescendez les escaliers\n\nParlez à Jelus Vern pour Evoquer le culte mystérieux...\n\nEnsuite allez en [11,25]\n\nZaap de Sufokia\n\n2 maps à gauche\n\n1 map en haut",
+      "checklist": []
+    },
+    {
+      "order": 172,
+      "ganymedeStepNumber": 68,
+      "coords": "[11,25]",
+      "zone": null,
+      "sourceGuideIndex": 3,
+      "text": "Parlez au Capitaine Skaille pour lancer un combat faisable à plusieurs.\n\n\nAstuce :\n\n- Laissez le \nCapitaine Skaille\n tank pour vous.\n\nUne fois fini, parlez à l'Adepte des Profondeurs et Le laisser marmonner.\n\nParlez au Capitaine Skaille.\n\nEnsuite allez en [13,25]\n\n2 maps à droite",
+      "checklist": []
+    },
+    {
+      "order": 173,
+      "ganymedeStepNumber": 69,
+      "coords": "[13,25]",
+      "zone": null,
+      "sourceGuideIndex": 3,
+      "text": "Parlez à Mage Hellan.\n\nParlez au Sergent de la garde sufokienne pour Se rendre.\n\nUne fois téléporté, parlez au Capitaine Skaille pour finir la quête \nL'affaire Pollie Perkine\n.\n\nContinuez de lui parler pour lancer la quête \nTrop Pollie pour être honnête\n.\n\nParlez à l'Adepte des Profondeurs pour Sortir la statuette et l'examiner.",
+      "checklist": []
+    },
+    {
+      "order": 174,
+      "ganymedeStepNumber": 70,
+      "coords": "[27,26]",
+      "zone": null,
+      "sourceGuideIndex": 3,
+      "text": "Une fois téléporté, parlez au Prêtre en jaune.\n\nParlez au Li-Fo affamé pour lancer un combat faisable à plusieurs.\n\nAstuces :\n\n- Le \nLi-Fo affamé\n retire 1000 HP cumulable 2 fois.\n\n- En état II au dessus de votre personnage, vous faîtes du renvoi à 2 cases autour de vous.\n\n- En état X, vous êtes OS.\n\nEnsuite allez en [23,24] à la Surface.\n\n1 map en bas\n\nMontez à la Surface",
+      "checklist": []
+    },
+    {
+      "order": 175,
+      "ganymedeStepNumber": 71,
+      "coords": "[23,24]",
+      "zone": null,
+      "sourceGuideIndex": 3,
+      "text": "Prenez la porte.\n\nPrenez la porte à droite.\n\nParlez à Nicole Portson.\n\nVous avez 2 choix :\n\nAchetez le \nSceau des fondateurs\n.\n\nFabriquez le \nSceau des fondateurs\n avec le métier bijoutier 200.\n\nAstuce :\n\n- Le \nSceau des fondateurs\n fait parti des objets d'exploration nécessaire tout au long de l'abyssale.\n\nRecette :\n\n50 \nBave de Mol Usk\n\n50 \nPince de Crabe Yoloniste\n\n50 \nÉcaille de Gambaf\n\n10 \nÉcume de mer\n\n20 \nPatelle\n\n20 \nQuisnoa\n\n1 \nMarque des grands fonds\n : vous l'avez déjà.\n\n1 \nAmbre des profondeurs\n : Pinke Tada à la surface en [23,24].\n\nEnsuite allez en [23,26] dans les Abysses.\n\n1 map en bas\n\nPorte\n\nDescendez dans les Abysses",
+      "checklist": []
+    },
+    {
+      "order": 176,
+      "ganymedeStepNumber": 72,
+      "coords": "[23,26]",
+      "zone": null,
+      "sourceGuideIndex": 3,
+      "text": "Parlez à Narouto Hicsixikse.\n\nEnsuite allez en [25,28]\n\nRessortez\n\n2 maps à droite\n\n2 maps en bas",
+      "checklist": []
+    },
+    {
+      "order": 177,
+      "ganymedeStepNumber": 73,
+      "coords": "[25,28]",
+      "zone": null,
+      "sourceGuideIndex": 3,
+      "text": "Cliquez sur la case comme à l'\nEtape 57.\n\nParlez à Mi-To.\n\nEnsuite allez en [25,27]\n\nRessortez\n\n1 map en haut",
+      "checklist": []
+    },
+    {
+      "order": 178,
+      "ganymedeStepNumber": 74,
+      "coords": "[25,27]",
+      "zone": null,
+      "sourceGuideIndex": 3,
+      "text": "Parlez à Markaris.\n\nEnsuite allez en [25,28]\n\n1 map en bas",
+      "checklist": []
+    },
+    {
+      "order": 179,
+      "ganymedeStepNumber": 75,
+      "coords": "[25,28]",
+      "zone": null,
+      "sourceGuideIndex": 3,
+      "text": "Cliquez sur la case comme à l'\nEtape 57.\n\nParlez à Mi-To.\n\nParlez à Markaris.\n\nReparlez à Mi-To.\n\nReparlez à Markaris.\n\nEnsuite allez en [22,28]\n\nRessortez\n\n2 maps en haut\n\n3 maps à gauche\n\n2 maps en bas",
+      "checklist": []
+    },
+    {
+      "order": 180,
+      "ganymedeStepNumber": 76,
+      "coords": "[22,28]",
+      "zone": null,
+      "sourceGuideIndex": 3,
+      "text": "Parlez à Marine Ancrenage pour finir la quête \nLes sept Mercemers\n.\n\nReparlez lui pour Présenter Markaris et expliquer son problème.\n\nEntrez dans la maison.\n\nParlez au Docteur Lise Merryl pour Présenter Markaris...\n\nParlez à Prosper Meraimée.\n\nRessortez de la maison.\n\nParlez à Jack Mouldon.\n\nEnsuite allez en [23,28]\n\n1 map à droite",
+      "checklist": []
+    },
+    {
+      "order": 181,
+      "ganymedeStepNumber": 77,
+      "coords": "[23,28]",
+      "zone": null,
+      "sourceGuideIndex": 3,
+      "text": "Cliquez sur l'ascenseur.\n\nAstuce :\n\n- Il est nécessaire d'avoir le \nSceau des fondateurs\n sur soi.\n\nEnsuite allez en [22,30]\n\n1 map en bas\n\n1 map à gauche",
+      "checklist": []
+    },
+    {
+      "order": 182,
+      "ganymedeStepNumber": 78,
+      "coords": "[22,30]",
+      "zone": null,
+      "sourceGuideIndex": 3,
+      "text": "Parlez à Santiagob et Accepter de l'aider pour lancer la quête \nLe vieux gob et la mer\n.\n\nEnsuite allez en [22,29]\n\n1 map en haut",
+      "checklist": []
+    },
+    {
+      "order": 183,
+      "ganymedeStepNumber": 79,
+      "coords": "[22,29]",
+      "zone": null,
+      "sourceGuideIndex": 3,
+      "text": "Parlez à Topo, un combat faisable à plusieurs peut se lancer.\n\nAstuces :\n\n- \nTopo\n ne doit pas mourir.\n\n- Après chaque combat, reparlez à Topo.\n\n- Il est normal de se faire agresser en boucle.\n\nEnsuite allez en [24,29]\n\n2 maps à droite",
+      "checklist": []
+    },
+    {
+      "order": 184,
+      "ganymedeStepNumber": 80,
+      "coords": "[24,29]",
+      "zone": null,
+      "sourceGuideIndex": 3,
+      "text": "Parlez une seconde fois à Topo, un combat faisable à plusieurs peut se lancer.\n\nAstuces :\n\n- \nTopo\n ne doit pas mourir.\n\n- Après chaque combat, reparlez à Topo.\n\n- Il est normal de se faire agresser en boucle.\n\nEnsuite allez en [23,30]\n\n1 map en bas\n\n1 map à gauche",
+      "checklist": []
+    },
+    {
+      "order": 185,
+      "ganymedeStepNumber": 81,
+      "coords": "[23,30]",
+      "zone": null,
+      "sourceGuideIndex": 3,
+      "text": "Parlez une troisième fois à Topo, un combat faisable à plusieurs peut se lancer.\n\nAstuces :\n\n- \nTopo\n ne doit pas mourir.\n\n- Après chaque combat, reparlez à Topo.\n\n- Il est normal de se faire agresser en boucle.\n\nEnsuite allez en [23,31]\n\n1 map en bas",
+      "checklist": []
+    },
+    {
+      "order": 186,
+      "ganymedeStepNumber": 82,
+      "coords": "[23,31]",
+      "zone": null,
+      "sourceGuideIndex": 3,
+      "text": "Parlez une quatrième fois à Topo pour lancer un combat.\n\nCliquez sur la case derrière le réservoir ci-dessous :\n\nSuivez le chemin violet ci-dessous :\n\nCliquez sur les écritures.\n\nParlez à Topo.\n\nEnsuite allez en [22,28]\n\n2 maps en haut\n\nAscenseur\n\n1 map à gauche",
+      "checklist": []
+    },
+    {
+      "order": 187,
+      "ganymedeStepNumber": 83,
+      "coords": "[22,28]",
+      "zone": null,
+      "sourceGuideIndex": 3,
+      "text": "Entrez dans la maison.\n\nParlez à Prosper Meraimée pour finir la quête \nTopo le petit robot\n.\n\nContinuez de lui parler pour lancer la quête \nPiège de crystal\n.\n\nEnsuite allez en [23,27]\n\nRessortez\n\n1 map en haut\n\n1 map à droite",
+      "checklist": []
+    },
+    {
+      "order": 188,
+      "ganymedeStepNumber": 84,
+      "coords": "[23,27]",
+      "zone": null,
+      "sourceGuideIndex": 3,
+      "text": "Parlez à Deks et choisissez les dialogues suivants :\n\nInsister\n\nFouiller Deks\n\nTenter de prendre l'appareil\n\nAppuyer sur le bouton rouge\n\nReparlez lui.\n\nEnsuite allez en [24,27]\n\n1 map à droite",
+      "checklist": []
+    },
+    {
+      "order": 189,
+      "ganymedeStepNumber": 85,
+      "coords": "[24,27]",
+      "zone": null,
+      "sourceGuideIndex": 3,
+      "text": "Effectuez le donjon \nVaisseau du Capitaine Meno\n.\n\nAstuces donjon :\n\n- Evitez la mêlée du \nGambaf\n et du \nCrabe Yoloniste\n.\n\n- Le \nMol Usk\n retire des PA et met une glyphe qui retire 100 PM.\n\n- Le \nTilamproie\n met un piège qui déclenché ce téléporte à votre CAC.\n\nAstuces boss :\n\n- Tout les mobs sont invulnérables sauf le \nCapitaine Meno\n.\n\n- Les mobs meurent d'eux même au bout de 4 tours.\n\n- Chaque tour, les joueurs gagnent 20% de Dommage Finaux.\n\n- Se faire taper par le \nCapitaine Meno\n fait apparaître une glyphe violette.\n\n- Finir son tour sur la glyphe violette donne 1000 de shields.\n\n- Le but est de repousser les mobs et de tenir le plus longtemps possible.\n\nAttention ne sortez pas à la fin !\n\nParlez au Capitaine Meno et En savoir plus sur lui pour finir la quête \nPiège de crystal\n.\n\nContinuez de lui parler pour lancer la quête \nSon nom est Personne\n.\n\nEnsuite allez en [27,27]\n\n1 map en haut\n\n3 maps à droite\n\n1 map en bas",
       "checklist": []
     }
   ]
