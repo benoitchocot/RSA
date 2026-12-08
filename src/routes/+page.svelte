@@ -4,10 +4,12 @@
 	import StepList from '$lib/components/StepList.svelte';
 	import PreparationList from '$lib/components/PreparationList.svelte';
 	import DungeonList from '$lib/components/DungeonList.svelte';
+	import DetailedStepView from '$lib/components/DetailedStepView.svelte';
 	import { loadProgress, saveProgress } from '$lib/persistence';
 	import { initWindowState } from '$lib/windowState';
 	import { buildDungeonGroups } from '$lib/dungeonGroups';
 	import { matches } from '$lib/search';
+	import { enableReadingShortcuts, disableReadingShortcuts } from '$lib/readingShortcuts';
 	import type { DetailedRouteStep, PreparationItem, ProgressState, Step } from '$lib/types';
 	import { dungeonKey } from '$lib/types';
 	import routeData from '$lib/data/route.json';
@@ -33,6 +35,49 @@
 	let progress = $state<ProgressState>({ done: {} });
 	let loaded = $state(false);
 	let searchQuery = $state('');
+
+	// Mode lecture façon Ganymede : un guide à la fois, plein écran,
+	// navigable aux raccourcis clavier globaux (marchent même avec Dofus au
+	// premier plan) pour ne jamais avoir à cliquer sur l'overlay en jouant.
+	let readingStepId = $state<number | null>(null);
+	let readingIndex = $state(0);
+	const readingDetail = $derived(
+		readingStepId !== null ? detailsByStepId[readingStepId] : undefined
+	);
+
+	function openGuide(stepId: number) {
+		readingStepId = stepId;
+		readingIndex = 0;
+	}
+
+	function closeGuide() {
+		readingStepId = null;
+	}
+
+	$effect(() => {
+		if (!readingDetail) return;
+		enableReadingShortcuts({
+			onPrevious: () => {
+				if (readingIndex > 0) readingIndex -= 1;
+			},
+			onNext: () => {
+				if (readingIndex < readingDetail.microSteps.length - 1) readingIndex += 1;
+			},
+			onMarkDoneAndNext: () => {
+				const order = readingDetail.microSteps[readingIndex].order;
+				const key = `micro:${readingDetail.routeStepId}:${order}`;
+				const wasDone = progress.done[key];
+				toggle(key);
+				if (!wasDone && readingIndex < readingDetail.microSteps.length - 1) {
+					readingIndex += 1;
+				}
+			},
+			onExit: closeGuide
+		});
+		return () => {
+			disableReadingShortcuts();
+		};
+	});
 
 	const routeDoneCount = $derived(route.filter((s) => progress.done[`route:${s.id}`]).length);
 	const preparationDoneCount = $derived(
@@ -85,37 +130,54 @@
 		<button class="titlebar-close" onclick={closeWindow} aria-label="Fermer">✕</button>
 	</header>
 
-	<nav class="tabs">
-		<button class:active={activeTab === 'route'} onclick={() => (activeTab = 'route')}>
-			Route <span class="count">{routeDoneCount}/{route.length}</span>
-		</button>
-		<button class:active={activeTab === 'preparation'} onclick={() => (activeTab = 'preparation')}>
-			Préparation <span class="count">{preparationDoneCount}/{preparation.length}</span>
-		</button>
-		<button class:active={activeTab === 'donjons'} onclick={() => (activeTab = 'donjons')}>
-			Donjons <span class="count">{dungeonDoneCount}/{dungeonGroups.length}</span>
-		</button>
-	</nav>
-
-	<div class="search">
-		<input type="search" placeholder="Rechercher…" bind:value={searchQuery} />
-	</div>
-
-	<main class="content">
-		{#if activeTab === 'route'}
-			<StepList
-				steps={filteredRoute}
-				category="route"
+	{#if readingDetail}
+		<main class="content reading">
+			<DetailedStepView
+				detail={readingDetail}
 				done={progress.done}
 				ontoggle={toggle}
-				{detailsByStepId}
+				index={readingIndex}
+				onindexchange={(i) => (readingIndex = i)}
+				onexit={closeGuide}
 			/>
-		{:else if activeTab === 'preparation'}
-			<PreparationList items={filteredPreparation} done={progress.done} ontoggle={toggle} />
-		{:else}
-			<DungeonList groups={filteredDungeonGroups} done={progress.done} ontoggle={toggle} />
-		{/if}
-	</main>
+		</main>
+	{:else}
+		<nav class="tabs">
+			<button class:active={activeTab === 'route'} onclick={() => (activeTab = 'route')}>
+				Route <span class="count">{routeDoneCount}/{route.length}</span>
+			</button>
+			<button
+				class:active={activeTab === 'preparation'}
+				onclick={() => (activeTab = 'preparation')}
+			>
+				Préparation <span class="count">{preparationDoneCount}/{preparation.length}</span>
+			</button>
+			<button class:active={activeTab === 'donjons'} onclick={() => (activeTab = 'donjons')}>
+				Donjons <span class="count">{dungeonDoneCount}/{dungeonGroups.length}</span>
+			</button>
+		</nav>
+
+		<div class="search">
+			<input type="search" placeholder="Rechercher…" bind:value={searchQuery} />
+		</div>
+
+		<main class="content">
+			{#if activeTab === 'route'}
+				<StepList
+					steps={filteredRoute}
+					category="route"
+					done={progress.done}
+					ontoggle={toggle}
+					{detailsByStepId}
+					onopenguide={openGuide}
+				/>
+			{:else if activeTab === 'preparation'}
+				<PreparationList items={filteredPreparation} done={progress.done} ontoggle={toggle} />
+			{:else}
+				<DungeonList groups={filteredDungeonGroups} done={progress.done} ontoggle={toggle} />
+			{/if}
+		</main>
+	{/if}
 </div>
 
 <style>

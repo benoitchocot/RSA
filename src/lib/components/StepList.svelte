@@ -1,24 +1,24 @@
 <script lang="ts">
 	import type { DetailedRouteStep, Step, StepCategory } from '$lib/types';
 	import { dungeonKey } from '$lib/types';
-	import DetailedStepView from './DetailedStepView.svelte';
 
 	let {
 		steps,
 		category,
 		done,
 		ontoggle,
-		detailsByStepId = {}
+		detailsByStepId = {},
+		onopenguide
 	}: {
 		steps: Step[];
 		category: StepCategory;
 		done: Record<string, boolean>;
 		ontoggle: (key: string) => void;
 		detailsByStepId?: Record<number, DetailedRouteStep>;
+		onopenguide?: (id: number) => void;
 	} = $props();
 
 	let expanded = $state<Set<number>>(new Set());
-	let detailedOpen = $state<Set<number>>(new Set());
 
 	function keyOf(step: Step): string {
 		return `${category}:${step.id}`;
@@ -32,16 +32,6 @@
 			next.add(id);
 		}
 		expanded = next;
-	}
-
-	function toggleDetailed(id: number) {
-		const next = new Set(detailedOpen);
-		if (next.has(id)) {
-			next.delete(id);
-		} else {
-			next.add(id);
-		}
-		detailedOpen = next;
 	}
 </script>
 
@@ -76,14 +66,9 @@
 			{#if isOpen}
 				<div class="step-details">
 					{#if detailsByStepId[step.id]}
-						<button class="detail-toggle" onclick={() => toggleDetailed(step.id)}>
-							{detailedOpen.has(step.id)
-								? '▲ Masquer le détail pas-à-pas'
-								: '📖 Voir le détail pas-à-pas (Ganymede)'}
+						<button class="detail-toggle" onclick={() => onopenguide?.(step.id)}>
+							📖 Lire ce guide (façon Ganymede)
 						</button>
-						{#if detailedOpen.has(step.id)}
-							<DetailedStepView detail={detailsByStepId[step.id]} {done} {ontoggle} />
-						{/if}
 					{/if}
 					{#each step.notes as note}
 						<p class="note">{note}</p>

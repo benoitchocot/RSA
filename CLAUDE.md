@@ -59,7 +59,13 @@ se comporte bizarrement (position, drag), toujours vérifier les logs
 Cette app est une fenêtre native (WebKitGTK), pas une page Chrome : les
 outils `mcp__claude-in-chrome__*` ne s'appliquent pas directement. Pour
 vérifier visuellement : `gnome-screenshot` + `wmctrl -a "RSA Overlay"`
-fonctionnent bien (lecture seule, sans risque). Pour simuler un clic natif
+fonctionnent bien (lecture seule, sans risque). Encore mieux pour éviter
+tout souci de correspondance de coordonnées multi-écrans :
+`xdotool search --name "RSA Overlay"` pour trouver l'id de fenêtre, puis
+`gnome-screenshot --window` après un `xdotool windowactivate <id>` —
+capture directement le contenu de la fenêtre (image à la taille exacte de
+la fenêtre, ex. 420×944), sans avoir à localiser/cropper quoi que ce soit
+dans un screenshot plein bureau. Pour simuler un clic natif
 avec `xdotool` sur la fenêtre elle-même, la machine de l'utilisateur a un
 setup **multi-écrans** où les coordonnées wmctrl/gnome-screenshot ne se
 correspondent pas simplement (un clic calculé à partir d'un screenshot a

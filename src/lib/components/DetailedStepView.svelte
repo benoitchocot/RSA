@@ -1,19 +1,24 @@
 <script lang="ts">
 	import { openUrl } from '@tauri-apps/plugin-opener';
 	import { writeText } from '@tauri-apps/plugin-clipboard-manager';
+	import { READING_SHORTCUTS } from '$lib/readingShortcuts';
 	import type { DetailedRouteStep } from '$lib/types';
 
 	let {
 		detail,
 		done,
-		ontoggle
+		ontoggle,
+		index,
+		onindexchange,
+		onexit
 	}: {
 		detail: DetailedRouteStep;
 		done: Record<string, boolean>;
 		ontoggle: (key: string) => void;
+		index: number;
+		onindexchange: (i: number) => void;
+		onexit: () => void;
 	} = $props();
-
-	let index = $state(0);
 
 	const total = $derived(detail.microSteps.length);
 	const current = $derived(detail.microSteps[index]);
@@ -33,15 +38,15 @@
 
 	function goTo(i: number) {
 		if (i < 0 || i >= total) return;
-		index = i;
+		onindexchange(i);
 	}
 
-	function toggleAndNext(order: number) {
-		const key = microKey(order);
+	function markDoneAndNext() {
+		const key = microKey(current.order);
 		const wasDone = done[key];
 		ontoggle(key);
 		if (!wasDone && index < total - 1) {
-			index += 1;
+			onindexchange(index + 1);
 		}
 	}
 
@@ -83,10 +88,112 @@
 		if (qtyMatch) return qtyMatch[1].trim();
 		return trimmed;
 	}
+
+	// Le texte brut du guide répète souvent, paragraphe par paragraphe, les
+	// mêmes objets/zaaps que la checklist (ex: "30\nAmbre" dans le texte =
+	// "30 \nAmbre" dans la checklist) : plutôt que de deviner au cas par cas
+	// dans la prose libre (trop fragile sur ~90 fichiers aux extractions
+	// hétérogènes), on ne rend cliquable dans le texte que ce qui correspond
+	// EXACTEMENT (une fois les espaces normalisés) à une entrée déjà validée
+	// de la checklist — pas de faux positif sur une phrase narrative.
+	const textParagraphs = $derived(current.text.split(/\n{2,}/));
+
+	function normalize(s: string): string {
+		return s.trim().replace(/\s+/g, ' ');
+	}
+
+	function findChecklistMatch(paragraph: string): { i: number; item: string } | null {
+		const norm = normalize(paragraph);
+		const i = current.checklist.findIndex((item) => normalize(item) === norm);
+		return i === -1 ? null : { i, item: current.checklist[i] };
+	}
+
+	function textItemKey(order: number, paragraphIndex: number): string {
+		return `text-item:${detail.routeStepId}:${order}:${paragraphIndex}`;
+	}
+
+	// Ganymede distingue par la couleur, dans son propre guide : "jaune" pour
+	// les PNJ et informations importantes, "bleu" pour les directions/lieux
+	// (texte vu tel quel dans [GP1] Incarnam Astrub, étape 1). Notre extraction
+	// ne capture que le texte brut (cf. CLAUDE.md), donc on retrouve ces deux
+	// catégories par motif plutôt que par la mise en forme d'origine, sur les
+	// paragraphes qui ne sont pas déjà des items cliquables.
+	const HIGHLIGHT_RE =
+		/(?<npcverb>[Rr]eparlez|[Pp]arlez)\s+(?<npcprep>à|avec)\s+(?<npcname>[A-ZÀ-ÖØ-Þ][\wÀ-ÖØ-öø-ÿ'’-]*(?:\s+[A-ZÀ-ÖØ-Þ][\wÀ-ÖØ-öø-ÿ'’-]*)*)|(?<move>\d+\s+maps?\s+(?:à|a|en)\s+(?:droite|gauche|haut|bas))|(?<coords>\[-?\d+,\s*-?\d+\])|(?<zaap>[Zz]aapi?\s+(?:de|du|des|vers)\s+[^.,:;\n]+)/g;
+
+	function highlightTokens(text: string): { text: string; cls: string | null }[] {
+		const tokens: { text: string; cls: string | null }[] = [];
+		let lastIndex = 0;
+		for (const m of text.matchAll(HIGHLIGHT_RE)) {
+			const start = m.index ?? 0;
+			if (start > lastIndex) tokens.push({ text: text.slice(lastIndex, start), cls: null });
+			if (m.groups?.npcname) {
+				tokens.push({ text: `${m.groups.npcverb} ${m.groups.npcprep} `, cls: null });
+				tokens.push({ text: m.groups.npcname, cls: 'hl-npc' });
+			} else {
+				tokens.push({ text: m[0], cls: 'hl-move' });
+			}
+			lastIndex = start + m[0].length;
+		}
+		if (lastIndex < text.length) tokens.push({ text: text.slice(lastIndex), cls: null });
+		return tokens;
+	}
+
+	// Filet de sécurité pour les fichiers qui n'ont PAS de checklist du tout
+	// (`checklist: []`, cf. ROADMAP — fait pour limiter le volume sur
+	// certains guides) : Ganymede liste ses listes de ressources comme
+	// "<quantité>\n<nom>" (parfois suivi d'une note entre parenthèses sur sa
+	// propre ligne), motif reconnaissable directement dans le texte sans
+	// jamais toucher à une phrase narrative — seul ce motif explicite (plus
+	// zaap/quantité sur une ligne isolée) rend un paragraphe cliquable ici,
+	// pas de "sinon on accepte tout" comme pour les items de checklist déjà
+	// vérifiés à la main.
+	function classifyParagraph(
+		paragraph: string,
+		paragraphIndex: number
+	): { key: string; copyValue: string } | null {
+		const lines = paragraph.split('\n');
+		if (lines.length >= 2 && /^\d+$/.test(lines[0].trim())) {
+			const name = lines[1].trim();
+			if (name) return { key: textItemKey(current.order, paragraphIndex), copyValue: name };
+			return null;
+		}
+		if (lines.length === 1) {
+			const trimmed = paragraph.trim();
+			if (MOVE_RE.test(trimmed)) return null;
+			const zaapMatch = trimmed.match(ZAAP_RE);
+			if (zaapMatch) {
+				return { key: textItemKey(current.order, paragraphIndex), copyValue: zaapMatch[1].trim() };
+			}
+			const qtyMatch = trimmed.match(QTY_RE);
+			if (qtyMatch) {
+				return { key: textItemKey(current.order, paragraphIndex), copyValue: qtyMatch[1].trim() };
+			}
+		}
+		return null;
+	}
+
+	// Les items déjà affichés cliquables dans le flux du texte ne sont pas
+	// redondés dans la checklist ci-dessous : celle-ci ne montre que ce qui
+	// n'a pas pu être retrouvé dans `text` (formats hétérogènes selon les
+	// fichiers, cf. ROADMAP).
+	const matchedChecklistIndices = $derived(
+		new Set(
+			textParagraphs
+				.map((p) => findChecklistMatch(p)?.i)
+				.filter((i): i is number => i !== undefined)
+		)
+	);
+	const remainingChecklist = $derived(
+		current.checklist
+			.map((item, i) => ({ item, i }))
+			.filter(({ i }) => !matchedChecklistIndices.has(i))
+	);
 </script>
 
 <div class="detailed">
 	<div class="step-header">
+		<button class="back" type="button" onclick={onexit} title="Retour à la liste">← Retour</button>
 		<span class="step-badge">{index + 1}</span>
 		<h3 class="step-heading">Étape {index + 1}</h3>
 		<span class="step-pct">{Math.round(((index + 1) / total) * 100)} %</span>
@@ -117,11 +224,46 @@
 			<p class="source-change">↳ La suite vient d'un autre guide : {currentSource.name}</p>
 		{/if}
 
-		<p class="text">{current.text}</p>
+		<div class="text-flow">
+			{#each textParagraphs as paragraph, pi}
+				{@const match = findChecklistMatch(paragraph)}
+				{@const resolved = match
+					? { key: checklistKey(current.order, match.i), copyValue: extractCopyValue(match.item) }
+					: classifyParagraph(paragraph, pi)}
+				{#if resolved}
+					{@const key = resolved.key}
+					{@const copyValue = resolved.copyValue}
+					<div class="text-item">
+						<button class="checkbox" type="button" onclick={() => ontoggle(key)}>
+							{done[key] ? '✓' : ''}
+						</button>
+						{#if copyValue}
+							<button
+								class="item-text copyable"
+								type="button"
+								title="Cliquer pour copier (zaap/objet à coller en jeu)"
+								onclick={() => copyToClipboard(copyValue)}
+							>
+								<span class:done={done[key]}>{paragraph}</span>
+								<span class="copy-hint">{copiedText === copyValue ? 'Copié !' : '⧉'}</span>
+							</button>
+						{:else}
+							<span class="item-text" class:done={done[key]}>{paragraph}</span>
+						{/if}
+					</div>
+				{:else}
+					<p class="text-paragraph">
+						{#each highlightTokens(paragraph) as token}
+							{#if token.cls}<span class={token.cls}>{token.text}</span>{:else}{token.text}{/if}
+						{/each}
+					</p>
+				{/if}
+			{/each}
+		</div>
 
-		{#if current.checklist.length}
+		{#if remainingChecklist.length}
 			<ul class="checklist">
-				{#each current.checklist as item, i}
+				{#each remainingChecklist as { item, i }}
 					{@const key = checklistKey(current.order, i)}
 					{@const copyValue = extractCopyValue(item)}
 					<li>
@@ -154,7 +296,7 @@
 		<button
 			class="done-toggle"
 			class:is-done={done[microKey(current.order)]}
-			onclick={() => toggleAndNext(current.order)}
+			onclick={markDoneAndNext}
 		>
 			{done[microKey(current.order)] ? '✓ Fait' : 'Marquer fait et suivant'}
 		</button>
@@ -162,6 +304,12 @@
 			>Suivante →</button
 		>
 	</div>
+
+	<p class="shortcuts-hint">
+		⌨ {READING_SHORTCUTS.previous} / {READING_SHORTCUTS.next} : page précédente/suivante ·
+		{READING_SHORTCUTS.markDoneAndNext} : marquer fait et suivant ·
+		{READING_SHORTCUTS.exit} : retour à la liste
+	</p>
 
 	<p class="source">
 		Source : {currentSource.name} — rédigé par {currentSource.author} ·
@@ -184,6 +332,22 @@
 		display: flex;
 		align-items: center;
 		gap: 0.5rem;
+	}
+
+	.back {
+		flex: 0 0 auto;
+		background: transparent;
+		border: 1px solid var(--rsa-border-strong);
+		border-radius: 6px;
+		color: var(--rsa-text-muted);
+		font-size: 0.75rem;
+		padding: 0.25rem 0.5rem;
+		cursor: pointer;
+	}
+
+	.back:hover {
+		color: var(--rsa-text);
+		border-color: var(--rsa-accent);
 	}
 
 	.step-badge {
@@ -335,11 +499,34 @@
 		color: var(--rsa-green);
 	}
 
-	.text {
+	.text-flow {
+		display: flex;
+		flex-direction: column;
+		gap: 0.7rem;
+	}
+
+	.text-paragraph {
 		margin: 0;
 		font-size: 0.88rem;
 		white-space: pre-wrap;
 		line-height: 1.45;
+	}
+
+	.hl-npc {
+		color: var(--rsa-accent-strong);
+		font-weight: 700;
+	}
+
+	.hl-move {
+		color: var(--rsa-blue);
+		font-weight: 600;
+	}
+
+	.text-item {
+		display: flex;
+		align-items: center;
+		gap: 0.4rem;
+		font-size: 0.88rem;
 	}
 
 	.checklist {
@@ -389,7 +576,8 @@
 		color: var(--rsa-accent);
 	}
 
-	.checklist .checkbox {
+	.checklist .checkbox,
+	.text-item .checkbox {
 		flex: 0 0 auto;
 		width: 1.2rem;
 		height: 1.2rem;
@@ -403,13 +591,23 @@
 		font-size: 0.7rem;
 	}
 
-	.checklist .checkbox:hover {
+	.checklist .checkbox:hover,
+	.text-item .checkbox:hover {
 		border-color: var(--rsa-accent);
 	}
 
-	.checklist span.done {
+	.checklist span.done,
+	.text-item span.done {
 		opacity: 0.5;
 		text-decoration: line-through;
+	}
+
+	.shortcuts-hint {
+		margin: 0;
+		font-size: 0.68rem;
+		text-align: center;
+		color: var(--rsa-text-faint);
+		font-variant-numeric: tabular-nums;
 	}
 
 	.source {
