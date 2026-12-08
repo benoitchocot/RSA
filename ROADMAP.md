@@ -78,6 +78,49 @@ Légende : `[x]` fait · `[~]` en cours · `[ ]` pas commencé
 
 - [ ] Raccourci clavier global pour basculer le mode click-through
 - [ ] Raccourci pour afficher/masquer l'overlay
+- [x] **Mode lecture plein écran façon Ganymede + raccourcis clavier
+      globaux (2026-12-08)** : suite au retour utilisateur "très moyen,
+      trop de clics par rapport à Ganymede", le détail pas-à-pas repliable
+      dans la liste (`StepList.svelte`) est remplacé par une vue dédiée
+      (`readingStepId`/`readingIndex` dans `+page.svelte`, `DetailedStepView`
+      maintenant contrôlé depuis le parent via `index`/`onindexchange`,
+      plus bouton « ← Retour »). Un seul chemin pour lire un guide : le
+      bouton « 📖 Lire ce guide » bascule toute la fenêtre en mode lecture.
+      Raccourcis globaux (`tauri-plugin-global-shortcut`, actifs même avec
+      Dofus au premier plan, enregistrés/désenregistrés dynamiquement à
+      l'entrée/sortie du mode lecture via `src/lib/readingShortcuts.ts`) :
+      `PageUp`/`PageDown` (page précédente/suivante), `Insert` (marquer
+      fait et suivant), `Delete` (retour à la liste) — choisis pour éviter
+      les raccourcis par défaut de Cinnamon (`Ctrl+Alt+Flèches` = bureaux
+      virtuels, `Alt+Espace` = menu de fenêtre) et les touches courantes
+      de Dofus. À ajuster si conflit constaté en jeu.
+      **Bug trouvé et corrigé** : permission `global-shortcut:allow-unregister-all`
+      manquante dans `capabilities/default.json` (le code JS appelle
+      `unregisterAll()`) — erreur silencieuse en logs `tauri dev`
+      uniquement (`Unknown Error: global-shortcut.unregister_all not
+      allowed`), jamais remontée dans l'UI.
+      **Confirmé par l'utilisateur en conditions réelles** : les 4
+      raccourcis globaux fonctionnent bien même avec Dofus au premier plan.
+      **Suite demandée dans la foulée** : "je vois aussi les travel [zaaps/
+      coords, déjà cliquables]. Il faut que le nom des objets soit cliquable
+      aussi" — en creusant, les objets/zaaps/quêtes étaient déjà cliquables
+      mais seulement dans la `checklist` séparée en bas de carte, pas dans
+      le `text` (prose) juste au-dessus qui répète pourtant les mêmes lignes
+      mot pour mot (constaté sur `ocre-ambre-step10.json` micro-étape 2 :
+      `text` contient littéralement "30\nAmbre", `checklist` contient
+      "30 \nAmbre" — même contenu, juste un espace de différence). Plutôt
+      que de deviner par heuristique quels bouts de prose libre sont des
+      objets (fragile sur ~90 fichiers aux extractions hétérogènes, cf.
+      Phase 5), `DetailedStepView.svelte` découpe maintenant `text` en
+      paragraphes (`textParagraphs`, split sur `\n{2,}`) et ne rend
+      cliquable/cochable que ceux qui correspondent EXACTEMENT (espaces
+      normalisés) à une entrée déjà validée de `checklist` — zéro faux
+      positif sur une phrase narrative. Les items ainsi affichés inline ne
+      sont plus dupliqués dans la `checklist` du bas (`remainingChecklist`
+      = items non matchés dans le texte) ; pour les fichiers où `checklist`
+      ne correspond pas mot pour mot au texte (reconstruction heuristique,
+      ou `checklist: []`), rien ne change, la checklist séparée continue de
+      s'afficher normalement (aucune régression).
 - [x] Repositionnement/redimensionnement mémorisé entre sessions
       (`src/lib/windowState.ts`, débounce 400ms sur les événements
       move/resize). **Bug trouvé et corrigé en route** : la permission
@@ -1759,6 +1802,272 @@ Décision : approche pilote avant généralisation.
       Trésorphelinat est faite) doit logiquement précéder `[GP37]` dans
       l'ordre de la chaîne, cohérent avec l'ordre 1→2→3 déjà choisi, pas
       une dépendance bloquante supplémentaire à documenter.
+
+  - **Audit complet des doublons de donjons entre étapes de route (demande
+    utilisateur explicite, 2026-12-08)** : suite à la remarque "y a t'il
+    toutes les optimisations demandées comme dans le guide gp0bis, mais
+    pour le sylvestre ?" (Ganymede a un guide maître `[GP0bis]` qui recense
+    les chevauchements entre guides pour éviter de refaire un donjon déjà
+    fait), audit systématique des 56 fichiers pilotes pour trouver tous les
+    cas analogues au `Palais de Dantinéa` (fait en entier à l'étape 30
+    `quatre-sur-six-step30.json` micro-étape 128, puis refait en entier à
+    l'étape 48 `dofus-ivoire-step48.json` micro-étape 159, sans aucune
+    référence croisée entre les deux avant cet audit).
+    **Méthode** : script Python regex (`(?:Effectuez le donjon|Donjon...)`)
+    sur les 56 `microSteps[].text`, recensant tous les noms de donjons
+    apparaissant dans ≥ 2 fichiers différents → **40 candidats**. Pour
+    chaque candidat, lecture du contexte complet (texte avant/après la
+    mention) dans les 2+ fichiers concernés, puis classification manuelle
+    au cas par cas (pas de règle automatique fiable : un même nom de donjon
+    peut être une vraie redite, une 2e visite légitime pour une quête
+    différente, un choix parmi une liste de farming, ou une simple mention
+    de passage sans reclear complet).
+    **Résultat de la classification (40 candidats)** :
+    - **21 doublons confirmés, note `[Note RSA : ...]` ajoutée** à l'étape
+      la plus tardive dans l'ordre de route (1→58), renvoyant vers la 1ère
+      occurrence (numéro d'étape de route + micro-étape) : Palais de
+      Dantinéa (30→48), Bambusaie de Damadrya (13→16), Domaine Ancestral
+      (7→11), Donjon de la mine de Sakaï (35→54), Donjon des Forgerons
+      (7→12), Forgefroide de Missiz Frizz (34→35), Bibliothèque du Maître
+      Corbac (8→40), Chambre des maléfices (39→58), Demeure des Esprits
+      (18→20 — referme un point déjà noté "à réconcilier" dans une session
+      précédente de ce journal), Antre du Korriandre (24→29, probable 2e
+      visite légitime mais notée), Salons privés de Klime (34→49),
+      Transporteur de Sylargh (34→53), Laboratoire de Nileza (34→53),
+      Palais du roi Nidas (51→53), Canopée du Kimbo (15→28), Tour de Solar
+      (52→56), Antichambre des Gloursons (27→30, note nuancée car la 1ère
+      occurrence n'est qu'une alternative conditionnelle), Bataille de
+      l'Aurore Pourpre (46→56), Donjon du Comte Harebourg (46→55, note
+      nuancée car la 1ère occurrence n'est qu'un choix parmi une liste de
+      farming), Belvédère d'Ilyzaelle (39→47, cas particulier détaillé
+      ci-dessous), Vaisseau du Capitaine Meno (48→53, note ajoutée dans la
+      note `[Note RSA]` déjà existante sur ce micro-step plutôt qu'une
+      nouvelle note séparée).
+    - **1 note consolidée** plutôt que 6 notes individuelles répétitives :
+      `dofus-turquoise-step15.json` (succès lié aux "Idoles de Thomahon")
+      fait revisiter 6 donjons déjà faits plus tôt dans la route
+      uniquement pour y cliquer une Idole avant le combat (Clairière du
+      Chêne Mou, Épave du Grolandais violent, Excavation du Mansot Royal,
+      Fabrique de foux d'artifice, Repaire de Sphincter Cell, Hypogée de
+      l'Obsidiantre) — une seule note en tête de cette section du fichier
+      explique le mécanisme global plutôt que de le répéter 6 fois.
+    - **Cas particulier noté : Belvédère d'Ilyzaelle** — un problème
+      d'ordre plus subtil qu'un simple doublon. `valonia-step39.json`
+      propose de faire ce donjon *conditionnellement* ("si vous n'avez pas
+      fini le Dofus Ivoire"), mais dans l'ordre de notre route (1→58), le
+      contenu "Dofus Ivoire" (dont `alignement-bonta-step47.json`, qui fait
+      ce même donjon sans condition) vient justement *après* l'étape 39 :
+      la condition sera donc presque toujours vraie dans notre route, et le
+      donjon presque toujours déjà fait en arrivant à l'étape 47. Note
+      ajoutée à l'étape 47 plutôt qu'à l'étape 39 (c'est la 2e occurrence,
+      dans l'ordre de route, qui doit prévenir le joueur).
+    - **1 cas déjà résolu, confirmé sans action** : Akadémie des Gobs
+      (`dom-de-pin-step57.json` a déjà une note explicite évoquant la
+      possibilité de combiner les deux visites avec `ocre-ambre-step10.json`).
+    - **17 candidats classés "pas un vrai doublon", aucune modification** :
+      Antre de la Reine Nyée (2e occurrence = simple passage pour cliquer
+      un piano, pas un reclear), Atelier du Tanukouï San (1ère occurrence
+      ne fait que les 3 premières salles, scope différent), Grotte de
+      Kanigroula (le guide turquoise l'exclut explicitement, donc une
+      seule vraie occurrence), Chambre de Tal Kasha (les 2 mentions
+      appartiennent à la même chaîne de quête continue `[GP51] Dofus
+      Ivoire`, pas 2 chaînes séparées — déjà compris correctement lors
+      de l'investigation Necronyx d'une session précédente), Souvenir
+      d'Imagiro et Vallée de la Dame des eaux (2e mention = simple note de
+      farm/comparaison de monstres, pas une instruction de refaire le
+      donjon).
+    **Fichiers modifiés** : 18 fichiers pilotes, 22 micro-étapes
+    annotées (dofus-ivoire-step53.json cumule 4 annotations distinctes).
+    Chaque modification est un ajout pur en fin (ou, pour
+    Vaisseau du Capitaine Meno, à l'intérieur) du champ `text` existant,
+    aucune réindentation ni autre changement de structure (vérifié par
+    `git diff --stat` : exactement 1 ligne modifiée par fichier, sauf
+    `dofus-ivoire-step53.json` et `silvosse-step56.json` qui en ont 2
+    chacun ; tous les fichiers revalidés comme JSON correct après coup).
+    **Limite assumée** : contrairement à `[GP0bis]` chez Ganymede, ces
+    notes restent du texte informatif dans le flux de lecture — pas
+    (encore) de mécanisme UI dédié de type "Donjons" (checkbox partagée +
+    badge "déjà fait") pour les donjons mentionnés uniquement dans les
+    micro-étapes pilotes (cette dédup existe déjà, mais seulement pour les
+    donjons listés dans `route.json`, via `dungeonGroups.ts`). Construire
+    cette extension d'UI (détecter les noms de donjons dans les
+    `microSteps[].text` de tous les fichiers pilotes au chargement, puis
+    partager un état `done` entre les occurrences comme le fait déjà
+    `dungeon:<path>`) reste une piste pour plus tard si les notes texte
+    s'avèrent insuffisantes en jeu.
+
+  - **Suite de l'audit (2026-12-08) : traitement des 2 points ouverts restants
+    de la session précédente (trou Crocabulia + prérequis GP59 non vérifié),
+    sur demande explicite utilisateur ("Oui, vas-y pour les deux").**
+    - **Trou Crocabulia (étapes Ganymede 118-130 de `[GP61] Dofus Ébène`)
+      comblé.** Récupéré texte pour texte sur
+      https://ganymede-app.com/guides/705 (`?stepsPerPage=150`, via
+      `javascript_tool`+`innerText`, aucune réponse tronquée — tous les
+      blocs individuels faisaient moins de 450 caractères). 13 micro-étapes
+      insérées en tête de `dofus-ebene-step52.json` (nouveaux `order` 1 à
+      13, `ganymedeStepNumber` 118 à 130 inchangés ; les 12 micro-étapes
+      existantes renumérotées `order` 14 à 25, `ganymedeStepNumber`
+      inchangés 131-142). Contenu : quête de fetch auprès de la famille
+      Smisse (Zeurg → Banquier → Agent Smisse → Hanniboul/Franche/Sissipie/
+      Blak Smisse, dimension Srambad) menant au donjon `Trône de la Cour
+      Sombre` puis à l'obtention de l'`Œuf de Crocabulia`. **Frontière de
+      fin vérifiée texte pour texte, pas devinée** : la 13e micro-étape
+      ajoutée se termine par "...allez dans les Marécages nauséabonds en
+      [-6,-3]", qui correspond exactement aux coordonnées de l'ancienne
+      1ère micro-étape du fichier (désormais order=14) — aucune couture
+      forcée. `coords` de chaque nouvelle micro-étape déduit du bloc
+      "Ensuite allez en [x,y]" de la précédente, même convention que le
+      reste du fichier (vérifié que la chaîne de coordonnées se referme
+      bien sur `[-6,-3]`). Notes `[Note RSA : ...]` obsolètes mises à jour
+      dans `dofus-ebene-step49.json` (order=83, l'ancienne note disait
+      "écart non comblé" — corrigée) pour refléter la résolution.
+      `npm run check` : 0 erreur après ajout.
+    - **Prérequis `[GP59] La Fratrie des Oubliés` "en entier" : classé
+      non bloquant (très probable) pour les 2 usages ponctuels de `[GP62]
+      Dofus Forgelave` dans notre route.** Correction de contexte de
+      l'utilisateur en cours de route : **Dofus Forgelave n'est pas du
+      tout un objectif de la route Sylvestre** — `[GP62]` n'est utilisé
+      que comme "véhicule" pour 2 quêtes isolées (La colère des dieux →
+      prérequis de Dofus Ébène, dans `dofus-ebene-step43.json` ; L'arme
+      fatale → quête "Necronyx", dans `necronyx-step33.json`), pas pour
+      l'achievement Forgelave en entier. Relecture texte pour texte des 8
+      micro-étapes de `[GP62]` déjà extraites par le projet (les seules
+      utilisées) : la mention "il est nécessaire d'avoir fait le guide
+      [GP59] en entier" apparaît UNIQUEMENT dans le paragraphe d'intro
+      générale de l'étape 1 (au même niveau que des conseils génériques
+      comme "Utilisez l'outil Notes pour éviter de devoir retenir le
+      numéro de l'étape") — aucune des étapes 2 à 8 (dialogues, donjons,
+      drops) ne fait de vérification, de blocage de PNJ ou de référence
+      explicite à GP59 ou à la Fratrie des Oubliés. Conclusion : prérequis
+      très probablement non bloquant pour ces 2 quêtes précises ; les
+      46/87 étapes de GP59 déjà couvertes (`fratrie-oublies-step31.json`)
+      suffisent. Notes mises à jour dans `dofus-ebene-step43.json`
+      (order=35) et `necronyx-step33.json` (order=1) pour refléter cette
+      conclusion plutôt que l'ancien "pas vérifié comme bloquant ou non".
+      **Nuance assumée** : "très probablement" et non "certifié" — aucun
+      moyen de vérifier en jeu sans compte Dofus réel ; la conclusion
+      repose sur l'absence de toute vérification explicite dans le texte
+      du guide lui-même, qui est le niveau de preuve déjà accepté pour les
+      5 trous critiques précédents (GP84/GP70/GP56/GP62/GP20).
+
+  - **Trou d'optimisation alignement Bontarien/Brâkmarien comblé
+    (`silvosse-step51.json`), repéré par l'utilisateur.** L'utilisateur a
+    tiqué sur la note de `route.json` id=51 ("Commencer par le Sigil de
+    Jiva... Puis Reset son alignement en Brakmarien") en demandant si
+    l'astuce Ganymede "choisir l'avatar de Djaul pour minimiser le farm
+    dans l'arbre qui cache la forêt" était bien prise en compte. Vérifié :
+    l'astuce Djaul **est** bien déjà dans les données, texte pour texte,
+    à `six-sur-six-step55.json` order=54 (ganymedeStepNumber 54 de
+    `[GP82]`), et correctement référencée en aval dans
+    `silvosse-step56.json` order=23. Mais en creusant les coûts exacts des
+    2 farms concernés, un vrai trou est apparu : `silvosse-step51.json`
+    (5 micro-étapes seulement) ne contenait **aucune** instruction de
+    reset d'alignement, alors que route.json en demandait un — la note de
+    route.json n'avait jamais été traduite en instruction dans le fichier
+    pilote réellement lu par l'utilisateur. Chiffres confirmés texte pour
+    texte : Sigil de Jiva (`silvosse-step51.json` order=3) coûte 25 en
+    Bontarien / 100 en Brâkmarien ; Âme de Possédé pour "Qui nous protège
+    des protecteurs" (`silvosse-step56.json` order=23) coûte 25 en
+    Brâkmarien (ou Bontarien + avatar Djaul) / 100 en Bontarien sans
+    Djaul — les 2 farms ont des optimums d'alignement OPPOSÉS, d'où le
+    besoin d'un reset (ou du choix Djaul) entre les deux. Note `[Note
+    RSA : ...]` ajoutée à la fin de `silvosse-step51.json` order=4 (juste
+    après l'obtention du Sigil de Jiva) expliquant ce compromis et les 2
+    options possibles (reset Brâkmarien avant route 56, ou choisir Djaul à
+    la route 55). `npm run check` : 0 erreur après ajout.
+    **Leçon** : les notes de `route.json` (issues de Dofusyelle) peuvent
+    contenir des instructions d'optimisation qui n'ont pas toujours été
+    reportées dans le texte Ganymede extrait au moment de la
+    généralisation initiale d'un fichier — en cas de doute sur un
+    optimisation précise, comparer la note de route.json au contenu réel
+    du fichier pilote plutôt que de supposer que tout a été repris.
+
+  - **Optimisation d'achat "Élixir des Trépasseurs" + re-vérification de la
+    chaîne annexe Pandala du Dofus Tacheté, sur demande utilisateur.**
+    - **Élixir des Trépasseurs (objet coûteux, répété 3 fois sur la
+      route) : optimisation d'achat ajoutée, puis corrigée.** Recherche de
+      toutes les occurrences dans les 56 fichiers pilotes : exactement 3,
+      dans l'ordre de route — `dorigami-step18.json` order=35 (1er
+      craft/achat, recette : 4 Étoffe de Samouraï fantôme + 2 Malt + 12
+      Ginseng, alchimiste 140), `valonia-step39.json` order=40 (quête
+      "Pour que la flamme vacille"), `gobstination-grobelin-step44.json`
+      order=13 (farm du Pandouille fantôme — cette étape de route est
+      bien taguée `related_achievements: ["L'arbre qui cache la forêt"]`
+      dans route.json, ce qui correspond à la 2e occurrence citée par
+      l'utilisateur ("la fin du succès L'arbre qui cache la forêt") — pas
+      une 4e occurrence manquante). **Vérifié qu'il n'y en a pas d'autre** :
+      recherche exhaustive menée aussi dans les 112 étapes de `[GP86]
+      L'arbre qui cache la forêt` récupérées en direct sur Ganymede
+      (3 trous de numérotation identifiés et vérifiés un par un — étapes
+      14-15 et 65 — aucun des deux ne mentionne l'Élixir, ni la
+      fabrication du Ménologium aux étapes 96-98). **1er jet rejeté par
+      l'utilisateur** : la 1ère note suggérait de fabriquer/acheter les 3
+      Élixirs en une seule fois dès la route 18 (Dorigami) — jugé "bien
+      trop tôt" pour que ce soit réutilisable plus tard (trop d'étapes de
+      route à parcourir avec 2 Élixirs en trop dans l'inventaire avant
+      d'en avoir besoin). **Corrigé** : note de batching retirée de la
+      route 18 (pas d'optimisation réaliste à cet endroit) ; déplacée à la
+      route 39 (Valonia) où elle a du sens, car la route 44
+      (Gobstination d'un Grobelin) n'est qu'à 5 étapes de route — suggère
+      d'y acheter/fabriquer 2 Élixirs d'un coup ; note de rappel à la
+      route 44 mise à jour pour pointer vers la route 39 (plus la route
+      18). `npm run check` : 0 erreur après correction.
+    - **Chaîne annexe Pandala du Dofus Tacheté (GP35/GP42/GP69/GP70) :
+      re-vérifiée, AUCUN trou trouvé.** L'utilisateur a signalé que "les
+      quêtes des guides annexes de Pandala sont obligatoires / fortement
+      conseillées" pour le Tacheté — vérification complète des 4 guides
+      annexes déjà référencés dans `dofus-tachete-step19/38.json` :
+      `[GP35] Pandala 1` (2 quêtes prérequis déjà faites : Infâme
+      pourriture, Le saule du promeneur — via `domakuro-step13.json`),
+      `[GP42] Pandala 2` (1 quête extraite : Si loin, si proches),
+      `[GP69] Pandala 3` (2 quêtes extraites : De l'encre spectaculaire,
+      Tant de mots et si peu de temps/donjon Mémoire d'Orukam — ce dernier
+      explicitement marqué "optionnel" par Ganymede lui-même, pas un
+      oubli), `[GP70] Après la Pluie`. **Point important re-confirmé en
+      direct sur Ganymede** (une incertitude restait sur ce point d'après
+      une note antérieure de ce journal) : `[GP70]` fait bien exactement
+      69 étapes au total (vérifié via la pagination du site,
+      `stepsPerPage=120` donnant 70 éléments `.guide-content` dont le
+      dernier est un artefact de mise en page — "écrit par Fladam.", pas
+      une vraie étape) et les **69/69 étapes sont bel et bien extraites**
+      dans `dofus-tachete-step38.json` (orders 78-146), se terminant
+      texte pour texte sur "Vous avez obtenu le succès : Après la pluie."
+      + succès bonus "Eliocalypse : Résilience" — confirmé sans divergence
+      avec le contenu réel du guide. Le seul détour non extrait
+      (`[GP69]` étapes 117-127, "L'effet dragon"/"Tant de mots et si peu
+      de temps") est déjà explicitement marqué "détour de farm optionnel"
+      par une note existante — pas un trou non documenté. **Conclusion :
+      aucune action nécessaire, la chaîne Tacheté/Pandala est déjà
+      complète côté app.**
+    - **Suivi : quête "Dites-le avec des fleurs" (demande utilisateur),
+      et re-vérification complète des 8 prérequis propres de `[GP86]
+      L'arbre qui cache la forêt`.** L'utilisateur a signalé que des
+      quêtes comme "Dites le avec des fleurs" (Pandala Villages/Pandala 2)
+      sont obligatoires pour le Tacheté — **déjà couverte**, elle est
+      lancée à l'étape 8 et finie à l'étape 25 de `[GP35] Pandala 1` dans
+      `domakuro-step13.json` (mon grep précédent avait raté
+      "Dites-**le**" avec un trait d'union, d'où une fausse impression de
+      trou lors de l'audit précédent — pas un vrai trou côté app). En
+      creusant d'où vient cette quête, son prérequis exact ("Rester
+      planté là") a mené à relire l'étape 1 de `silvosse-step9.json`
+      elle-même (`[GP86] L'arbre qui cache la forêt`), qui liste ses 8
+      prérequis propres par tranche de niveau — tous re-vérifiés un par
+      un et déjà couverts par la route : "Rester planté là" (`[GP7] Ocre
+      d'Ambre`, lancée+finie dans `ocre-ambre-step10.json`→
+      `ocre-ambre-step16.json`), "Gobstination d'un Grobelin" (`[GP42]`,
+      route 44), "Par ce serment s'écrit le monde" (`[GP70]`, confirmé
+      complet ci-dessus), "Pas de fumée sans feu" (`[GP7]`, lancée+finie
+      dans `ocre-ambre-step16.json`), "Dites-le avec des fleurs" (`[GP35]`,
+      voir ci-dessus), `[GP74] Corruption` (couvert partiellement,
+      étapes 1-26, via `eliocalypse-step28.json`), `[GP80] Dofus du
+      Cauchemar` (`dofus-cauchemar-step46/50.json`), `[GP50]
+      DDG-Frigost 3` (seule l'étape 1 est requise pour le Sigil de
+      Brumaire — `frigost-step34.json` couvre en fait les étapes 1 à 85,
+      largement suffisant). **Conclusion : les 8 prérequis sont
+      intégralement satisfaits, aucun trou trouvé.**
+    - **Dofus Cauchemar** : selon l'utilisateur (connaissance du jeu),
+      peu d'optimisations possibles sur cette catégorie end-game à part —
+      non ré-audité à sa demande.
 
 Note usage : contenu Ganymede copié à usage strictement personnel/local
 (pas de republication), avec attribution conservée (auteur + lien source).

@@ -10,7 +10,7 @@
       "coords": "[39,-44]",
       "zone": null,
       "sourceGuideIndex": 0,
-      "text": "Effectuez le donjon \nDemeure des Esprits\n.\n\nAttention ne sortez pas à la fin !\n\nParlez à Koumiho pour Comprendre que la Kitsoune... puis Accepter.\n\nSortez du donjon.\n\nParlez à Jibakurei pour Remettre les délices...\n\nVous obtenez la \nVolonté d'Inali\n en personnage suiveur.\n\nEnsuite allez en [-6,18]\n\nZaap du Bord de la forêt maléfique\n\n4 maps à gauche\n\n5 maps en bas\n\n1 maps à gauche",
+      "text": "Effectuez le donjon \nDemeure des Esprits\n.\n\nAttention ne sortez pas à la fin !\n\nParlez à Koumiho pour Comprendre que la Kitsoune... puis Accepter.\n\nSortez du donjon.\n\nParlez à Jibakurei pour Remettre les délices...\n\nVous obtenez la \nVolonté d'Inali\n en personnage suiveur.\n\nEnsuite allez en [-6,18]\n\nZaap du Bord de la forêt maléfique\n\n4 maps à gauche\n\n5 maps en bas\n\n1 maps à gauche\n\n[Note RSA : ce donjon (Demeure des Esprits) a déjà été intégralement vaincu à l'étape de route 18 (Dorigami), micro-étape 17 — même donjon, dialogue Koumiho différent (motif de quête différent). Point déjà repéré dans ROADMAP.md comme à réconcilier ; ceci referme le point.]",
       "checklist": ["Zaap du Bord de la forêt maléfique", "4 maps à gauche", "5 maps en bas", "1 maps à gauche"]
     },
     {

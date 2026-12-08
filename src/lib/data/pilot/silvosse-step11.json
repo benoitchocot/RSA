@@ -36,7 +36,7 @@
     },
     {
       "order": 7, "ganymedeStepNumber": 22, "coords": "[-9,-14]", "zone": null, "sourceGuideIndex": 0,
-      "text": "Effectuez le donjon Domaine Ancestral.\n\nAttention ne sortez pas à la fin !\n\nParlez à l'Abraknyde Ancestral pour L'interroger au sujet des Arak-haï.\n\nEnsuite allez en [-5,-13]\n\nRessortez\n\n1 map à gauche\n\n2 maps en bas\n\n5 maps à droite\n\n1 maps en haut",
+      "text": "Effectuez le donjon Domaine Ancestral.\n\nAttention ne sortez pas à la fin !\n\nParlez à l'Abraknyde Ancestral pour L'interroger au sujet des Arak-haï.\n\nEnsuite allez en [-5,-13]\n\nRessortez\n\n1 map à gauche\n\n2 maps en bas\n\n5 maps à droite\n\n1 maps en haut\n\n[Note RSA : ce donjon (Domaine Ancestral) a déjà été intégralement vaincu à l'étape de route 7 (Alignement Bonta), micro-étape 127 — mêmes coordonnées, même donjon.]",
       "checklist": ["Ressortez", "1 map à gauche", "2 maps en bas", "5 maps à droite", "1 maps en haut"]
     },
     {

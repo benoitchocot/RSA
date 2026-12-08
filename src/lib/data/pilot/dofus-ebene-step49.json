@@ -743,7 +743,7 @@
       "coords": "[-63,-93]",
       "zone": null,
       "sourceGuideIndex": 0,
-      "text": "Effectuez le donjon Salons privés de Klime.\n\nAttention ne sortez pas à la fin !\n\nParlez à Klime pour Dire que vous auriez peut-être un travail à lui confier.\n\nPrenez le Zaap du Village des Eleveurs et allez dans les Marécages nauséabonds en [-6,-3]",
+      "text": "Effectuez le donjon Salons privés de Klime.\n\nAttention ne sortez pas à la fin !\n\nParlez à Klime pour Dire que vous auriez peut-être un travail à lui confier.\n\nPrenez le Zaap du Village des Eleveurs et allez dans les Marécages nauséabonds en [-6,-3]\n\n[Note RSA : ce donjon (Salons privés de Klime) a déjà été intégralement vaincu à l'étape de route 34 (Frigost), micro-étape 81 — mêmes coordonnées, même donjon.]",
       "checklist": []
     },
     {
@@ -941,7 +941,7 @@
       "coords": "[-6,-3]",
       "zone": null,
       "sourceGuideIndex": 0,
-      "text": "Entrez dans la maison.\n\nParlez à Mériana et Faire le résumé des derniers évènements pour finir la quête La vengeance du dernier empereur.\n\nContinuez de lui parler pour lancer la quête L'œuf de Crocabulia.\n\n[Note RSA : la suite (\"L'œuf de Crocabulia\") n'est pas couverte ici ni dans dofus-ebene-step52.json (qui reprend à l'étape 131) — un écart de couverture entre les étapes 118 et 130 existe, non comblé pour l'instant.]",
+      "text": "Entrez dans la maison.\n\nParlez à Mériana et Faire le résumé des derniers évènements pour finir la quête La vengeance du dernier empereur.\n\nContinuez de lui parler pour lancer la quête L'œuf de Crocabulia.\n\n[Note RSA : la suite (\"L'œuf de Crocabulia\") continue dans dofus-ebene-step52.json, qui couvre maintenant aussi les étapes 118 à 130 (ajoutées lors d'une session ultérieure) — l'écart de couverture signalé ici est comblé.]",
       "checklist": []
     }
   ]

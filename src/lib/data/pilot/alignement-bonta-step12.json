@@ -2223,7 +2223,7 @@
       "coords": "[2,2]",
       "zone": null,
       "sourceGuideIndex": 0,
-      "text": "Entrez dans l'Atelier des tailleurs.\n\nParlez à Sosh.\n\nFabriquez un \nTissu de Rapiéçage\n avec le métier de tailleur 1.\n\nReparlez lui pour finir la quête \nBandanarthrie\n.\n\nEnsuite allez en [-32,-57]\n\nZaap de Bonta\n\nZaapi vers la Milice",
+      "text": "Entrez dans l'Atelier des tailleurs.\n\nParlez à Sosh.\n\nFabriquez un \nTissu de Rapiéçage\n avec le métier de tailleur 1.\n\nReparlez lui pour finir la quête \nBandanarthrie\n.\n\nEnsuite allez en [-32,-57]\n\nZaap de Bonta\n\nZaapi vers la Milice\n\n[Note RSA : ce donjon (Donjon des Forgerons) a déjà été intégralement vaincu à l'étape de route 7 (Alignement Bonta), micro-étape 33 — mêmes coordonnées, même donjon.]",
       "checklist": [
         "Zaap de Bonta",
         "Zaapi vers la Milice"

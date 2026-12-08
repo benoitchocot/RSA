@@ -14,7 +14,7 @@
       "coords": "[-5,-5]",
       "zone": null,
       "sourceGuideIndex": 0,
-      "text": "ENUTROSOR\n\nCliquez sur la serrure.\n\nEffectuez le donjon Palais du roi Nidas.\n\nAttention en sortez pas à la fin !\n\nParlez au Coffret précieux pour lancer un combat faisable à plusieurs.\n\nEnsuite allez en [-74,-83]\n\nRessortez\n\nZaap de l'Entrée du château de Harebourg\n\n4 maps à gauche\n\n1 map en bas",
+      "text": "ENUTROSOR\n\nCliquez sur la serrure.\n\nEffectuez le donjon Palais du roi Nidas.\n\nAttention en sortez pas à la fin !\n\nParlez au Coffret précieux pour lancer un combat faisable à plusieurs.\n\nEnsuite allez en [-74,-83]\n\nRessortez\n\nZaap de l'Entrée du château de Harebourg\n\n4 maps à gauche\n\n1 map en bas\n\n[Note RSA : ce donjon (Palais du roi Nidas) a déjà été intégralement vaincu à l'étape de route 51 (Silvosse), micro-étape 5 — mêmes coordonnées, même donjon (clef différente : Coffret précieux ici, Sigil de Sumens là-bas, donc probablement 2 passages distincts malgré le même lieu).]",
       "checklist": []
     },
     {
@@ -419,7 +419,7 @@
       "coords": "[-59,-74]",
       "zone": null,
       "sourceGuideIndex": 0,
-      "text": "HAREBOURG\n\nEffectuez le donjon Laboratoire de Nileza.\n\nAttention ne sortez pas à la fin !\n\nParlez à Nileza pour Parler du chant de Kallishindri.\n\nEnsuite allez en [24,27]\n\nZaap de Sufokia\n\nZaapi vers le Quai de la voie du temple\n\n1 map à gauche\n\n1 map en bas\n\n2 maps à droite\n\nVers les Abysses\n\n1 map à droite\n\n1 map en bas",
+      "text": "HAREBOURG\n\nEffectuez le donjon Laboratoire de Nileza.\n\nAttention ne sortez pas à la fin !\n\nParlez à Nileza pour Parler du chant de Kallishindri.\n\nEnsuite allez en [24,27]\n\nZaap de Sufokia\n\nZaapi vers le Quai de la voie du temple\n\n1 map à gauche\n\n1 map en bas\n\n2 maps à droite\n\nVers les Abysses\n\n1 map à droite\n\n1 map en bas\n\n[Note RSA : ce donjon (Laboratoire de Nileza) a déjà été intégralement vaincu à l'étape de route 34 (Frigost), micro-étape 61 — mêmes coordonnées, même donjon.]",
       "checklist": []
     },
     {
@@ -428,7 +428,7 @@
       "coords": "[24,27]",
       "zone": null,
       "sourceGuideIndex": 0,
-      "text": "ABYSSES\n\nAstuces :\n\n- Si vous avez fini la quête Son nom est Personne dans le guide [GP56] DOFUS ABYSSAL, alors faites le donjon Vaisseau du Capitaine Meno.\n\n- Sinon il faut avoir avancé le guide [GP56] DOFUS ABYSSAL jusqu'à l'étape 85 pour continuer cette étape.\n\n[Note RSA : prérequis GP56 Dofus Abyssal non couvert par notre route — à vérifier si bloquant.]\n\nDans les 2 cas, ne sortez pas à la fin du donjon !\n\nUne le Capitaine Meno vaincu, si vous avez fini la quête Son nom est Personne alors parlez au Capitaine Meno pour Parler de Kallishindri et des crystaux.\n\nSinon parlez au Capitaine Meno pour Dire que son message a été transmis au Steamers.\n\nDans ce second cas, vérifiez que les 2 quêtes se mettent à jour après lui avoir parler.\n\nEnsuite allez en [3,17]\n\nZaap du Bord de la forêt maléfique\n\n4 maps à droite\n\n4 maps en bas",
+      "text": "ABYSSES\n\nAstuces :\n\n- Si vous avez fini la quête Son nom est Personne dans le guide [GP56] DOFUS ABYSSAL, alors faites le donjon Vaisseau du Capitaine Meno.\n\n- Sinon il faut avoir avancé le guide [GP56] DOFUS ABYSSAL jusqu'à l'étape 85 pour continuer cette étape.\n\n[Note RSA : prérequis déjà satisfait, note corrigée — le guide [GP56] Dofus Abyssal est couvert par notre route jusqu'à son étape 85 (voir dofus-ivoire-step48.json, order=105 à 189), qui se termine justement par le donjon Vaisseau du Capitaine Meno, exactement comme demandé par la branche \"Sinon\" ci-dessus. Pas besoin d'aller plus loin dans [GP56] ni de refaire le donjon ici.]\n\nDans les 2 cas, ne sortez pas à la fin du donjon !\n\nUne le Capitaine Meno vaincu, si vous avez fini la quête Son nom est Personne alors parlez au Capitaine Meno pour Parler de Kallishindri et des crystaux.\n\nSinon parlez au Capitaine Meno pour Dire que son message a été transmis au Steamers.\n\nDans ce second cas, vérifiez que les 2 quêtes se mettent à jour après lui avoir parler.\n\nEnsuite allez en [3,17]\n\nZaap du Bord de la forêt maléfique\n\n4 maps à droite\n\n4 maps en bas",
       "checklist": []
     },
     {
@@ -662,7 +662,7 @@
       "coords": "[-52,-87]",
       "zone": null,
       "sourceGuideIndex": 0,
-      "text": "HAREBOURG\n\nAttention ! Si vous faites le donjon avec la recherche de groupe, sortez et entrez à nouveau pour mettre à jour l'objectif de quête \"Entrer dans le transporteur de Sylargh\".\n\nEffectuez le donjon Transporteur de Sylargh.\n\nAttention ne sortez pas à la fin !\n\nPlacez vous sur la case devant le Nékoléreux instable.\n\nParlez lui pour Détruire le brikoléreux.\n\nEnsuite allez en [-57,-81]\n\n1 map en bas",
+      "text": "HAREBOURG\n\nAttention ! Si vous faites le donjon avec la recherche de groupe, sortez et entrez à nouveau pour mettre à jour l'objectif de quête \"Entrer dans le transporteur de Sylargh\".\n\nEffectuez le donjon Transporteur de Sylargh.\n\nAttention ne sortez pas à la fin !\n\nPlacez vous sur la case devant le Nékoléreux instable.\n\nParlez lui pour Détruire le brikoléreux.\n\nEnsuite allez en [-57,-81]\n\n1 map en bas\n\n[Note RSA : ce donjon (Transporteur de Sylargh) a déjà été intégralement vaincu à l'étape de route 34 (Frigost), micro-étape 79 — mêmes coordonnées, même donjon.]",
       "checklist": []
     },
     {
